@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-29T00:37:22.525Z",
+  "topics": [
+    {
+      "id": "2026-12-01-0",
+      "category": "technik",
+      "title": "Der MONIAC",
+      "text": "Der MONIAC ist ein rund zwei Meter hoher Computer, der mit Wasser rechnet: Gefärbtes Wasser fließt durch Tanks, Rohre und Ventile und stellt dar, wie Geld durch eine Volkswirtschaft strömt, über Steuern, Ersparnisse und Importe. Gebaut hat ihn 1949 der Neuseeländer Bill Phillips, damals Student an der London School of Economics, zum Teil in einer Garage in Croydon. Es entstanden etwa ein Dutzend Exemplare, eines steht heute im Science Museum in London. Phillips wurde später durch die nach ihm benannte Phillips-Kurve berühmt.",
+      "children": [
+        {
+          "id": "2026-12-01-0-0",
+          "title": "Inflation gegen Arbeitslose",
+          "text": "Die Phillips-Kurve geht auf einen Aufsatz zurück, den Phillips 1958 in der Zeitschrift Economica veröffentlichte: Für Großbritannien zwischen 1861 und 1957 fand er, dass Löhne in Jahren niedriger Arbeitslosigkeit schneller stiegen. Bald las man daraus ein Menü, als ließe sich etwas mehr Inflation gegen weniger Arbeitslose tauschen. Milton Friedman und Edmund Phelps widersprachen Ende der 1960er-Jahre, und die Stagflation der 1970er gab ihnen recht: Preise und Arbeitslosigkeit stiegen gleichzeitig.",
+          "hook": "nach ihm benannte Phillips-Kurve",
+          "children": [
+            {
+              "id": "2026-12-01-0-0-0",
+              "title": "Das Menü vom MIT",
+              "text": "Das Bild vom Menü prägten vor allem Paul Samuelson und Robert Solow: 1960 übertrugen die beiden MIT-Ökonomen Phillips’ Befund auf die USA und skizzierten, zwischen welchen Mischungen aus Inflation und Arbeitslosigkeit die Politik wählen könnte. Dass sie selbst vor einer langfristigen Verschiebung der Kurve warnten, wurde oft überlesen. 1987 schrieb Solow, das Computerzeitalter sei überall zu sehen, nur nicht in der Produktivitätsstatistik. Dieses Solow-Paradoxon wird heute wieder diskutiert, diesmal bei künstlicher Intelligenz.",
+              "hook": "ein Menü",
+              "children": [],
+              "source": {
+                "title": "Phillips-Kurve – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Phillips-Kurve"
+              }
+            },
+            {
+              "id": "2026-12-01-0-0-1",
+              "title": "Ein Wort aus dem Unterhaus",
+              "text": "Das Wort Stagflation ist älter als die Krise, die es berühmt machte: Der britische Konservative Iain Macleod benutzte es schon 1965 im Unterhaus für eine Wirtschaft, die zugleich stagniert und unter Inflation leidet. Im Juni 1970 wurde Macleod unter Edward Heath Schatzkanzler. Damit war er genau der Minister, der eine solche Lage hätte bekämpfen müssen. Dazu kam er nicht mehr: Nach nur einem Monat im Amt starb er im Juli 1970 an einem Herzinfarkt, in seiner Dienstwohnung in der Downing Street Nr. 11.",
+              "hook": "Stagflation der 1970er",
+              "children": [],
+              "source": {
+                "title": "Iain Macleod – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iain_Macleod"
+              }
+            },
+            {
+              "id": "2026-12-01-0-0-2",
+              "title": "Der Preis ohne Nobel",
+              "text": "Beide Kritiker der Phillips-Kurve erhielten später den Wirtschaftsnobelpreis, Milton Friedman 1976 und Edmund Phelps 2006. Friedmans Auszeichnung begleiteten Proteste in Stockholm, weil er 1975 in Chile gewesen war und dort Diktator Augusto Pinochet getroffen hatte. Streng genommen ist der Preis aber gar kein Nobelpreis: Alfred Nobels Testament sah keine Ökonomie vor. Gestiftet hat ihn die schwedische Reichsbank im Jahr 1968, zu ihrem 300-jährigen Bestehen.",
+              "hook": "Milton Friedman und Edmund Phelps",
+              "children": [],
+              "source": {
+                "title": "Alfred-Nobel-Gedächtnispreis für Wirtschaftswissenschaften – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Alfred-Nobel-Ged%C3%A4chtnispreis_f%C3%BCr_Wirtschaftswissenschaften"
+              }
+            }
+          ],
+          "source": {
+            "title": "Phillips-Kurve – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Phillips-Kurve"
+          }
+        },
+        {
+          "id": "2026-12-01-0-1",
+          "title": "Mayday aus Croydon",
+          "text": "Croydon, wo Phillips in einer Garage bastelte, hatte in der Zwischenkriegszeit Londons wichtigsten Flughafen. Dort entstand 1920 einer der ersten Kontrolltürme der Welt, und 1923 schlug der Funkoffizier Frederick Mockford das Notrufwort „Mayday“ vor, angelehnt an das französische „venez m'aider“. Weil viele Flüge nach Paris gingen, sollte es auf beiden Seiten verstanden werden. Das Terminalgebäude von 1928 steht noch heute und beherbergt ein kleines Besucherzentrum.",
+          "hook": "zum Teil in einer Garage in Croydon",
+          "children": [
+            {
+              "id": "2026-12-01-0-1-0",
+              "title": "Pan-pan und Sécurité",
+              "text": "„Venez m'aider“ blieb nicht die einzige französische Anleihe im Sprechfunk: Für dringende, aber nicht lebensbedrohliche Lagen gilt „Pan-pan“, abgeleitet von „panne“, und für Sicherheitsmeldungen „Sécurité“. Alle drei Signalwörter werden dreimal gesprochen, damit sie sich vom normalen Funkverkehr abheben. 1927 wurde „Mayday“ international neben dem Morsesignal SOS festgelegt. Und SOS bedeutet keineswegs „Save Our Souls“: Gewählt wurde es, weil drei Punkte, drei Striche, drei Punkte kaum zu verwechseln sind.",
+              "hook": "venez m'aider",
+              "children": [],
+              "source": {
+                "title": "Mayday (Notruf) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mayday_(Notruf)"
+              }
+            },
+            {
+              "id": "2026-12-01-0-1-1",
+              "title": "Jason fliegt nach Darwin",
+              "text": "Auf Londons wichtigstem Flughafen startete am 5. Mai 1930 die 26-jährige Amy Johnson in einem kleinen Doppeldecker vom Typ Gipsy Moth, den sie „Jason“ getauft hatte. Nach 19 Tagen landete sie im australischen Darwin, als erste Frau, die allein von England nach Australien geflogen war. 1941 verschwand sie als Überführungspilotin über der Themsemündung, ihr Leichnam wurde nie gefunden. Ihre „Jason“ aber ist erhalten und gehört heute dem Science Museum in London, also demselben Haus, in dem ein MONIAC steht.",
+              "hook": "Londons wichtigsten Flughafen",
+              "children": []
+            },
+            {
+              "id": "2026-12-01-0-1-2",
+              "title": "Von Lindbergh zum Klima",
+              "text": "Am anderen Ende der Strecke nach Paris lag Le Bourget, der Flughafen nordöstlich der Stadt. Dort landete am 21. Mai 1927 Charles Lindbergh nach rund 33 Stunden Alleinflug über den Atlantik, empfangen von einer Menge, die meist auf 100.000 bis 150.000 Menschen geschätzt wird. Linienflüge gibt es dort längst nicht mehr, heute nutzen Geschäftsflieger, die Luftfahrtschau und ein Museum das Gelände. In seinen Hallen wurde im Dezember 2015 aber noch einmal Geschichte geschrieben, diesmal ohne Flugzeuge: Dort beschloss man das Pariser Klimaabkommen.",
+              "hook": "viele Flüge nach Paris gingen",
+              "children": [],
+              "source": {
+                "title": "Flughafen Le Bourget – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Flughafen_Le_Bourget"
+              }
+            }
+          ],
+          "source": {
+            "title": "Croydon Airport – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Croydon_Airport"
+          }
+        },
+        {
+          "id": "2026-12-01-0-2",
+          "title": "Babbages späte Maschine",
+          "text": "Im selben Museum steht eine Rechenmaschine, die über 140 Jahre auf ihren Bau warten musste: die Differenzmaschine Nr. 2 von Charles Babbage, entworfen Ende der 1840er-Jahre. Zu Babbages 200. Geburtstag 1991 baute das Science Museum sie nach seinen Originalplänen, aus rund 8000 Teilen und etwa fünf Tonnen schwer. Sie funktionierte und zeigte, dass der Entwurf mit der Technik seiner Zeit machbar gewesen wäre. Der zugehörige Drucker wurde erst im Jahr 2000 fertig.",
+          "hook": "steht heute im Science Museum",
+          "children": [
+            {
+              "id": "2026-12-01-0-2-0",
+              "title": "Ein Gehirn, zwei Museen",
+              "text": "Zum 200. Geburtstag 1991 ehrte man einen Mann, der zu Lebzeiten auch als streitbarer Exzentriker galt: Babbage führte einen erbitterten Feldzug gegen Londoner Drehorgelspieler, deren Lärm ihn nach eigener Aussage am Arbeiten hinderte. Als er 1871 starb, wurde sein Gehirn konserviert. Eine Hälfte befindet sich heute im Science Museum, die andere im Hunterian Museum des Royal College of Surgeons. Der Kopf hinter der Rechenmaschine ist so selbst zum Exponat geworden.",
+              "hook": "Babbages 200. Geburtstag 1991",
+              "children": [],
+              "source": {
+                "title": "Wonderful Things: Babbage’s Brain – Science Museum Blog",
+                "url": "https://blog.sciencemuseum.org.uk/wonderful-things-babbages-brain/"
+              }
+            },
+            {
+              "id": "2026-12-01-0-2-1",
+              "title": "Das erste Programm",
+              "text": "Als Babbage Ende der 1840er-Jahre die Differenzmaschine Nr. 2 entwarf, hatte er längst eine kühnere Idee: die Analytische Maschine, einen mit Lochkarten programmierbaren Rechner. 1843 übersetzte Ada Lovelace einen Artikel darüber und fügte Notizen an, rund dreimal so lang wie das Original. Darin beschrieb sie, wie die Maschine Bernoulli-Zahlen berechnen könnte – oft als erstes Computerprogramm bezeichnet. Gebaut wurde die Maschine nie, eine Programmiersprache des US-Verteidigungsministeriums heißt aber bis heute Ada.",
+              "hook": "entworfen Ende der 1840er-Jahre",
+              "children": [],
+              "source": {
+                "title": "Ada Lovelace – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+              }
+            },
+            {
+              "id": "2026-12-01-0-2-2",
+              "title": "Konkurrenz aus Stockholm",
+              "text": "Ein Drucker war für Babbage zentral: Rechentabellen sollten ohne Setzfehler direkt aus der Maschine in den Druck gelangen. Genau das gelang dem Stockholmer Verleger Georg Scheutz und seinem Sohn Edvard: Angeregt von einem Artikel über Babbage bauten sie eine Differenzmaschine samt Druckwerk, die 1855 in Paris eine Goldmedaille gewann. Ironischerweise ließ die britische Regierung, die Babbages Projekt aufgegeben hatte, später einen Nachbau der schwedischen Maschine anfertigen, um damit Sterbetafeln zu berechnen.",
+              "hook": "Der zugehörige Drucker",
+              "children": [],
+              "source": {
+                "title": "Georg Scheutz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Georg_Scheutz"
+              }
+            }
+          ],
+          "source": {
+            "title": "Differenzmaschine – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Differenzmaschine"
+          }
+        }
+      ],
+      "source": {
+        "title": "MONIAC – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/MONIAC"
+      }
+    },
+    {
+      "id": "2026-12-01-1",
+      "category": "wissenschaft",
+      "title": "Die Voyager-Goldplatte",
+      "text": "An Bord von Voyager 1 und 2 fliegt seit 1977 eine vergoldete Kupferschallplatte, gedacht als Botschaft an mögliche Außerirdische. Ein Team um Carl Sagan stellte Grüße in 55 Sprachen, Naturgeräusche, über hundert codierte Bilder und rund 90 Minuten Musik zusammen, von Bach bis Chuck Berrys „Johnny B. Goode“. Auf der Hülle zeigen eingravierte Diagramme, wie man die Platte abspielt. Eine aufgebrachte Spur Uran-238 soll Findern erlauben, über den radioaktiven Zerfall das Alter der Platte zu bestimmen.",
+      "children": [
+        {
+          "id": "2026-12-01-1-0",
+          "title": "Die Bleiuhr der Erde",
+          "text": "Uran-238 zerfällt über eine Kette von Zwischenstufen zu Blei-206, mit einer Halbwertszeit von rund 4,5 Milliarden Jahren. Genau diese Uhr nutzte der Geochemiker Clair Patterson, um das Alter der Erde zu bestimmen. Er analysierte Blei aus dem Canyon-Diablo-Meteoriten, dessen Einschlag den Barringer-Krater in Arizona schuf, und kam 1956 auf etwa 4,55 Milliarden Jahre. Weil Blei aus der Umwelt seine Proben ständig verunreinigte, baute er einen der ersten Reinräume und stieß dabei auf die Quelle: verbleites Benzin, gegen das er jahrzehntelang kämpfte.",
+          "hook": "Eine aufgebrachte Spur Uran-238",
+          "children": [
+            {
+              "id": "2026-12-01-1-0-0",
+              "title": "Asche auf dem Mond",
+              "text": "Dass der Barringer-Krater in Arizona ein Einschlagkrater ist, war lange umstritten. Der Bergbauunternehmer Daniel Barringer suchte ab 1903 jahrzehntelang vergeblich nach einem riesigen Eisenkörper im Boden, doch der Meteorit war beim Aufprall weitgehend verdampft. Erst 1960 bewiesen Eugene Shoemaker und Edward Chao den Einschlag mit Coesit, einer Quarzform, die nur unter enormem Druck entsteht. Shoemaker wollte Astronaut werden und wurde aus gesundheitlichen Gründen abgelehnt. Trotzdem liegt seit 1999 ein Teil seiner Asche auf dem Mond.",
+              "hook": "Barringer-Krater in Arizona",
+              "children": [],
+              "source": {
+                "title": "Barringer-Krater – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Barringer-Krater"
+              }
+            },
+            {
+              "id": "2026-12-01-1-0-1",
+              "title": "Ein Chemiker, zwei Plagen",
+              "text": "Das verbleite Benzin geht auf Thomas Midgley zurück, der 1921 bei General Motors entdeckte, dass Tetraethylblei das Klopfen von Motoren verhindert. Als 1924 Raffineriearbeiter an Bleivergiftung starben, rieb er sich vor Journalisten die Substanz auf die Hände, obwohl er selbst kurz zuvor wegen einer Bleivergiftung hatte pausieren müssen. Später entwickelte er maßgeblich die FCKW, die die Ozonschicht angriffen. Nach einer Polio-Erkrankung baute er sich einen Seilzug zum Aufstehen, in dem er 1944 erdrosselt starb.",
+              "hook": "verbleites Benzin",
+              "children": [],
+              "source": {
+                "title": "Thomas Midgley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Thomas_Midgley"
+              }
+            },
+            {
+              "id": "2026-12-01-1-0-2",
+              "title": "Ein Reaktor ohne Erbauer",
+              "text": "Natürliches Uran besteht fast nur aus Uran-238, enthält aber auch etwa 0,72 Prozent des spaltbaren Uran-235. 1972 fiel französischen Analytikern auf, dass Erz aus der Mine Oklo in Gabun einen Hauch zu wenig davon enthielt. Die Erklärung: Vor rund zwei Milliarden Jahren, als Uran-235 noch häufiger war, liefen dort natürliche Kernreaktoren. Grundwasser bremste die Neutronen ab und hielt so die Kettenreaktion in Gang; verkochte es, erlosch sie. Physiker nutzen ihre Spuren heute, um zu prüfen, ob sich Naturkonstanten seither verändert haben.",
+              "hook": "Uran-238 zerfällt über eine Kette",
+              "children": [],
+              "source": {
+                "title": "Naturreaktor Oklo – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Naturreaktor_Oklo"
+              }
+            }
+          ],
+          "source": {
+            "title": "Clair Cameron Patterson – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Clair_Cameron_Patterson"
+          }
+        },
+        {
+          "id": "2026-12-01-1-1",
+          "title": "Brot essen, Wasser trinken",
+          "text": "Unter den Grüßen auf der Platte ist auch einer auf Hethitisch, einer Sprache, die seit über 3000 Jahren niemand mehr spricht. Ihre Keilschrifttafeln fanden Ausgräber ab 1906 zu Tausenden in Hattuša nahe dem heutigen Boğazkale in der Türkei. Der tschechische Orientalist Bedřich Hrozný entzifferte sie 1915, unter anderem an einem Satz, in dem er „watar“ als Wasser und „ezza-“ als essen erkannte. Damit war bewiesen, dass Hethitisch eine indogermanische Sprache ist. Es gilt als die älteste schriftlich belegte Sprache dieser Familie.",
+          "hook": "Grüße in 55 Sprachen",
+          "children": [
+            {
+              "id": "2026-12-01-1-1-0",
+              "title": "Saussures verlorene Laute",
+              "text": "Dass Hethitisch indogermanisch ist, machte es zum Prüfstein für eine kühne Vermutung Ferdinand de Saussures. Der 21-jährige Genfer hatte 1878 aus Unregelmäßigkeiten der Vokale gefolgert, die Ursprache habe Laute besessen, die keine bekannte Tochtersprache bewahrt hatte. 1927 zeigte der Pole Jerzy Kuryłowicz, dass im Hethitischen ein als ḫ umschriebener Laut genau an solchen Stellen steht. Saussure erlebte die Bestätigung nicht mehr: Er war 1913 gestorben.",
+              "hook": "eine indogermanische Sprache ist",
+              "children": [],
+              "source": {
+                "title": "Laryngaltheorie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Laryngaltheorie"
+              }
+            },
+            {
+              "id": "2026-12-01-1-1-1",
+              "title": "Frieden in Ton",
+              "text": "Unter den Tafeln aus Hattuša ist eine Fassung des Vertrags, den der Hethiterkönig Ḫattušili III. um 1259 v. Chr. mit Ramses II. schloss. Er beendete die jahrzehntelange Feindschaft nach der Schlacht bei Kadesch und gilt als einer der ältesten überlieferten Friedensverträge. Die hethitische Fassung ist auf Akkadisch verfasst, der Diplomatensprache der Zeit, die ägyptische ließ Ramses in Tempelwände meißeln. Eine Nachbildung der Tontafel hängt heute im UNO-Hauptquartier in New York.",
+              "hook": "zu Tausenden in Hattuša",
+              "children": [],
+              "source": {
+                "title": "Ägyptisch-Hethitischer Friedensvertrag – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%84gyptisch-Hethitischer_Friedensvertrag"
+              }
+            },
+            {
+              "id": "2026-12-01-1-1-2",
+              "title": "Wasser, Otter, Wodka",
+              "text": "Das hethitische „watar“ verrät eine uralte Eigenheit: Im Genitiv lautet das Wort „wetenas“, mit n statt r. Dieser Wechsel steckt bis heute in den Tochtersprachen, darum heißt es im Englischen „water“, im Schwedischen aber „vatten“. Zur selben Wurzel gehört der Otter, ursprünglich etwa das „Wassertier“, ebenso wie die griechische Hydra. Und im Russischen wurde aus „voda“, Wasser, die Verkleinerung „vodka“: das Wässerchen.",
+              "hook": "„watar“ als Wasser",
+              "children": [],
+              "source": {
+                "title": "Indo-European Lexicon – University of Texas at Austin (Linguistics Research Center)",
+                "url": "https://lrc.la.utexas.edu/lex/master/0136"
+              }
+            }
+          ],
+          "source": {
+            "title": "Bedřich Hrozný – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Bed%C5%99ich_Hrozn%C3%BD"
+          }
+        },
+        {
+          "id": "2026-12-01-1-2",
+          "title": "Der Junge vom Land",
+          "text": "Der Rock-’n’-Roll-Song auf der Voyager-Platte erschien 1958 bei Chess Records in Chicago und erzählt von einem Gitarristen aus Louisiana, der nie richtig lesen und schreiben gelernt hat. Chuck Berry schrieb das Stück teils autobiografisch. Aus dem „colored boy“ seines Entwurfs machte er nach eigener Aussage einen „country boy“, damit Radiosender es spielten. Der Titel gilt zugleich als Anspielung auf seinen Pianisten Johnnie Johnson. 1985 ließ der Film „Zurück in die Zukunft“ Marty McFly den Song im Jahr 1955 spielen, drei Jahre bevor es ihn gab.",
+          "hook": "Chuck Berrys „Johnny B. Goode“",
+          "children": [
+            {
+              "id": "2026-12-01-1-2-0",
+              "title": "Die Brüder aus Motal",
+              "text": "Hinter Chess Records standen Leonard und Phil Chess, zwei jüdische Einwanderer, die als Lejzor und Fiszel Czyż im Dorf Motal im heutigen Belarus geboren wurden. In Chicago betrieben sie zunächst Nachtclubs, stiegen dann ins Plattengeschäft ein und nahmen Muddy Waters, Howlin’ Wolf und Bo Diddley auf. Ihr Studio lag in der 2120 South Michigan Avenue. 1964 nahmen dort die Rolling Stones auf, die sich nach einem Muddy-Waters-Song benannt hatten, und tauften ein Instrumentalstück schlicht nach der Adresse.",
+              "hook": "bei Chess Records in Chicago",
+              "children": [],
+              "source": {
+                "title": "Chess Records – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Chess_Records"
+              }
+            },
+            {
+              "id": "2026-12-01-1-2-1",
+              "title": "Der Mann am Klavier",
+              "text": "Johnnie Johnson, auf den der Songtitel anspielen soll, war ursprünglich Berrys Chef: Silvester 1952 holte der Pianist aus St. Louis den jungen Gitarristen als Ersatz für einen erkrankten Saxofonisten in sein Trio. Berry übernahm bald Gesang, Songs und Führung, Johnson blieb über Jahrzehnte sein Begleiter. Im Jahr 2000 verklagte er Berry auf Mitautorschaft an Dutzenden Hits, die Klage scheiterte 2002 vor allem daran, dass zu viel Zeit vergangen war. Die Rock and Roll Hall of Fame hatte ihn ein Jahr zuvor aufgenommen, als Begleitmusiker, nicht als Autor.",
+              "hook": "seinen Pianisten Johnnie Johnson",
+              "children": [],
+              "source": {
+                "title": "Johnnie Johnson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johnnie_Johnson"
+              }
+            },
+            {
+              "id": "2026-12-01-1-2-2",
+              "title": "Der Sportwagen aus Belfast",
+              "text": "Die Zeitmaschine in „Zurück in die Zukunft“ ist ein DeLorean DMC-12, und als der Film 1985 ins Kino kam, gab es dessen Hersteller schon nicht mehr. Der frühere General-Motors-Manager John DeLorean ließ die Autos mit britischen Staatsgeldern in Dunmurry bei Belfast bauen, mitten im Nordirlandkonflikt. Nach rund 9.000 Exemplaren brach die Firma 1982 zusammen. Im selben Jahr wurde DeLorean bei einer verdeckten FBI-Aktion wegen Kokainhandels festgenommen und 1984 freigesprochen, weil die Jury fand, dass die Ermittler ihn erst zur Tat verleitet hatten.",
+              "hook": "Film „Zurück in die Zukunft“",
+              "children": [],
+              "source": {
+                "title": "DeLorean DMC-12 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/DeLorean_DMC-12"
+              }
+            }
+          ],
+          "source": {
+            "title": "Johnny B. Goode – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Johnny_B._Goode"
+          }
+        }
+      ],
+      "source": {
+        "title": "Voyager Golden Record – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Voyager_Golden_Record"
+      }
+    },
+    {
+      "id": "2026-12-01-2",
+      "category": "orte",
+      "title": "Die Eisriesenwelt",
+      "text": "Im Tennengebirge oberhalb von Werfen im Salzburger Land liegt die Eisriesenwelt, mit rund 42 Kilometern Länge die größte bekannte Eishöhle der Welt. Vereist ist allerdings nur der vordere, etwa einen Kilometer lange Teil: Im Winter strömt kalte Luft hinein, und im Frühjahr gefriert dort eindringendes Schmelzwasser. Entdeckt hat sie 1879 der Salzburger Naturforscher Anton Posselt. Ihr wichtigster Erforscher, Alexander von Mörk, fiel im Ersten Weltkrieg; seine Urne wurde in der Höhle beigesetzt, im heutigen Mörk-Dom.",
+      "children": [
+        {
+          "id": "2026-12-01-2-0",
+          "title": "Schloss Adler über Werfen",
+          "text": "Über dem Ort Werfen thront auf einem Felskegel über der Salzach die Burg Hohenwerfen. Erzbischof Gebhard von Salzburg ließ sie um 1077 im Investiturstreit als Bollwerk gegen die Anhänger König Heinrichs IV. errichten, später diente sie lange als Gefängnis. Weltbekannt wurde sie 1968 als „Schloss Adler“ im Kriegsfilm „Agenten sterben einsam“ mit Richard Burton und Clint Eastwood. Heute kreisen über ihren Mauern die Greifvögel der Historischen Landesfalknerei.",
+          "hook": "oberhalb von Werfen im Salzburger Land",
+          "children": [
+            {
+              "id": "2026-12-01-2-0-0",
+              "title": "Drei Tage vor Canossa",
+              "text": "Um dieselbe Zeit, als Hohenwerfen gegen Heinrich IV. entstand, unternahm der König seinen berühmtesten Gang: Im Januar 1077 zog er über die winterlichen Alpen zur Burg Canossa im Apennin, wo Papst Gregor VII. bei Markgräfin Mathilde von Tuszien Schutz gesucht hatte. Drei Tage soll er im Büßergewand vor dem Tor ausgeharrt haben, bis der Papst den Bann löste. Fast 800 Jahre später machte Bismarck im Kulturkampf daraus ein Schlagwort: „Nach Canossa gehen wir nicht.“ Ab 1880 baute er seine Kampfgesetze gegen die Kirche dann großenteils selbst wieder ab.",
+              "hook": "im Investiturstreit",
+              "children": [],
+              "source": {
+                "title": "Gang nach Canossa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gang_nach_Canossa"
+              }
+            },
+            {
+              "id": "2026-12-01-2-0-1",
+              "title": "Adler bei Shakespeare",
+              "text": "Im Original heißt der Film „Where Eagles Dare“, und seine Entstehung verlief ungewöhnlich: Alistair MacLean, Autor der „Kanonen von Navarone“, schrieb die Geschichte zuerst als Drehbuch und erst danach als Roman. Die spektakulären Seilbahnszenen wurden nicht in Werfen gedreht, sondern an der Feuerkogelseilbahn bei Ebensee. Der Titel stammt von Shakespeare: In „Richard III.“ klagt Gloucester, die Welt sei so schlecht geworden, dass Zaunkönige dort Beute machen, wo Adler sich nicht niederzulassen wagen.",
+              "hook": "Kriegsfilm „Agenten sterben einsam“",
+              "children": [],
+              "source": {
+                "title": "Agenten sterben einsam – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Agenten_sterben_einsam"
+              }
+            },
+            {
+              "id": "2026-12-01-2-0-2",
+              "title": "Der Kaiser und die Falken",
+              "text": "Die Falknerei, wie sie auf Hohenwerfen vorgeführt wird, hat einen kaiserlichen Klassiker: Der Stauferkaiser Friedrich II. verfasste um 1240 das Lehrbuch „De arte venandi cum avibus“, die Kunst, mit Vögeln zu jagen. Darin beschreibt er Anatomie, Flug und Abrichtung der Greifvögel so genau, dass das Werk als frühes Stück beobachtender Zoologie gilt. Selbst eine verbreitete Legende prüfte er nach: Dass Nonnengänse aus Muscheln an Bäumen wachsen, glaubte er nicht. Er ließ sich solche Muscheln bringen und fand darin keine Spur eines Vogels.",
+              "hook": "die Greifvögel der Historischen Landesfalknerei",
+              "children": [],
+              "source": {
+                "title": "De arte venandi cum avibus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/De_arte_venandi_cum_avibus"
+              }
+            }
+          ],
+          "source": {
+            "title": "Festung Hohenwerfen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Festung_Hohenwerfen"
+          }
+        },
+        {
+          "id": "2026-12-01-2-1",
+          "title": "Persiens Eisgruben",
+          "text": "Winterkälte bis in den Sommer zu retten, gelang Menschen auch ohne Höhle: In den Wüsten Persiens bauten sie über Jahrhunderte Yakhchāls, wörtlich „Eisgruben“. In Winternächten gefror Wasser in flachen Becken, die hohe Mauern vor der Sonne abschirmten. Das Eis lagerte man dann in tiefen Gruben unter hohen Lehmkuppeln, deren dicke Wände ein isolierender Mörtel namens Sarooj abdichtete. Gut erhaltene Beispiele stehen etwa in Kerman und Abarkuh.",
+          "hook": "Im Winter strömt kalte Luft hinein",
+          "children": [
+            {
+              "id": "2026-12-01-2-1-0",
+              "title": "Der Eiskönig von Boston",
+              "text": "Winterkälte zu verkaufen, statt sie nur zu lagern, war die Idee des Bostoner Kaufmanns Frederic Tudor. 1806 schickte er zum ersten Mal Natureis aus Neuengland in die Karibik. Die Bostoner Presse spottete über ihn, doch er machte daraus ein weltweites Geschäft. 1833 erreichte sein Schiff „Tuscany“ nach rund vier Monaten Fahrt Kalkutta, mit noch etwa 100 von 180 Tonnen Eis an Bord. Henry David Thoreau sah später Arbeitern zu, die Eis aus dem Walden Pond sägten. Er malte sich aus, wie sich das Wasser seines Sees mit dem heiligen Wasser des Ganges mischte.",
+              "hook": "Winterkälte bis in den Sommer zu retten",
+              "children": [],
+              "source": {
+                "title": "Frederic Tudor – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Frederic_Tudor"
+              }
+            },
+            {
+              "id": "2026-12-01-2-1-1",
+              "title": "Roms selbstheilender Beton",
+              "text": "Sarooj ist ein Kalkmörtel und hat einen berühmten Verwandten: den Beton der Römer, gemischt aus Kalk und Vulkanasche aus der Gegend von Pozzuoli, der Puzzolanerde. Ein Team um Admir Masic am MIT zeigte 2023, dass die kleinen weißen Kalkklümpchen darin kein Pfusch sind. Dringt Wasser in einen Riss, löst sich der Kalk und verschließt ihn wieder. Das Ergebnis ist bis heute zu sehen: Die Kuppel des Pantheons in Rom ist rund 1900 Jahre alt und noch immer die größte Kuppel der Welt aus unbewehrtem Beton.",
+              "hook": "isolierender Mörtel namens Sarooj",
+              "children": [],
+              "source": {
+                "title": "Riddle solved: Why was Roman concrete so durable? – MIT News",
+                "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+              }
+            },
+            {
+              "id": "2026-12-01-2-1-2",
+              "title": "Flüsse unter der Wüste",
+              "text": "In den Wüsten Persiens kam das Wasser selten vom Himmel. Es kam aus Qanaten, unterirdischen Stollen, die Grundwasser vom Fuß der Berge mit leichtem Gefälle bis in Dörfer und Felder leiteten. Von oben sieht man nur lange Ketten von Schachtöffnungen, die aus der Luft wie Reihen von Kratern wirken. Der Qanat von Gonabad wird auf über 2500 Jahre geschätzt, sein Hauptschacht reicht rund 300 Meter tief. Er führt bis heute Wasser und gehört seit 2016 mit zehn weiteren Qanaten zum UNESCO-Welterbe.",
+              "hook": "In den Wüsten Persiens",
+              "children": [],
+              "source": {
+                "title": "Qanats of Ghasabeh – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Qanats_of_Ghasabeh"
+              }
+            }
+          ],
+          "source": {
+            "title": "Yachtschal – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Yachtschal"
+          }
+        },
+        {
+          "id": "2026-12-01-2-2",
+          "title": "Feuerhalle gegen Minister",
+          "text": "Eine Urne als letzte Ruhestätte war im katholischen Österreich jener Jahre alles andere als selbstverständlich: Das erste Krematorium des Landes, die Feuerhalle Simmering in Wien, eröffnete erst 1922. Bürgermeister Jakob Reumann nahm sie in Betrieb, obwohl der christlichsoziale Sozialminister Richard Schmitz das untersagt hatte. Der Verfassungsgerichtshof gab Reumann später recht. Entworfen hatte den Bau Clemens Holzmeister, und die katholische Kirche erlaubte die Feuerbestattung erst 1963.",
+          "hook": "seine Urne wurde in der Höhle beigesetzt",
+          "children": [
+            {
+              "id": "2026-12-01-2-2-0",
+              "title": "Ein Wiener baut Ankara",
+              "text": "Der Architekt der Feuerhalle, Clemens Holzmeister, wurde wenig später zum Baumeister einer neuen Hauptstadt: Ab 1927 entwarf er in Ankara Ministerien und Regierungsbauten für Atatürks junge Republik. Nach dem „Anschluss“ 1938 blieb er in der Türkei und gewann den Wettbewerb für das Parlament der Großen Nationalversammlung, das erst 1961 bezogen wurde. In der Putschnacht im Juli 2016 warfen Kampfjets Bomben auf das Gebäude. Holzmeisters Parlament trägt seitdem die Spuren eines Staatsstreichs.",
+              "hook": "Clemens Holzmeister",
+              "children": [],
+              "source": {
+                "title": "Clemens Holzmeister – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Clemens_Holzmeister"
+              }
+            },
+            {
+              "id": "2026-12-01-2-2-1",
+              "title": "Vom Ministeramt nach Dachau",
+              "text": "Richard Schmitz, der Reumann die Feuerhalle verbieten wollte, wurde 1934 im autoritären Ständestaat selbst Wiener Bürgermeister, und zwar eingesetzt, nicht gewählt. Nach dem „Anschluss“ 1938 kam er mit dem ersten Transport österreichischer Häftlinge ins KZ Dachau. Dort waren Christlichsoziale und Sozialdemokraten, kurz zuvor noch erbitterte Gegner, gemeinsam inhaftiert. Daraus erwuchs der Erzählung nach der „Geist der Lagerstraße“, der nach 1945 die Große Koalition getragen haben soll. Historiker halten diese Deutung inzwischen teilweise für einen Mythos.",
+              "hook": "christlichsoziale Sozialminister Richard Schmitz",
+              "children": [],
+              "source": {
+                "title": "Richard Schmitz (Politiker, 1885) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Richard_Schmitz_(Politiker,_1885)"
+              }
+            },
+            {
+              "id": "2026-12-01-2-2-2",
+              "title": "Asche, aber kein Schmuck",
+              "text": "Dass die Kirche so lange an ihrem Nein festhielt, hatte auch politische Gründe: Im 19. Jahrhundert warben vor allem Freidenker und Freimaurer für die Einäscherung, oft ausdrücklich gegen den Glauben an die Auferstehung. 1886 verbot Rom sie den Katholiken. Mit der Instruktion „Piam et constantem“ von 1963 fiel das Verbot, doch die Erdbestattung blieb die empfohlene Form. 2016 legte der Vatikan nach: Die Asche darf weder verstreut noch zu Hause aufbewahrt noch zu Schmuck verarbeitet werden.",
+              "hook": "erlaubte die Feuerbestattung erst 1963",
+              "children": [],
+              "source": {
+                "title": "Cremation in Christianity – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Cremation_in_Christianity"
+              }
+            }
+          ],
+          "source": {
+            "title": "Feuerhalle Simmering – Wien Geschichte Wiki",
+            "url": "https://www.geschichtewiki.wien.gv.at/Feuerhalle_Simmering"
+          }
+        }
+      ],
+      "source": {
+        "title": "Eisriesenwelt – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Eisriesenwelt"
+      }
+    }
+  ]
+}
