@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-11-30T00:38:13.213Z",
+  "topics": [
+    {
+      "id": "2026-12-02-0",
+      "category": "natur",
+      "title": "Der Vampirtintenfisch",
+      "text": "Vampyroteuthis infernalis, wörtlich „Vampirtintenfisch aus der Hölle“, ist weder Kalmar noch Krake, sondern der letzte lebende Vertreter einer eigenen Ordnung. Der Zoologe Carl Chun beschrieb ihn 1903 nach Funden der deutschen Valdivia-Expedition. Das kaum 30 Zentimeter große Tier lebt in etwa 600 bis 1200 Metern Tiefe in sauerstoffarmem Wasser und jagt nicht, sondern sammelt mit zwei langen Fäden Meeresschnee ein. Bei Gefahr stößt es statt Tinte eine leuchtende Schleimwolke aus.",
+      "children": [
+        {
+          "id": "2026-12-02-0-0",
+          "title": "Schneefall als Klimafaktor",
+          "text": "Meeresschnee, die Nahrung des Vampirtintenfischs, ist auch ein Klimafaktor: Die Flocken aus toten Algen, Kotpillen und Schleim tragen Kohlenstoff von der Oberfläche in die Tiefe. Fachleute sprechen von der biologischen Kohlenstoffpumpe, denn ohne sie läge der CO2-Gehalt der Luft deutlich höher. Den Namen „Meeresschnee“ prägten die japanischen Forscher Noboru Suzuki und Kenji Kato in den 1950er-Jahren nach Beobachtungen aus der Tauchkammer Kuroshio. Manche Flocken sinken wochenlang, bis sie den Grund erreichen.",
+          "hook": "sammelt mit zwei langen Fäden Meeresschnee",
+          "children": [
+            {
+              "id": "2026-12-02-0-0-0",
+              "title": "Versteinerter Meeresschnee",
+              "text": "Zu den toten Algen im Meeresschnee gehören Kalkalgen, die sich mit winzigen Kalkplättchen panzern, den sogenannten Coccolithen. Die häufigste Art, Emiliania huxleyi, bildet Blüten, die auf Satellitenbildern als türkisfarbene Wirbel zu sehen sind. Sinken ihre Plättchen über Jahrmillionen zu Boden, entsteht Kreide, so auch die etwa 70 Millionen Jahre alten Felsen auf Rügen. Caspar David Friedrich malte um 1818 also, ohne es zu wissen, eine Steilküste aus versteinertem Meeresschnee.",
+              "hook": "Flocken aus toten Algen",
+              "children": [],
+              "source": {
+                "title": "Coccolithophorida – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Coccolithophorida"
+              }
+            },
+            {
+              "id": "2026-12-02-0-0-1",
+              "title": "Das Haus aus Rotz",
+              "text": "Ein Teil des Schleims im Meeresschnee stammt von Larvaceen, wenige Millimeter kleinen Tieren, die sich ein Filterhaus aus Schleim bauen. Ist es verstopft, werfen sie es ab und bauen innerhalb von Minuten ein neues, oft mehrmals am Tag. Die Riesenlarvacee Bathochordaeus erreicht nur rund zehn Zentimeter, ihr Schleimhaus aber bis zu einen Meter. Das Überraschendste ist ihre Verwandtschaft: Als Manteltiere gehören Larvaceen zur Schwestergruppe der Wirbeltiere und stehen uns damit näher als jeder Qualle.",
+              "hook": "Kotpillen und Schleim",
+              "children": [],
+              "source": {
+                "title": "Copelata – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Copelata"
+              }
+            },
+            {
+              "id": "2026-12-02-0-0-2",
+              "title": "Die Walpumpe",
+              "text": "Wale treiben den Nährstoffkreislauf in die Gegenrichtung: Sie fressen in der Tiefe und geben ihren Kot an der Oberfläche ab. Weil dieser Eisen und Stickstoff enthält, düngt er dort das Plankton, was die Forscher Joe Roman und James McCarthy 2010 als „Walpumpe“ beschrieben. Nach einer Studie aus demselben Jahr könnten allein die Pottwale im Südpolarmeer so unterm Strich rund 200.000 Tonnen Kohlenstoff pro Jahr in die Tiefe befördern. Bei Bartenwalen, die Krill fressen, sind die Kotwolken übrigens leuchtend orangerot.",
+              "hook": "von der Oberfläche in die Tiefe",
+              "children": [],
+              "source": {
+                "title": "Whale feces – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Whale_feces"
+              }
+            }
+          ],
+          "source": {
+            "title": "Meeresschnee – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Meeresschnee"
+          }
+        },
+        {
+          "id": "2026-12-02-0-1",
+          "title": "Hamburgs Fahrt in die Tiefe",
+          "text": "Die Valdivia-Expedition, die den Vampirtintenfisch ans Licht brachte, war 1898/99 Deutschlands erste große Tiefseeexpedition. Carl Chun leitete sie an Bord eines Dampfers, der bei der Hamburger Reederei HAPAG gechartert war. Im Südatlantik bestimmte die Crew erstmals genau die Lage der Bouvetinsel, die seit ihrer Entdeckung 1739 als schwer auffindbar galt. Mit Schleppnetzen holte man Tiere aus mehr als 5000 Metern Tiefe herauf. Die Auswertung zog sich über vier Jahrzehnte und füllte rund zwei Dutzend Bände.",
+          "hook": "deutschen Valdivia-Expedition",
+          "children": [
+            {
+              "id": "2026-12-02-0-1-0",
+              "title": "Die einsamste Insel der Welt",
+              "text": "Dass die Valdivia die Lage der Bouvetinsel erst genau bestimmen musste, passt zu ihr: Sie gilt als abgelegenste Insel der Erde, das nächste Land ist die rund 1700 Kilometer entfernte Antarktis. Die fast vollständig vergletscherte Insel gehört seit 1930 als Nebenland zu Norwegen. 1964 fanden britische Seeleute dort ein verlassenes Rettungsboot, dessen Herkunft nie geklärt wurde. Obwohl niemand dort wohnt, hat die Insel eine eigene Internetendung: .bv, die bis heute nicht genutzt wird.",
+              "hook": "die Lage der Bouvetinsel",
+              "children": [],
+              "source": {
+                "title": "Bouvetinsel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bouvetinsel"
+              }
+            },
+            {
+              "id": "2026-12-02-0-1-1",
+              "title": "Wie die Kreuzfahrt entstand",
+              "text": "Die HAPAG, die den Dampfer für die Valdivia-Expedition stellte, wurde unter Albert Ballin zu einer Weltmacht der Seefahrt. Damit seine Schiffe auch im flauen Winter ausgelastet waren, schickte Ballin 1891 den Schnelldampfer Augusta Victoria auf eine mehrwöchige Vergnügungsreise ins Mittelmeer. Sie gilt als eine der ersten Kreuzfahrten. Ballin war ein enger Vertrauter Wilhelms II. Er starb am 9. November 1918 an einer Überdosis Schlafmittel, an dem Tag, an dem die Abdankung des Kaisers verkündet wurde.",
+              "hook": "Hamburger Reederei HAPAG",
+              "children": [],
+              "source": {
+                "title": "Albert Ballin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Albert_Ballin"
+              }
+            },
+            {
+              "id": "2026-12-02-0-1-2",
+              "title": "Der Urschleim, der keiner war",
+              "text": "Bevor Deutschland seine erste große Tiefseeexpedition aussandte, hatte die britische Challenger von 1872 bis 1876 den Maßstab gesetzt. Auf ihr klärte sich ein Rätsel: Thomas Henry Huxley hatte 1868 in konserviertem Meeresschlamm einen formlosen Schleim entdeckt. Er taufte ihn zu Ehren Ernst Haeckels Bathybius haeckelii und hielt ihn für einen Urorganismus. Der Chemiker John Young Buchanan wies nach, dass es sich um Gips handelte, den der Konservierungsalkohol ausgefällt hatte. Huxley gab den Irrtum zu, Haeckel hielt noch jahrelang daran fest.",
+              "hook": "Deutschlands erste große Tiefseeexpedition",
+              "children": [],
+              "source": {
+                "title": "Bathybius – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bathybius"
+              }
+            }
+          ],
+          "source": {
+            "title": "Valdivia-Expedition – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Valdivia-Expedition"
+          }
+        },
+        {
+          "id": "2026-12-02-0-2",
+          "title": "Wo dem Meer die Luft fehlt",
+          "text": "Das sauerstoffarme Wasser, in dem der Vampirtintenfisch lebt, gehört zu den Sauerstoffminimumzonen, die in mittlerer Tiefe vieler Ozeane liegen. Sie entstehen, weil Bakterien absinkendes organisches Material zersetzen und dabei Sauerstoff verbrauchen, während kaum frisches Wasser nachströmt. Besonders groß sind sie im östlichen tropischen Pazifik und im Arabischen Meer. Seit den 1960er-Jahren dehnen sie sich messbar aus, auch weil wärmeres Wasser weniger Sauerstoff löst.",
+          "hook": "in sauerstoffarmem Wasser",
+          "children": [
+            {
+              "id": "2026-12-02-0-2-0",
+              "title": "Reichtum aus Vogelkot",
+              "text": "Vor Peru ist der östliche tropische Pazifik so sauerstoffarm, weil dort kaltes, nährstoffreiches Tiefenwasser aufsteigt und das Meer extrem fruchtbar macht. Von den riesigen Sardellenschwärmen leben Millionen Seevögel, deren Kot sich auf regenarmen Inseln zu meterdicken Guanoschichten auftürmte. Der Dünger war im 19. Jahrhundert so begehrt, dass die USA 1856 den Guano Islands Act erließen: Bürger durften unbewohnte Guano-Inseln für ihr Land beanspruchen. Deshalb gehört die Karibikinsel Navassa bis heute zu den USA, obwohl Haiti sie ebenfalls für sich beansprucht.",
+              "hook": "im östlichen tropischen Pazifik",
+              "children": [],
+              "source": {
+                "title": "Guano Islands Act – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Guano_Islands_Act"
+              }
+            },
+            {
+              "id": "2026-12-02-0-2-1",
+              "title": "Sprudel und Sauerstoff",
+              "text": "Dass warmes Wasser weniger Gas hält, merkt jeder, der eine warme Limonade öffnet. Künstliches Sprudelwasser erfand der englische Pfarrer Joseph Priestley, der in Leeds mit dem Gas über den Gärbottichen einer benachbarten Brauerei experimentierte und seine Methode 1772 veröffentlichte. Ein Geschäft machte daraus erst Johann Jacob Schweppe, der ab den 1780er-Jahren in Genf Mineralwasser herstellte. Berühmt wurde Priestley aber für etwas anderes: 1774 isolierte er, unabhängig vom Schweden Carl Wilhelm Scheele, genau das Gas, das den Sauerstoffminimumzonen fehlt.",
+              "hook": "wärmeres Wasser weniger Sauerstoff löst",
+              "children": [],
+              "source": {
+                "title": "Joseph Priestley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joseph_Priestley"
+              }
+            },
+            {
+              "id": "2026-12-02-0-2-2",
+              "title": "Mikroben mit Raketensprit",
+              "text": "Wo die Bakterien den Sauerstoff aufgebraucht haben, übernehmen Mikroben, die ganz ohne ihn auskommen, darunter die Anammox-Bakterien. Sie verwandeln Ammonium und Nitrit direkt in Stickstoffgas und verursachen einen großen Teil des Stickstoffverlusts der Ozeane. Entdeckt wurde ihr Stoffwechsel aber nicht im Meer, sondern um 1990 in einem Abwasserreaktor im niederländischen Delft, veröffentlicht 1995. Als Zwischenprodukt erzeugen sie Hydrazin, einen hochgiftigen Raketentreibstoff, den sie sicher in einer eigenen Zellkammer verwahren, dem Anammoxosom.",
+              "hook": "Bakterien absinkendes organisches Material zersetzen",
+              "children": [],
+              "source": {
+                "title": "Anammox – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Anammox"
+              }
+            }
+          ],
+          "source": {
+            "title": "Sauerstoff-Minimum-Zone – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Sauerstoff-Minimum-Zone"
+          }
+        }
+      ],
+      "source": {
+        "title": "Vampirtintenfisch – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Vampirtintenfisch"
+      }
+    },
+    {
+      "id": "2026-12-02-1",
+      "category": "geschichte",
+      "title": "Die Tulpenmanie",
+      "text": "In den Niederlanden wechselten 1636/37 einzelne Tulpenzwiebeln für Summen den Besitzer, die das Jahreseinkommen eines Handwerkers überstiegen, oft per Vertrag auf Zwiebeln, die noch in der Erde lagen. Besonders begehrt waren geflammte Sorten wie „Semper Augustus“, deren Muster ein von Blattläusen übertragenes Virus erzeugte. Im Februar 1637 brach der Handel in Haarlem ein. Wie schwer die Folgen waren, ist umstritten: Die Historikerin Anne Goldgar hält viele Ruingeschichten für spätere Moralpredigten.",
+      "children": [
+        {
+          "id": "2026-12-02-1-0",
+          "title": "Läuse ohne Väter",
+          "text": "Die Blattläuse, die das Tulpenvirus übertrugen, vermehren sich im Sommer oft ganz ohne Männchen. Die Weibchen gebären lebende Töchter, in denen sich bereits die nächste Generation entwickelt. Biologen sprechen von Teleskop-Generationen. Der Genfer Naturforscher Charles Bonnet wies diese Jungfernzeugung 1740 nach, indem er eine einzelne Laus isoliert aufzog. Erst im Herbst entstehen Männchen und Eier, die den Winter überdauern.",
+          "hook": "von Blattläusen übertragenes Virus",
+          "children": [
+            {
+              "id": "2026-12-02-1-0-0",
+              "title": "Ein Krebs, eine Mutter",
+              "text": "Ganz ohne Männchen kommt auch der Marmorkrebs aus, und zwar dauerhaft. Er tauchte Mitte der 1990er-Jahre im deutschen Aquarienhandel auf, und jedes bekannte Tier ist ein Weibchen. Erbgutanalysen deuten darauf hin, dass alle von einem einzigen Tier abstammen, das aus dem Sumpfkrebs Procambarus fallax aus Florida hervorging. Ausgesetzte Exemplare haben sich auf Madagaskar weit ausgebreitet. Dort leben heute Millionen genetisch identischer Krebse, Klone einer einzigen Aquarienmutter.",
+              "hook": "oft ganz ohne Männchen",
+              "children": [],
+              "source": {
+                "title": "Marmorkrebs – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Marmorkrebs"
+              }
+            },
+            {
+              "id": "2026-12-02-1-0-1",
+              "title": "Bilder, die nicht da sind",
+              "text": "Charles Bonnet ist auch wegen eines Syndroms bekannt, das seinen Namen trägt. 1760 beschrieb er, wie sein fast erblindeter Großvater Charles Lullin Menschen, Vögel und Gebäude sah, die nicht da waren, und dabei genau wusste, dass sie nicht echt waren. Solche Trugbilder kennen viele Menschen mit starkem Sehverlust, etwa durch Makuladegeneration, ohne psychisch krank zu sein. Bonnet selbst hatte sich da längst von der Biologie abgewandt, weil die Arbeit am Mikroskop seine eigenen Augen geschwächt hatte.",
+              "hook": "Genfer Naturforscher Charles Bonnet",
+              "children": [],
+              "source": {
+                "title": "Charles-Bonnet-Syndrom – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Charles-Bonnet-Syndrom"
+              }
+            },
+            {
+              "id": "2026-12-02-1-0-2",
+              "title": "Die Großmutter in dir",
+              "text": "In abgeschwächter Form gibt es Teleskop-Generationen auch beim Menschen. Ein weiblicher Fötus bildet seine Eizellen schon im Mutterleib, um die 20. Schwangerschaftswoche sind es mehrere Millionen. Die meisten gehen wieder zugrunde, im Leben einer Frau kommen nur etwa 400 zum Eisprung. Eine Frau, die mit einer Tochter schwanger ist, trägt also schon die Zellen in sich, aus denen ihre Enkel entstehen können. Die Eizelle, aus der man selbst stammt, entstand im Bauch der Großmutter.",
+              "hook": "von Teleskop-Generationen",
+              "children": [],
+              "source": {
+                "title": "Eizelle – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eizelle"
+              }
+            }
+          ],
+          "source": {
+            "title": "Blattläuse – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Blattl%C3%A4use"
+          }
+        },
+        {
+          "id": "2026-12-02-1-1",
+          "title": "Reis auf Termin",
+          "text": "Verträge auf Ware, die es noch gar nicht gab, handelte man in Japan in viel größerem Stil. An der Reisbörse von Dōjima in Osaka tauschten Kaufleute ab dem späten 17. Jahrhundert Scheine auf künftige Reislieferungen. 1730 erkannte das Shogunat den Handel offiziell an, deshalb gilt Dōjima oft als erste regulierte Terminbörse der Welt. Der Reishändler Homma Munehisa soll dort die Candlestick-Charts erfunden haben. Belegt ist das allerdings nicht.",
+          "hook": "per Vertrag auf Zwiebeln",
+          "children": [
+            {
+              "id": "2026-12-02-1-1-0",
+              "title": "Reicher als der Fürst",
+              "text": "Homma Munehisa stammte aus Sakata am Japanischen Meer, wo seine Familie mit Reis und Land ein riesiges Vermögen anhäufte. Ein Volksspruch lautete sinngemäß: So reich wie die Hommas wird man nie, aber wenigstens ein Fürst möchte man sein. Die Kaufleute galten also als wohlhabender als ihr eigener Daimyo. Bis ins 20. Jahrhundert gehörten sie zu den größten Grundbesitzern Japans. Erst die Bodenreform unter amerikanischer Besatzung nahm ihnen ab 1946 den Großteil ihrer Felder.",
+              "hook": "Der Reishändler Homma Munehisa",
+              "children": [],
+              "source": {
+                "title": "Homma Munehisa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Homma_Munehisa"
+              }
+            },
+            {
+              "id": "2026-12-02-1-1-1",
+              "title": "Ein Elefant bei Hofe",
+              "text": "Hinter der Anerkennung von 1730 stand Tokugawa Yoshimune, der wegen seines Kampfes um stabile Reispreise den Spitznamen „Reis-Shogun“ trug. Derselbe Herrscher ließ 1728 zwei Elefanten aus Vietnam nach Nagasaki bringen. Das Weibchen starb bald, das Männchen lief 1729 zu Fuß bis nach Edo und machte unterwegs in Kyoto halt. Damit es vor Kaiser Nakamikado erscheinen durfte, verlieh man ihm einen offiziellen Hofrang. So wurde ein Elefant formal in den Hofadel aufgenommen.",
+              "hook": "erkannte das Shogunat den Handel offiziell",
+              "children": [],
+              "source": {
+                "title": "Elephant – National Diet Library, Japan",
+                "url": "https://www.ndl.go.jp/en/nature/c5"
+              }
+            },
+            {
+              "id": "2026-12-02-1-1-2",
+              "title": "Verbotene Zwiebeln",
+              "text": "Im Westen setzte sich der Terminhandel erst später durch, etwa am 1848 gegründeten Chicago Board of Trade. Heute lässt sich in den USA fast jeder Rohstoff auf Termin handeln, mit einer kuriosen Ausnahme: Zwiebeln. Mitte der 1950er-Jahre manipulierten Spekulanten den Markt so stark, dass ein Sack Zwiebeln zeitweise weniger kostete als der leere Sack. Der Kongress verbot daraufhin 1958 Termingeschäfte mit Zwiebeln, und das Gesetz gilt bis heute. Seit 2010 gilt dasselbe Verbot sonst nur noch für die Einnahmen von Kinofilmen.",
+              "hook": "erste regulierte Terminbörse der Welt",
+              "children": [],
+              "source": {
+                "title": "Onion Futures Act – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Onion_Futures_Act"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dōjima Rice Exchange – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange"
+          }
+        },
+        {
+          "id": "2026-12-02-1-2",
+          "title": "Der Chronist des Wahns",
+          "text": "Die einflussreichste dieser Moralgeschichten schrieb der schottische Journalist Charles Mackay 1841 in „Memoirs of Extraordinary Popular Delusions“, später bekannt als „… and the Madness of Crowds“. Neben den Tulpen schilderte er die Südseeblase, Alchemisten und Hexenverfolgungen als Beispiele für kollektiven Wahn. Seine Quellen prüfte er kaum. Ausgerechnet der „Glasgow Argus“, den er ab 1844 leitete, warnte nicht vor der britischen Eisenbahnmanie der 1840er-Jahre, sondern bejubelte sie, wie der Mathematiker Andrew Odlyzko herausfand.",
+          "hook": "spätere Moralpredigten",
+          "children": [
+            {
+              "id": "2026-12-02-1-2-0",
+              "title": "Newtons teurer Irrtum",
+              "text": "Die Südseeblase von 1720 traf auch Isaac Newton, damals Münzmeister der königlichen Münze in London. Er verkaufte seine Aktien der South Sea Company zunächst mit Gewinn, kaufte bei deutlich höheren Kursen wieder ein und verlor nach Berichten aus seinem Umfeld rund 20.000 Pfund, damals ein Vermögen. Der Satz, er könne die Bahnen der Himmelskörper berechnen, nicht aber den Wahnsinn der Menschen, ist allerdings erst lange nach seinem Tod überliefert. Den Verlust hat Newton also wirklich erlitten, das berühmte Bonmot dazu stammt vermutlich von der Nachwelt.",
+              "hook": "die Südseeblase",
+              "children": [],
+              "source": {
+                "title": "Südseeblase – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
+              }
+            },
+            {
+              "id": "2026-12-02-1-2-1",
+              "title": "Der Goldmacher von Meißen",
+              "text": "Zu Mackays Alchemisten hätte auch Johann Friedrich Böttger gepasst, ein junger Apothekergehilfe, der um 1700 behauptete, Gold herstellen zu können. August der Starke ließ ihn daraufhin festsetzen und unter Aufsicht experimentieren. Gold entstand nie, doch zusammen mit dem Naturforscher Ehrenfried Walther von Tschirnhaus gelang um 1708 das erste europäische Hartporzellan. 1710 gründete August in Meißen die Manufaktur. Das versprochene Gold kam also doch noch, nur war es weiß und zerbrechlich.",
+              "hook": "Alchemisten",
+              "children": [],
+              "source": {
+                "title": "Böttger, Johann Friedrich – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/118512846.html"
+              }
+            },
+            {
+              "id": "2026-12-02-1-2-2",
+              "title": "Die Brontës an der Börse",
+              "text": "Die Galionsfigur der britischen Eisenbahnmanie war George Hudson aus York, der „Eisenbahnkönig“. Bis 1849 herauskam, dass er Dividenden teils aus frischem Kapital gezahlt hatte, kontrollierte er einen großen Teil des Streckennetzes. Zu den Aktionären seiner York and North Midland Railway gehörten auch Charlotte, Emily und Anne Brontë, die dort ein Erbe ihrer Tante angelegt hatten. Emily verwaltete die Papiere und hielt sie auch, als die Kurse fielen, und mitten in diesem Absturz erschienen 1847 „Jane Eyre“ und „Sturmhöhe“.",
+              "hook": "britischen Eisenbahnmanie der 1840er-Jahre",
+              "children": [],
+              "source": {
+                "title": "George Hudson – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/George_Hudson"
+              }
+            }
+          ],
+          "source": {
+            "title": "Andrew Odlyzko: Charles Mackay's own extraordinary popular delusions and the Railway Mania (University of Minnesota)",
+            "url": "https://www-users.cse.umn.edu/~odlyzko/doc/hallucinations.pdf"
+          }
+        }
+      ],
+      "source": {
+        "title": "Tulpenmanie – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Tulpenmanie"
+      }
+    },
+    {
+      "id": "2026-12-02-2",
+      "category": "kultur",
+      "title": "Der Barbarazweig",
+      "text": "Am 4. Dezember, dem Gedenktag der heiligen Barbara, schneidet man vielerorts Kirsch- oder Forsythienzweige und stellt sie ins Wasser. Blühen sie an Weihnachten, gilt das als gutes Zeichen für das neue Jahr. Der Legende nach sperrte Barbaras Vater Dioscuros sie in einen Turm, und ein Zweig, der sich in ihrem Kleid verfangen hatte, blühte im Kerker auf. Damit der Brauch klappt, brauchen die Knospen einen Kältereiz, deshalb legen manche die Zweige vorher eine Nacht in die Tiefkühltruhe.",
+      "children": [
+        {
+          "id": "2026-12-02-2-0",
+          "title": "Lyssenkos Kältetrick",
+          "text": "Dass manche Pflanzen erst nach Kälte blühen, heißt in der Botanik Vernalisation, auf Russisch Jarowisation. Den Begriff machte Trofim Lyssenko Ende der 1920er-Jahre in der Sowjetunion bekannt. Er versprach, durch Kühlen von feuchtem Saatgut die Ernten stark zu steigern, und lehnte die klassische Genetik als bürgerliche Irrlehre ab. Unter Stalin wurde das zur Staatsdoktrin, und Kritiker wurden verfolgt: Der Botaniker Nikolai Wawilow, der eine der größten Saatgutsammlungen der Welt angelegt hatte, starb 1943 im Gefängnis von Saratow.",
+          "hook": "die Knospen einen Kältereiz",
+          "children": [
+            {
+              "id": "2026-12-02-2-0-0",
+              "title": "Hungern neben dem Reis",
+              "text": "Wawilows Saatgutsammlung lagerte in Leningrad, als die Wehrmacht die Stadt ab September 1941 rund 900 Tage lang einschloss. Die Mitarbeiter seines Instituts bewachten Zehntausende Proben von Getreide, Kartoffeln und Nüssen, während in der Stadt Hunderttausende verhungerten. Mehrere von ihnen starben selbst an Unterernährung, darunter der Reisforscher Dmitri Iwanow, umgeben von Tüten voller Reis. Die Sammlung überstand die Blockade und trägt heute Wawilows Namen.",
+              "hook": "eine der größten Saatgutsammlungen der Welt",
+              "children": [],
+              "source": {
+                "title": "The Seeds of Starvation – Science History Institute",
+                "url": "https://www.sciencehistory.org/stories/disappearing-pod/the-seeds-of-starvation/"
+              }
+            },
+            {
+              "id": "2026-12-02-2-0-1",
+              "title": "Lyssenko in Maos China",
+              "text": "Lyssenkos Ablehnung der klassischen Genetik fand auch in der Volksrepublik China Anhänger. Während des „Großen Sprungs nach vorn“ ab 1958 ließ die Führung unter Mao Zedong extrem dicht säen, gestützt auf Lyssenkos Behauptung, Pflanzen derselben Art würden einander nicht bedrängen. Dazu kam ungewöhnlich tiefes Pflügen. Die Ernten brachen ein, und in der Hungersnot bis 1961 starben nach Schätzungen 15 bis 45 Millionen Menschen.",
+              "hook": "lehnte die klassische Genetik",
+              "children": [],
+              "source": {
+                "title": "Großer Sprung nach vorn – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Sprung_nach_vorn"
+              }
+            },
+            {
+              "id": "2026-12-02-2-0-2",
+              "title": "Landung bei Saratow",
+              "text": "In Saratow an der Wolga starb nicht nur Wawilow, dort lernte auch Juri Gagarin das Fliegen. In den 1950er-Jahren besuchte er in der Stadt eine Industriefachschule und trainierte im örtlichen Aeroklub. Am 12. April 1961 kehrte er als erster Mensch aus dem All ausgerechnet hierher zurück: Er landete am Fallschirm auf einem Feld bei Engels, gegenüber von Saratow. Als Erste sahen ihn eine Bäuerin und ihre Enkelin, die vor dem Mann im orangefarbenen Anzug zunächst erschraken.",
+              "hook": "im Gefängnis von Saratow",
+              "children": [],
+              "source": {
+                "title": "Juri Alexejewitsch Gagarin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Juri_Alexejewitsch_Gagarin"
+              }
+            }
+          ],
+          "source": {
+            "title": "Trofim Denissowitsch Lyssenko – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Trofim_Denissowitsch_Lyssenko"
+          }
+        },
+        {
+          "id": "2026-12-02-2-1",
+          "title": "Patronin der Pulverkammer",
+          "text": "Der Legende nach enthauptete Dioscuros seine Tochter am Ende selbst und wurde gleich darauf vom Blitz erschlagen. Deshalb gilt Barbara als Schutzheilige gegen plötzlichen Tod, Blitz und Feuer und damit auch als Patronin der Bergleute und Artilleristen. Auf spanischen und italienischen Kriegsschiffen heißt die Pulverkammer nach ihr „santabárbara“ beziehungsweise „santabarbara“. Weil sich nicht belegen lässt, dass es sie wirklich gab, strich die katholische Kirche ihr Fest 1969 aus dem allgemeinen römischen Kalender. Verehrt wird sie trotzdem bis heute.",
+          "hook": "Barbaras Vater Dioscuros",
+          "children": [
+            {
+              "id": "2026-12-02-2-1-0",
+              "title": "Glocken gegen Gewitter",
+              "text": "Die Angst, vom Blitz erschlagen zu werden, war früher so groß, dass vielerorts bei aufziehendem Gewitter die Kirchenglocken geläutet wurden. Ihr geweihter Klang sollte das Unwetter vertreiben, und auf manchen Glocken steht deshalb die Inschrift „fulgura frango“, „Ich breche die Blitze“. Die hohen Türme zogen Blitze aber gerade an: Eine Zählung aus dem 18. Jahrhundert kam für Deutschland in gut drei Jahrzehnten auf rund hundert getötete Glöckner. Gefährlich war also nicht das Gewitter selbst, sondern der Platz am Glockenseil.",
+              "hook": "vom Blitz erschlagen",
+              "children": [],
+              "source": {
+                "title": "Wetterläuten – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wetterl%C3%A4uten"
+              }
+            },
+            {
+              "id": "2026-12-02-2-1-1",
+              "title": "Der Donnerschlag von Delft",
+              "text": "Wie verheerend eine Pulverkammer sein kann, erlebte das niederländische Delft am 12. Oktober 1654: Damals explodierte das städtische Pulvermagazin mit Zehntausenden Pfund Schießpulver. Der „Delfter Donnerschlag“ verwüstete ganze Straßenzüge und tötete mindestens hundert Menschen, darunter den Maler Carel Fabritius, einen Schüler Rembrandts. Mit ihm verbrannte ein Großteil seiner Bilder. Erhalten blieb ein kleines Gemälde aus demselben Jahr, ein angeketteter Vogel: „Der Distelfink“, nach dem Donna Tartt mehr als 350 Jahre später ihren Roman benannte.",
+              "hook": "heißt die Pulverkammer nach ihr",
+              "children": [],
+              "source": {
+                "title": "Delfter Donnerschlag – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Delfter_Donnerschlag"
+              }
+            },
+            {
+              "id": "2026-12-02-2-1-2",
+              "title": "Valentin verliert den Tag",
+              "text": "Bei derselben Kalenderreform von 1969 verschwand auch der heilige Valentin aus dem allgemeinen Kalender. Über ihn ist ähnlich wenig gesichert wie über Barbara, und womöglich sind in seiner Figur sogar zwei Märtyrer gleichen Namens verschmolzen. Mit Liebe hatte er ursprünglich nichts zu tun. Als älteste bekannte Verbindung gilt Geoffrey Chaucers Gedicht „Parlement of Foules“ aus dem späten 14. Jahrhundert, in dem die Vögel am Valentinstag ihre Partner wählen. Der Tag der Verliebten geht also wohl auf eine Vogelhochzeit in einem Gedicht zurück.",
+              "hook": "strich die katholische Kirche ihr Fest",
+              "children": [],
+              "source": {
+                "title": "Valentinstag – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Valentinstag"
+              }
+            }
+          ],
+          "source": {
+            "title": "Barbara von Nikomedien – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Barbara_von_Nikomedien"
+          }
+        },
+        {
+          "id": "2026-12-02-2-2",
+          "title": "Der Mann vom Eisloch",
+          "text": "Dass Essen aus der Tiefkühltruhe nach dem Auftauen noch gut schmeckt, verdanken wir zum Teil Clarence Birdseye, der um 1912 bis 1915 als Pelzhändler in Labrador lebte. Bei den Inuit sah er, wie frisch gefangene Fische bei rund minus 40 Grad fast sofort gefroren und Monate später noch frisch schmeckten. Wenn etwas schnell gefriert, bilden sich nur winzige Eiskristalle, die das Gewebe nicht zerreißen. In den 1920er-Jahren baute Birdseye daraus Schockfrostmaschinen, und 1929 kaufte der Konzern, aus dem General Foods wurde, sein Unternehmen für rund 22 Millionen Dollar.",
+          "hook": "eine Nacht in die Tiefkühltruhe",
+          "children": [
+            {
+              "id": "2026-12-02-2-2-0",
+              "title": "Deutsch zählen in Labrador",
+              "text": "Lange bevor Birdseye als Pelzhändler nach Labrador kam, hatten sich dort deutschsprachige Missionare der Herrnhuter Brüdergemeine niedergelassen. 1771 gründeten sie die Station Nain, unterrichteten die Inuit und brachten ihnen dabei auch das Zählen bei, und zwar auf Deutsch. Manche ältere Inuit in Labrador nennen Zahlen und Uhrzeiten bis heute mit deutschen Zahlwörtern. Von derselben Gemeinschaft aus der Oberlausitz stammt übrigens auch der Herrnhuter Stern.",
+              "hook": "als Pelzhändler in Labrador lebte",
+              "children": []
+            },
+            {
+              "id": "2026-12-02-2-2-1",
+              "title": "Der Frosch, der gefriert",
+              "text": "Was Birdseye mit Maschinen gelang, kann der nordamerikanische Waldfrosch von Natur aus: Er überwintert gefroren. Bis zu etwa zwei Drittel seines Körperwassers werden zu Eis, Herz und Atmung stehen still. Seine Leber flutet den Körper mit Traubenzucker, der die Zellen wie ein Frostschutzmittel schützt, und das Eis bildet sich vor allem zwischen den Zellen. Im Frühling taut er auf und sein Herz schlägt wieder. Deshalb untersuchen Forschende ihn, um Spenderorgane besser konservieren zu können.",
+              "hook": "winzige Eiskristalle, die das Gewebe",
+              "children": [],
+              "source": {
+                "title": "Waldfrosch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Waldfrosch"
+              }
+            },
+            {
+              "id": "2026-12-02-2-2-2",
+              "title": "Die Erbin hinter Birds Eye",
+              "text": "Der Konzern, aus dem General Foods wurde, war die Postum Company, und deren Erbin war seit 1914 Marjorie Merriweather Post, Tochter des Gründers C. W. Post. Einer oft erzählten, aber unbelegten Anekdote nach aß sie auf einer Reise tiefgefrorene Gans und drängte danach auf den Kauf von Birdseyes Firma. Ihr Vater war mit Malzkaffee-Ersatz und Frühstücksflocken reich geworden. In den 1920er-Jahren ließ sie sich in Palm Beach ein Anwesen mit weit über hundert Zimmern bauen: Mar-a-Lago, das heute Donald Trump gehört.",
+              "hook": "der Konzern, aus dem General Foods",
+              "children": [],
+              "source": {
+                "title": "Marjorie Merriweather Post – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Marjorie_Merriweather_Post"
+              }
+            }
+          ],
+          "source": {
+            "title": "Clarence Birdseye – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Clarence_Birdseye"
+          }
+        }
+      ],
+      "source": {
+        "title": "Barbarazweig – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Barbarazweig"
+      }
+    }
+  ]
+}
