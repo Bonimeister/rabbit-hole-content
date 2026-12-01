@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-01T00:40:17.254Z",
+  "topics": [
+    {
+      "id": "2026-12-03-0",
+      "category": "geschichte",
+      "title": "Hiroo Onoda",
+      "text": "Der japanische Leutnant Hiroo Onoda kämpfte noch fast 29 Jahre nach Kriegsende im Dschungel der philippinischen Insel Lubang weiter. Flugblätter über die Kapitulation hielt er für feindliche Propaganda. 1974 fand ihn der junge Abenteurer Norio Suzuki, der nach eigener Aussage Onoda, einen Pandabären und den Yeti suchen wollte. Die Waffen legte Onoda erst im März 1974 nieder, nachdem sein früherer Vorgesetzter Yoshimi Taniguchi angereist war und ihn offiziell aus dem Dienst entlassen hatte.",
+      "children": [
+        {
+          "id": "2026-12-03-0-0",
+          "title": "Die Jagd auf den Yeti",
+          "text": "Norio Suzuki ließ die Suche nach dem Yeti nie los. Er reiste mehrfach in den Himalaya und starb 1986 am Dhaulagiri in Nepal in einer Lawine. Schon 1960 ließ Edmund Hillary den angeblichen Yeti-Skalp aus dem Kloster Khumjung untersuchen: Er bestand aus dem Fell eines Seraus, einer Ziegenantilope aus dem Himalaya. 2017 untersuchte ein Team um die Biologin Charlotte Lindqvist neun angebliche Yeti-Proben genetisch. Acht stammten von asiatischen Bären, eine von einem Hund.",
+          "hook": "einen Pandabären und den Yeti",
+          "children": [
+            {
+              "id": "2026-12-03-0-0-0",
+              "title": "Ein Flugzeug namens Yeti",
+              "text": "Der Dhaulagiri, an dem Suzuki starb, galt nach britischen Vermessungen ab etwa 1808 rund drei Jahrzehnte lang als höchster Berg der Welt. Heute steht er mit 8167 Metern auf Platz sieben. Bei der Erstbesteigung 1960 setzte eine Schweizer Expedition erstmals ein Flugzeug ein: eine Pilatus Porter, die Material bis auf rund 5700 Meter flog. Ihr Name war ausgerechnet „Yeti“, und wie ihr Namensvetter blieb sie im Himalaya: Sie ging noch während der Expedition bei einer Bruchlandung verloren, die Besatzung überlebte.",
+              "hook": "am Dhaulagiri in Nepal",
+              "children": [],
+              "source": {
+                "title": "How the First Ascent of Dhaulagiri Happened Thanks to a Small, Doomed Aircraft Called the ‘Yeti’ – ExplorersWeb",
+                "url": "https://explorersweb.com/how-the-first-ascent-of-dhaulagiri-happened-thanks-to-a-small-doomed-aircraft-called-the-yeti/"
+              }
+            },
+            {
+              "id": "2026-12-03-0-0-1",
+              "title": "Ein Skalp für eine Schule",
+              "text": "Den Skalp aus Khumjung durfte Hillary nur unter einer Bedingung mitnehmen: Der Dorfälteste Khunjo Chumbi begleitete das heilige Objekt auf seiner Reise nach Chicago, Paris und London. Nach verbreiteter Darstellung gehörte auch Hillarys Zusage dazu, den Sherpas beim Bau einer Schule zu helfen. 1961 wurde in Khumjung die erste Schule seines Himalayan Trust eröffnet, viele weitere folgten. So hat ein Yeti, den es nicht gibt, Generationen von Sherpa-Kindern ganz real das Lesen beigebracht.",
+              "hook": "Yeti-Skalp aus dem Kloster Khumjung",
+              "children": []
+            },
+            {
+              "id": "2026-12-03-0-0-2",
+              "title": "Der echte Yeti ist ein Bär",
+              "text": "Die Bärenproben aus Lindqvists Studie stammten von Asiatischen Schwarzbären, Tibetischen Braunbären und Himalaya-Braunbären. Die letzten erwiesen sich als besonders alte Linie, die sich laut der Analyse vor rund 650.000 Jahren von den übrigen Braunbären abgespalten hat. Lindqvist war zuvor mit einem rund 120.000 Jahre alten Eisbär-Kieferknochen aus Spitzbergen bekannt geworden. Hinter der Legende steckt also wahrscheinlich ein Tier, das tatsächlich selten und scheu ist und heute als stark bedroht gilt.",
+              "hook": "Acht stammten von asiatischen Bären",
+              "children": [],
+              "source": {
+                "title": "Evolutionary history of enigmatic bears in the Tibetan Plateau–Himalaya region and the identity of the yeti (Proc. R. Soc. B, PMC)",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740279/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Yeti – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Yeti"
+          }
+        },
+        {
+          "id": "2026-12-03-0-1",
+          "title": "Flugblätter aus dem Bomber",
+          "text": "Flugblätter warfen im Zweiten Weltkrieg alle Seiten ab, manchmal sogar mit Texten von Regimegegnern des Feindes. Das sechste Flugblatt der Weißen Rose, für das Hans und Sophie Scholl im Februar 1943 verhaftet wurden, gelangte über Helmuth James von Moltke und Skandinavien nach Großbritannien. Im Juli 1943 warf die Royal Air Force Hunderttausende Exemplare als „Ein deutsches Flugblatt“ über Deutschland ab. Thomas Mann würdigte die Münchner Studenten in seiner BBC-Reihe „Deutsche Hörer!“.",
+          "hook": "Flugblätter über die Kapitulation",
+          "children": [
+            {
+              "id": "2026-12-03-0-1-0",
+              "title": "Der Kreis von Kreisau",
+              "text": "Helmuth James von Moltke, der das Flugblatt weitergab, arbeitete als Völkerrechtler ausgerechnet im Amt Ausland/Abwehr der Wehrmacht. Auf seinem schlesischen Gut Kreisau trafen sich Regimegegner und entwarfen Pläne für ein Deutschland nach Hitler. Später nannte man sie den Kreisauer Kreis. Im Januar 1945 wurde Moltke in Berlin-Plötzensee hingerichtet. Im November 1989, drei Tage nach dem Mauerfall, umarmten sich Helmut Kohl und Tadeusz Mazowiecki bei einer Versöhnungsmesse in Kreisau, das heute Krzyżowa heißt.",
+              "hook": "Helmuth James von Moltke",
+              "children": [],
+              "source": {
+                "title": "Kreisauer Kreis – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kreisauer_Kreis"
+              }
+            },
+            {
+              "id": "2026-12-03-0-1-1",
+              "title": "Klopapier aus dem Bomber",
+              "text": "Dass die Royal Air Force Flugblätter abwarf, hatte System und sogar einen eigenen Codenamen: „Nickel“. Schon in der ersten Kriegsnacht, vom 3. auf den 4. September 1939, flogen Whitley-Bomber über Deutschland und warfen statt Bomben Millionen Blätter ab. In den Monaten des „Sitzkriegs“ gehörten solche Einsätze zu den wichtigsten Aufgaben des Bomber Command. Arthur Harris, der spätere Chef der Bomberflotte, spottete nach dem Krieg, man habe damit vor allem den Bedarf des Kontinents an Toilettenpapier für fünf lange Kriegsjahre gedeckt.",
+              "hook": "Royal Air Force Hunderttausende Exemplare",
+              "children": [],
+              "source": {
+                "title": "Royal Air Force in September ’39 – Institute of National Remembrance (IPN)",
+                "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7411,Royal-Air-Force-in-September-39.html"
+              }
+            },
+            {
+              "id": "2026-12-03-0-1-2",
+              "title": "Thomas Manns Schallplatten",
+              "text": "Als Thomas Mann die Münchner Studenten würdigte, sprach er nicht aus London, sondern aus dem Exil in Kalifornien. Anfangs wurden seine Texte nach London übermittelt und dort von einem BBC-Sprecher verlesen. Später nahm Mann sie in Los Angeles selbst auf Schallplatte auf. Wer in Deutschland zuhörte, beging ein „Rundfunkverbrechen“, auf das schwere Strafen standen. Schon im Januar 1942 sprach Mann von Hunderten niederländischen Juden, die mit Giftgas ermordet worden seien. Das war eine der frühesten öffentlichen Erwähnungen solcher Morde.",
+              "hook": "Thomas Mann würdigte die Münchner Studenten",
+              "children": [],
+              "source": {
+                "title": "Deutsche Hörer! – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Deutsche_H%C3%B6rer!"
+              }
+            }
+          ],
+          "source": {
+            "title": "Flugblätter der Weißen Rose – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Flugbl%C3%A4tter_der_Wei%C3%9Fen_Rose"
+          }
+        },
+        {
+          "id": "2026-12-03-0-2",
+          "title": "Der Letzte nach Onoda",
+          "text": "Onoda war nicht der letzte Soldat, der noch im Dschungel ausharrte: Im Dezember 1974 entdeckten indonesische Soldaten auf der Insel Morotai den Soldaten Teruo Nakamura. Er war kein Japaner, sondern gehörte zu den Amis, einem indigenen Volk Taiwans. Taiwan war bis 1945 eine japanische Kolonie, und sein Amis-Name lautete Attun Palalin. Weil Taiwan nicht mehr zu Japan gehörte, hatte er kein Recht auf Einreise nach Japan und wurde nach Taiwan gebracht. Er bekam nur eine kleine Nachzahlung, was in Japan Kritik auslöste. Einen Empfang wie Onoda bekam er nicht.",
+          "hook": "fast 29 Jahre nach Kriegsende",
+          "children": [
+            {
+              "id": "2026-12-03-0-2-0",
+              "title": "Morotais geteilter Dschungel",
+              "text": "Dass Nakamura sich auf Morotai so lange verstecken konnte, hat mit der Kriegsgeschichte der Insel zu tun. Im September 1944 landeten dort amerikanische und australische Truppen, sicherten aber nur den Süden, um Flugfelder zu bauen. Das bergige Innere überließen sie den versprengten Japanern. Auf derselben Insel nahm der australische General Thomas Blamey am 9. September 1945 die Kapitulation der japanischen 2. Armee entgegen, also nicht weit von dem Dschungel, in dem Nakamura noch 29 Jahre lang ausharrte.",
+              "hook": "auf der Insel Morotai",
+              "children": [],
+              "source": {
+                "title": "Schlacht um Morotai – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Schlacht_um_Morotai"
+              }
+            },
+            {
+              "id": "2026-12-03-0-2-1",
+              "title": "Taiwan, Wiege der Südsee",
+              "text": "Die Amis sind das größte indigene Volk Taiwans. Ihre Sprache gehört zur austronesischen Familie, einer der größten Sprachfamilien der Welt. Viele Sprachwissenschaftler halten Taiwan für deren Urheimat, denn nach einer verbreiteten Einteilung kommen von den rund zehn Hauptzweigen alle bis auf einen nur dort vor. Von Taiwan aus brachen vor etwa 4000 bis 5000 Jahren Seefahrer auf, deren Nachfahren später Hawaii, Neuseeland und die Osterinsel besiedelten. Der westlichste Ausläufer liegt vor Afrika: Das Madagassische ist eng mit einer Sprache auf Borneo verwandt.",
+              "hook": "Amis, einem indigenen Volk Taiwans",
+              "children": [],
+              "source": {
+                "title": "Austronesische Sprachen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Austronesische_Sprachen"
+              }
+            },
+            {
+              "id": "2026-12-03-0-2-2",
+              "title": "Die Republik mit dem Tiger",
+              "text": "Zur japanischen Kolonie wurde Taiwan 1895, als China die Insel nach dem verlorenen Krieg gegen Japan im Vertrag von Shimonoseki abtreten musste. Chinesische Beamte und einflussreiche Bürger auf der Insel wollten sich damit nicht abfinden und riefen im Mai 1895 die Republik Formosa aus, eine der ersten Republiken Asiens. Auf ihrer Flagge war ein gelber Tiger auf blauem Grund zu sehen. Ihr Präsident Tang Jingsong floh schon nach knapp zwei Wochen aufs Festland, und im Oktober 1895 hatten japanische Truppen die Republik nach rund fünf Monaten beendet.",
+              "hook": "eine japanische Kolonie",
+              "children": [],
+              "source": {
+                "title": "Republik Formosa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Republik_Formosa"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nakamura Teruo – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nakamura_Teruo"
+          }
+        }
+      ],
+      "source": {
+        "title": "Onoda Hirō – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Onoda_Hir%C5%8D"
+      }
+    },
+    {
+      "id": "2026-12-03-1",
+      "category": "technik",
+      "title": "Die Kola-Bohrung",
+      "text": "Auf der russischen Halbinsel Kola, nahe der norwegischen Grenze, bohrten sowjetische Geologen ab 1970 tiefer in die Erdkruste als je jemand zuvor. 1989 erreichte das Bohrloch SG-3 eine Tiefe von 12.262 Metern, bei einem Durchmesser von nur rund 23 Zentimetern. Dort unten herrschten etwa 180 Grad statt der erwarteten 100, und das Gestein wurde zunehmend zähflüssig, sodass die Arbeiten Anfang der 1990er eingestellt wurden. Die Geschichte von aufgezeichneten Schreien aus der Hölle ist ein Schwindel, der sich ab 1989 verbreitete.",
+      "children": [
+        {
+          "id": "2026-12-03-1-0",
+          "title": "Die Mineralienberge im Norden",
+          "text": "Mitten auf der Halbinsel Kola, südlich von Murmansk, erheben sich die Chibinen: ein Bergmassiv aus seltenem alkalischem Tiefengestein. In den 1920er-Jahren erkundete der Mineraloge Alexander Fersman das Gebiet und stieß auf gewaltige Apatitvorkommen, den Rohstoff für Phosphatdünger. Ab 1929 entstand an den Minen die Stadt Chibinogorsk, die viele deportierte Bauern errichteten. 1934 wurde sie nach dem ermordeten Funktionär Sergei Kirow in Kirowsk umbenannt. In den Chibinen und im benachbarten Lowosero-Massiv wurden Dutzende Minerale erstmals beschrieben.",
+          "hook": "russischen Halbinsel Kola",
+          "children": [
+            {
+              "id": "2026-12-03-1-0-0",
+              "title": "Ein Schuss im Smolny",
+              "text": "Der Mann, dessen Namen Kirowsk trägt, war Leningrader Parteichef und wurde am 1. Dezember 1934 im Smolny-Institut von Leonid Nikolajew erschossen. Noch am selben Tag erließ die Führung ein Dekret, das Terrorverfahren ohne Verteidigung und mit sofortiger Vollstreckung erlaubte. Später wurde es zu einem Werkzeug des Großen Terrors. Ob Stalin den Mord selbst veranlasste, ist unter Historikern bis heute umstritten. Kirows Name blieb dennoch allgegenwärtig: Das Mariinski-Theater hieß bis 1992 Kirow-Theater.",
+              "hook": "dem ermordeten Funktionär Sergei Kirow",
+              "children": [],
+              "source": {
+                "title": "Sergei Mironowitsch Kirow – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sergei_Mironowitsch_Kirow"
+              }
+            },
+            {
+              "id": "2026-12-03-1-0-1",
+              "title": "Dünger im eigenen Mund",
+              "text": "In Kirowsk wird Apatit tonnenweise für Dünger abgebaut, und eine nahe Verwandte dieses Minerals steckt in jedem menschlichen Mund: Zahnschmelz besteht überwiegend aus Hydroxylapatit. Den Namen prägte der Geologe Abraham Gottlob Werner 1786 nach dem griechischen Wort für „täuschen“, weil das Mineral leicht mit anderen verwechselt wurde. Fluorid aus der Zahnpasta ersetzt im Kristallgitter teilweise die Hydroxidgruppen und macht den Schmelz säurefester. Beim Zähneputzen betreibt man also angewandte Mineralogie.",
+              "hook": "stieß auf gewaltige Apatitvorkommen",
+              "children": [],
+              "source": {
+                "title": "Hydroxylapatit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hydroxylapatit"
+              }
+            },
+            {
+              "id": "2026-12-03-1-0-2",
+              "title": "Buchstaben mit Haken",
+              "text": "Am Rand des Lowosero-Massivs liegt das Dorf Lowosero, das als inoffizielles Zentrum der Samen in Russland gilt. Hier wird noch Kildinsamisch gesprochen, Schätzungen zufolge nur noch von wenigen Hundert Menschen. In den 1930er-Jahren bekam die Sprache ein lateinisches Alphabet, das bald wieder abgeschafft wurde. Heute schreibt man sie kyrillisch, ergänzt um eigene Zeichen wie Ӆ oder Ӎ mit kleinem Haken. So hat eine Sprache mit wenigen Hundert Sprechern ein eigenes Alphabet.",
+              "hook": "im benachbarten Lowosero-Massiv",
+              "children": [],
+              "source": {
+                "title": "Kildinsamische Sprache – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kildinsamische_Sprache"
+              }
+            }
+          ],
+          "source": {
+            "title": "Chibinen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Chibinen"
+          }
+        },
+        {
+          "id": "2026-12-03-1-1",
+          "title": "Länger, aber nicht tiefer",
+          "text": "Eine Tiefe von 12.262 Metern hat seither niemand übertroffen, das längste Bohrloch ist SG-3 trotzdem nicht mehr. 2008 bohrte man im Ölfeld Al-Shaheen vor Katar rund 12.290 Meter weit. Wenig später übertrafen Bohrungen des Projekts Sachalin-1 an der russischen Pazifikküste auch diesen Wert. Diese Bohrungen verlaufen aber über weite Strecken fast waagerecht, um entfernte Lagerstätten unter dem Meeresboden anzuzapfen. Senkrecht reicht keine so tief wie die Kola-Bohrung, die sogar tiefer liegt als der Grund des Marianengrabens mit rund 11.000 Metern.",
+          "hook": "Tiefe von 12.262 Metern",
+          "children": [
+            {
+              "id": "2026-12-03-1-1-0",
+              "title": "Der Fisch, der keiner war",
+              "text": "Den Grund des Marianengrabens erreichten 1960 erstmals Jacques Piccard und Don Walsh im Tauchboot „Trieste“. Piccard berichtete, dort unten einen flachen Fisch gesehen zu haben. Das gilt heute als Verwechslung, vermutlich mit einer Seegurke. Fische schützen ihre Proteine mit dem Molekül TMAO gegen den Druck, doch unterhalb von etwa 8.200 Metern bräuchten sie so viel davon, dass ihre Zellen Wasser ansaugen würden. Der tiefste je gefilmte Fisch, ein Scheibenbauch, schwamm 2022 in gut 8.300 Metern Tiefe, fast genau an dieser Grenze.",
+              "hook": "Grund des Marianengrabens",
+              "children": [],
+              "source": {
+                "title": "This Legendary Deep-Sea Fish Sighting Continues to Be Debated After 60 Years – Nautilus",
+                "url": "https://nautil.us/this-legendary-deep_sea-fish-sighting-continues-to-be-debated-after-60-years-235601"
+              }
+            },
+            {
+              "id": "2026-12-03-1-1-1",
+              "title": "Falken mit Reisepass",
+              "text": "Das Ölfeld Al-Shaheen trägt den Namen eines Vogels: „Shaheen“ ist im Arabischen und Persischen eine Bezeichnung für den Wanderfalken. Am Persischen Golf ist die Falknerei bis heute eine Prestigesache. Gute Jagdfalken werden teils für sechsstellige Summen verkauft, und in Doha gibt es eigens ein Falkenkrankenhaus. Weil die Vögel unter das Artenschutzabkommen CITES fallen, stellen etwa die Vereinigten Arabischen Emirate ihnen eigene Falkenpässe aus. Bei manchen Golf-Airlines dürfen sie damit sogar in der Passagierkabine mitfliegen.",
+              "hook": "Ölfeld Al-Shaheen vor Katar",
+              "children": []
+            },
+            {
+              "id": "2026-12-03-1-1-2",
+              "title": "Tschechow zählt Sträflinge",
+              "text": "Lange bevor vor Sachalin nach Öl gebohrt wurde, war die Insel eine Strafkolonie des Zarenreichs. 1890 reiste der Arzt und Schriftsteller Anton Tschechow monatelang quer durch Sibirien dorthin. Auf eigene Faust führte er eine Volkszählung durch und füllte dabei rund 10.000 Karteikarten aus. Daraus entstand „Die Insel Sachalin“, kein Roman, sondern eine nüchterne Studie über Hunger, Prügelstrafen und Elend. Das Ende der Sträflingsinsel brachte schließlich ein Krieg: 1905 fiel der Süden an Japan, kurz darauf wurde die Zwangsarbeit abgeschafft.",
+              "hook": "Sachalin-1 an der russischen Pazifikküste",
+              "children": [],
+              "source": {
+                "title": "Die Insel Sachalin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Die_Insel_Sachalin"
+              }
+            }
+          ],
+          "source": {
+            "title": "Sakhalin-I – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sakhalin-I"
+          }
+        },
+        {
+          "id": "2026-12-03-1-2",
+          "title": "Aus Versehen ins Magma",
+          "text": "Auf Kola war die unerwartete Hitze ein Hindernis, auf Island ist sie das Ziel. 2009 bohrte das Iceland Deep Drilling Project am Vulkan Krafla im Nordosten der Insel und traf schon in rund 2.100 Metern Tiefe unerwartet auf Magma. Statt aufzugeben, baute das Team das Bohrloch aus. Es lieferte Dampf von über 450 Grad und gehört damit zu den heißesten Geothermiequellen, die je angezapft wurden. Nach etwa zwei Jahren Testbetrieb musste die Bohrung wegen technischer Schäden geschlossen werden.",
+          "hook": "etwa 180 Grad statt der erwarteten 100",
+          "children": [
+            {
+              "id": "2026-12-03-1-2-0",
+              "title": "Weder Wasser noch Dampf",
+              "text": "Mit Dampf von über 450 Grad kam Krafla dem eigentlichen Ziel des Projekts nahe: überkritischem Wasser. Oberhalb von etwa 374 Grad und 221 bar ist Wasser weder flüssig noch gasförmig, sondern dicht wie eine Flüssigkeit und zugleich fließfähig wie ein Gas. In diesem Zustand löst es sogar Öle, und Industrieanlagen nutzen das, um Giftabfälle fast restlos zu oxidieren. An manchen Tiefseeschloten messen Forscher über 400 Grad heißes Wasser, das unter dem enormen Druck nicht kocht.",
+              "hook": "Dampf von über 450 Grad",
+              "children": [],
+              "source": {
+                "title": "Überkritisches Wasser – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%9Cberkritisches_Wasser"
+              }
+            },
+            {
+              "id": "2026-12-03-1-2-1",
+              "title": "Ein Krater namens Hölle",
+              "text": "Am Vulkan Krafla floss zuletzt zwischen 1975 und 1984 Lava, in einer Serie von neun Ausbrüchen, den Krafla-Feuern, die mitten in die Bauzeit des örtlichen Geothermiekraftwerks fielen. Ein älteres Zeugnis seiner Gewalt ist ein Explosionskrater von 1724, der heute einen See mit grünlichem Wasser umschließt. Sein Name schließt den Kreis zum Bohrloch auf Kola: Der Krater heißt Víti, isländisch für „Hölle“.",
+              "hook": "am Vulkan Krafla",
+              "children": [],
+              "source": {
+                "title": "Víti (Krafla) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/V%C3%ADti_(Krafla)"
+              }
+            },
+            {
+              "id": "2026-12-03-1-2-2",
+              "title": "Mondtraining in der Askja",
+              "text": "Im Nordosten der Insel liegt auch die Askja, eine Caldera im Hochland, deren karge Lava- und Bimsfelder an eine Mondlandschaft erinnern. Deshalb schickte die NASA 1965 und 1967 angehende Apollo-Astronauten zum Geologietraining dorthin. Sie sollten lernen, Gestein zu erkennen und sinnvolle Proben auszuwählen. Unter den Teilnehmern des zweiten Kurses war Neil Armstrong, der zwei Jahre später als erster Mensch Gestein vom Mond aufhob.",
+              "hook": "im Nordosten der Insel",
+              "children": [],
+              "source": {
+                "title": "“The most moon-like of the field areas” – The Exploration Museum",
+                "url": "https://www.explorationmuseum.com/astronaut-training/"
+              }
+            }
+          ],
+          "source": {
+            "title": "World's first magma-enhanced geothermal system created in Iceland – ScienceDaily",
+            "url": "https://www.sciencedaily.com/releases/2014/01/140123133217.htm"
+          }
+        }
+      ],
+      "source": {
+        "title": "Kola-Bohrung – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Kola-Bohrung"
+      }
+    },
+    {
+      "id": "2026-12-03-2",
+      "category": "wissenschaft",
+      "title": "Triton",
+      "text": "Triton ist der größte Neptunmond und der einzige große Mond im Sonnensystem, der seinen Planeten entgegen dessen Drehrichtung umkreist. Vermutlich ist er ein eingefangenes Objekt aus dem Kuipergürtel. William Lassell entdeckte ihn 1846, nur 17 Tage nach Neptun selbst. Als Voyager 2 im August 1989 vorbeiflog, fotografierte die Sonde bei rund minus 235 Grad dunkle Fahnen, die aus geysirartigen Quellen bis etwa acht Kilometer hoch aufsteigen. Weil seine Bahn langsam schrumpft, dürfte Neptun ihn in einigen Milliarden Jahren zerreißen.",
+      "children": [
+        {
+          "id": "2026-12-03-2-0",
+          "title": "Der Brauer am Teleskop",
+          "text": "Tritons Entdecker William Lassell war kein Berufsastronom, sondern ein Bierbrauer aus Liverpool, der seine Sternwarte aus eigenem Vermögen bezahlte. Sein Spiegelteleskop mit rund 61 Zentimetern Öffnung baute er weitgehend selbst und stellte es auf eine parallaktische Montierung, was bei Spiegeln dieser Größe damals neu war. 1851 fand er damit die Uranusmonde Ariel und Umbriel. Später zog er mit seinen Instrumenten nach Malta, weil der Himmel dort klarer war als über dem verrauchten Nordengland.",
+          "hook": "William Lassell entdeckte ihn 1846",
+          "children": [
+            {
+              "id": "2026-12-03-2-0-0",
+              "title": "Der schwarze Falter",
+              "text": "Der Ruß, der Lassell aus Nordengland vertrieb, veränderte dort einen Nachtfalter: Beim Birkenspanner tauchte 1848 bei Manchester erstmals eine fast schwarze Form auf. Auf rußgeschwärzten Baumstämmen sahen Vögel sie schlechter, um 1895 war sie dort fast die einzige Form. Seit den Luftreinhaltegesetzen der 1950er-Jahre wird sie wieder seltener. 2016 fanden Forscher die Ursache: ein springendes Gen im Erbgutabschnitt cortex, eingefügt um das Jahr 1819.",
+              "hook": "verrauchten Nordengland",
+              "children": [],
+              "source": {
+                "title": "Birkenspanner – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Birkenspanner"
+              }
+            },
+            {
+              "id": "2026-12-03-2-0-1",
+              "title": "Der Brauer namens Student",
+              "text": "Lassell war nicht der einzige Brauer, der die Wissenschaft voranbrachte: William Sealy Gosset arbeitete ab 1899 für Guinness in Dublin. Um aus kleinen Gersten- und Hopfenproben verlässliche Schlüsse zu ziehen, entwickelte er ein neues statistisches Verfahren. Weil Guinness seinen Mitarbeitern das Publizieren unter eigenem Namen untersagte, erschien es 1908 unter dem Pseudonym „Student“. Bis heute rechnen Forscher weltweit mit dem t-Test nach Student, der aus einer Brauerei stammt.",
+              "hook": "ein Bierbrauer aus Liverpool",
+              "children": [],
+              "source": {
+                "title": "Studentsche t-Verteilung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Studentsche_t-Verteilung"
+              }
+            },
+            {
+              "id": "2026-12-03-2-0-2",
+              "title": "Shakespeare statt Götter",
+              "text": "Die Namen Ariel und Umbriel schlug 1852 John Herschel vor, der Sohn des Uranus-Entdeckers, und brach damit mit der Tradition griechisch-römischer Götternamen. Ariel ist ein Luftgeist aus Shakespeares „Der Sturm“, Umbriel ein missmutiger Kobold aus Alexander Popes Versepos „Der Lockenraub“. Bis heute stammen die Namen der Uranusmonde aus Werken dieser beiden Dichter. Passend zu seinem düsteren Namensgeber ist Umbriel der dunkelste der großen Uranusmonde.",
+              "hook": "die Uranusmonde Ariel und Umbriel",
+              "children": [],
+              "source": {
+                "title": "Liste der Uranusmonde – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Liste_der_Uranusmonde"
+              }
+            }
+          ],
+          "source": {
+            "title": "William Lassell – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/William_Lassell"
+          }
+        },
+        {
+          "id": "2026-12-03-2-1",
+          "title": "Eine Schallplatte für Aliens",
+          "text": "Wie ihre Zwillingssonde trägt Voyager 2 eine vergoldete Kupferschallplatte, die Golden Record, als Botschaft an mögliche Außerirdische. Ein Komitee um Carl Sagan stellte 1977 Grüße in 55 Sprachen, Naturgeräusche, 115 kodierte Bilder und Musik von Bach bis zu Chuck Berrys „Johnny B. Goode“ zusammen. Auf der Hülle ist eine winzige Menge Uran-238 aufgebracht, aus deren Zerfall sich das Alter der Platte bestimmen ließe. Sogar die Hirnströme der Autorin Ann Druyan wurden aufgezeichnet und als Klang verewigt.",
+          "hook": "Voyager 2 im August 1989",
+          "children": [
+            {
+              "id": "2026-12-03-2-1-0",
+              "title": "Send more Chuck Berry",
+              "text": "Chuck Berrys „Johnny B. Goode“ von 1958 ist halb autobiografisch: Der Junge, der Gitarre spielt, als würde er eine Glocke läuten, war ursprünglich ein „colored boy“. Berry machte daraus einen „country boy“, damit Radiosender den Song spielten. Der Name Johnny soll auch auf seinen Pianisten Johnnie Johnson anspielen. 1978 griff „Saturday Night Live“ die Golden Record auf: Steve Martin verkündete als Hellseher die erste Antwort der Außerirdischen – „Send more Chuck Berry“.",
+              "hook": "Chuck Berrys „Johnny B. Goode“",
+              "children": [],
+              "source": {
+                "title": "Johnny B. Goode – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johnny_B._Goode"
+              }
+            },
+            {
+              "id": "2026-12-03-2-1-1",
+              "title": "Erdalter gegen Bleibenzin",
+              "text": "Uran-238 zerfällt über viele Zwischenstufen zu Blei, mit einer Halbwertszeit von rund 4,5 Milliarden Jahren, ungefähr dem Alter der Erde. Diese Uhr nutzte der US-Geochemiker Clair Patterson, als er 1956 anhand von Meteoriten das Erdalter auf etwa 4,55 Milliarden Jahre bestimmte. Dafür brauchte er ein extrem sauberes Labor und stellte fest, dass Blei aus Autoabgasen praktisch überall war. Seine jahrzehntelange Kampagne trug dazu bei, verbleites Benzin zu verbieten. So führte die Suche nach dem Alter der Erde zu saubererer Luft.",
+              "hook": "winzige Menge Uran-238",
+              "children": [],
+              "source": {
+                "title": "Clair Cameron Patterson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Clair_Cameron_Patterson"
+              }
+            },
+            {
+              "id": "2026-12-03-2-1-2",
+              "title": "Telepathie im Hirnstrom",
+              "text": "Dass man Ann Druyans Hirnströme überhaupt aufzeichnen konnte, geht auf den Jenaer Psychiater Hans Berger zurück, der 1924 das erste EEG eines Menschen aufnahm. Sein Antrieb war ein Erlebnis als junger Soldat: Er stürzte vom Pferd und wäre fast von einem Geschütz überrollt worden. Zur selben Zeit bekam seine weit entfernte Schwester Angst um ihn und ließ ein Telegramm schicken. Berger suchte deshalb nach einer messbaren „psychischen Energie“. Telepathie fand er nie, dafür den Alpha-Rhythmus, der bis heute auch Berger-Rhythmus heißt.",
+              "hook": "Hirnströme der Autorin Ann Druyan",
+              "children": [],
+              "source": {
+                "title": "Hans Berger (Mediziner) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hans_Berger_(Mediziner)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Voyager Golden Record – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Voyager_Golden_Record"
+          }
+        },
+        {
+          "id": "2026-12-03-2-2",
+          "title": "Die Grenze des Zerreißens",
+          "text": "Wann ein Planet einen Mond zerreißt, berechnete 1848 der französische Mathematiker Édouard Roche. Kommt ein flüssiger Mond mit gleicher Dichte wie sein Planet näher als etwa das 2,4-Fache des Planetenradius, übersteigen die Gezeitenkräfte seine eigene Schwerkraft. Diese Roche-Grenze ließ sich 1992 beobachten: Jupiter zerlegte den Kometen Shoemaker-Levy 9 in über 20 Bruchstücke, die im Juli 1994 nacheinander auf dem Planeten einschlugen. Einer Hypothese zufolge könnten auch Saturns Ringe aus einem zerrissenen Mond stammen.",
+          "hook": "Neptun ihn in einigen Milliarden Jahren zerreißen",
+          "children": [
+            {
+              "id": "2026-12-03-2-2-0",
+              "title": "Ein Grab auf dem Mond",
+              "text": "Der Komet Shoemaker-Levy 9 trägt die Namen seiner Entdecker Eugene und Carolyn Shoemaker sowie David Levy. Eugene Shoemaker hatte als Geologe bewiesen, dass der Meteor Crater in Arizona durch einen Einschlag entstanden ist. Er bildete Apollo-Astronauten in Geologie aus, durfte aber selbst nie fliegen, weil er an der Addison-Krankheit litt. 1997 starb er bei einem Autounfall in Australien. Die Sonde Lunar Prospector brachte eine Kapsel mit seiner Asche zum Mond und schlug 1999 dort auf. Shoemaker gilt bis heute als einziger Mensch, dessen Überreste auf dem Mond liegen.",
+              "hook": "Kometen Shoemaker-Levy 9",
+              "children": [],
+              "source": {
+                "title": "Eugene Shoemaker – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eugene_Shoemaker"
+              }
+            },
+            {
+              "id": "2026-12-03-2-2-1",
+              "title": "Galileis Buchstabenrätsel",
+              "text": "Saturns Ringe sah Galileo Galilei 1610 als Erster, hielt sie aber für zwei Begleiter des Planeten. Um sich die Entdeckung zu sichern, ohne sie zu verraten, verschickte er sie als Buchstabensalat. Das war damals ein übliches Verfahren. Johannes Kepler versuchte, das Rätsel zu lösen, und las heraus, der Mars habe zwei Monde. Er hatte falsch entschlüsselt und trotzdem recht: 1877 entdeckte Asaph Hall die beiden Marsmonde Phobos und Deimos.",
+              "hook": "Saturns Ringe",
+              "children": [],
+              "source": {
+                "title": "Moons of Mars – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Moons_of_Mars"
+              }
+            },
+            {
+              "id": "2026-12-03-2-2-2",
+              "title": "Korallen als Kalender",
+              "text": "Gezeitenkräfte zerreißen nicht nur Monde, sie bremsen auch Planeten. Die Reibung der Meeresgezeiten verlangsamt die Drehung der Erde, und der Mond entfernt sich jedes Jahr um rund 3,8 Zentimeter. Das messen Laserstrahlen, die an Spiegeln der Apollo-Missionen auf dem Mond zurückgeworfen werden. 1963 zählte der US-Paläontologe John Wells die feinen täglichen Wachstumslinien fossiler Korallen aus dem Devon. Das Ergebnis: Vor rund 380 Millionen Jahren hatte ein Jahr etwa 400 Tage, und jeder davon dauerte nur knapp 22 Stunden.",
+              "hook": "übersteigen die Gezeitenkräfte",
+              "children": [],
+              "source": {
+                "title": "John W. Wells – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/John_W._Wells"
+              }
+            }
+          ],
+          "source": {
+            "title": "Roche-Grenze – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Roche-Grenze"
+          }
+        }
+      ],
+      "source": {
+        "title": "Triton (Mond) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Triton_(Mond)"
+      }
+    }
+  ]
+}
