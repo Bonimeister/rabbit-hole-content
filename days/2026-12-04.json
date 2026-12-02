@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-02T00:37:25.346Z",
+  "topics": [
+    {
+      "id": "2026-12-04-0",
+      "category": "technik",
+      "title": "Der Schienenzeppelin",
+      "text": "Der Schienenzeppelin war ein stromlinienförmiger Schnelltriebwagen des Ingenieurs Franz Kruckenberg. Angetrieben wurde er von einem Flugzeugmotor von BMW, der einen Propeller am Heck drehte. Am 21. Juni 1931 erreichte er zwischen Karstädt und Dergenthin in Brandenburg 230,2 km/h. Dieser Geschwindigkeitsrekord für Schienenfahrzeuge hielt mehr als zwei Jahrzehnte. Im Alltag setzte er sich aber nicht durch, denn der offene Propeller galt auf Bahnsteigen als gefährlich. 1939 wurde der einzige Prototyp verschrottet.",
+      "children": [
+        {
+          "id": "2026-12-04-0-0",
+          "title": "Ein Logo ohne Propeller",
+          "text": "Dass im Schienenzeppelin ein Flugzeugmotor von BMW steckte, passt zur Herkunft der Firma: BMW ging 1917 aus den Rapp-Motorenwerken in München hervor und baute anfangs nur Flugmotoren. Mit einem Motor vom Typ BMW IIIa stellte Franz Zeno Diemer 1919 einen Höhenweltrekord von rund 9.760 Metern auf. Das Logo wird oft als drehender Propeller gedeutet, doch diese Lesart stammt aus einer Werbeanzeige von 1929. Gemeint sind die bayerischen Landesfarben in umgekehrter Reihenfolge, weil Hoheitszeichen in Warenzeichen nicht erlaubt waren.",
+          "hook": "Flugzeugmotor von BMW",
+          "children": [
+            {
+              "id": "2026-12-04-0-0-0",
+              "title": "Ottos verlorenes Patent",
+              "text": "Neben den Rapp-Motorenwerken in München hat BMW eine zweite Wurzel: Gustav Ottos Flugzeugbau, aus dem 1916 die Bayerischen Flugzeugwerke hervorgingen. Deren Gründungsjahr nennt der Konzern heute als sein eigenes. Gustav war der Sohn von Nicolaus August Otto, einem Kaufmann ohne technische Ausbildung, der 1876 in Deutz den ersten praxistauglichen Viertaktmotor baute. Sein Patent wurde 1886 trotzdem für nichtig erklärt, denn der Franzose Alphonse Beau de Rochas hatte das Prinzip bereits 1862 beschrieben. Einen solchen Motor gebaut hat er allerdings nie.",
+              "hook": "Rapp-Motorenwerken in München",
+              "children": [],
+              "source": {
+                "title": "Nicolaus Otto – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nicolaus_Otto"
+              }
+            },
+            {
+              "id": "2026-12-04-0-0-1",
+              "title": "Ohnmacht über den Wolken",
+              "text": "Bei einem Höhenflug auf fast 10.000 Meter riskierte man auch das Bewusstsein, denn dort beträgt der Luftdruck nicht einmal ein Drittel des Werts am Boden. Wie heimtückisch der Sauerstoffmangel ist, zeigte 1875 der französische Ballon Zénith. Seine drei Insassen hatten zwar Sauerstoffbeutel dabei, doch in rund 8.000 Metern trübte sich ihr Urteilsvermögen so schleichend, dass sie die Beutel kaum benutzten. Joseph Crocé-Spinelli und Théodore Sivel erstickten. Gaston Tissandier überlebte als Einziger und war danach schwerhörig.",
+              "hook": "Höhenweltrekord von rund 9.760 Metern",
+              "children": [],
+              "source": {
+                "title": "Zénith (balloon) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Z%C3%A9nith_(balloon)"
+              }
+            },
+            {
+              "id": "2026-12-04-0-0-2",
+              "title": "Rauten aus Niederbayern",
+              "text": "Die bayerischen Landesfarben samt Rautenmuster stammen eigentlich nicht von den Wittelsbachern, sondern von den Grafen von Bogen aus Niederbayern. Ludmilla von Böhmen, die Witwe eines Bogener Grafen, heiratete 1204 Herzog Ludwig I. Der Legende nach tat sie das erst, nachdem er ihr die Ehe vor drei hinter einem Wandteppich versteckten Rittern versprochen hatte. Als die Bogener 1242 ausstarben, gingen Land und Wappen an ihren Sohn Otto II. So kam ein Grafenwappen über eine Witwe zu einem ganzen Land und später, leicht verfremdet, auf Millionen Autos.",
+              "hook": "die bayerischen Landesfarben",
+              "children": [],
+              "source": {
+                "title": "Bogen (Adelsgeschlecht) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bogen_(Adelsgeschlecht)"
+              }
+            }
+          ],
+          "source": {
+            "title": "BMW – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/BMW"
+          }
+        },
+        {
+          "id": "2026-12-04-0-1",
+          "title": "Duell in den Landes",
+          "text": "Den Geschwindigkeitsrekord für Schienenfahrzeuge holte sich Mitte der 1950er-Jahre Frankreich, und zwar mit Elektroloks. Am 28. und 29. März 1955 rasten die Lokomotiven CC 7107 und BB 9004 über eine schnurgerade Strecke in den Landes südlich von Bordeaux und erreichten offiziell jeweils 331 km/h. Dabei schmolzen Teile der Stromabnehmer, und hinter den Zügen hatte sich das Gleis seitlich verbogen. Sieht man von einem düsengetriebenen US-Versuchsfahrzeug von 1974 ab, gilt: Erst 1981 übertraf ein TGV diese Marke mit 380 km/h.",
+          "hook": "Geschwindigkeitsrekord für Schienenfahrzeuge",
+          "children": [
+            {
+              "id": "2026-12-04-0-1-0",
+              "title": "Hirten auf Stelzen",
+              "text": "Der Kiefernwald, durch den die Rekordstrecke in den Landes führt, ist erst etwa 150 Jahre alt. Vorher war die Region eine sumpfige Sandheide. Dort liefen Hirten auf meterhohen Stelzen über den nassen Boden und behielten so ihre Schafe im Blick. Ein Gesetz unter Napoleon III. ordnete 1857 an, das Land zu entwässern und mit Seekiefern aufzuforsten. So entstand einer der größten von Menschen angelegten Wälder Westeuropas. Die Stelzenhirten verschwanden mit der Heide. Heute sieht man sie nur noch bei Folkloregruppen.",
+              "hook": "in den Landes südlich von Bordeaux",
+              "children": [],
+              "source": {
+                "title": "Landes de Gascogne – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Landes_de_Gascogne"
+              }
+            },
+            {
+              "id": "2026-12-04-0-1-1",
+              "title": "Galileis Rivale auf dem Dach",
+              "text": "Der scherenförmige Stromabnehmer heißt international Pantograf, benannt nach einem Zeicheninstrument zum maßstabsgetreuen Kopieren. Dieses Gerät entwickelte der Jesuit Christoph Scheiner um 1603 und beschrieb es 1631 in seiner Schrift „Pantographice“. Hauptberuflich lehrte Scheiner ab 1610 Mathematik in Ingolstadt, sein Ruhm gründet aber auf der Astronomie. Ab 1611 beobachtete er Sonnenflecken und geriet darüber mit Galileo Galilei in einen erbitterten Streit, wer sie zuerst entdeckt hatte. Der Name seines Geräts fährt heute auf fast jedem Elektrozug mit.",
+              "hook": "Teile der Stromabnehmer",
+              "children": [],
+              "source": {
+                "title": "Christoph Scheiner – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Christoph_Scheiner"
+              }
+            },
+            {
+              "id": "2026-12-04-0-1-2",
+              "title": "Der TGV mit Turbine",
+              "text": "Ursprünglich sollte der TGV gar nicht elektrisch fahren. Sein Prototyp TGV 001 wurde von Gasturbinen angetrieben, wie man sie aus Hubschraubern kannte. Im Dezember 1972 erreichte er rund 318 km/h, bis heute Rekord für einen Zug mit Gasturbine. Ein Jahr später kam die Ölkrise und Treibstoff wurde plötzlich teuer. Frankreich setzte deshalb beim Hochgeschwindigkeitszug ganz auf Strom. Dass der TGV heute an der Oberleitung fährt, geht also maßgeblich auf den Ölpreisschock von 1973 zurück, auch billiger Atomstrom sprach dafür.",
+              "hook": "Erst 1981 übertraf ein TGV",
+              "children": [],
+              "source": {
+                "title": "SNCF TGV 001 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/SNCF_TGV_001"
+              }
+            }
+          ],
+          "source": {
+            "title": "Weltrekordfahrten der SNCF am 28./29. März 1955 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Weltrekordfahrten_der_SNCF_am_28./29._M%C3%A4rz_1955"
+          }
+        },
+        {
+          "id": "2026-12-04-0-2",
+          "title": "Der Fliegende Hamburger",
+          "text": "Die Rekordstrecke zwischen Karstädt und Dergenthin gehört zur Bahn Berlin–Hamburg, und genau dort fuhr ab 1933 ein Schnellzug mit weniger riskantem Antrieb. Der „Fliegende Hamburger“ der Waggon- und Maschinenbau AG Görlitz besaß zwei Maybach-Dieselmotoren, die Strom für elektrische Fahrmotoren erzeugten. Für die rund 286 Kilometer brauchte er etwa 138 Minuten und zählte damit zu den schnellsten planmäßigen Zügen der Welt. Sein Erfolg führte zu einem ganzen Netz deutscher Schnelltriebwagen.",
+          "hook": "zwischen Karstädt und Dergenthin",
+          "children": [
+            {
+              "id": "2026-12-04-0-2-0",
+              "title": "Maybachs Weg zu Rolls-Royce",
+              "text": "Die Maybach-Dieselmotoren des Zuges kamen aus einer Firma, die 1909 gegründet worden war, um Motoren für die Luftschiffe des Grafen Zeppelin zu bauen. Karl Maybach verlegte sie bald nach Friedrichshafen am Bodensee und baute dort später auch Luxusautos, deren Spitzenmodell bezeichnenderweise „Zeppelin“ hieß. Aus dem Motorenwerk ging die MTU Friedrichshafen hervor, die heute Antriebe für Schiffe, Lokomotiven und Notstromaggregate liefert. Ihr Eigentümer ist inzwischen ausgerechnet Rolls-Royce.",
+              "hook": "zwei Maybach-Dieselmotoren",
+              "children": [],
+              "source": {
+                "title": "MTU Friedrichshafen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/MTU_Friedrichshafen"
+              }
+            },
+            {
+              "id": "2026-12-04-0-2-1",
+              "title": "Görlitz: Vom Zug zum Panzer",
+              "text": "Die Waggon- und Maschinenbau AG Görlitz stand in einer Tradition, die bis 1849 zurückreicht. Damals gründete Christoph Lüders in der Stadt an der Neiße eine Werkstatt für Eisenbahnwagen. Das Werk überstand Weltkriege und DDR-Zeit, gehörte nach der Wende zu Bombardier und seit 2021 zum französischen Konzern Alstom. 2025 wurde vereinbart, dass der Rüstungskonzern KNDS den Standort übernimmt. Nach rund 175 Jahren Schienenfahrzeugbau sollen dort künftig Bauteile für Militärfahrzeuge wie den Leopard 2 entstehen.",
+              "hook": "Waggon- und Maschinenbau AG Görlitz",
+              "children": [],
+              "source": {
+                "title": "Waggon- und Maschinenbau Görlitz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Waggon-_und_Maschinenbau_G%C3%B6rlitz"
+              }
+            },
+            {
+              "id": "2026-12-04-0-2-2",
+              "title": "Der Transrapid, der nie kam",
+              "text": "Zwischen Berlin und Hamburg sollte Jahrzehnte später ein noch schnelleres Fahrzeug verkehren: der Transrapid, eine Magnetschwebebahn ohne Räder. Die Grundidee ging auf Hermann Kemper zurück, der 1934 ein Patent auf eine schwebende Bahn erhielt, also kurz nach dem Start des Fliegenden Hamburgers. Im Jahr 2000 stoppte die Bundesregierung das Projekt wegen steigender Kosten und zweifelhafter Fahrgastprognosen. Die einzige kommerzielle Transrapid-Strecke entstand schließlich in Shanghai, wo der Zug seit 2004 rund 30 Kilometer zum Flughafen schwebt.",
+              "hook": "gehört zur Bahn Berlin–Hamburg",
+              "children": [],
+              "source": {
+                "title": "Magnetschnellbahn Berlin–Hamburg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Magnetschnellbahn_Berlin%E2%80%93Hamburg"
+              }
+            }
+          ],
+          "source": {
+            "title": "DR 877 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/DR_877"
+          }
+        }
+      ],
+      "source": {
+        "title": "Schienenzeppelin – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Schienenzeppelin"
+      }
+    },
+    {
+      "id": "2026-12-04-1",
+      "category": "wissenschaft",
+      "title": "Die Tscherenkow-Strahlung",
+      "text": "Wer in das Wasserbecken eines Forschungsreaktors blickt, sieht ein gespenstisches blaues Leuchten: die Tscherenkow-Strahlung. Sie entsteht, wenn geladene Teilchen schneller durch das Wasser rasen, als sich Licht darin ausbreitet. Im Wasser erreicht Licht nur rund 75 Prozent seiner Geschwindigkeit im Vakuum. Ähnlich wie beim Überschallknall eines Jets entsteht dabei eine Stoßwelle, nur aus Licht statt aus Schall. Pawel Tscherenkow beobachtete das Phänomen 1934 in Moskau. 1958 erhielt er dafür zusammen mit Ilja Frank und Igor Tamm den Nobelpreis für Physik.",
+      "children": [
+        {
+          "id": "2026-12-04-1-0",
+          "title": "Der Knall der Peitsche",
+          "text": "Einen Überschallknall gibt es auch im Kleinformat: Eine Peitsche knallt, weil ihre Spitze schneller wird als der Schall, also mehr als rund 340 Meter pro Sekunde erreicht. Der Franzose Z. Carrière wies das 1927 mit Schattenfotografien nach. Möglich macht es die sich verjüngende Schnur: Die Energie der Welle verteilt sich auf immer weniger Masse, deshalb wird das Ende immer schneller. Wie genau die Schlaufe dabei läuft, untersuchten die Mathematiker Alain Goriely und Tyler McMillen noch 2002.",
+          "hook": "Überschallknall eines Jets",
+          "children": [
+            {
+              "id": "2026-12-04-1-0-0",
+              "title": "Machs fotografierte Kugel",
+              "text": "Solche Aufnahmen hatte schon der österreichische Physiker Ernst Mach vorgemacht: 1886 hielt er mit Peter Salcher erstmals die Stoßwelle einer fliegenden Gewehrkugel im Bild fest. Belichtet wurde mit einem winzigen elektrischen Funken, den die Kugel im Vorbeiflug selbst auslöste. Auf den Platten zeichnet sich vor dem Geschoss ein scharfer Bogen ab, dahinter ein Kegel. Das Wort „Machzahl“ prägte allerdings erst 1929 der Schweizer Jakob Ackeret, 13 Jahre nach Machs Tod.",
+              "hook": "1927 mit Schattenfotografien",
+              "children": [],
+              "source": {
+                "title": "Peter Salcher – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Peter_Salcher"
+              }
+            },
+            {
+              "id": "2026-12-04-1-0-1",
+              "title": "Der Besenstiel der X-1",
+              "text": "Die rund 340 Meter pro Sekunde gelten für Luft von etwa 15 Grad. In kalter Höhenluft ist der Schall deutlich langsamer. Als Chuck Yeager am 14. Oktober 1947 mit dem Raketenflugzeug Bell X-1 als Erster nachweislich die Schallmauer durchbrach, flog er in rund 13 Kilometern Höhe und mit etwa 1100 km/h. Kurz zuvor hatte er sich bei einem Reitunfall Rippen gebrochen und es verschwiegen. Um die Cockpittür zu verriegeln, gab ihm sein Kollege Jack Ridley ein abgesägtes Stück Besenstiel als Hebel.",
+              "hook": "rund 340 Meter pro Sekunde",
+              "children": [],
+              "source": {
+                "title": "Chuck Yeager – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Chuck_Yeager"
+              }
+            },
+            {
+              "id": "2026-12-04-1-0-2",
+              "title": "Die Welle im Hafen",
+              "text": "Wenn sich Energie auf immer weniger Masse konzentriert, macht das auch Tsunamis so gefährlich. Auf offenem Ozean rast eine solche Welle etwa so schnell wie ein Verkehrsflugzeug, ist aber oft weniger als einen Meter hoch, weil sich ihre Energie über die ganze Wassersäule verteilt. Erst im flachen Küstenwasser bremst sie ab, staucht sich und türmt sich auf. Daher kommt der japanische Name: „Tsunami“ heißt „Hafenwelle“. Nach der gängigen Erklärung bemerkten Fischer auf See nichts und fanden bei ihrer Rückkehr den Hafen verwüstet.",
+              "hook": "verteilt sich auf immer weniger Masse",
+              "children": [],
+              "source": {
+                "title": "Tsunami – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Tsunami"
+              }
+            }
+          ],
+          "source": {
+            "title": "Peitsche – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Peitsche"
+          }
+        },
+        {
+          "id": "2026-12-04-1-1",
+          "title": "Sonnenfeuer im Magnetring",
+          "text": "Igor Tamm entwickelte um 1950 mit seinem früheren Schüler Andrei Sacharow die Idee, heißes Plasma in einem ringförmigen Magnetfeld einzuschließen. Daraus wurde der Tokamak, eine russische Abkürzung für „toroidale Kammer mit Magnetspulen“. Als sowjetische Forscher 1968 Temperaturen von rund zehn Millionen Grad meldeten, zweifelte man im Westen, bis ein britisches Team die Werte 1969 mit Lasermessungen bestätigte. Heute beruht der Fusionsreaktor ITER im südfranzösischen Cadarache auf diesem Prinzip.",
+          "hook": "Ilja Frank und Igor Tamm",
+          "children": [
+            {
+              "id": "2026-12-04-1-1-0",
+              "title": "Vom Bombenbauer zum Mahner",
+              "text": "Tamms Schüler Andrei Sacharow wurde bald darauf zum Vater der sowjetischen Wasserstoffbombe und arbeitete 1961 auch an der Zar-Bombe mit, der stärksten jemals gezündeten Waffe. Später wurde er zum Bürgerrechtler. 1975 erhielt er den Friedensnobelpreis, 1980 wurde er in die geschlossene Stadt Gorki verbannt. Im Dezember 1986 ließ der KGB plötzlich ein Telefon in seiner Wohnung installieren. Am nächsten Tag rief Michail Gorbatschow persönlich an und holte ihn zurück nach Moskau.",
+              "hook": "früheren Schüler Andrei Sacharow",
+              "children": [],
+              "source": {
+                "title": "Andrei Dmitrijewitsch Sacharow – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Andrei_Dmitrijewitsch_Sacharow"
+              }
+            },
+            {
+              "id": "2026-12-04-1-1-1",
+              "title": "Die Lösung ohne Problem",
+              "text": "Die Briten maßen 1969 mit einem Werkzeug, das gerade einmal neun Jahre alt war: Am 16. Mai 1960 brachte Theodore Maiman in den Hughes Research Laboratories in Malibu den ersten Laser zum Leuchten. Das Herzstück war ein künstlicher Rubinkristall, um den sich eine spiralförmige Blitzlampe wand. Die Fachzeitschrift Physical Review Letters lehnte seinen Bericht ab, deshalb erschien er als knappe Notiz in Nature. Spötter nannten den Laser eine Lösung auf der Suche nach einem Problem. Heute trägt Laserlicht das Internet durch Glasfasern.",
+              "hook": "1969 mit Lasermessungen bestätigte",
+              "children": [],
+              "source": {
+                "title": "Theodore Maiman – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Theodore_Maiman"
+              }
+            },
+            {
+              "id": "2026-12-04-1-1-2",
+              "title": "Der verdrillte Ring",
+              "text": "Die Magnetspulen eines Tokamaks allein reichen nicht aus: Damit das Plasma nicht nach außen driftet, muss zusätzlich ein starker Strom durch das Plasma selbst fließen. Der Astrophysiker Lyman Spitzer verdrehte deshalb schon 1951 in Princeton gleich den ganzen Ring. Er nannte das Konzept Stellarator, das geheime Projekt dazu hieß „Matterhorn“. In Anspielung darauf benannten deutsche Forscher ihre Anlagen nach dem bayerischen Berg Wendelstein. Ihr Wendelstein 7-X in Greifswald ist heute der größte Stellarator der Welt.",
+              "hook": "toroidale Kammer mit Magnetspulen",
+              "children": [],
+              "source": {
+                "title": "Stellarator – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Stellarator"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tokamak – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Tokamak"
+          }
+        },
+        {
+          "id": "2026-12-04-1-2",
+          "title": "Pasternaks verbotener Preis",
+          "text": "Im selben Jahr, in dem drei sowjetische Physiker den Nobelpreis erhielten, musste ein sowjetischer Schriftsteller seinen ablehnen: Boris Pasternak. Sein Roman „Doktor Schiwago“ war in der Sowjetunion nicht erschienen und kam 1957 zuerst in Italien heraus, beim Mailänder Verleger Giangiacomo Feltrinelli. Nach einer Hetzkampagne und dem Ausschluss aus dem Schriftstellerverband verzichtete Pasternak auf den Literaturnobelpreis. Erst 1989 nahm sein Sohn Jewgeni die Medaille in Stockholm entgegen.",
+          "hook": "1958 erhielt er dafür",
+          "children": [
+            {
+              "id": "2026-12-04-1-2-0",
+              "title": "Der Verleger am Strommast",
+              "text": "Giangiacomo Feltrinelli, der „Doktor Schiwago“ gegen den Willen Moskaus druckte, war Millionenerbe und überzeugter Linker. 1967 brachte er Alberto Kordas Foto von Che Guevara als Plakat in Umlauf und trug so dazu bei, dass es zu einem der meistreproduzierten Bilder der Welt wurde. Später gründete er eine militante Untergrundgruppe. Im März 1972 fand man ihn tot unter einem Hochspannungsmast bei Mailand, neben Sprengstoff. Nach verbreiteter Ansicht kam er beim Versuch ums Leben, den Mast zu sprengen.",
+              "hook": "Giangiacomo Feltrinelli",
+              "children": [],
+              "source": {
+                "title": "Giangiacomo Feltrinelli – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Giangiacomo_Feltrinelli"
+              }
+            },
+            {
+              "id": "2026-12-04-1-2-1",
+              "title": "Die CIA als Verlag",
+              "text": "Dass „Doktor Schiwago“ in der Sowjetunion nicht erscheinen durfte, nutzte die CIA: 1958 ließ sie heimlich eine russischsprachige Ausgabe in den Niederlanden drucken. Verteilt wurde sie auf der Weltausstellung in Brüssel, ausgerechnet im Pavillon des Vatikans, wo sowjetische Besucher Exemplare mitnehmen konnten. Ausführlich belegt ist die Operation erst durch 2014 freigegebene Akten. Viele Besucher rissen die Einbände ab, um die Seiten unauffälliger einstecken zu können, und bald lagen die leeren Buchdeckel überall auf dem Ausstellungsgelände herum.",
+              "hook": "in der Sowjetunion nicht erschienen",
+              "children": [],
+              "source": {
+                "title": "Operation Aedinosaur – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Operation_Aedinosaur"
+              }
+            },
+            {
+              "id": "2026-12-04-1-2-2",
+              "title": "Gold im Säurebad",
+              "text": "Pasternaks Medaille kam mit 31 Jahren Verspätung an, andere Nobelmedaillen hätten den Zweiten Weltkrieg beinahe nicht überstanden. Als deutsche Truppen im April 1940 Kopenhagen besetzten, lagen in Niels Bohrs Institut die Goldmedaillen von Max von Laue und James Franck, die sie dort in Sicherheit gebracht hatten. Der Chemiker George de Hevesy löste sie kurzerhand in Königswasser auf. Die unscheinbare Flasche überstand die Besatzungszeit im Regal. Nach dem Krieg wurde das Gold zurückgewonnen, und die Nobelstiftung ließ daraus neue Medaillen prägen.",
+              "hook": "nahm sein Sohn Jewgeni die Medaille",
+              "children": [],
+              "source": {
+                "title": "George de Hevesy – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/George_de_Hevesy"
+              }
+            }
+          ],
+          "source": {
+            "title": "Boris Leonidowitsch Pasternak – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Boris_Leonidowitsch_Pasternak"
+          }
+        }
+      ],
+      "source": {
+        "title": "Tscherenkow-Strahlung – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Tscherenkow-Strahlung"
+      }
+    },
+    {
+      "id": "2026-12-04-2",
+      "category": "kultur",
+      "title": "Der Krampus",
+      "text": "Der Krampus begleitet im Alpenraum den heiligen Nikolaus als finstere Gestalt mit zottigem Fell, Hörnern, Kette und Rute. Traditionell zieht er in der Krampusnacht am 5. Dezember umher. In Österreich, Bayern und Südtirol gibt es heute große Krampusläufe mit geschnitzten Holzmasken und oft Hunderten Teilnehmern. Um 1900 verschickte man gern Krampuskarten als Gruß, mal schaurig, mal frivol. Woher der Name stammt, ist umstritten. Eine verbreitete Deutung leitet ihn von „Krampen“ für Kralle ab.",
+      "children": [
+        {
+          "id": "2026-12-04-2-0",
+          "title": "Österreichs Postkarten-Idee",
+          "text": "Dass man um 1900 ganz selbstverständlich Krampuskarten verschickte, geht auf eine österreichische Neuerung zurück: Am 1. Oktober 1869 führte Österreich-Ungarn als erstes Land eine amtliche Postkarte ein, die „Correspondenz-Karte“. Angeregt hatte sie der Ökonom Emanuel Herrmann, der kurze Mitteilungen ohne Umschlag billiger machen wollte. Sie kostete 2 Kreuzer. Der preußische Postbeamte Heinrich von Stephan war mit einer ähnlichen Idee schon 1865 gescheitert.",
+          "hook": "verschickte man gern Krampuskarten als Gruß",
+          "children": [
+            {
+              "id": "2026-12-04-2-0-0",
+              "title": "Der Mann hinter dem Weltporto",
+              "text": "Heinrich von Stephan ließ sich von seinem Misserfolg nicht bremsen: Auf seine Initiative trafen sich 1874 in Bern Vertreter von 22 Staaten und gründeten den Allgemeinen Postverein, den heutigen Weltpostverein. Seitdem galt zwischen den Mitgliedern ein einheitliches Porto, und Briefe wurden über Grenzen hinweg ohne umständliche Abrechnung befördert. Nebenbei verdeutschte Stephan Hunderte Postbegriffe, etwa „eingeschrieben“ statt „recommandirt“. Der Gründungstag, der 9. Oktober, wird bis heute weltweit als Weltposttag begangen.",
+              "hook": "Heinrich von Stephan",
+              "children": [],
+              "source": {
+                "title": "Weltpostverein – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Weltpostverein"
+              }
+            },
+            {
+              "id": "2026-12-04-2-0-1",
+              "title": "Ein Kreuz aus Meran",
+              "text": "Die 2 Kreuzer für die Correspondenz-Karte waren Münzen mit langer Geschichte: Der Kreuzer entstand im 13. Jahrhundert in Meran, wo die Grafen von Tirol Silbermünzen mit einem großen Doppelkreuz prägen ließen. Er verbreitete sich in Süddeutschland und Österreich; lange galten 60 Kreuzer einen Gulden, in Österreich ab 1858 dann 100. Mit der Kronenwährung von 1892 verschwand er nach und nach. Mit dem Kriegsschiff namens Kreuzer hat er nichts zu tun: Dessen Name kommt von „kreuzen“, dem Hin- und Herfahren auf See.",
+              "hook": "Sie kostete 2 Kreuzer",
+              "children": [],
+              "source": {
+                "title": "Kreuzer (Münze) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kreuzer_(M%C3%BCnze)"
+              }
+            },
+            {
+              "id": "2026-12-04-2-0-2",
+              "title": "Die Karte an sich selbst",
+              "text": "Amtlich war Österreichs Karte die erste, private Karten gab es aber schon früher. Die älteste bekannte Bildpostkarte schickte sich 1840 vermutlich der englische Schriftsteller Theodore Hook in London selbst. Frankiert war sie mit einer Penny Black, der ersten Briefmarke der Welt. Die handkolorierte Karte zeigt eine Karikatur von Postschreibern, die um ein riesiges Tintenfass hocken, wohl ein Seitenhieb auf die Post. 2002 wurde sie für 31.750 Pfund versteigert, damals ein Rekordpreis für eine einzelne Postkarte.",
+              "hook": "als erstes Land eine amtliche Postkarte",
+              "children": [],
+              "source": {
+                "title": "Penny Penates – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Penny_Penates"
+              }
+            }
+          ],
+          "source": {
+            "title": "Postkarte – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Postkarte"
+          }
+        },
+        {
+          "id": "2026-12-04-2-1",
+          "title": "Die Zirbe und ihr Gärtner",
+          "text": "Für Krampusmasken nehmen Schnitzer gern Zirbenholz, denn es ist weich, gleichmäßig gewachsen und duftet lange nach Harz. Die Zirbe wächst in den Alpen bis hinauf an die Waldgrenze auf über 2000 Metern und kann mehrere hundert Jahre alt werden. Ihre schweren Samen verbreitet fast nur der Tannenhäher. Im Herbst versteckt er Zehntausende davon im Boden und findet die meisten im Winter sogar unter dem Schnee wieder. Aus den vergessenen Samen wachsen neue Bäume.",
+          "hook": "geschnitzten Holzmasken",
+          "children": [
+            {
+              "id": "2026-12-04-2-1-0",
+              "title": "Harz für den Geigenbogen",
+              "text": "Wenn man das Harz von Kiefern und anderen Nadelbäumen einkocht und reinigt, entsteht Kolophonium. Der Name geht auf Kolophon zurück, eine antike Stadt in Kleinasien, die für ihr Harz bekannt war. Streicher reiben damit die Rosshaare ihres Bogens ein: Die klebrige Schicht lässt die Saite haften, losspringen und so schwingen. Ohne Kolophonium gleitet der Bogen fast lautlos über die Saiten. Und auch Balletttänzer reiben ihre Schuhe mit Kolophoniumpulver ein, damit sie auf der Bühne nicht wegrutschen.",
+              "hook": "duftet lange nach Harz",
+              "children": [],
+              "source": {
+                "title": "Kolophonium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kolophonium"
+              }
+            },
+            {
+              "id": "2026-12-04-2-1-1",
+              "title": "Gedächtnis im Vogelhirn",
+              "text": "Wie Häher ihre Tausende Verstecke wiederfinden, haben Forscher vor allem am Kiefernhäher untersucht, einem nordamerikanischen Verwandten des Tannenhähers. Im Labor merkten sich die Vögel ihre Verstecke anhand von Landmarken wie Steinen und fanden sie noch Monate später wieder. Bei Vögeln, die Vorräte anlegen, ist der Hippocampus auffallend groß, also die Hirnregion für das räumliche Gedächtnis. Eine Studie aus dem Jahr 2000 fand Ähnliches bei Londoner Taxifahrern: Ihr hinterer Hippocampus war größer als bei Vergleichspersonen.",
+              "hook": "findet die meisten im Winter",
+              "children": [],
+              "source": {
+                "title": "Spatial memory – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Spatial_memory"
+              }
+            },
+            {
+              "id": "2026-12-04-2-1-2",
+              "title": "Prometheus, gefällt 1964",
+              "text": "Mehrere hundert Jahre sind viel, doch die Langlebige Kiefer (Pinus longaeva) in den Bergen Nordamerikas wird Tausende Jahre alt. Im Jahr 1964 ließ der junge Geograf Donald Currey am Wheeler Peak in Nevada eine dieser Kiefern fällen, um ihre Jahresringe zu zählen. Er zählte 4844 Jahresringe, spätere Zählungen kamen auf etwas mehr. Der Baum, der später Prometheus genannt wurde, galt damit als ältester bekannter Einzelbaum der Welt. Allerdings stellte sich das erst heraus, als er schon gefällt war.",
+              "hook": "mehrere hundert Jahre alt werden",
+              "children": [],
+              "source": {
+                "title": "Prometheus (Baum) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Prometheus_(Baum)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Zirbelkiefer – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Zirbelkiefer"
+          }
+        },
+        {
+          "id": "2026-12-04-2-2",
+          "title": "Der Knochenraub von Bari",
+          "text": "Der heilige Nikolaus, den der Krampus begleitet, war im 4. Jahrhundert Bischof von Myra in Kleinasien, dem heutigen Demre in der Türkei. 1087 öffneten Seeleute aus Bari sein Grab und brachten die Gebeine in ihre Heimatstadt, wo man für sie eigens die Basilika San Nicola baute. Wenige Jahre später holten Venezianer die zurückgebliebenen Knochensplitter in ihre Stadt. In Bari entnimmt man dem Grab bis heute jedes Jahr am 9. Mai eine Flüssigkeit, die Gläubige als „Manna“ verehren.",
+          "hook": "den heiligen Nikolaus",
+          "children": [
+            {
+              "id": "2026-12-04-2-2-0",
+              "title": "Drei Stimmen für Myra",
+              "text": "Myra, das heutige Demre, gehörte in der Antike zu den sechs größten Städten des Lykischen Bundes. Laut dem Geografen Strabon hatten sie in der Bundesversammlung je drei Stimmen, kleinere Städte nur zwei oder eine. Diese Gewichtung nach Größe beeindruckte Montesquieu, der Lykien 1748 in „Vom Geist der Gesetze“ zum Vorbild einer Bundesrepublik erklärte. Alexander Hamilton zitierte genau diese Stelle 1787 im neunten Artikel der Federalist Papers. So kam ein Bund kleinasiatischer Städte in der Debatte um die US-Verfassung zu Wort.",
+              "hook": "dem heutigen Demre in der Türkei",
+              "children": [],
+              "source": {
+                "title": "Lykischer Bund – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lykischer_Bund"
+              }
+            },
+            {
+              "id": "2026-12-04-2-2-1",
+              "title": "Markus unter Schweinefleisch",
+              "text": "Im Reliquienraub hatte Venedig Übung: Schon 828 sollen zwei venezianische Kaufleute den Leichnam des Evangelisten Markus aus Alexandria entführt haben. Der Legende nach versteckten sie ihn unter Schweinefleisch, damit muslimische Zöllner nicht genauer hinsahen. Mosaiken im Markusdom zeigen die Szene. Der Brite Andrew Chugg vertritt sogar die These, die Gebeine stammten in Wahrheit von Alexander dem Großen. Unter Historikern gilt das allerdings als Außenseitermeinung.",
+              "hook": "holten Venezianer die zurückgebliebenen Knochensplitter",
+              "children": [],
+              "source": {
+                "title": "Markus (Evangelist) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Markus_(Evangelist)"
+              }
+            },
+            {
+              "id": "2026-12-04-2-2-2",
+              "title": "Manna: Was ist das?",
+              "text": "Der Name der Flüssigkeit verweist auf das biblische Manna, mit dem sich die Israeliten laut dem Buch Exodus in der Wüste ernährten. Eine naturkundliche Erklärung lieferte 1927 der Zoologe Friedrich Simon Bodenheimer auf dem Sinai. Dort scheiden Schildläuse an Tamarisken zuckrige Tröpfchen aus, die in der Morgenkühle fest werden und von Beduinen gesammelt werden. Der Name selbst ist eine Frage: Die Bibel deutet ihn als hebräisches „man hu“, also „Was ist das?“.",
+              "hook": "die Gläubige als „Manna“ verehren",
+              "children": [],
+              "source": {
+                "title": "Manna – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Manna"
+              }
+            }
+          ],
+          "source": {
+            "title": "Basilika San Nicola – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Basilika_San_Nicola"
+          }
+        }
+      ],
+      "source": {
+        "title": "Krampus – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Krampus"
+      }
+    }
+  ]
+}
