@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-03T00:36:40.959Z",
+  "topics": [
+    {
+      "id": "2026-12-05-0",
+      "category": "natur",
+      "title": "Der Fangschreckenkrebs",
+      "text": "Fangschreckenkrebse sind farbenprächtige Meereskrebse, die ihre Beute mit keulenartigen Fangbeinen zertrümmern. Beim Pfauen-Fangschreckenkrebs erreicht die Keule über 20 Meter pro Sekunde und erzeugt Kavitationsblasen, deren Kollaps einen zweiten Stoß nachliefert. Seine Augen besitzen rund zwölf Typen von Farbrezeptoren, Menschen nur drei. Laut einer Studie von 2014 unterscheidet er Farben trotzdem schlechter als erwartet.",
+      "children": [
+        {
+          "id": "2026-12-05-0-0",
+          "title": "Parsons' Kavitationstunnel",
+          "text": "Kavitationsblasen machen nicht nur der Beute von Krebsen zu schaffen, sondern seit über einem Jahrhundert auch Ingenieuren. Als Charles Parsons in den 1890er-Jahren sein Turbinenschiff Turbinia erprobte, drehten die Schrauben so schnell, dass sie Hohlräume ins Wasser rissen und kaum Schub lieferten. Parsons baute daraufhin einen der ersten Kavitationstunnel, um das Phänomen zu beobachten. 1897 jagte die Turbinia bei der Flottenparade in Spithead mit gut 34 Knoten an der Royal Navy vorbei. Die Theorie des Blasenkollapses lieferte Lord Rayleigh erst 1917.",
+          "hook": "erzeugt Kavitationsblasen",
+          "children": [
+            {
+              "id": "2026-12-05-0-0-0",
+              "title": "Die Meuterei von Spithead",
+              "text": "Genau hundert Jahre vor der Turbinia erlebte die Reede von Spithead eine ganz andere Machtdemonstration: Im April 1797 weigerten sich die Matrosen der Kanalflotte, in See zu stechen. Der Sold einfacher Seeleute war seit 1653 nicht erhöht worden. Die Meuterer hielten strenge Disziplin und versprachen, sofort auszulaufen, falls die Franzosen angriffen. Der 71-jährige Admiral Lord Howe handelte schließlich mehr Sold und eine königliche Begnadigung aus. Damit endete einer der erfolgreichsten Streiks der britischen Geschichte.",
+              "hook": "Flottenparade in Spithead",
+              "children": [],
+              "source": {
+                "title": "Meutereien von Spithead und Nore – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Meutereien_von_Spithead_und_Nore"
+              }
+            },
+            {
+              "id": "2026-12-05-0-0-1",
+              "title": "Rayleighs träges Gas",
+              "text": "Lord Rayleigh, der den Blasenkollaps berechnete, hatte schon Jahrzehnte zuvor erklärt, warum der Himmel blau ist: Blaues Licht wird an Luftmolekülen viel stärker gestreut als rotes. Den Nobelpreis bekam er aber für eine Wägung, denn Stickstoff aus der Luft war rund ein halbes Prozent schwerer als chemisch gewonnener. Mit William Ramsay fand er 1894 die Ursache: ein unbekanntes Edelgas, das sie Argon tauften, griechisch für „träge“. Den widerspenstigen Gasrest hatte Henry Cavendish schon 1785 bemerkt, doch niemand ging der Sache nach.",
+              "hook": "lieferte Lord Rayleigh erst 1917",
+              "children": [],
+              "source": {
+                "title": "John Strutt, 3. Baron Rayleigh – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/John_Strutt,_3._Baron_Rayleigh"
+              }
+            },
+            {
+              "id": "2026-12-05-0-0-2",
+              "title": "Der Leviathan von Birr",
+              "text": "Charles Parsons wuchs neben einem Rekordinstrument auf: Sein Vater, der Earl of Rosse, ließ auf Schloss Birr in Irland 1845 das größte Teleskop der Welt bauen. Der „Leviathan von Parsonstown“ hatte einen Metallspiegel von etwa 1,8 Metern Durchmesser und hing zwischen zwei gewaltigen Mauern. Mit ihm erkannte Rosse als Erster, dass manche Nebel spiralförmig sind, etwa die heutige Whirlpool-Galaxie. Übertroffen wurde der Leviathan erst 1917, also im selben Jahr, in dem Rayleigh seine Theorie des Blasenkollapses veröffentlichte.",
+              "hook": "Charles Parsons",
+              "children": [],
+              "source": {
+                "title": "Leviathan (Teleskop) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Leviathan_(Teleskop)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Charles Parsons (Ingenieur) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Charles_Parsons_(Ingenieur)"
+          }
+        },
+        {
+          "id": "2026-12-05-0-1",
+          "title": "Frauen mit vier Farbzapfen",
+          "text": "Menschen sehen normalerweise mit nur drei Zapfentypen, doch manche Frauen besitzen einen vierten. Die Gene für den Rot- und den Grünzapfen liegen auf dem X-Chromosom. Frauen mit zwei X-Chromosomen können deshalb zusätzlich eine abweichende Variante tragen, häufig sind es Mütter oder Töchter farbenblinder Männer. Die Forscherin Gabriele Jordan testete in Newcastle 24 solcher Frauen und fand 2010 nur eine, Codename cDa29, die tatsächlich zusätzliche Farbunterschiede erkannte. Wie verbreitet echte Tetrachromatie ist, bleibt umstritten.",
+          "hook": "Menschen nur drei",
+          "children": [
+            {
+              "id": "2026-12-05-0-1-0",
+              "title": "Daltons letzter Wille",
+              "text": "Weil die Gene für Rot und Grün auf dem X-Chromosom liegen, trifft Farbenblindheit vor allem Männer. Der berühmteste von ihnen war der Chemiker John Dalton. 1794 beschrieb er in Manchester seine eigene Farbschwäche und vermutete, der Glaskörper seines Auges sei bläulich gefärbt. Er verfügte, dass man nach seinem Tod seine Augen untersucht. 1844 fand man die Flüssigkeit darin völlig klar. Erst 1995 zeigte eine DNA-Analyse des aufbewahrten Gewebes, dass ihm schlicht das Gen für den Grünzapfen fehlte.",
+              "hook": "liegen auf dem X-Chromosom",
+              "children": [],
+              "source": {
+                "title": "John Dalton's eyes: a history of the eye and color vision, part two – Hektoen International",
+                "url": "https://hekint.org/2017/01/22/john-daltons-eyes-a-history-of-the-eye-and-color-vision-part-two/"
+              }
+            },
+            {
+              "id": "2026-12-05-0-1-1",
+              "title": "Die Insel der Farbenblinden",
+              "text": "Farbenblinde Männer verwechseln meist nur Rot und Grün. Auf dem Pazifikatoll Pingelap sehen dagegen zwischen fünf und zehn Prozent der Bewohner überhaupt keine Farben. Ursache war vermutlich ein Taifun um 1775, den nur rund 20 Menschen überlebten, darunter ein Träger der seltenen Achromatopsie. Diese ist nicht ans Geschlecht gebunden und trifft weltweit nur etwa einen von 30.000 Menschen. Oliver Sacks berichtete 1996, dass viele Betroffene vom grellen Tageslicht geblendet sind und lieber nachts zum Fischen hinausfahren.",
+              "hook": "Töchter farbenblinder Männer",
+              "children": [],
+              "source": {
+                "title": "Pingelap island colorblindness Micronesia – National Geographic",
+                "url": "https://www.nationalgeographic.com/photography/article/pingelap-island-colorblindness-micronesia"
+              }
+            },
+            {
+              "id": "2026-12-05-0-1-2",
+              "title": "Affen mit neuer Farbe",
+              "text": "Menschen haben getrennte Gene für Rot- und Grünzapfen. Viele Neuweltaffen wie der Totenkopfaffe besitzen dafür auf dem X-Chromosom dagegen nur ein einziges Gen. Die Männchen sehen deshalb wie rot-grün-blinde Menschen. Weibchen mit zwei verschiedenen Varianten sehen dagegen drei Grundfarben. 2009 brachten Forscher um Jay und Maureen Neitz ein menschliches Zapfengen in die Augen zweier erwachsener Männchen. Nach etwa 20 Wochen bestanden die Tiere Farbtests, an denen sie zuvor gescheitert waren. Eines der beiden hieß Dalton, nach dem farbenblinden Chemiker.",
+              "hook": "für den Rot- und den Grünzapfen",
+              "children": [],
+              "source": {
+                "title": "Monkeys get full color vision – Science News",
+                "url": "https://www.sciencenews.org/article/monkeys-get-full-color-vision"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tetrachromat – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Tetrachromat"
+          }
+        },
+        {
+          "id": "2026-12-05-0-2",
+          "title": "Die Keule als Bauplan",
+          "text": "Die keulenartigen Fangbeine überstehen Tausende Schläge, ohne zu zersplittern, und das Geheimnis liegt in ihrem Aufbau. Ein Team um den Materialforscher David Kisailus von der University of California in Riverside zeigte 2012 im Fachjournal Science, dass die Chitinfasern im Inneren der Keule spiralförmig geschichtet sind. Jede Lage ist dabei leicht gegen die vorige verdreht. Diese sogenannte Bouligand-Struktur zwingt Risse auf Umwege und verteilt so die Energie. Ingenieure übertragen das Prinzip inzwischen auf Kohlefaser-Verbundstoffe, etwa für Helme.",
+          "hook": "mit keulenartigen Fangbeinen zertrümmern",
+          "children": [
+            {
+              "id": "2026-12-05-0-2-0",
+              "title": "Der Orangenbaum aus Bahia",
+              "text": "Riverside, wo Kisailus damals forschte, verdankt seinen Aufstieg einer Orange. 1873 pflanzte die Siedlerin Eliza Tibbets dort zwei junge Bäume, die das US-Landwirtschaftsministerium aus Bahia in Brasilien bezogen hatte: eine kernlose Mutation mit einer kleinen Zweitfrucht an der Spitze, dem „Nabel“. Weil die Sorte keine Samen bildet, lässt sie sich nur durch Pfropfen vermehren. Ein Großteil der Navelorangen weltweit sind daher Klone dieser Bäume, und einer davon steht bis heute in Riverside.",
+              "hook": "University of California in Riverside",
+              "children": [],
+              "source": {
+                "title": "Washington navel orange tree (Riverside, California) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Washington_navel_orange_tree_(Riverside,_California)"
+              }
+            },
+            {
+              "id": "2026-12-05-0-2-1",
+              "title": "Der Panzerstoff der Pilze",
+              "text": "Chitin, das Material der Krebskeule, kommt auch dort vor, wo man es kaum vermutet: in Pilzen. Ihre Zellwände bestehen nicht aus Cellulose wie bei Pflanzen, sondern vor allem aus Glucanen und Chitin – dem Stoff, aus dem auch Insektenpanzer sind. Das passt zu einem Befund der Erbgutforschung: Pilze und Tiere bilden gemeinsam eine Verwandtschaftsgruppe, die Opisthokonta. Ein Champignon ist mit dem Menschen also enger verwandt als mit dem Salat, neben dem er im Gemüseregal liegt.",
+              "hook": "die Chitinfasern im Inneren der Keule",
+              "children": [],
+              "source": {
+                "title": "Pilze – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pilze"
+              }
+            },
+            {
+              "id": "2026-12-05-0-2-2",
+              "title": "Kristalle aus der Karotte",
+              "text": "Der französische Biologe Yves Bouligand beschrieb 1972, dass die verdrehten Schichten in Krebspanzern wie ein erstarrter Flüssigkristall aufgebaut sind. Entdeckt hatte solche Flüssigkristalle 1888 der Prager Botaniker Friedrich Reinitzer, als er cholesterinartige Stoffe aus Karotten untersuchte. Eine seiner Substanzen schmolz bei etwa 145 Grad zu einer trüben Flüssigkeit und wurde erst bei rund 179 Grad klar, ein Zustand zwischen fest und flüssig. Was als Kuriosität aus dem Gemüse begann, steckt heute in Milliarden LCD-Bildschirmen.",
+              "hook": "Diese sogenannte Bouligand-Struktur",
+              "children": [],
+              "source": {
+                "title": "Flüssigkristall – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Fl%C3%BCssigkristall"
+              }
+            }
+          ],
+          "source": {
+            "title": "UC Riverside News Release zur Stomatopoden-Keule (Science 2012) – EurekAlert!",
+            "url": "https://www.eurekalert.org/news-releases/700060"
+          }
+        }
+      ],
+      "source": {
+        "title": "Fangschreckenkrebse – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Fangschreckenkrebse"
+      }
+    },
+    {
+      "id": "2026-12-05-1",
+      "category": "technik",
+      "title": "Der Stirlingmotor",
+      "text": "Der Stirlingmotor ist ein Heißluftmotor, den der schottische Pfarrer Robert Stirling 1816 patentieren ließ. Er galt als sicherere Alternative zu Dampfmaschinen, deren Kessel damals oft explodierten. Ein eingeschlossenes Gas wird abwechselnd erhitzt und gekühlt, deshalb genügt jede äußere Wärmequelle. Schwedische U-Boote der Gotland-Klasse nutzen ihn seit den 1990er-Jahren, um leise bis zu rund zwei Wochen ohne Auftauchen unter Wasser zu bleiben.",
+      "children": [
+        {
+          "id": "2026-12-05-1-0",
+          "title": "Die übersehene Katastrophe",
+          "text": "Ein explodierter Dampfkessel löste die schlimmste Schiffskatastrophe der US-Geschichte aus. Am 27. April 1865 flogen nördlich von Memphis die Kessel des Mississippi-Raddampfers Sultana in die Luft. Einer davon war kurz zuvor in Vicksburg nur notdürftig geflickt worden. Zugelassen war das Schiff für 376 Passagiere, doch an Bord drängten sich über 2.000 Menschen, meist frisch entlassene Kriegsgefangene der Union. Mehr als 1.100 starben, und trotzdem ging die Nachricht im Trubel nach Lincolns Ermordung fast unter.",
+          "hook": "deren Kessel damals oft explodierten",
+          "children": [
+            {
+              "id": "2026-12-05-1-0-0",
+              "title": "Twains toter Bruder",
+              "text": "Schon 1858 hatte eine Kesselexplosion bei Memphis Mark Twain getroffen: Sein jüngerer Bruder Henry starb dort an Verbrühungen, nachdem der Dampfer Pennsylvania flussabwärts explodiert war. Twain hatte ihm den Job an Bord selbst verschafft. Später behauptete er, er habe Henrys Tod samt Sarg vorher geträumt. Belegt ist das nur durch seine eigene Erzählung. Sein Pseudonym stammt ebenfalls vom Fluss: „Mark twain“ riefen die Lotsen bei zwei Faden Wassertiefe, rund 3,7 Metern.",
+              "hook": "nördlich von Memphis",
+              "children": [],
+              "source": {
+                "title": "Pennsylvania (Schiff, 1854) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pennsylvania_(Schiff,_1854)"
+              }
+            },
+            {
+              "id": "2026-12-05-1-0-1",
+              "title": "Wunder von Andersonville",
+              "text": "Viele Gefangene auf der Sultana kamen aus Lagern der Konföderierten wie Andersonville in Georgia, dem berüchtigtsten Gefangenenlager des Bürgerkriegs. Von rund 45.000 Insassen starben fast 13.000, vor allem an Hunger, Seuchen und verdrecktem Wasser. Im August 1864 brach nach einem Wolkenbruch mitten im Lager eine Quelle hervor. Die Gefangenen hielten sie für ein Gotteszeichen und nannten sie „Providence Spring“. Ein steinernes Brunnenhaus erinnert dort bis heute daran.",
+              "hook": "Kriegsgefangene der Union",
+              "children": [],
+              "source": {
+                "title": "Andersonville National Historic Site – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Andersonville_National_Historic_Site"
+              }
+            },
+            {
+              "id": "2026-12-05-1-0-2",
+              "title": "Der Präsident mit Patent",
+              "text": "Der ermordete Präsident kannte die Tücken der Flüsse aus eigener Erfahrung: Als junger Mann steuerte Lincoln Lastkähne bis nach New Orleans und lief dabei auf Grund. 1849 erhielt er das US-Patent Nr. 6.469 für ausklappbare Schwimmkörper, die Schiffe über Sandbänke heben sollten. Gebaut wurde die Erfindung nie, ein Holzmodell davon besitzt heute die Smithsonian Institution. Damit ist Lincoln bis heute der einzige US-Präsident, der ein Patent besaß.",
+              "hook": "nach Lincolns Ermordung",
+              "children": [],
+              "source": {
+                "title": "Abraham Lincoln's patent – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln%27s_patent"
+              }
+            }
+          ],
+          "source": {
+            "title": "Sultana (Schiff, 1863) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Sultana_(Schiff,_1863)"
+          }
+        },
+        {
+          "id": "2026-12-05-1-1",
+          "title": "Leihgabe aus Schweden",
+          "text": "Wie leise ein U-Boot der Gotland-Klasse ist, bekam die US Navy selbst zu spüren: 2005 lieh sie sich die HMS Gotland samt schwedischer Besatzung für rund zwei Jahre aus. Vor San Diego spielte das Boot bei Übungen den Gegner, denn die USA hatten ihre letzten konventionellen U-Boote um 1990 ausgemustert. Berichten zufolge schlich sich die Gotland bei einem Manöver unbemerkt an den Flugzeugträger USS Ronald Reagan heran. Gebaut hatte sie die Werft Kockums in Malmö.",
+          "hook": "Schwedische U-Boote der Gotland-Klasse",
+          "children": [
+            {
+              "id": "2026-12-05-1-1-0",
+              "title": "Die Tränen von Malmö",
+              "text": "Das bekannteste Wahrzeichen der Werft Kockums in Malmö war kein Schiff, sondern ein Kran. Der Kockumskran war rund 138 Meter hoch, ab 1974 prägte er den Hafen. Als der Schiffbau in der Stadt zu Ende ging, wurde er 2002 für den symbolischen Preis von einem Dollar an Hyundai verkauft und ins südkoreanische Ulsan verschifft. Seine Rolle als Wahrzeichen übernahm 2005 der Turning Torso, ein in sich verdrehter Wohnturm, der auf dem früheren Werftgelände steht.",
+              "hook": "Werft Kockums in Malmö",
+              "children": [],
+              "source": {
+                "title": "Kockumskran – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kockumskran"
+              }
+            },
+            {
+              "id": "2026-12-05-1-1-1",
+              "title": "Rettungsschwimmer Reagan",
+              "text": "Die USS Ronald Reagan wurde 2003 in Dienst gestellt, als ihr Namensgeber noch lebte. Bei US-Flugzeugträgern ist das selten. Lange vor seiner Karriere als Schauspieler und Präsident arbeitete Reagan als junger Mann sieben Sommer lang als Rettungsschwimmer am Rock River bei Dixon in Illinois. Nach eigener Zählung zog er dort 77 Menschen aus dem Wasser und schnitt für jede Rettung eine Kerbe in einen Holzstamm.",
+              "hook": "USS Ronald Reagan",
+              "children": [],
+              "source": {
+                "title": "Ronald Reagan – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ronald_Reagan"
+              }
+            },
+            {
+              "id": "2026-12-05-1-1-2",
+              "title": "Abschied mit Filmrolle",
+              "text": "Das letzte der konventionellen U-Boote der US Navy war die USS Blueback, die 1990 außer Dienst gestellt wurde. Sie stammte aus der Barbel-Klasse der späten 1950er-Jahre, der ersten Serie mit dem tropfenförmigen Rumpf des Versuchsboots Albacore, wie ihn auch spätere Atom-U-Boote bekamen. Kurz vor ihrem Abschied hatte sie noch einen Auftritt im Film „Jagd auf Roter Oktober“, einem Thriller über ein U-Boot, das man fast nicht hören kann. Heute ist sie ein Museumsschiff in Portland, Oregon.",
+              "hook": "letzten konventionellen U-Boote",
+              "children": [],
+              "source": {
+                "title": "Blueback (U-Boot, 1959) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Blueback_(U-Boot,_1959)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Gotland-Klasse – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Gotland-Klasse"
+          }
+        },
+        {
+          "id": "2026-12-05-1-2",
+          "title": "Ein Reaktor namens KRUSTY",
+          "text": "Weil dem Stirlingmotor jede äußere Wärmequelle genügt, kann sie auch aus einem Kernreaktor kommen. Diese Idee erprobte die NASA für mögliche künftige Stationen auf Mond und Mars. 2018 testete sie in Nevada den Prototyp KRUSTY, kurz für „Kilopower Reactor Using Stirling Technology“. Sein Kern aus Uran-235 war etwa so groß wie eine Küchenpapierrolle. Wärmerohre mit flüssigem Natrium leiteten die Hitze zu Stirlingkonvertern, die daraus Strom erzeugten, im Härtetest rund 28 Stunden lang.",
+          "hook": "jede äußere Wärmequelle",
+          "children": [
+            {
+              "id": "2026-12-05-1-2-0",
+              "title": "Der Naturreaktor von Oklo",
+              "text": "Für KRUSTY musste das Uran-235 künstlich angereichert werden. In Gabun lief dagegen vor rund zwei Milliarden Jahren ein Reaktor ganz von selbst. 1972 fiel französischen Fachleuten auf, dass Uran aus der Mine Oklo etwas zu wenig Uran-235 enthielt, als hätte es schon jemand verbraucht. Damals war der Anteil des Isotops noch höher, und Grundwasser bremste die Neutronen. Verdampfte das Wasser, kam die Kettenreaktion zum Erliegen, bis neues nachfloss. So pulsierte der Reaktor wie ein nuklearer Geysir.",
+              "hook": "Sein Kern aus Uran-235",
+              "children": [],
+              "source": {
+                "title": "Naturreaktor Oklo – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Naturreaktor_Oklo"
+              }
+            },
+            {
+              "id": "2026-12-05-1-2-1",
+              "title": "Vom Weltall in den Laptop",
+              "text": "Wärmerohre wie die in KRUSTY entwickelte George Grover 1963 am Los Alamos National Laboratory, ursprünglich für Kernreaktoren im All. Die Grundidee hatte ein Ingenieur von General Motors schon 1942 vorgeschlagen. Das Prinzip ist simpel: Eine Flüssigkeit verdampft am heißen Ende, kondensiert am kalten und wandert durch einen Docht zurück, ganz ohne Pumpe. So leiten sie Wärme ein Vielfaches besser als massives Kupfer. Heute stecken solche Rohre mit Wasser statt Natrium in fast jedem Laptop und in vielen Smartphones.",
+              "hook": "Wärmerohre mit flüssigem Natrium",
+              "children": [],
+              "source": {
+                "title": "Wärmerohr – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/W%C3%A4rmerohr"
+              }
+            },
+            {
+              "id": "2026-12-05-1-2-2",
+              "title": "Der Krater namens Sedan",
+              "text": "Getestet wurde KRUSTY auf dem Nevada-Testgelände, wo die USA jahrzehntelang Atombomben zündeten, nicht nur für militärische Zwecke. Im Programm „Plowshare“, benannt nach den biblischen Pflugscharen, wollte man mit Kernexplosionen Häfen und Kanäle ausheben. Der Test Sedan riss 1962 einen Krater von rund 390 Metern Durchmesser und etwa 100 Metern Tiefe in die Wüste. Der Fallout zog weit über Nevada hinaus. Heute steht der Krater im amerikanischen Denkmalregister.",
+              "hook": "2018 testete sie in Nevada",
+              "children": [],
+              "source": {
+                "title": "Sedan (Kernwaffentest) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sedan_(Kernwaffentest)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Demonstration Proves Nuclear Fission System Can Provide Space Exploration Power – NASA",
+            "url": "https://www.nasa.gov/news-release/demonstration-proves-nuclear-fission-system-can-provide-space-exploration-power/"
+          }
+        }
+      ],
+      "source": {
+        "title": "Stirlingmotor – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Stirlingmotor"
+      }
+    },
+    {
+      "id": "2026-12-05-2",
+      "category": "wissenschaft",
+      "title": "Arrokoth",
+      "text": "Arrokoth ist ein rund 36 Kilometer langer Eisbrocken im Kuipergürtel und das fernste Objekt, das je eine Raumsonde aus der Nähe besucht hat. New Horizons flog am 1. Januar 2019 in etwa 6,6 Milliarden Kilometern Entfernung von der Erde vorbei und sah zwei verschmolzene Lappen wie ein plattgedrückter Schneemann. Seine rote Farbe stammt von organischen Tholinen. Der Name ist ein Wort aus der Powhatan-Sprache für „Himmel“.",
+      "children": [
+        {
+          "id": "2026-12-05-2-0",
+          "title": "Saganʼs schlammiger Belag",
+          "text": "Den Begriff Tholine prägten Carl Sagan und Bishun Khare 1979, abgeleitet vom griechischen „tholós“ für schlammig oder trüb. Sie hatten im Labor einfache Gasgemische etwa aus Methan und Stickstoff mit elektrischen Entladungen und UV-Licht behandelt und dabei einen klebrigen, rotbraunen Belag erhalten. Ähnliche Stoffe färben den orangefarbenen Dunst des Saturnmonds Titan und die dunkle Cthulhu-Region auf Pluto. Weil dabei aus kleinen Molekülen komplexe organische Verbindungen entstehen, interessieren sich auch Forschende zur Entstehung des Lebens für sie.",
+          "hook": "organischen Tholinen",
+          "children": [
+            {
+              "id": "2026-12-05-2-0-0",
+              "title": "Lovecrafts Planet Yuggoth",
+              "text": "Ihren Spitznamen verdankt die Cthulhu-Region H. P. Lovecraft, und der hatte Pluto gewissermaßen vorweggenommen. Um den Jahreswechsel 1929/30 schrieb er den Sonettzyklus „Fungi from Yuggoth“ über einen fernen, dunklen Planeten. Wenige Wochen später, im Februar 1930, entdeckte Clyde Tombaugh den Pluto. Lovecraft griff das in der Erzählung „The Whisperer in Darkness“ (1931) auf: Dort ist Yuggoth der frisch entdeckte neunte Planet.",
+              "hook": "die dunkle Cthulhu-Region auf Pluto",
+              "children": [],
+              "source": {
+                "title": "Der Flüsterer im Dunkeln – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Der_Fl%C3%BCsterer_im_Dunkeln"
+              }
+            },
+            {
+              "id": "2026-12-05-2-0-1",
+              "title": "Fallschirm über Titan",
+              "text": "Durch Titans orangefarbenen Dunst sank am 14. Januar 2005 die europäische Sonde Huygens, rund zweieinhalb Stunden am Fallschirm. Sie landete auf einer Ebene voller gerundeter Eisbrocken, bis heute die fernste Landung überhaupt. Wegen eines Kommandofehlers blieb einer von zwei Empfangskanälen auf dem Mutterschiff Cassini ungenutzt, ein Windexperiment schien verloren. Gerettet wurde es von Radioteleskopen auf der Erde, die das schwache Signal direkt auffingen.",
+              "hook": "orangefarbenen Dunst des Saturnmonds Titan",
+              "children": [],
+              "source": {
+                "title": "Cassini-Huygens – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cassini-Huygens"
+              }
+            },
+            {
+              "id": "2026-12-05-2-0-2",
+              "title": "Millers vergessene Fläschchen",
+              "text": "Mit elektrischen Entladungen in Gasgemischen experimentierte schon 1952 Stanley Miller, Doktorand bei Harold Urey in Chicago. Nach etwa einer Woche hatte sich das Wasser in seinem Kolben tiefrot und trüb gefärbt, darin fanden sich Aminosäuren wie Glycin. Nach Millers Tod 2007 nahm sich sein früherer Schüler Jeffrey Bada dessen aufbewahrter Probenfläschchen an. Moderne Analytik fand 2008 in einer vergessenen Versuchsvariante mit Vulkandampf über 20 Aminosäuren, mehr als Miller selbst je nachweisen konnte.",
+              "hook": "mit elektrischen Entladungen",
+              "children": [],
+              "source": {
+                "title": "Miller-Urey-Experiment – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Miller-Urey-Experiment"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tholine – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Tholine"
+          }
+        },
+        {
+          "id": "2026-12-05-2-1",
+          "title": "Eine Sprache in Wortlisten",
+          "text": "Powhatan war eine Algonkin-Sprache aus dem heutigen Virginia, gesprochen im Herrschaftsgebiet von Wahunsenacah, dem Vater von Pocahontas. Spätestens gegen Ende des 18. Jahrhunderts verstummte sie. Überliefert ist sie fast nur durch Wortlisten englischer Kolonisten wie John Smith und William Strachey aus der Zeit um 1610. Einige Wörter leben trotzdem weiter: Das englische raccoon, opossum, moccasin und tomahawk gelten als Entlehnungen aus dem Powhatan.",
+          "hook": "Powhatan-Sprache",
+          "children": [
+            {
+              "id": "2026-12-05-2-1-0",
+              "title": "Schiffbruch für Shakespeare",
+              "text": "William Strachey erreichte Virginia 1610 auf Umwegen: Sein Schiff, die Sea Venture, war im Juli 1609 in einem Hurrikan vor Bermuda gestrandet. Die rund 150 Menschen an Bord überlebten, bauten aus Wrackteilen und Zedernholz zwei neue Schiffe und segelten nach fast zehn Monaten weiter nach Jamestown. Stracheys Bericht darüber kursierte in London als Manuskript. Die meisten Forscher halten ihn für eine Quelle von Shakespeares „Der Sturm“, in dem sogar die „still-vex'd Bermoothes“ vorkommen, die ewig sturmgepeitschten Bermudas.",
+              "hook": "John Smith und William Strachey",
+              "children": [],
+              "source": {
+                "title": "Sea Venture – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Sea_Venture"
+              }
+            },
+            {
+              "id": "2026-12-05-2-1-1",
+              "title": "Waschbären vom Edersee",
+              "text": "Das englische raccoon geht auf ein Powhatan-Wort zurück, das John Smith als „aroughcun“ notierte und das wohl etwa „der mit den Händen kratzt“ bedeutet. In Deutschland begann die Karriere des Tieres im April 1934 am Edersee in Nordhessen, wo zwei Paare mit behördlicher Erlaubnis ausgesetzt wurden. Heute leben Waschbären fast überall im Land, Kassel gilt als ihre heimliche Hauptstadt. Den Namen tragen sie zu Unrecht: Sie waschen ihr Futter nicht, sondern ertasten es mit ihren hochempfindlichen Pfoten, und Wasser scheint diesen Tastsinn noch zu schärfen.",
+              "hook": "Das englische raccoon",
+              "children": [],
+              "source": {
+                "title": "Waschbär – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Waschb%C3%A4r"
+              }
+            },
+            {
+              "id": "2026-12-05-2-1-2",
+              "title": "Pocahontas in Gravesend",
+              "text": "Pocahontas war nur ein Spitzname, etwa „die Verspielte“. Ihr eigentlicher Name war Amonute, überliefert ist außerdem Matoaka. 1613 nahmen Engländer sie als Geisel, sie trat zum Christentum über, nannte sich Rebecca und heiratete 1614 den Tabakpflanzer John Rolfe. 1616 reiste sie nach London, wo man sie als Aushängeschild der Kolonie vorführte. Auf der Heimreise erkrankte sie und starb im März 1617 mit Anfang zwanzig in Gravesend an der Themse. Wo genau auf dem Kirchhof von St George's ihr Grab liegt, weiß heute niemand mehr.",
+              "hook": "dem Vater von Pocahontas",
+              "children": [],
+              "source": {
+                "title": "Pocahontas – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pocahontas"
+              }
+            }
+          ],
+          "source": {
+            "title": "Powhatan language – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Powhatan_language"
+          }
+        },
+        {
+          "id": "2026-12-05-2-2",
+          "title": "Asche an Bord",
+          "text": "An Bord von New Horizons fliegt ein kleiner Behälter mit Asche von Clyde Tombaugh, dem Entdecker Plutos. Der auf einer Farm in Kansas aufgewachsene Amateur baute seine Teleskope selbst und fand Pluto 1930 als 24-Jähriger am Lowell-Observatorium in Flagstaff, indem er Fotoplatten mit einem Blinkkomparator verglich. Den Namen hatte die elfjährige Venetia Burney aus Oxford vorgeschlagen. Tombaugh starb 1997, neun Jahre bevor die Sonde zu seinem Planeten aufbrach.",
+          "hook": "New Horizons flog",
+          "children": [
+            {
+              "id": "2026-12-05-2-2-0",
+              "title": "Der einäugige Erfinder",
+              "text": "Der Blinkkomparator, mit dem Tombaugh Pluto fand, geht auf Carl Pulfrich zurück, einen Physiker bei Carl Zeiss in Jena. Das Gerät zeigt zwei Aufnahmen desselben Himmelsausschnitts im schnellen Wechsel, sodass ein wandernder Lichtpunkt hin- und herspringt. Bekannter wurde Pulfrich durch den nach ihm benannten Effekt: Dunkelt man ein Auge ab, scheint ein gerade schwingendes Pendel eine Ellipse zu beschreiben. Pulfrich selbst konnte das nie sehen, denn er war auf einem Auge blind.",
+              "hook": "mit einem Blinkkomparator verglich",
+              "children": [],
+              "source": {
+                "title": "Pulfrich, Carl – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/sfz103787.html"
+              }
+            },
+            {
+              "id": "2026-12-05-2-2-1",
+              "title": "Eine Familie tauft Himmel",
+              "text": "Venetia Burney aus Oxford erzählte ihre Idee beim Frühstück ihrem Großvater Falconer Madan, einem ehemaligen Bibliothekar der Bodleian Library, der sie an einen Astronomen weiterreichte. Als Belohnung bekam sie eine Fünf-Pfund-Note. Das Benennen lag in der Familie: Falconers Bruder Henry Madan, Lehrer in Eton, hatte 1878 vorgeschlagen, die frisch entdeckten Marsmonde Phobos und Deimos zu nennen. Damit stammen die Namen dreier Himmelskörper aus einer einzigen Oxforder Familie.",
+              "hook": "Venetia Burney aus Oxford",
+              "children": [],
+              "source": {
+                "title": "Venetia Phair – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Venetia_Phair"
+              }
+            },
+            {
+              "id": "2026-12-05-2-2-2",
+              "title": "Speichen auf der Venus",
+              "text": "Gesucht wurde Pluto am Lowell-Observatorium in Flagstaff, weil dessen Gründer Percival Lowell an einen „Planeten X“ glaubte. Lowell zeichnete nicht nur Kanäle auf dem Mars, sondern auch dunkle Speichen auf der Venus, die kaum jemand sonst sah. Anfang der 2000er-Jahre lieferte ein Optometrist eine verblüffende Erklärung: Lowell blendete sein Teleskop so stark ab, dass sich Blutgefäße seiner eigenen Netzhaut abzeichneten. Womöglich hatte er sein eigenes Auge kartiert.",
+              "hook": "Lowell-Observatorium in Flagstaff",
+              "children": [],
+              "source": {
+                "title": "Percival Lowell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Percival_Lowell"
+              }
+            }
+          ],
+          "source": {
+            "title": "Clyde Tombaugh – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Clyde_Tombaugh"
+          }
+        }
+      ],
+      "source": {
+        "title": "(486958) Arrokoth – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/(486958)_Arrokoth"
+      }
+    }
+  ]
+}
