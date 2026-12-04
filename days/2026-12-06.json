@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-04T00:37:56.745Z",
+  "topics": [
+    {
+      "id": "2026-12-06-0",
+      "category": "geschichte",
+      "title": "Der Große Smog von London",
+      "text": "Vom 5. bis 9. Dezember 1952 lag ein gelblich-schwarzer Smog über London. Er war so dicht, dass man mancherorts kaum die eigenen Füße sah. Eine Inversionswetterlage hielt den Rauch Hunderttausender Kohleöfen und Kraftwerke am Boden. Im Sadler's Wells Theatre wurde eine Aufführung von „La Traviata“ abgebrochen, weil das Publikum die Bühne nicht mehr erkennen konnte. Zunächst zählte man rund 4.000 Tote, spätere Schätzungen gehen von bis zu 12.000 aus. Die Katastrophe führte 1956 zum Clean Air Act.",
+      "children": [
+        {
+          "id": "2026-12-06-0-0",
+          "title": "Der Todesnebel von Donora",
+          "text": "Eine solche Inversionswetterlage hatte vier Jahre vor London schon eine Kleinstadt in Pennsylvania erstickt: Donora, Ende Oktober 1948. Im engen Tal des Monongahela River staute sich der Rauch eines Zinkwerks und eines Stahlwerks von U.S. Steel. Rund 20 Menschen starben innerhalb weniger Tage, Tausende erkrankten. Das örtliche Smog-Museum wirbt heute mit dem Slogan „Clean Air Started Here“, denn die Katastrophe gilt als Anfang der US-Luftreinhaltepolitik.",
+          "hook": "Eine Inversionswetterlage hielt den Rauch",
+          "children": [
+            {
+              "id": "2026-12-06-0-0-0",
+              "title": "Washingtons Feuertaufe",
+              "text": "Am Monongahela River, einige Dutzend Kilometer flussabwärts von Donora, erlebte der junge George Washington 1755 ein Debakel. Französische Truppen und indigene Krieger rieben dort die britische Armee von General Edward Braddock auf, Braddock wurde tödlich verwundet. Der 23-jährige Washington schrieb danach, er habe vier Kugeln durch den Mantel bekommen und zwei Pferde unter sich verloren. Auf dem Schlachtfeld steht heute ein Stahlwerk: Andrew Carnegie eröffnete dort 1875 die Edgar Thomson Works, die bis heute Stahl produzieren.",
+              "hook": "Monongahela River",
+              "children": [],
+              "source": {
+                "title": "Schlacht am Monongahela – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Schlacht_am_Monongahela"
+              }
+            },
+            {
+              "id": "2026-12-06-0-0-1",
+              "title": "Der erste Milliardenkonzern",
+              "text": "Hinter dem Namen U.S. Steel steht einer der größten Deals der Wirtschaftsgeschichte: 1901 kaufte der Bankier J. P. Morgan Andrew Carnegie dessen Stahlimperium für rund 480 Millionen Dollar ab und fusionierte es mit Konkurrenten. Das neue Unternehmen wurde mit etwa 1,4 Milliarden Dollar bewertet und gilt als erster Milliardenkonzern der Welt. Gut 120 Jahre später wechselte das Symbol amerikanischer Industriemacht den Besitzer: 2025 übernahm Nippon Steel aus Japan U.S. Steel, nachdem sich die US-Regierung per „goldener Aktie“ ein Vetorecht gesichert hatte.",
+              "hook": "von U.S. Steel",
+              "children": [],
+              "source": {
+                "title": "US Steel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/US_Steel"
+              }
+            },
+            {
+              "id": "2026-12-06-0-0-2",
+              "title": "Zwei Stars, ein Geburtstag",
+              "text": "Diese Kleinstadt in Pennsylvania brachte erstaunlich viele Sportstars hervor, allen voran die Baseball-Legende Stan Musial, 1920 in Donora als Sohn eines polnischen Einwanderers geboren. Ausgerechnet im Smogjahr 1948 spielte er für die St. Louis Cardinals die wohl beste Saison seiner Karriere und wurde zum wertvollsten Spieler der National League gewählt. Den Schlusspunkt setzt ein Zufall: Ken Griffey Jr., einer der größten Baseballspieler seiner Generation, kam 1969 ebenfalls in Donora zur Welt, auf den Tag genau 49 Jahre nach Musial, am 21. November.",
+              "hook": "eine Kleinstadt in Pennsylvania",
+              "children": [],
+              "source": {
+                "title": "Stan Musial – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Stan_Musial"
+              }
+            }
+          ],
+          "source": {
+            "title": "1948 Donora smog – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1948_Donora_smog"
+          }
+        },
+        {
+          "id": "2026-12-06-0-1",
+          "title": "Die echte Kameliendame",
+          "text": "Dass ausgerechnet „La Traviata“ im Smog abgebrochen wurde, ist bitter: Die Heldin Violetta stirbt an Tuberkulose, also an einer Lungenkrankheit. Ihr Vorbild war die Pariser Kurtisane Marie Duplessis, die 1847 mit nur 23 Jahren an Schwindsucht starb. Ihr früherer Geliebter Alexandre Dumas der Jüngere machte aus ihr die „Kameliendame“, Verdi daraus seine Oper. Die Uraufführung 1853 im Teatro La Fenice in Venedig fiel durch, Verdi selbst sprach von einem Fiasko.",
+          "hook": "eine Aufführung von „La Traviata“",
+          "children": [
+            {
+              "id": "2026-12-06-0-1-0",
+              "title": "Der Phönix von Venedig",
+              "text": "Der Name des Teatro La Fenice war Programm: „Fenice“ heißt Phönix, und das 1792 eröffnete Haus musste diesem Namen gleich zweimal gerecht werden. 1836 brannte es nieder und wurde rasch wieder aufgebaut. Im Januar 1996 legten zwei Elektriker Feuer, deren Firma wegen Verzögerungen bei Arbeiten im Theater Vertragsstrafen drohten. Man rekonstruierte den Saal nach dem Motto „com'era, dov'era“ (wie er war, wo er war), auch anhand von Szenen aus Viscontis Film „Senso“, der dort gedreht worden war. Ende 2003 stieg der Phönix wieder aus der Asche.",
+              "hook": "Teatro La Fenice in Venedig",
+              "children": [],
+              "source": {
+                "title": "Teatro La Fenice – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Teatro_La_Fenice"
+              }
+            },
+            {
+              "id": "2026-12-06-0-1-1",
+              "title": "Die schöne Krankheit",
+              "text": "Marie Duplessis starb an einer Krankheit, die die Romantik verklärte: Schwindsucht galt als Leiden empfindsamer Seelen, Blässe und Magerkeit als Zeichen von Feinheit. Lord Byron soll gesagt haben, er wolle an Schwindsucht sterben, weil die Damen ihn dann interessant fänden. Mit dieser Verklärung war es vorbei, als Robert Koch am 24. März 1882 in Berlin den Erreger vorstellte: ein ansteckendes Bakterium. Dieser Tag ist heute Welttuberkulosetag, und noch immer sterben jedes Jahr über eine Million Menschen an der Krankheit.",
+              "hook": "an Schwindsucht starb",
+              "children": [],
+              "source": {
+                "title": "Tuberculosis: a fashionable disease? – Science Museum Blog",
+                "url": "https://blog.sciencemuseum.org.uk/tuberculosis-a-fashionable-disease/"
+              }
+            },
+            {
+              "id": "2026-12-06-0-1-2",
+              "title": "Kamelie im Teeglas",
+              "text": "Ihren Beinamen verdankt die „Kameliendame“ einem Detail aus Dumas' Roman: Die Heldin trägt meist weiße Kamelien, an einigen Tagen im Monat aber rote, und das war ein diskretes Signal an ihre Verehrer. Die Blume selbst ist nach Georg Joseph Kamel benannt, einem Jesuitenbruder aus Brünn, der um 1700 als Apotheker in Manila Pflanzen erforschte. Carl von Linné ehrte ihn mit dem Gattungsnamen Camellia. Zur selben Gattung gehört die Teepflanze Camellia sinensis. Jede Tasse Schwarz- oder Grüntee ist also ein Aufguss aus Kamelienblättern.",
+              "hook": "machte aus ihr die „Kameliendame“",
+              "children": [],
+              "source": {
+                "title": "Kamelien – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kamelien"
+              }
+            }
+          ],
+          "source": {
+            "title": "Die Kameliendame – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Die_Kameliendame"
+          }
+        },
+        {
+          "id": "2026-12-06-0-2",
+          "title": "Monets Nebel als Messgerät",
+          "text": "Den Londoner Kohlenebel hatte schon Claude Monet gemalt, allerdings als Motiv und nicht als Plage. Zwischen 1899 und 1901 reiste er dreimal nach London und malte vom Savoy Hotel aus die Waterloo Bridge und vom St Thomas' Hospital aus das Parlament, insgesamt rund hundert Leinwände. 2023 verglichen Forscher der Harvard University seine Bilder mit historischen Emissionsdaten. Ihr Ergebnis: Je mehr Rauch in der Luft lag, desto dunstiger und konturloser malte Monet.",
+          "hook": "gelblich-schwarzer Smog über London",
+          "children": [
+            {
+              "id": "2026-12-06-0-2-0",
+              "title": "Kaspar, der vierzehnte Gast",
+              "text": "Das Savoy Hotel, von dem aus Monet malte, war damals erst gut zehn Jahre alt. Richard D'Oyly Carte hatte es 1889 mit Gewinnen aus den Gilbert-und-Sullivan-Operetten gebaut, als eines der ersten Hotels mit elektrischem Licht im ganzen Haus. Nach einer Hauslegende speiste der Diamantenmagnat Woolf Joel dort 1898 in einer Runde von 13 Personen und wurde kurz darauf in Johannesburg erschossen. Seit den 1920er-Jahren sitzt deshalb an jedem Tisch mit 13 Gästen Kaspar dabei, eine geschnitzte schwarze Katze mit eigenem Gedeck.",
+              "hook": "vom Savoy Hotel aus",
+              "children": []
+            },
+            {
+              "id": "2026-12-06-0-2-1",
+              "title": "Nightingales Rosendiagramm",
+              "text": "Am St Thomas' Hospital, von dem aus Monet das Parlament malte, hatte Florence Nightingale 1860 ihre Pflegeschule gegründet. Weniger bekannt ist, dass sie eine Pionierin der Statistik war. Mit selbst entworfenen Polardiagrammen zeigte sie, dass im Krimkrieg weit mehr Soldaten an vermeidbaren Krankheiten starben als an ihren Wunden. 1858 wurde sie als erste Frau in die Royal Statistical Society aufgenommen. Einen Großteil ihrer Arbeit erledigte sie danach vom Bett aus, denn eine chronische Krankheit fesselte sie jahrzehntelang ans Haus.",
+              "hook": "vom St Thomas' Hospital aus",
+              "children": [],
+              "source": {
+                "title": "Florence Nightingale – MacTutor History of Mathematics, University of St Andrews",
+                "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/"
+              }
+            },
+            {
+              "id": "2026-12-06-0-2-2",
+              "title": "Die Brücke der Frauen",
+              "text": "Die Waterloo Bridge, die Monet so oft im Dunst malte, gibt es nicht mehr. John Rennies Granitbrücke von 1817 wurde in den 1930er-Jahren abgerissen, weil ihre Pfeiler absackten. Ihre Nachfolgerin nach Plänen von Giles Gilbert Scott wurde ab 1937 und größtenteils während des Zweiten Weltkriegs gebaut. Weil viele Bauarbeiter eingezogen waren, arbeiteten auf der Baustelle auch zahlreiche Frauen. In offiziellen Darstellungen kamen sie lange kaum vor. Erst die Historikerin Christine Wall machte ihren Anteil um 2015 sichtbar, und heute nennt man das Bauwerk oft „Ladies' Bridge“.",
+              "hook": "die Waterloo Bridge",
+              "children": [],
+              "source": {
+                "title": "Waterloo Bridge – London Museum",
+                "url": "https://www.londonmuseum.org.uk/collections/london-stories/waterloo-bridge/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Air pollution made an impression on Monet and other 19th century painters – Science News",
+            "url": "https://www.sciencenews.org/article/pollution-impressionist-monet-painters"
+          }
+        }
+      ],
+      "source": {
+        "title": "Smog-Katastrophe in London 1952 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Smog-Katastrophe_in_London_1952"
+      }
+    },
+    {
+      "id": "2026-12-06-1",
+      "category": "technik",
+      "title": "Die Maschine von Marly",
+      "text": "Damit die Brunnen und Gärten Ludwigs XIV. Wasser bekamen, ließ der König von 1681 bis 1684 an der Seine bei Bougival die Maschine von Marly bauen. 14 Wasserräder trieben über lange Gestänge mehr als 200 Pumpen an. Diese drückten das Flusswasser mehr als 150 Meter hoch auf ein Aquädukt bei Louveciennes. Gebaut wurde sie von Arnold de Ville und dem Zimmermann Rennequin Sualem aus der Gegend um Lüttich. Zeitgenossen bewunderten die ächzende Anlage als Wunderwerk, ihr Lärm war weithin zu hören.",
+      "children": [
+        {
+          "id": "2026-12-06-1-0",
+          "title": "Lüttichs Wasserstollen",
+          "text": "Dass ausgerechnet Männer aus der Gegend um Lüttich das Wasser für Versailles hoben, war kein Zufall: Dort wurde seit dem Mittelalter Steinkohle abgebaut, und die Gruben mussten ständig entwässert werden. Dafür trieb man sogenannte Areinen in den Berg, unterirdische Abflussstollen, deren Nutzung schon die „Paix de Saint-Jacques“ von 1487 regelte. Das Wasser der Areine de la Cité speiste sogar die Stadtbrunnen. Sualem soll zuvor auf Schloss Modave eine Pumpe gebaut haben, die als Vorbild für Marly gilt.",
+          "hook": "aus der Gegend um Lüttich",
+          "children": [
+            {
+              "id": "2026-12-06-1-0-0",
+              "title": "Houille: Kohle mit Legende",
+              "text": "Die Steinkohle, die man um Lüttich seit dem Mittelalter abbaute, heißt auf Französisch „houille“, ein Wort aus dem Wallonischen. Eine Lütticher Legende führt es auf einen Schmied namens Hullos zurück. Ein geheimnisvoller Greis soll ihm die brennbare schwarze Erde gezeigt haben. Sprachforscher halten das für eine Volksetymologie. Ende des 19. Jahrhunderts machte der Papierfabrikant Aristide Bergès in den Alpen den Ausdruck „houille blanche“ bekannt: weiße Kohle. Gemeint war die Wasserkraft.",
+              "hook": "seit dem Mittelalter Steinkohle abgebaut",
+              "children": [],
+              "source": {
+                "title": "Houille – Wikipedia",
+                "url": "https://fr.wikipedia.org/wiki/Houille"
+              }
+            },
+            {
+              "id": "2026-12-06-1-0-1",
+              "title": "Modaves Wasserschloss",
+              "text": "Schloss Modave steht im belgischen Condroz auf einem Felsen hoch über dem Flüsschen Hoyoux. Sualems Pumpe soll dessen Wasser für die Grafen von Marchin hinauf zum Schloss gehoben haben, das sie im 17. Jahrhundert prachtvoll ausbauen ließen. Auch später drehte sich in Modave alles um Wasser: Im 20. Jahrhundert wurden die Quellen im Hoyoux-Tal für die Trinkwasserversorgung Brüssels gefasst. Heute gehört das Schloss dem Brüsseler Wasserversorger Vivaqua.",
+              "hook": "auf Schloss Modave eine Pumpe",
+              "children": [],
+              "source": {
+                "title": "Schloss Modave – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Schloss_Modave"
+              }
+            },
+            {
+              "id": "2026-12-06-1-0-2",
+              "title": "Der entführte Perron",
+              "text": "Der berühmteste Brunnen Lüttichs steht auf der Place du Marché. Über ihm erhebt sich der Perron, eine Säule mit Pinienzapfen und Kreuz, die als Sinnbild der städtischen Freiheiten gilt. Wie viel er der Stadt bedeutete, wusste auch Karl der Kühne: Nachdem er Lüttich unterworfen hatte, ließ er den Perron als Trophäe nach Brügge bringen. Erst nach seinem Tod 1477 kehrte die Säule zurück. Bis heute ist der Perron im Lütticher Stadtwappen zu sehen.",
+              "hook": "speiste sogar die Stadtbrunnen",
+              "children": [],
+              "source": {
+                "title": "Perron de Liège – Wikipedia",
+                "url": "https://fr.wikipedia.org/wiki/Perron_de_Li%C3%A8ge"
+              }
+            }
+          ],
+          "source": {
+            "title": "Areine – Wikipedia",
+            "url": "https://fr.wikipedia.org/wiki/Areine"
+          }
+        },
+        {
+          "id": "2026-12-06-1-1",
+          "title": "Die Mätresse am Aquädukt",
+          "text": "Unweit des Aquädukts bei Louveciennes stand ein Landhaus, in dem einst Arnold de Ville gewohnt hatte. 1769 schenkte Ludwig XV. es seiner Mätresse Madame du Barry, die 1771 vom Architekten Claude-Nicolas Ledoux einen klassizistischen Musikpavillon über der Seine errichten ließ. In der Revolution wurde ihr ein früherer Diener zum Verhängnis: Zamor, der als Kind aus Bengalen an ihren Hof gekommen war, belastete sie. Im Dezember 1793 starb sie auf der Guillotine.",
+          "hook": "auf ein Aquädukt bei Louveciennes",
+          "children": [
+            {
+              "id": "2026-12-06-1-1-0",
+              "title": "Ledoux' Salzstadt",
+              "text": "Nach dem Pavillon für Madame du Barry baute Claude-Nicolas Ledoux ab 1775 in Arc-et-Senans in der Franche-Comté eine königliche Saline als halbkreisförmige Idealanlage, mit dem Haus des Direktors im Mittelpunkt. Die Sole kam aus dem rund 20 Kilometer entfernten Salins-les-Bains, durch eine Leitung aus ausgehöhlten Baumstämmen. Salz wurde hier bis 1895 gesiedet. Um die Saline herum plante Ledoux die Idealstadt Chaux, die nie gebaut wurde. Sein Fabrikhalbkreis aber ist seit 1982 UNESCO-Welterbe.",
+              "hook": "Architekten Claude-Nicolas Ledoux",
+              "children": [],
+              "source": {
+                "title": "Königliche Saline in Arc-et-Senans – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/K%C3%B6nigliche_Saline_in_Arc-et-Senans"
+              }
+            },
+            {
+              "id": "2026-12-06-1-1-1",
+              "title": "Das Beil des Klavierbauers",
+              "text": "Die Guillotine, unter der Madame du Barry starb, trägt den Namen des Arztes Joseph-Ignace Guillotin. Er hatte 1789 eine gleiche und möglichst schmerzlose Hinrichtungsart für alle gefordert. Konstruiert hat das Gerät jedoch der Chirurg Antoine Louis, gebaut hat es der deutsche Klavierbauer Tobias Schmidt, im April 1792 kam es erstmals zum Einsatz. Die Legende, Guillotin sei selbst unter seiner Maschine gestorben, ist falsch: Er starb 1814 eines natürlichen Todes. Zum letzten Mal fiel das Beil in Frankreich 1977 in Marseille, vier Jahre vor der Abschaffung der Todesstrafe.",
+              "hook": "starb sie auf der Guillotine",
+              "children": [],
+              "source": {
+                "title": "Guillotine – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Guillotine"
+              }
+            },
+            {
+              "id": "2026-12-06-1-1-2",
+              "title": "Das Halsband der Königin",
+              "text": "Das gewaltige Diamantcollier der Pariser Juweliere Böhmer und Bassenge war ursprünglich wohl für Madame du Barry gedacht, doch Ludwig XV. starb 1774, bevor er es kaufte. 1785 brachte die Hochstaplerin Jeanne de la Motte Kardinal Rohan dazu, es angeblich im Auftrag Marie Antoinettes zu erwerben. Die Steine wurden herausgebrochen und zum großen Teil in London verkauft. Obwohl die Königin unschuldig war, beschädigte die Halsbandaffäre ihren Ruf schwer. Goethe machte daraus 1791 sein Lustspiel „Der Groß-Cophta“.",
+              "hook": "seiner Mätresse Madame du Barry",
+              "children": [],
+              "source": {
+                "title": "Halsbandaffäre – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Halsbandaff%C3%A4re"
+              }
+            }
+          ],
+          "source": {
+            "title": "Marie-Jeanne Bécu, comtesse du Barry – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Marie-Jeanne_B%C3%A9cu,_comtesse_du_Barry"
+          }
+        },
+        {
+          "id": "2026-12-06-1-2",
+          "title": "Monet am Froschteich",
+          "text": "Rund zwei Jahrhunderte nach dem Bau der Maschine zog die Seine bei Bougival ein neues Publikum an: Pariser, die mit der Eisenbahn zum Baden und Rudern kamen. Ihr Treffpunkt war La Grenouillère, ein schwimmendes Lokal mit Badestelle an der Insel von Croissy. Im Sommer 1869 malten Claude Monet und Pierre-Auguste Renoir dort Seite an Seite und erprobten den schnellen, flirrenden Pinselstrich des Impressionismus. Alfred Sisley malte 1873 das Pumpwerk von Marly, das damals schon ein Nachfolgebau war.",
+          "hook": "an der Seine bei Bougival",
+          "children": [
+            {
+              "id": "2026-12-06-1-2-0",
+              "title": "Der Zug ohne Lokomotive",
+              "text": "Die Eisenbahn, mit der die Pariser an die Seine fuhren, war die erste Bahnlinie ab Paris und gilt als erste reine Personenbahn Frankreichs: 1837 eröffneten die Brüder Pereire die Strecke von Paris nach Le Pecq. Den steilen Anstieg hinauf nach Saint-Germain-en-Laye schafften die Lokomotiven damals kaum. Ab 1847 zog deshalb ein Kolben in einem Rohr zwischen den Schienen die Wagen bergauf, angetrieben von Unterdruck aus stationären Dampfmaschinen. Erst 1860 endete diese atmosphärische Eisenbahn, als die Lokomotiven stark genug für die Steigung waren.",
+              "hook": "mit der Eisenbahn zum Baden",
+              "children": [],
+              "source": {
+                "title": "Paris–Saint-Germain-en-Laye railway – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Paris%E2%80%93Saint-Germain-en-Laye_railway"
+              }
+            },
+            {
+              "id": "2026-12-06-1-2-1",
+              "title": "Frühstück der Ruderer",
+              "text": "Pierre-Auguste Renoir kehrte immer wieder an diesen Flussabschnitt zurück. Im nahen Restaurant Fournaise in Chatou malte er 1880/81 „Das Frühstück der Ruderer“. Auf dem Balkon sitzt unter anderem der Maler und Sammler Gustave Caillebotte, und die junge Frau mit dem Hündchen ist Aline Charigot, die Renoir später heiratete. 1923 kaufte der Amerikaner Duncan Phillips das Bild für 125.000 Dollar. Heute ist es das berühmteste Werk der Phillips Collection in Washington.",
+              "hook": "Pierre-Auguste Renoir",
+              "children": [],
+              "source": {
+                "title": "Das Frühstück der Ruderer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Das_Fr%C3%BChst%C3%BCck_der_Ruderer"
+              }
+            },
+            {
+              "id": "2026-12-06-1-2-2",
+              "title": "Franzose ohne Pass",
+              "text": "Alfred Sisley wurde 1839 in Paris geboren und lebte fast sein ganzes Leben in Frankreich, blieb aber wie seine Eltern Brite. Nachdem das Geschäft seines Vaters um 1870 zusammengebrochen war, litt er jahrzehntelang unter Geldnot. Mitte der 1870er-Jahre wohnte er in Marly-le-Roi und malte das Hochwasser von Port-Marly. Kurz vor seinem Tod 1899 beantragte er erneut die französische Staatsbürgerschaft, doch er starb als Brite. Bald danach stiegen die Preise für seine Bilder kräftig.",
+              "hook": "Alfred Sisley malte 1873",
+              "children": [],
+              "source": {
+                "title": "Alfred Sisley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Alfred_Sisley"
+              }
+            }
+          ],
+          "source": {
+            "title": "La Grenouillère (lieu) – Wikipedia",
+            "url": "https://fr.wikipedia.org/wiki/La_Grenouill%C3%A8re_(lieu)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Maschine von Marly – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Maschine_von_Marly"
+      }
+    },
+    {
+      "id": "2026-12-06-2",
+      "category": "orte",
+      "title": "Die Kraterseen des Kelimutu",
+      "text": "Auf dem Gipfel des Vulkans Kelimutu auf der indonesischen Insel Flores liegen drei Kraterseen dicht beieinander. Oft hat jeder eine ganz andere Farbe, von Türkis über Rotbraun bis Schwarz. Die Farben ändern sich immer wieder, vermutlich weil gelöste Minerale und vulkanische Gase mit dem Wasser reagieren. Nach dem Glauben der Lio ziehen die Seelen der Verstorbenen in die Seen. Einer von ihnen heißt Tiwu Ata Mbupu, „See der alten Menschen“. Die Seen waren einst auf dem indonesischen 5.000-Rupiah-Schein abgebildet.",
+      "children": [
+        {
+          "id": "2026-12-06-2-0",
+          "title": "Die Hobbits von Flores",
+          "text": "Die Insel Flores ist nicht nur für ihre Kraterseen bekannt, sondern auch für einen der überraschendsten Funde der Menschheitsforschung. 2003 entdeckte ein indonesisch-australisches Team in der Höhle Liang Bua das Teilskelett einer etwa einen Meter großen Frau, deren Gehirn kaum größer war als das eines Schimpansen. Die Art erhielt den Namen Homo floresiensis, in der Presse hieß sie bald „Hobbit“. Sie lebte wohl bis vor rund 50.000 Jahren auf der Insel, zusammen mit Zwergelefanten der Gattung Stegodon.",
+          "hook": "auf der indonesischen Insel Flores",
+          "children": [
+            {
+              "id": "2026-12-06-2-0-0",
+              "title": "Zwergelefanten und Zyklopen",
+              "text": "Zwergelefanten gab es nicht nur auf Flores, sondern auch auf Mittelmeerinseln wie Sizilien, Malta und Zypern. Ihre Schädel haben mittig eine große Öffnung für den Rüssel, die leicht wie eine einzige Augenhöhle wirkt. Der Paläontologe Othenio Abel vermutete 1914, solche Funde könnten die Sage von den einäugigen Zyklopen angeregt haben. Beweisen lässt sich das nicht, doch antike Autoren verlegten die Höhle des Zyklopen Polyphem ausgerechnet nach Sizilien.",
+              "hook": "Zwergelefanten der Gattung Stegodon",
+              "children": [],
+              "source": {
+                "title": "Zwergelefant – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Zwergelefant"
+              }
+            },
+            {
+              "id": "2026-12-06-2-0-1",
+              "title": "Hobbits vor Gericht",
+              "text": "Ihren Spitznamen verdankt die Frühmenschenart Tolkiens Roman, und genau das wurde 2012 zum Rechtsfall. Das Billigfilmstudio The Asylum drehte einen Abenteuerfilm über die Menschen von Flores und wollte ihn kurz vor dem Start von Peter Jacksons „Der Hobbit“ als „Age of the Hobbits“ herausbringen. Die Rechteinhaber klagten, ein US-Gericht untersagte den Titel. Der Film erschien als „Clash of the Empires“, und die Hobbits von Flores durften auf dem Plakat keine Hobbits mehr heißen.",
+              "hook": "in der Presse hieß sie bald",
+              "children": [],
+              "source": {
+                "title": "Lord of the Elves – Das Zeitalter der Halblinge – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lord_of_the_Elves_%E2%80%93_Das_Zeitalter_der_Halblinge"
+              }
+            },
+            {
+              "id": "2026-12-06-2-0-2",
+              "title": "Riesenstorch statt Riese",
+              "text": "Dass Menschen auf Flores nur etwa einen Meter groß wurden, passt zur sogenannten Inselregel: Auf abgeschiedenen Inseln schrumpfen große Tiere oft, kleine dagegen wachsen. Flores ist dafür ein Lehrbuchbeispiel, neben Zwergelefanten lebten dort Riesenratten. In der Höhle Liang Bua fanden Forscher zudem Knochen des Riesenmarabus Leptoptilos robustus, dessen Größe auf rund 1,80 Meter geschätzt wird. Der Vogel überragte die Hobbits damit um mehr als eine Kopflänge.",
+              "hook": "etwa einen Meter großen Frau",
+              "children": [],
+              "source": {
+                "title": "Leptoptilos robustus – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Leptoptilos_robustus"
+              }
+            }
+          ],
+          "source": {
+            "title": "Homo floresiensis – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Homo_floresiensis"
+          }
+        },
+        {
+          "id": "2026-12-06-2-1",
+          "title": "Als der Nyos-See ausatmete",
+          "text": "Wenn sich vulkanische Gase in einem See sammeln, kann das tödlich enden: Am 21. August 1986 setzte der Nyos-See in Kamerun plötzlich eine gewaltige Wolke Kohlendioxid frei. Das Gas ist schwerer als Luft, floss deshalb die Täler hinab und erstickte rund 1.700 Menschen und Tausende Rinder. Fachleute sprechen von einer limnischen Eruption, die bisher nur von sehr wenigen Seen bekannt ist. Seit 2001 leiten Rohre das Gas aus der Tiefe kontrolliert an die Oberfläche.",
+          "hook": "vulkanische Gase mit dem Wasser reagieren",
+          "children": [
+            {
+              "id": "2026-12-06-2-1-0",
+              "title": "Die Grotte der Hunde",
+              "text": "Dass Kohlendioxid schwerer als Luft ist, machte eine kleine Höhle bei Neapel berühmt: die Grotta del Cane, die Hundsgrotte, am Rand des Agnano-Kraters. Vulkanisches Gas sammelte sich dort als unsichtbare Schicht dicht über dem Boden, während ein stehender Mensch frei atmen konnte. Über Jahrhunderte zeigten Fremdenführer den Reisenden, wie ein hineingehaltener Hund das Bewusstsein verlor und an der frischen Luft wieder zu sich kam. So wurde Gasphysik zur Touristenattraktion, und für den Hund gehörte die Ohnmacht zum Arbeitsalltag.",
+              "hook": "Das Gas ist schwerer als Luft",
+              "children": [],
+              "source": {
+                "title": "Grotta del Cane – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Grotta_del_Cane"
+              }
+            },
+            {
+              "id": "2026-12-06-2-1-1",
+              "title": "Kraftstoff aus dem Kivusee",
+              "text": "Zu den sehr wenigen Seen, in denen sich genug Gas für eine limnische Eruption sammeln kann, zählt der Kivusee zwischen Ruanda und der Demokratischen Republik Kongo. Er ist ungleich größer als der Nyos-See: In seinem Tiefenwasser sind neben Kohlendioxid schätzungsweise rund 60 Kubikkilometer Methan gelöst, und an seinen Ufern leben etwa zwei Millionen Menschen. Seit 2015 pumpt das Kraftwerk KivuWatt gashaltiges Wasser nach oben, trennt das Methan ab und erzeugt daraus Strom. So wird die Gefahr am Seegrund nach und nach zum Brennstoff.",
+              "hook": "nur von sehr wenigen Seen bekannt",
+              "children": [],
+              "source": {
+                "title": "Kraftwerk KivuWatt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kraftwerk_KivuWatt"
+              }
+            },
+            {
+              "id": "2026-12-06-2-1-2",
+              "title": "Eine Pumpe ohne Motor",
+              "text": "Die Rohre im Nyos-See kommen ohne Motor aus. Sie nutzen das Prinzip der Mammutpumpe: Ist das Tiefenwasser erst einmal angesaugt, perlt im Rohr Gas aus und macht die Wassersäule leichter, sodass sie von selbst als meterhohe Fontäne nach oben schießt. Dieselbe Physik nutzen Unterwasserarchäologen, die mit Druckluftschläuchen Sand von Wrackfundstellen absaugen. Und in unzähligen Aquarien treiben aufsteigende Luftblasen das Wasser durch die Filter. Die Technik, mit der man einem tödlichen See das Gas entzieht, sorgt so auch im Wohnzimmer für sauberes Wasser.",
+              "hook": "Seit 2001 leiten Rohre das Gas",
+              "children": [],
+              "source": {
+                "title": "Mammutpumpe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mammutpumpe"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nyos-See – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nyos-See"
+          }
+        },
+        {
+          "id": "2026-12-06-2-2",
+          "title": "Die Toten der Toraja",
+          "text": "Auch die Toraja auf der indonesischen Insel Sulawesi glauben an eine Reise der Seele. Sie führt nach Puya, ins Land der Seelen, und Wasserbüffel, die beim Begräbnis geopfert werden, sollen sie dorthin begleiten. Bis die Familie das teure Fest bezahlen kann, bleibt der Tote oft Monate oder sogar Jahre im Haus und gilt so lange als „to makula'“, als Kranker. Beigesetzt wird häufig in Felsgräbern wie in Lemo, über denen hölzerne Figuren wachen, die Tau-tau.",
+          "hook": "die Seelen der Verstorbenen",
+          "children": [
+            {
+              "id": "2026-12-06-2-2-0",
+              "title": "Büffel im Mozzarella",
+              "text": "Wasserbüffel sind nicht nur bei den Toraja wertvoll, sie grasen auch in den Ebenen Kampaniens. Wann sie nach Italien kamen, ist umstritten. Genannt werden Goten, Araber und Normannen. Ihre Milch enthält etwa doppelt so viel Fett wie Kuhmilch, und aus ihr wird die geschützte Mozzarella di Bufala Campana hergestellt. Der Name verrät das Handwerk: „mozzare“ heißt abschneiden, denn traditionell werden die Kugeln mit der Hand vom heißen, gezogenen Teig abgezwickt.",
+              "hook": "Wasserbüffel, die beim Begräbnis geopfert werden",
+              "children": [],
+              "source": {
+                "title": "Mozzarella di Bufala Campana – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mozzarella_di_Bufala_Campana"
+              }
+            },
+            {
+              "id": "2026-12-06-2-2-1",
+              "title": "Der Finger des Dr. Blum",
+              "text": "Damit ein Toter so lange im Haus bleiben kann, wird ihm heute meist Formalin gespritzt. Früher nahm man dafür pflanzliche Mittel. Dass Formaldehyd Gewebe haltbar macht, bemerkte der Frankfurter Arzt Ferdinand Blum 1893 eher zufällig: Er prüfte den Stoff als Desinfektionsmittel, und dabei wurde die Haut an seinen Fingern hart. Daraus entstand ein Standardverfahren der Pathologie. In Kliniken lagern heute Millionen in Formalin fixierte Gewebeproben, an denen man noch Jahrzehnte später Erbgut untersuchen kann.",
+              "hook": "bleibt der Tote oft Monate",
+              "children": [],
+              "source": {
+                "title": "Fixierung (Präparationsmethode) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Fixierung_(Pr%C3%A4parationsmethode)"
+              }
+            },
+            {
+              "id": "2026-12-06-2-2-2",
+              "title": "Die Särge in der Felswand",
+              "text": "Felsgräber wie in Lemo gibt es auch anderswo in Asien, besonders eindrucksvoll in Form von Hängesärgen. Im Kreis Gong in der chinesischen Provinz Sichuan stecken die Holzsärge des Volkes der Bo auf Pfählen oder in Nischen hoch oben in Kalksteinklippen, teils Dutzende Meter über dem Boden. Wie sie dort hinaufgebracht wurden, ist bis heute nicht sicher geklärt. Nach einem Feldzug der Ming-Dynastie um 1573 verschwinden die Bo aus den Quellen. Geblieben sind nur ihre Särge.",
+              "hook": "Felsgräbern wie in Lemo",
+              "children": [],
+              "source": {
+                "title": "Hängende Särge – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/H%C3%A4ngende_S%C3%A4rge"
+              }
+            }
+          ],
+          "source": {
+            "title": "Toraja – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Toraja"
+          }
+        }
+      ],
+      "source": {
+        "title": "Kelimutu (Berg) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Kelimutu_(Berg)"
+      }
+    }
+  ]
+}
