@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-05T00:36:23.048Z",
+  "topics": [
+    {
+      "id": "2026-12-07-0",
+      "category": "technik",
+      "title": "Der Jantar Mantar",
+      "text": "Der Jantar Mantar in Jaipur ist eine Sternwarte ohne Teleskope: Maharadscha Jai Singh II. ließ um 1730 riesige Messinstrumente aus Stein und Marmor errichten, um Sternpositionen und die Zeit zu bestimmen. Das größte, die Samrat Yantra, ist eine rund 27 Meter hohe Sonnenuhr. Ihr Schatten wandert etwa einen Millimeter pro Sekunde weiter und zeigt die Ortszeit auf wenige Sekunden genau an. Jai Singh ließ fünf solcher Anlagen bauen, auch in Delhi und Varanasi, und die in Jaipur ist seit 2010 UNESCO-Welterbe.",
+      "children": [
+        {
+          "id": "2026-12-07-0-0",
+          "title": "Indiens halbe Stunde",
+          "text": "Die Ortszeit, die der Schatten in Jaipur anzeigt, spielt im Alltag kaum noch eine Rolle: Ganz Indien lebt nach der Indian Standard Time, die fünfeinhalb Stunden vor der Weltzeit liegt. Ihr Bezugsmeridian liegt bei 82,5 Grad Ost, nahe der Stadt Mirzapur in Uttar Pradesh. Vor der Unabhängigkeit gab es eigene Zeiten für Bombay und Kalkutta, und Bombay hielt noch bis 1955 an seiner fest. In Assam stellen manche Teegärten ihre Uhren bis heute inoffiziell eine Stunde vor, die sogenannte Chai-Bagan-Zeit.",
+          "hook": "die Ortszeit auf wenige Sekunden",
+          "children": [
+            {
+              "id": "2026-12-07-0-0-0",
+              "title": "Die schiefen Zeitzonen",
+              "text": "Indiens fünfeinhalb Stunden wirken krumm, doch Nachbar Nepal geht noch weiter: Seit 1986 liegt das Land 5 Stunden und 45 Minuten vor der Weltzeit, also eine Viertelstunde vor Indien. Auch die neuseeländischen Chatham-Inseln rechnen mit Dreiviertelstunden, nämlich plus 12:45. Am kuriosesten ist eine inoffizielle Zone im Süden Australiens: Rund um den Weiler Eucla am Eyre Highway stellen ein paar Rasthäuser ihre Uhren auf plus 8:45. Wer die Nullarbor-Ebene durchquert, dreht die Uhr dort gleich zweimal um eine Dreiviertelstunde.",
+              "hook": "fünfeinhalb Stunden vor der Weltzeit",
+              "children": [],
+              "source": {
+                "title": "Half Hour and 45-Minute Time Zones – timeanddate.com",
+                "url": "https://www.timeanddate.com/time/time-zones-interesting.html"
+              }
+            },
+            {
+              "id": "2026-12-07-0-0-1",
+              "title": "Der übersehene Teestrauch",
+              "text": "Die Teegärten mit ihrer eigenen Uhrzeit gehen auf eine lange übersehene Pflanze zurück. 1823 zeigten Angehörige des Singpho-Volkes dem schottischen Händler Robert Bruce in Assam einen wild wachsenden Teestrauch, doch britische Botaniker zweifelten jahrelang, ob das echter Tee sei. Erst 1839 wurde Assam-Tee in London versteigert. Und noch 1848 schickte die Ostindien-Kompanie den Botaniker Robert Fortune verkleidet nach China, um Teepflanzen herauszuschmuggeln, obwohl in der eigenen Kolonie längst ein robuster Verwandter wuchs.",
+              "hook": "die sogenannte Chai-Bagan-Zeit",
+              "children": [],
+              "source": {
+                "title": "Assam (Tee) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Assam_(Tee)"
+              }
+            },
+            {
+              "id": "2026-12-07-0-0-2",
+              "title": "Bombays Turm für die Mutter",
+              "text": "Zu den Zeitmessern des alten Bombay gehört ein Turm, der bis heute über dem Süden Mumbais aufragt: der Rajabai Clock Tower auf dem Gelände der Universität. Der rund 85 Meter hohe Turm wurde 1878 fertig. Entworfen hat ihn George Gilbert Scott, der auch das Hotel am Londoner Bahnhof St Pancras entwarf. Bezahlt hat ihn der Börsenmakler Premchand Roychand, der ihn nach seiner Mutter Rajabai benannte. Der Legende nach war sie blind und eine strenggläubige Jaina, und die Glocken sollten ihr sagen, wann sie vor Sonnenuntergang essen musste.",
+              "hook": "Bombay hielt noch bis 1955",
+              "children": [],
+              "source": {
+                "title": "Rajabai Clock Tower – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Rajabai_Clock_Tower"
+              }
+            }
+          ],
+          "source": {
+            "title": "Indian Standard Time – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+          }
+        },
+        {
+          "id": "2026-12-07-0-1",
+          "title": "Protest unter der Sonnenuhr",
+          "text": "Die Anlage in Delhi entstand schon um 1724 und ist heute weniger für Astronomie bekannt als für die Straße davor: Die Jantar Mantar Road gilt als wichtigster Ort für Demonstrationen in der Hauptstadt. Im April 2011 begann dort der Aktivist Anna Hazare einen Hungerstreik gegen Korruption, der landesweit Aufsehen erregte. 2017 verbot das Umweltgericht National Green Tribunal die Kundgebungen wegen Lärms, ein Jahr später ließ der Oberste Gerichtshof sie unter Auflagen wieder zu.",
+          "hook": "auch in Delhi und Varanasi",
+          "children": [
+            {
+              "id": "2026-12-07-0-1-0",
+              "title": "Fasten vor der Tür",
+              "text": "Anna Hazares Hungerstreik folgte einem Druckmittel, das viel älter ist als die moderne Politik. In Indien hieß es „dharna“: Ein Gläubiger setzte sich fastend vor die Tür seines Schuldners und blieb dort, bis gezahlt wurde. Frühmittelalterliche irische Rechtstexte beschreiben eine erstaunlich ähnliche Praxis, das „troscad“. Wer es ignorierte, verlor Ansehen und Rechtsansprüche. Und „dharna“ ist bis heute das Wort für Sitzproteste in Indien, auch für die an der Jantar Mantar Road.",
+              "hook": "Hungerstreik gegen Korruption",
+              "children": [],
+              "source": {
+                "title": "Our Experiments with Fasting – Open Magazine",
+                "url": "https://openthemagazine.com/features/india/our-experiments-with-fasting"
+              }
+            },
+            {
+              "id": "2026-12-07-0-1-1",
+              "title": "Ein Fluss als Person",
+              "text": "Das National Green Tribunal wurde 2010 als Fachgericht für Umweltfragen gegründet, doch 2017 machte ein anderes indisches Gericht Schlagzeilen. Im März erklärte der High Court von Uttarakhand Ganges und Yamuna zu juristischen Personen. Nur Tage zuvor hatte Neuseeland dem Whanganui River diesen Status per Gesetz verliehen, nach rund 140 Jahren Rechtsstreit der Māori. Indiens Oberster Gerichtshof setzte das Urteil jedoch im Juli aus. Der Whanganui ist bis heute eine Person, der Ganges nicht.",
+              "hook": "Umweltgericht National Green Tribunal",
+              "children": [],
+              "source": {
+                "title": "Recht der Natur – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Recht_der_Natur"
+              }
+            },
+            {
+              "id": "2026-12-07-0-1-2",
+              "title": "Redner am alten Galgen",
+              "text": "Einen festen Ort für Protest gibt es auch in London: Speakers' Corner am Rand des Hyde Park. Nach Unruhen bei einer Wahlrechtskundgebung 1866 regelte ein Gesetz von 1872 öffentliche Reden im Park. Ganz in der Nähe stand einst der Galgen von Tyburn, wo Verurteilte bis 1783 ihre letzten Worte an die Menge richteten. Oft heißt es, an der Ecke herrsche grenzenlose Redefreiheit. Das ist ein Mythos: Auch auf der Seifenkiste gilt britisches Recht wie überall sonst.",
+              "hook": "wichtigster Ort für Demonstrationen",
+              "children": [],
+              "source": {
+                "title": "Speakers’ Corner – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Speakers%E2%80%99_Corner"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jantar Mantar (Delhi) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Jantar_Mantar_(Delhi)"
+          }
+        },
+        {
+          "id": "2026-12-07-0-2",
+          "title": "Ulugh Begs Riesensextant",
+          "text": "Eine Sternwarte ohne Teleskope hatte rund 300 Jahre vor Jai Singh schon der Timuridenfürst Ulugh Beg in Samarkand errichtet, und Jai Singh orientierte sich an dessen Sterntafeln. Herzstück war ein in den Hügel gegrabener Meridianbogen mit etwa 40 Metern Radius, mit dem die Astronomen gut 1000 Sterne vermaßen. 1449 wurde Ulugh Beg auf Betreiben seines eigenen Sohnes ermordet, danach verfiel die Sternwarte. Erst 1908 legte der russische Archäologe Wassili Wjatkin ihre Reste wieder frei.",
+          "hook": "Sternwarte ohne Teleskope",
+          "children": [
+            {
+              "id": "2026-12-07-0-2-0",
+              "title": "Der Fluch des Timur",
+              "text": "Dass Ulugh Beg enthauptet wurde, bestätigte 1941 der sowjetische Anthropologe Michail Gerassimow: Im Mausoleum Gur-Emir in Samarkand fand er sein Skelett mit abgetrenntem Kopf, in Kleidern bestattet wie ein Märtyrer. Im Juni 1941 öffnete sein Team dort auch den Sarg von Ulugh Begs Großvater Timur. Kurz darauf, am 22. Juni, überfiel die Wehrmacht die Sowjetunion. So entstand die Legende vom Fluch Timurs, der jeden treffen sollte, der seine Ruhe stört.",
+              "hook": "auf Betreiben seines eigenen Sohnes ermordet",
+              "children": [],
+              "source": {
+                "title": "Curse of Timur – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Curse_of_Timur"
+              }
+            },
+            {
+              "id": "2026-12-07-0-2-1",
+              "title": "Die Nase des Tycho Brahe",
+              "text": "Rund 1000 Sterne ohne Fernrohr zu vermessen, gelang nach Ulugh Beg erst wieder dem Dänen Tycho Brahe. Ab 1576 ließ er auf der Insel Ven im Öresund die Sternwarte Uraniborg bauen und erreichte mit riesigen Quadranten eine Genauigkeit von etwa einer Bogenminute. Mit seinen Daten konnte Johannes Kepler später die elliptischen Planetenbahnen entdecken. Brahe trug seit einem Duell in seiner Studienzeit eine künstliche Nase. Als man 2010 sein Grab öffnete, deuteten Analysen darauf hin, dass sie nicht aus Gold war, sondern wohl aus Messing.",
+              "hook": "gut 1000 Sterne vermaßen",
+              "children": [],
+              "source": {
+                "title": "Tycho Brahe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Tycho_Brahe"
+              }
+            },
+            {
+              "id": "2026-12-07-0-2-2",
+              "title": "Sternwarte im Kirchenschiff",
+              "text": "Ulugh Begs Meridianbogen lag in einem Hügel, den eindrucksvollsten Meridian Europas findet man dagegen in einer Kirche. In der Basilika San Petronio in Bologna fällt Sonnenlicht durch ein kleines Loch in rund 27 Metern Höhe auf eine etwa 67 Meter lange Linie im Boden, die Giovanni Domenico Cassini 1655 anlegen ließ. Mit ihr maß er, wie sich der scheinbare Durchmesser der Sonne im Lauf des Jahres ändert. Das Ergebnis stützte Keplers Planetenbahnen und entstand ausgerechnet in einem Gotteshaus, gut 20 Jahre nach dem Prozess gegen Galilei.",
+              "hook": "Meridianbogen mit etwa 40 Metern Radius",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Ulugh Beg-Observatorium – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Ulugh_Beg-Observatorium"
+          }
+        }
+      ],
+      "source": {
+        "title": "Jantar Mantar (Jaipur) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Jantar_Mantar_(Jaipur)"
+      }
+    },
+    {
+      "id": "2026-12-07-1",
+      "category": "orte",
+      "title": "Dallol",
+      "text": "Dallol liegt in der äthiopischen Danakil-Senke unterhalb des Meeresspiegels. In der früheren Bergbausiedlung maß man zwischen 1960 und 1966 eine Jahresmitteltemperatur von rund 34 Grad, ein Rekord für einen bewohnten Ort. Aus dem Salzboden sprudeln heiße, extrem saure Quellen, deren Wasser teils einen pH-Wert unter 1 hat. Schwefel und Eisensalze färben die Terrassen gelb, grün und rostrot. In der Nähe schlagen Afar-Arbeiter Salzplatten von Hand aus dem Boden, die traditionell mit Kamelkarawanen ins Hochland gebracht werden.",
+      "children": [
+        {
+          "id": "2026-12-07-1-0",
+          "title": "Geld aus Salz und Silber",
+          "text": "Die Salzplatten aus der Danakil-Senke waren lange mehr als Würze. Als „Amole“ dienten genormte Salzbarren im äthiopischen Hochland bis ins 20. Jahrhundert als Kleingeld. Größere Summen zahlte man mit dem Maria-Theresien-Taler, einer österreichischen Silbermünze, der Händler rund ums Rote Meer vertrauten. Deshalb prägte Wien sie nach dem Tod der Kaiserin weiter, stets mit der Jahreszahl 1780, und bis heute werden Nachprägungen mit diesem Datum hergestellt.",
+          "hook": "mit Kamelkarawanen ins Hochland gebracht",
+          "children": [
+            {
+              "id": "2026-12-07-1-0-0",
+              "title": "Vom Tal zum Dollar",
+              "text": "Das Wort „Taler“ führt in ein böhmisches Bergtal: Ab 1520 prägten die Grafen Schlick in Joachimsthal große Silbermünzen, die bald kurz „Joachimsthaler“ hießen. Aus „Taler“ wurde im Niederländischen „daalder“ und im Englischen „dollar“. Jahrhunderte später interessierte sich Marie Curie für die Abfälle derselben Gruben, denn die dortige Pechblende enthielt Uran. Gemeinsam mit Pierre Curie entdeckte sie darin die Elemente Polonium und Radium, später gewann sie aus Joachimsthaler Rückständen Radium.",
+              "hook": "Maria-Theresien-Taler",
+              "children": [],
+              "source": {
+                "title": "Joachimstaler – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joachimstaler"
+              }
+            },
+            {
+              "id": "2026-12-07-1-0-1",
+              "title": "Ein Hafen namens Mokka",
+              "text": "Einer der wichtigsten Häfen am Roten Meer war lange Mokka im Jemen, über den im 17. Jahrhundert ein Großteil des Kaffees nach Europa gelangte und dem der Name „Mokka“ verdankt. Um das jemenitische Monopol zu brechen, brachten die Niederländer Kaffeepflanzen nach Java und in den Botanischen Garten von Amsterdam. Ein Bäumchen von dort schenkten sie 1714 Ludwig XIV. Ein Ableger soll um 1720 nach Martinique gelangt sein. Der Legende nach teilte der Offizier Gabriel de Clieu unterwegs sein knappes Trinkwasser mit der Pflanze.",
+              "hook": "Händler rund ums Rote Meer",
+              "children": [],
+              "source": {
+                "title": "Mokka (Stadt) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mokka_(Stadt)"
+              }
+            },
+            {
+              "id": "2026-12-07-1-0-2",
+              "title": "Salz im Gehalt",
+              "text": "Die Verbindung von Salz und Lohn steckt auch im Wort „Salär“: Es geht auf das lateinische „salarium“ zurück, abgeleitet von „sal“, Salz. Die beliebte Erzählung, römische Legionäre seien in Salz bezahlt worden, ist allerdings nicht belegt. Wahrscheinlich bezeichnete salarium eine Geldzahlung, deren Name an Salz erinnert, womöglich weil sie ursprünglich für den Salzkauf gedacht war. Wie wichtig Salz für Rom war, zeigt ein Straßenname: Die Via Salaria, eine der ältesten Straßen der Stadt, ist nach dem Salz benannt, das über sie transportiert wurde.",
+              "hook": "genormte Salzbarren",
+              "children": [],
+              "source": {
+                "title": "Salär – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sal%C3%A4r"
+              }
+            }
+          ],
+          "source": {
+            "title": "Maria-Theresien-Taler – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Maria-Theresien-Taler"
+          }
+        },
+        {
+          "id": "2026-12-07-1-1",
+          "title": "Das p aus der Brauerei",
+          "text": "Den pH-Wert, mit dem sich Dallols Säure beziffern lässt, führte 1909 ein Chemiker im Umfeld einer Brauerei ein: Søren Sørensen leitete die Chemie-Abteilung des Carlsberg-Laboratoriums in Kopenhagen. Er untersuchte Enzyme und Eiweiße und brauchte eine handliche Zahl für die Konzentration von Wasserstoffionen. Seine Lösung war ein negativer Zehnerlogarithmus, deshalb bedeutet jeder Schritt auf der Skala einen Faktor zehn. Wofür das kleine p steht, ist bis heute strittig, genannt werden etwa „Potenz“ oder „puissance“.",
+          "hook": "einen pH-Wert unter 1",
+          "children": [
+            {
+              "id": "2026-12-07-1-1-0",
+              "title": "Die Hefe aus Patagonien",
+              "text": "Die Brauerei hinter Sørensens Labor hatte schon vorher Biergeschichte geschrieben: 1883 züchtete Emil Christian Hansen bei Carlsberg erstmals eine reine Hefekultur aus einer einzigen Zelle. Damit ließen sich Fehlgärungen vermeiden, die ganze Sude verderben konnten, und Carlsberg gab die Hefe ohne Patent an andere Brauereien weiter. Woher die Lagerhefe ursprünglich stammt, blieb lange ein Rätsel. 2011 fanden Forscher einen ihrer wilden Elternteile, Saccharomyces eubayanus, an Südbuchen in Patagonien.",
+              "hook": "im Umfeld einer Brauerei",
+              "children": [],
+              "source": {
+                "title": "Saccharomyces carlsbergensis – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Saccharomyces_carlsbergensis"
+              }
+            },
+            {
+              "id": "2026-12-07-1-1-1",
+              "title": "Stickstoff statt Eiweiß",
+              "text": "Sørensens Vorgänger an der Spitze der Chemie-Abteilung war Johan Kjeldahl, der 1883 ein Verfahren zur Stickstoffbestimmung vorstellte. Weil Eiweiße recht gleichmäßig Stickstoff enthalten, rechnet man aus dem gemessenen Stickstoff den Proteingehalt hoch. Die Methode ist bis heute ein Standard in Lebensmittellaboren. Genau diese Abkürzung nutzten Betrüger in China aus, die 2008 stickstoffreiches Melamin in Milch und Babynahrung mischten. Hunderttausende Kinder erkrankten, mehrere starben, und die Tests hatten scheinbar einwandfreies Eiweiß gemessen.",
+              "hook": "leitete die Chemie-Abteilung",
+              "children": [],
+              "source": {
+                "title": "Kjeldahlsche Stickstoffbestimmung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kjeldahlsche_Stickstoffbestimmung"
+              }
+            },
+            {
+              "id": "2026-12-07-1-1-2",
+              "title": "Sterne im Minusbereich",
+              "text": "Nicht nur die pH-Skala rechnet mit einem negativen Logarithmus: Auch bei der Helligkeit von Sternen bedeuten kleinere Zahlen mehr. Die Einteilung in sechs Größenklassen stammt aus der Antike und ist in Ptolemäus’ Almagest überliefert. 1856 machte der Astronom Norman Pogson sie exakt: Fünf Größenklassen entsprechen dem Faktor 100, ein Schritt also etwa 2,5. Für die hellsten Himmelskörper reichte die alte Skala nicht aus, deshalb wurde sie ins Negative verlängert. Die Sonne liegt bei rund minus 27.",
+              "hook": "ein negativer Zehnerlogarithmus",
+              "children": [],
+              "source": {
+                "title": "Scheinbare Helligkeit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Scheinbare_Helligkeit"
+              }
+            }
+          ],
+          "source": {
+            "title": "PH-Wert – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/PH-Wert"
+          }
+        },
+        {
+          "id": "2026-12-07-1-2",
+          "title": "Wo Afrika auseinanderreißt",
+          "text": "Dass die Danakil-Senke unterhalb des Meeresspiegels liegt, hat einen tektonischen Grund: Im Afar-Dreieck driften die Nubische, die Somalische und die Arabische Platte auseinander, und das Land dazwischen sinkt ab. Wie schnell das gehen kann, zeigte sich im September 2005 am Vulkan Dabbahu, wo Magma in die Kruste drang und sich innerhalb weniger Tage ein rund 60 Kilometer langer Riss öffnete. Geologen sehen hier einen Ozean im Entstehen. In einigen Millionen Jahren könnte das Rote Meer die Senke fluten.",
+          "hook": "unterhalb des Meeresspiegels",
+          "children": [
+            {
+              "id": "2026-12-07-1-2-0",
+              "title": "Lucy und der Asteroid",
+              "text": "Im Afar-Dreieck legen Absenkung und Erosion uralte Sedimente frei und damit auch Fossilien. 1974 fanden Donald Johanson und Tom Gray bei Hadar das rund 3,2 Millionen Jahre alte Teilskelett eines Australopithecus afarensis. Sie benannten es nach dem Beatles-Song „Lucy in the Sky with Diamonds“, der im Lager lief. In Äthiopien heißt sie Dinkinesh, „du bist wunderbar“. 2023 flog die NASA-Sonde Lucy an einem Asteroiden namens Dinkinesh vorbei und entdeckte dort einen kleinen Mond.",
+              "hook": "Im Afar-Dreieck driften",
+              "children": [],
+              "source": {
+                "title": "Lucy (Raumsonde) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lucy_(Raumsonde)"
+              }
+            },
+            {
+              "id": "2026-12-07-1-2-1",
+              "title": "Ein Parlament im Riss",
+              "text": "Wie ein Ozean im Entstehen weiterwächst, zeigt Island, wo der Mittelatlantische Rücken aus dem Meer ragt. In Þingvellir driften die Nordamerikanische und die Eurasische Platte um etwa zwei Zentimeter pro Jahr auseinander. In der Spalte Silfra tauchen Besucher in Gletscherwasser, das jahrzehntelang durch Lavagestein gesickert ist. Die Sicht reicht oft über 100 Meter weit. Ausgerechnet in diesem Grabenbruch tagte ab etwa 930 das Althing, eine der ältesten Volksversammlungen der Welt.",
+              "hook": "einen Ozean im Entstehen",
+              "children": [],
+              "source": {
+                "title": "Þingvellir – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%9Eingvellir"
+              }
+            },
+            {
+              "id": "2026-12-07-1-2-2",
+              "title": "Ein Meer voller Rätsel",
+              "text": "Das Rote Meer, das die Senke eines Tages fluten könnte, ist selbst ein junger Ozean. Es öffnet sich seit etwa 25 bis 30 Millionen Jahren. Weil viel verdunstet und kein Fluss dauerhaft hineinmündet, zählt es mit rund 40 Promille Salzgehalt zu den salzigsten Meeren der Welt. Woher sein Name stammt, ist umstritten. Manche verweisen auf rötliche Algenblüten, andere auf ein altes Farbsystem für Himmelsrichtungen: Rot stand für Süden, Schwarz für Norden – wie beim Schwarzen Meer.",
+              "hook": "das Rote Meer die Senke",
+              "children": [],
+              "source": {
+                "title": "Rotes Meer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Rotes_Meer"
+              }
+            }
+          ],
+          "source": {
+            "title": "Afar-Dreieck – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Afar-Dreieck"
+          }
+        }
+      ],
+      "source": {
+        "title": "Dallol – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Dallol"
+      }
+    },
+    {
+      "id": "2026-12-07-2",
+      "category": "kultur",
+      "title": "Der Nussknacker",
+      "text": "Nussknacker gab es schon lange, doch als Urvater des gedrechselten Modells aus dem Erzgebirge gilt Wilhelm Friedrich Füchtner aus Seiffen, der ihn um 1870 entwarf. Die grimmigen Könige, Soldaten und Gendarmen nahmen die Obrigkeit auf die Schippe, die hier für das Volk die harten Nüsse knacken musste. Weltberühmt wurde die Figur durch E. T. A. Hoffmanns Märchen „Nussknacker und Mausekönig“ von 1816. Daraus machte Tschaikowsky ein Ballett, das 1892 in Sankt Petersburg uraufgeführt wurde.",
+      "children": [
+        {
+          "id": "2026-12-07-2-0",
+          "title": "Seiffen: Erst Zinn, dann Holz",
+          "text": "Bevor Seiffen für Holzfiguren bekannt wurde, lebte der Ort vom Zinn: Sein Name geht auf das „Seifen“ zurück, das Auswaschen von Zinnerz aus dem Sand der Bäche. Schon im 18. Jahrhundert drechselten Bergleute nebenbei Spielzeug, und als der Bergbau im 19. Jahrhundert endete, wurde daraus der Haupterwerb. In dieser Zeit entstand das Reifendrehen, eine fast nur hier gepflegte Technik: Man dreht einen Holzring, dessen Querschnitt das Profil eines Tieres zeigt, und spaltet ihn dann in viele gleiche Figuren.",
+          "hook": "Wilhelm Friedrich Füchtner aus Seiffen",
+          "children": [
+            {
+              "id": "2026-12-07-2-0-0",
+              "title": "Die Zinnpest",
+              "text": "Das Zinn, von dem Seiffen lebte, hat eine heimtückische Eigenschaft: Unterhalb von 13,2 Grad Celsius kann sich das glänzende Metall langsam in graues, pulvriges Zinn verwandeln. Dabei wächst sein Volumen um rund ein Viertel, es blüht auf und zerbröselt. Früher litten darunter Orgelpfeifen in kalten Kirchen. Dass Napoleons Armee 1812 an zerfallenden Zinnknöpfen scheiterte, gilt dagegen als Legende. Aktuell wurde das Problem wieder, als die EU 2006 Blei im Lot verbot und Elektronik plötzlich auf fast reines Zinn setzte.",
+              "hook": "lebte der Ort vom Zinn",
+              "children": [],
+              "source": {
+                "title": "Zinnpest – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Zinnpest"
+              }
+            },
+            {
+              "id": "2026-12-07-2-0-1",
+              "title": "Rheingold aus der Kiesgrube",
+              "text": "Was die Seiffener aus dem Bachsand wuschen, nennen Geologen bis heute Seifenlagerstätten: Anreicherungen schwerer Minerale in Flusssedimenten. Auch der Oberrhein ist eine solche Seife, nur führt er feinste Goldflitter. Jahrhundertelang wuschen Goldwäscher sie aus dem Kies, und im 18. und 19. Jahrhundert wurden daraus eigene Rheingold-Dukaten geprägt. Heute fällt das Gold als Nebenprodukt in Kieswerken an, etwa in Rheinzabern in der Pfalz. Der Schatz der Nibelungen dagegen bleibt eine Sage.",
+              "hook": "aus dem Sand der Bäche",
+              "children": [],
+              "source": {
+                "title": "Rheingold (Goldwäsche) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Rheingold_(Goldw%C3%A4sche)"
+              }
+            },
+            {
+              "id": "2026-12-07-2-0-2",
+              "title": "Lichterbogen der Bergleute",
+              "text": "Die Bergleute des Erzgebirges prägten nicht nur das Spielzeug, sondern auch das Weihnachtslicht der Region. Der älteste bekannte Schwibbogen stammt von 1740 aus Johanngeorgenstadt; der Bergschmied Johann Teller hatte ihn aus Eisen geschmiedet. Oft heißt es, der Bogen stelle das Mundloch eines Stollens dar, belegt ist diese Deutung aber nicht. Der Name kommt aus der Baukunst: Ein Schwibbogen ist eigentlich ein Bogen, der frei zwischen zwei Mauern gespannt ist und gleichsam schwebt.",
+              "hook": "Bergleute nebenbei Spielzeug",
+              "children": [],
+              "source": {
+                "title": "Erzgebirgischer Schwibbogen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Erzgebirgischer_Schwibbogen"
+              }
+            }
+          ],
+          "source": {
+            "title": "Seiffen/Erzgeb. – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Seiffen/Erzgeb."
+          }
+        },
+        {
+          "id": "2026-12-07-2-1",
+          "title": "Der Richter, der Spuk schrieb",
+          "text": "Der Autor von „Nussknacker und Mausekönig“ war im Hauptberuf Jurist: Ernst Theodor Amadeus Hoffmann arbeitete als Richter am Berliner Kammergericht. Seinen dritten Vornamen Wilhelm ersetzte er aus Verehrung für Mozart durch Amadeus, und er komponierte selbst, etwa die Oper „Undine“. In der Erzählung „Meister Floh“ verspottete er Karl Albert von Kamptz, einen führenden Beamten der Demagogenverfolgung. Das brachte ihm 1822 ein Disziplinarverfahren ein, das erst mit seinem Tod im selben Jahr endete.",
+          "hook": "E. T. A. Hoffmanns Märchen",
+          "children": [
+            {
+              "id": "2026-12-07-2-1-0",
+              "title": "Der Fluch der Undine",
+              "text": "Hoffmanns Oper „Undine“ folgt Fouqués Novelle über einen Wassergeist, der durch die Ehe mit einem Ritter eine Seele bekommt. In Jean Giraudoux' Drama „Ondine“ von 1939 wird der untreue Ritter so bestraft, dass er nur noch atmen kann, wenn er bewusst daran denkt. Danach benannten Mediziner 1962 den „Undine-Fluch“: Bei Betroffenen setzt die Atmung im Schlaf aus. Die angeborene Form geht meist auf Mutationen im Gen PHOX2B zurück, und viele Erkrankte müssen deshalb jede Nacht beatmet werden.",
+              "hook": "die Oper „Undine“",
+              "children": [],
+              "source": {
+                "title": "Undine-Syndrom – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Undine-Syndrom"
+              }
+            },
+            {
+              "id": "2026-12-07-2-1-1",
+              "title": "Das Gericht am Kleistpark",
+              "text": "Das Kammergericht, an dem Hoffmann Recht sprach, wird bereits 1468 erwähnt und gilt als ältestes noch bestehendes Gericht Deutschlands. In seinem heutigen Sitz am Schöneberger Kleistpark führte der Volksgerichtshof 1944 die Schauprozesse gegen die Verschwörer des 20. Juli. Nach dem Krieg zog der Alliierte Kontrollrat ins Gebäude, und 1971 unterzeichneten die vier Siegermächte hier das Berlin-Abkommen. Die Richter kehrten erst 1997 zurück, mehr als ein halbes Jahrhundert nach ihrem Auszug.",
+              "hook": "am Berliner Kammergericht",
+              "children": [],
+              "source": {
+                "title": "Kammergericht – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kammergericht"
+              }
+            },
+            {
+              "id": "2026-12-07-2-1-2",
+              "title": "Wolfgang Amadè",
+              "text": "Hoffmann ehrte Mozart mit einem Namen, den der Komponist selbst kaum benutzt hat. Getauft wurde Mozart 1756 als Joannes Chrysostomus Wolfgangus Theophilus. Den griechischen Namen Theophilus schrieb er meist als „Gottlieb“ oder als französisches „Amadè“, nur gelegentlich scherzhaft als „Amadeus“. Die lateinische Form setzte sich erst nach seinem Tod durch. Weltberühmt machte sie Miloš Formans Film „Amadeus“ von 1984, der acht Oscars gewann. Er verbreitete zugleich die Legende, Salieri sei aus Neid schuld an Mozarts Tod gewesen, für die es keinerlei Belege gibt.",
+              "hook": "aus Verehrung für Mozart",
+              "children": [],
+              "source": {
+                "title": "Wolfgang Amadeus Mozart – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+              }
+            }
+          ],
+          "source": {
+            "title": "E. T. A. Hoffmann – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/E._T._A._Hoffmann"
+          }
+        },
+        {
+          "id": "2026-12-07-2-2",
+          "title": "Tschaikowskys geheime Celesta",
+          "text": "Für sein Ballett holte Tschaikowsky ein Instrument nach Russland, das kaum jemand kannte: die Celesta, die der Pariser Instrumentenbauer Auguste Mustel 1886 patentieren ließ. Ihr glockenheller Klang entsteht, wenn filzbezogene Hämmer auf Stahlplatten über hölzernen Resonatoren schlagen. Tschaikowsky bat seinen Verleger, das Instrument geheim zu halten, damit Rimski-Korsakow oder Glasunow es nicht vor ihm verwendeten. Berühmt wurde die Celesta schließlich durch den „Tanz der Zuckerfee“.",
+          "hook": "Tschaikowsky ein Ballett",
+          "children": [
+            {
+              "id": "2026-12-07-2-2-0",
+              "title": "Glasunows Unglücksabend",
+              "text": "Glasunow, dem Tschaikowsky die Celesta nicht gönnen wollte, dirigierte 1897 in Sankt Petersburg die Uraufführung von Rachmaninows erster Sinfonie, und der Abend wurde zum Debakel. Rachmaninows Frau deutete später an, Glasunow sei betrunken gewesen. Belegt ist das nicht. Der junge Komponist stürzte in eine Krise und schrieb rund drei Jahre lang kaum etwas. Herausgeholfen hat ihm unter anderem der Arzt Nikolai Dahl, der mit Hypnose arbeitete. Ihm widmete Rachmaninow sein berühmtes zweites Klavierkonzert.",
+              "hook": "Rimski-Korsakow oder Glasunow",
+              "children": [],
+              "source": {
+                "title": "1. Sinfonie (Rachmaninow) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/1._Sinfonie_(Rachmaninow)"
+              }
+            },
+            {
+              "id": "2026-12-07-2-2-1",
+              "title": "Die Fee aus Zuckerguss",
+              "text": "Im Original heißt die Zuckerfee „Fée Dragée“, benannt nach der Dragée, einer Mandel in einer harten Zuckerhülle. Als Hauptstadt dieser Süßigkeit gilt Verdun in Lothringen. Der Legende nach soll dort schon im 13. Jahrhundert ein Apotheker Mandeln in Zucker gehüllt haben, damit sie länger halten. Die Firma Braquier stellt sie dort seit 1783 her. So steht der Name Verdun für eine der blutigsten Schlachten des Ersten Weltkriegs und zugleich für Zuckermandeln, die man in Frankreich traditionell zu Hochzeiten und Taufen verschenkt.",
+              "hook": "Tanz der Zuckerfee",
+              "children": [],
+              "source": {
+                "title": "Eat like a local in France – Dragées de Verdun (Connexion France)",
+                "url": "https://www.connexionfrance.com/magazine/eat-like-a-local-in-france-dragees-de-verdun/744198"
+              }
+            },
+            {
+              "id": "2026-12-07-2-2-2",
+              "title": "Glöckchen des Grauens",
+              "text": "Ihr glockenheller Klang kann auch unheimlich wirken: 1936 schrieb Béla Bartók für den Basler Dirigenten Paul Sacher seine „Musik für Saiteninstrumente, Schlagzeug und Celesta“. Dort klingt die Celesta fahl und gespenstisch. Stanley Kubrick verwendete das Werk 1980 in seinem Horrorfilm „Shining“. Als John Williams 2001 einen Klang für die Zauberwelt von „Harry Potter“ suchte, ließ er „Hedwig’s Theme“ ebenfalls mit der Celesta beginnen. Dasselbe Instrument steht also für Zuckerfeen, Zauberer und das Grauen in einem Berghotel.",
+              "hook": "Ihr glockenheller Klang",
+              "children": [],
+              "source": {
+                "title": "Musik für Saiteninstrumente, Schlagzeug und Celesta – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Musik_f%C3%BCr_Saiteninstrumente,_Schlagzeug_und_Celesta"
+              }
+            }
+          ],
+          "source": {
+            "title": "Celesta – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Celesta"
+          }
+        }
+      ],
+      "source": {
+        "title": "Nussknacker – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Nussknacker"
+      }
+    }
+  ]
+}
