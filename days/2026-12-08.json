@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-06T00:38:46.822Z",
+  "topics": [
+    {
+      "id": "2026-12-08-0",
+      "category": "natur",
+      "title": "Die Periodischen Zikaden",
+      "text": "Periodische Zikaden der Gattung Magicicada leben 13 oder 17 Jahre lang im Boden im Osten Nordamerikas und saugen dort Saft aus Baumwurzeln. Dann schlüpfen sie fast gleichzeitig zu Millionen, sobald der Boden etwa 18 Grad warm ist. So viele auf einmal können ihre Fressfeinde gar nicht alle fressen. Dass beide Zyklen Primzahlen sind, könnte sie vor Räubern mit kürzeren Zyklen schützen, das ist aber umstritten. 2024 schlüpften die Bruten XIII und XIX erstmals seit 1803 wieder gleichzeitig.",
+      "children": [
+        {
+          "id": "2026-12-08-0-0",
+          "title": "Jagd auf die größte Primzahl",
+          "text": "Auch Mathematiker jagen Primzahlen, allerdings in ganz anderen Größenordnungen als 13 und 17. Die größte bekannte ist seit Oktober 2024 die Mersenne-Primzahl 2^136.279.841 − 1 mit mehr als 41 Millionen Stellen. Gefunden hat sie Luke Durant, ein ehemaliger Nvidia-Mitarbeiter, der dafür Tausende Grafikprozessoren in Cloud-Rechenzentren nutzte. Damit gelang dem Freiwilligenprojekt GIMPS, das seit 1996 nach solchen Zahlen sucht, erstmals ein Rekord mit Grafikchips statt mit gewöhnlichen Prozessoren.",
+          "hook": "beide Zyklen Primzahlen sind",
+          "children": [
+            {
+              "id": "2026-12-08-0-0-0",
+              "title": "Der Mönch und die Tafel",
+              "text": "Ihren Namen haben die Mersenne-Primzahlen vom französischen Mönch Marin Mersenne. Im 17. Jahrhundert stand er von Paris aus im Briefwechsel mit Gelehrten wie Descartes und Fermat, lange bevor es Fachzeitschriften gab. 1644 listete er auf, für welche Exponenten bis 257 die Zahl 2^n − 1 eine Primzahl ergibt, und irrte sich mehrfach. 1903 rechnete Frank Nelson Cole auf einer Tagung in New York wortlos an der Tafel vor, dass Mersennes 2^67 − 1 in zwei Faktoren zerfällt. Überliefert ist, dass er dafür drei Jahre lang seine Sonntage geopfert hatte.",
+              "hook": "die Mersenne-Primzahl",
+              "children": [],
+              "source": {
+                "title": "Mersenne-Zahl – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mersenne-Zahl"
+              }
+            },
+            {
+              "id": "2026-12-08-0-0-1",
+              "title": "Vom Spiel zur KI",
+              "text": "Gebaut wurden Grafikprozessoren eigentlich für Videospiele, denn sie berechnen Tausende Bildpunkte gleichzeitig statt nacheinander. Mit der Plattform CUDA machte Nvidia diese Rechenkraft 2007 für beliebige Aufgaben nutzbar. 2012 trainierte Alex Krizhevsky in Toronto das Bilderkennungsnetz AlexNet auf nur zwei Spielegrafikkarten vom Typ GeForce GTX 580 und gewann damit den ImageNet-Wettbewerb mit großem Abstand. Dieser Sieg gilt als Startschuss des heutigen KI-Booms, und der beruht damit im Kern auf Technik für Computerspiele.",
+              "hook": "Tausende Grafikprozessoren",
+              "children": [],
+              "source": {
+                "title": "AlexNet – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/AlexNet"
+              }
+            },
+            {
+              "id": "2026-12-08-0-0-2",
+              "title": "Der verschlafene Rekord",
+              "text": "Beim Freiwilligenprojekt GIMPS prüfen Computer auf der ganzen Welt im Hintergrund Zahlen, ohne dass ihre Besitzer etwas tun müssen. Was das bedeutet, zeigte sich Anfang 2016. Ein Rechner von Curtis Cooper an der University of Central Missouri hatte die damals größte bekannte Primzahl bereits im September 2015 gefunden, aber wegen eines Fehlers wurde die Benachrichtigung nie verschickt. Erst im Januar 2016 fiel der Fund bei einer Routineprüfung auf. Als Entdeckungsdatum zählt nach den GIMPS-Regeln trotzdem der Tag, an dem ein Mensch das Ergebnis bemerkt.",
+              "hook": "Freiwilligenprojekt GIMPS",
+              "children": [],
+              "source": {
+                "title": "GIMPS – Mersenne Prime 2^74207281-1",
+                "url": "https://www.mersenne.org/primes/?press=M74207281"
+              }
+            }
+          ],
+          "source": {
+            "title": "Great Internet Mersenne Prime Search – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Great_Internet_Mersenne_Prime_Search"
+          }
+        },
+        {
+          "id": "2026-12-08-0-1",
+          "title": "Bambus, Ratten, Rebellion",
+          "text": "Mit demselben Trick, Fressfeinde durch schiere Masse zu überfordern, schützt der Bambus Melocanna baccifera seine Samen: Im indischen Mizoram blüht er nur etwa alle 48 Jahre, dann aber großflächig zugleich. Die Samenflut lässt die Rattenbestände explodieren, und sind die Samen aufgebraucht, fallen die Tiere über die Felder her. Diese Plage namens Mautam löste 1959 eine Hungersnot aus. Die Wut über die schleppende Hilfe trug zum Aufstand der Mizo National Front von 1966 bei.",
+          "hook": "können ihre Fressfeinde gar nicht alle fressen",
+          "children": [
+            {
+              "id": "2026-12-08-0-1-0",
+              "title": "Bambus mit 120-Jahres-Uhr",
+              "text": "Gegen den japanischen Madake-Bambus Phyllostachys bambusoides wirken 48 Jahre kurz: Laut chinesischen und japanischen Aufzeichnungen blüht er nur etwa alle 120 Jahre. Bei seiner letzten Blüte in den späten 1960er-Jahren blühten Pflanzen desselben Ursprungs fast gleichzeitig in Japan, England, Russland und den USA, Tausende Kilometer voneinander entfernt. Nach der Blüte sterben die Halme ab. Der Bambus folgt also offenbar einer inneren Uhr statt dem Wetter, und wie sie über ein Jahrhundert hinweg zählt, weiß bis heute niemand.",
+              "hook": "blüht er nur etwa alle 48 Jahre",
+              "children": [],
+              "source": {
+                "title": "Phyllostachys bambusoides – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Phyllostachys_bambusoides"
+              }
+            },
+            {
+              "id": "2026-12-08-0-1-1",
+              "title": "Der Tempel der Ratten",
+              "text": "In Mizoram gelten Ratten als Plage. Im Karni-Mata-Tempel in Deshnoke im indischen Rajasthan werden sie dagegen gefüttert und verehrt. Rund 20.000 Tiere leben dort. Nach der Legende sind sie die wiedergeborenen Angehörigen der Heiligen Karni Mata und heißen deshalb „Kabbas“, kleine Kinder. Pilger essen und trinken, woran zuvor Ratten genascht haben, denn das gilt als Segen. Wer eine der wenigen weißen Ratten erblickt, hat besonderes Glück: Sie gelten als Verkörperung der Heiligen selbst.",
+              "hook": "lässt die Rattenbestände explodieren",
+              "children": [],
+              "source": {
+                "title": "Karni Mata temple rats – BBC Wildlife (Discover Wildlife)",
+                "url": "https://www.discoverwildlife.com/people/karni-mata-temple-rats"
+              }
+            },
+            {
+              "id": "2026-12-08-0-1-2",
+              "title": "Bomben auf Aizawl",
+              "text": "Auf den Aufstand der Mizo National Front reagierte Indien drastisch: Im März 1966 griffen Kampfflugzeuge der Luftwaffe die Stadt Aizawl an. Das gilt als einziger Luftangriff Indiens auf eigenes Staatsgebiet. Es folgten rund zwei Jahrzehnte Guerillakrieg, in denen ganze Dörfer zwangsumgesiedelt wurden. 1986 schlossen Regierung und Rebellen das Mizo-Abkommen, und Rebellenführer Laldenga wurde Regierungschef. Mizoram wurde 1987 zum Bundesstaat und gilt heute als einer der friedlichsten Indiens.",
+              "hook": "Aufstand der Mizo National Front von 1966",
+              "children": [],
+              "source": {
+                "title": "Bombing of Aizawl – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Bombing_of_Aizawl"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mautam – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mautam"
+          }
+        },
+        {
+          "id": "2026-12-08-0-2",
+          "title": "Das Schnäppchen von 1803",
+          "text": "Im Jahr, in dem die beiden Bruten zuletzt gemeinsam schlüpften, kauften die USA Frankreich das Louisiana-Territorium ab. Für rund 15 Millionen Dollar bekamen sie etwa 2,1 Millionen Quadratkilometer, darunter das heutige Missouri und Arkansas, wo die Brut XIX lebt. Napoleon verkaufte, weil sein Feldzug gegen die Revolution in Haiti gescheitert war und er Geld für den Krieg gegen Großbritannien brauchte. Dabei hatte Frankreich das Gebiet erst 1800 von Spanien zurückbekommen.",
+          "hook": "erstmals seit 1803",
+          "children": [
+            {
+              "id": "2026-12-08-0-2-0",
+              "title": "Haitis Preis der Freiheit",
+              "text": "Die Revolution in Haiti, an der Napoleons Truppen scheiterten, führte 1804 zum ersten Staat, der aus einem erfolgreichen Sklavenaufstand hervorging. Frankreich erkannte ihn erst 1825 an, gegen Geld: Unter Androhung von Kriegsschiffen verlangte Karl X. 150 Millionen Francs für die enteigneten Pflanzer, später gesenkt auf 90 Millionen. Haiti musste dafür Kredite aufnehmen, erst bei französischen, später bei US-Banken, und zahlte bis 1947. Die Nachfahren der Versklavten zahlten also rund 120 Jahre lang für ihre Freiheit.",
+              "hook": "Feldzug gegen die Revolution in Haiti",
+              "children": [],
+              "source": {
+                "title": "Haitian independence debt – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Haitian_independence_debt"
+              }
+            },
+            {
+              "id": "2026-12-08-0-2-1",
+              "title": "Königreich als Wechselgeld",
+              "text": "Zurück bekam Frankreich Louisiana im geheimen Vertrag von San Ildefonso, und Spanien ließ sich dafür mit einem Königreich bezahlen, das es vorher gar nicht gab. Napoleon schuf 1801 in der Toskana das Königreich Etrurien, benannt nach den antiken Etruskern, für Ludwig von Bourbon-Parma, den Schwiegersohn des spanischen Königs. Ludwig starb schon 1803, im Jahr des Louisiana-Verkaufs. 1807 strich Napoleon das Kunstkönigreich wieder von der Landkarte. Es hatte nur sechs Jahre bestanden, also kürzer, als eine Zikade im Boden wartet.",
+              "hook": "erst 1800 von Spanien zurückbekommen",
+              "children": [],
+              "source": {
+                "title": "Königreich Etrurien – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Etrurien"
+              }
+            },
+            {
+              "id": "2026-12-08-0-2-2",
+              "title": "Napoleons britische Bank",
+              "text": "Die rund 15 Millionen Dollar hatten die USA gar nicht in bar: Sie zahlten großteils mit Staatsanleihen, die das Londoner Bankhaus Barings zusammen mit Hope & Co. aus Amsterdam übernahm und Frankreich auszahlte. So half eine britische Bank, Napoleons Kriegskasse gegen Großbritannien zu füllen. Barings stieg zu einer der mächtigsten Banken des 19. Jahrhunderts auf. 1995 brach sie zusammen, weil der Händler Nick Leeson in Singapur rund 800 Millionen Pfund verspekuliert hatte. Der Käufer ING zahlte dafür ein Pfund.",
+              "hook": "rund 15 Millionen Dollar",
+              "children": [],
+              "source": {
+                "title": "Barings Bank – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Barings_Bank"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kauf Louisianas – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kauf_Louisianas"
+          }
+        }
+      ],
+      "source": {
+        "title": "Magicicada – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Magicicada"
+      }
+    },
+    {
+      "id": "2026-12-08-1",
+      "category": "technik",
+      "title": "Die Eiserne Lunge",
+      "text": "Die Eiserne Lunge ist ein luftdichter Metalltank. Unterdruck in seinem Inneren weitet den Brustkorb gelähmter Patienten und übernimmt so das Atmen. Philip Drinker und Louis Agassiz Shaw setzten sie 1928 in Boston erstmals ein, kurz darauf baute John Haven Emerson eine deutlich billigere Version. In den Polio-Epidemien der 1950er-Jahre füllten die Tanks ganze Krankensäle. Der Amerikaner Paul Alexander erkrankte 1952 als Sechsjähriger, war über 70 Jahre auf seine Eiserne Lunge angewiesen, wurde Anwalt und starb 2024.",
+      "children": [
+        {
+          "id": "2026-12-08-1-0",
+          "title": "Pferde gegen das Vakuum",
+          "text": "Mit Unterdruck experimentierte schon im 17. Jahrhundert Otto von Guericke, Bürgermeister von Magdeburg, der eine der ersten Luftpumpen baute. 1654 führte er seine Vakuumversuche auf dem Reichstag in Regensburg vor. Berühmt wurden die Magdeburger Halbkugeln: zwei Kupferschalen, die nach dem Abpumpen der Luft selbst 16 Pferde kaum auseinanderbrachten. Dahinter steckt kein Sog, sondern der äußere Luftdruck, der mit rund einem Kilogramm pro Quadratzentimeter auf die Schalen drückt.",
+          "hook": "Unterdruck in seinem Inneren",
+          "children": [
+            {
+              "id": "2026-12-08-1-0-0",
+              "title": "Ein Stadtrecht für den Osten",
+              "text": "Als Bürgermeister von Magdeburg stand Guericke einer Stadt vor, deren Recht weit über Deutschland hinaus galt. Das Magdeburger Stadtrecht wurde im Mittelalter an Hunderte Städte in Polen, Litauen und der Ukraine verliehen, und manche schickten ihre Rechtsfragen direkt an den Magdeburger Schöffenstuhl. Kiew erhielt es Ende des 15. Jahrhunderts und verlor es erst 1835 unter Zar Nikolaus I. Bis heute steht am Ufer des Dnipro eine Säule, die an das Recht einer Stadt an der Elbe erinnert.",
+              "hook": "Bürgermeister von Magdeburg",
+              "children": [],
+              "source": {
+                "title": "Magdeburger Recht – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Magdeburger_Recht"
+              }
+            },
+            {
+              "id": "2026-12-08-1-0-1",
+              "title": "Der Reichstag ohne Ende",
+              "text": "Der Reichstag in Regensburg von 1653/54, vor dem Guericke experimentierte, ging noch nach einigen Monaten auseinander. Ganz anders der nächste, der 1663 wegen der Türkengefahr zusammentrat: Er löste sich nie mehr auf und tagte als „Immerwährender Reichstag“ über 140 Jahre im Alten Rathaus. Statt Fürsten verhandelten dort längst ihre Gesandten. Formell geschlossen wurde er nie, er verlor 1806 einfach sein Reich, als Franz II. die Kaiserkrone niederlegte.",
+              "hook": "Reichstag in Regensburg",
+              "children": [],
+              "source": {
+                "title": "Immerwährender Reichstag – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Immerw%C3%A4hrender_Reichstag"
+              }
+            },
+            {
+              "id": "2026-12-08-1-0-2",
+              "title": "Das Pferd im Motorblock",
+              "text": "Pferde dienten als Maß für Kraft. Gut hundert Jahre nach Guericke machte James Watt daraus eine Einheit. Er wollte seine Dampfmaschinen an Bergwerke und Brauereien verkaufen, verglich sie deshalb mit den Pferden, die sie ersetzen sollten, und legte eine Pferdestärke auf 33.000 Fuß-Pfund pro Minute fest. Die metrische PS entspricht rund 735 Watt. Dabei hat ausgerechnet Watts eigener Name sein Pferd verdrängt: In der EU ist das Kilowatt heute die gesetzliche Einheit, die PS darf nur noch zusätzlich angegeben werden.",
+              "hook": "selbst 16 Pferde",
+              "children": [],
+              "source": {
+                "title": "Pferdestärke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pferdest%C3%A4rke"
+              }
+            }
+          ],
+          "source": {
+            "title": "Magdeburger Halbkugeln – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Magdeburger_Halbkugeln"
+          }
+        },
+        {
+          "id": "2026-12-08-1-1",
+          "title": "1500 Studenten als Atemhilfe",
+          "text": "In den Polio-Epidemien der 1950er-Jahre reichten die Tanks oft nicht aus: 1952 kamen im Kopenhagener Blegdamshospital zeitweise Dutzende Polio-Kranke pro Tag an, viele davon mit Atemlähmung, Beatmungsgeräte gab es kaum. Der Anästhesist Bjørn Ibsen schlug vor, die Kranken über einen Luftröhrenschnitt mit Überdruck zu beatmen, per Hand mit einem Gummibeutel. Rund 1500 Medizinstudenten pumpten wochenlang in Schichten, die Sterblichkeit sank drastisch. Ibsen richtete 1953 eine der ersten Intensivstationen der Welt ein.",
+          "hook": "Polio-Epidemien der 1950er-Jahre",
+          "children": [
+            {
+              "id": "2026-12-08-1-1-0",
+              "title": "Washingtons letzte Chance",
+              "text": "Der Luftröhrenschnitt, den Ibsen nutzte, ist uralt: Schon der griechische Arzt Asklepiades soll ihn um 100 v. Chr. beschrieben haben. Lange galt der Eingriff als verzweifeltes Wagnis. Erst im 19. Jahrhundert setzte er sich in Frankreich im Kampf gegen die Diphtherie durch. Im Dezember 1799 schlug der junge Arzt Elisha Cullen Dick vor, dem erstickenden George Washington die Luftröhre zu öffnen. Die älteren Kollegen lehnten ab. Washington starb wenige Stunden später, vermutlich an einer Kehldeckelentzündung.",
+              "hook": "über einen Luftröhrenschnitt",
+              "children": [],
+              "source": {
+                "title": "The Death of George Washington – U.S. National Library of Medicine",
+                "url": "https://www.nlm.nih.gov/exhibition/georgewashington/exhibition5.html"
+              }
+            },
+            {
+              "id": "2026-12-08-1-1-1",
+              "title": "Der Beutel aus Dänemark",
+              "text": "Die Gummibeutel der Kopenhagener Studenten hingen noch an einer Gasversorgung. 1956 entwickelten der in Berlin geborene Ingenieur Holger Hesse, Gründer der Firma Ambu, und der dänische Anästhesist Henning Ruben einen Beutel, der sich nach jedem Drücken von selbst wieder mit Raumluft füllt. So konnte man überall beatmen, auch ohne Gasflasche. Dieser „Ambu-Beutel“ gehört bis heute in jeden Rettungswagen. Die Firma Ambu setzt inzwischen vor allem auf ein ganz anderes Produkt: Endoskope zum Einmalgebrauch.",
+              "hook": "per Hand mit einem Gummibeutel",
+              "children": [],
+              "source": {
+                "title": "Beatmungsbeutel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Beatmungsbeutel"
+              }
+            },
+            {
+              "id": "2026-12-08-1-1-2",
+              "title": "Das Gesicht aus der Seine",
+              "text": "Die Kopenhagener Studenten lernten das Beatmen direkt am Patienten, heute üben Laien an einer Puppe. Der norwegische Spielzeughersteller Åsmund Laerdal brachte 1960 „Resusci Anne“ heraus, entwickelt mit dem Anästhesisten Peter Safar. Ihr Gesicht übernahm er von der „Inconnue de la Seine“. Diese Totenmaske soll einer jungen Frau abgenommen worden sein, die im späten 19. Jahrhundert aus der Seine geborgen wurde. Belegt ist das nicht. Trotzdem gilt das Gesicht der Unbekannten heute als das meistgeküsste der Welt.",
+              "hook": "Rund 1500 Medizinstudenten pumpten",
+              "children": [],
+              "source": {
+                "title": "Die Unbekannte aus der Seine – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Die_Unbekannte_aus_der_Seine"
+              }
+            }
+          ],
+          "source": {
+            "title": "Björn Ibsen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Bj%C3%B6rn_Ibsen"
+          }
+        },
+        {
+          "id": "2026-12-08-1-2",
+          "title": "Der Großvater der Eiszeit",
+          "text": "Der zweite Vorname von Louis Agassiz Shaw ist ein Familienerbe: Seine Großmutter Pauline war eine Tochter des Schweizer Naturforschers Louis Agassiz. Dieser machte 1837 in Neuenburg die Idee einer weltweiten Eiszeit populär, angeregt durch Findlinge und Gletscherschliffe in den Alpen. Später lehrte er in Harvard und gründete 1859 das Museum of Comparative Zoology. Weil er rassistische Theorien vertrat, wird in der Schweiz seit 2007 über die Umbenennung des Agassizhorns gestritten.",
+          "hook": "Louis Agassiz Shaw",
+          "children": [
+            {
+              "id": "2026-12-08-1-2-0",
+              "title": "Gräber aus Gletscherfracht",
+              "text": "Findlinge wie in den Alpen liegen zu Tausenden auch in Norddeutschland. Dorthin hat skandinavisches Eis sie in den Eiszeiten verfrachtet. Manche dieser Steine, sogenannte Leitgeschiebe, lassen sich ihrer Heimat genau zuordnen: Der Åland-Rapakivi etwa stammt von den Ålandinseln zwischen Schweden und Finnland. Lange vor jeder Geologie bauten Bauern der Trichterbecherkultur vor mehr als 5000 Jahren aus solchen Blöcken Großsteingräber. Im Volksmund heißen sie Hünengräber, weil man glaubte, nur Riesen könnten solche Steine bewegt haben.",
+              "hook": "Findlinge und Gletscherschliffe",
+              "children": [],
+              "source": {
+                "title": "Findling – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Findling"
+              }
+            },
+            {
+              "id": "2026-12-08-1-2-1",
+              "title": "Blumen, die nie welken",
+              "text": "Im Museum of Comparative Zoology sah der Botaniker George Lincoln Goodale gläserne Meerestiere aus der Dresdner Werkstatt von Leopold und Rudolf Blaschka. Ab 1886 gewann er Vater und Sohn dafür, für Harvard Pflanzen aus Glas zu fertigen. Bezahlt wurde das von Mary Lee Ware und ihrer Mutter. Bis 1936 entstanden rund 4300 Modelle bis hin zu Querschnitten von Blüten. Ganz zuletzt formte Rudolf faulendes Obst, Äpfel und Birnen mit Pilzbefall: Verwesung, für immer in Glas festgehalten.",
+              "hook": "Museum of Comparative Zoology",
+              "children": [],
+              "source": {
+                "title": "Glasmodelle der Blaschkas – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Glasmodelle_der_Blaschkas"
+              }
+            },
+            {
+              "id": "2026-12-08-1-2-2",
+              "title": "Renty statt Agassiz",
+              "text": "Im Streit um die Umbenennung des Agassizhorns schlug der Schweizer Historiker Hans Fässler einen neuen Namen vor: Rentyhorn. Renty war ein versklavter Mann, laut Bildbeschriftung aus dem Kongo, den Agassiz 1850 in South Carolina für seine Rassentheorien nackt fotografieren ließ. Die Daguerreotypien blieben über 170 Jahre in Harvards Besitz, bis Tamara Lanier die Universität verklagte, weil sie sich als Rentys Nachfahrin sieht. 2025 willigte Harvard ein, die Bilder an das International African American Museum in Charleston zu übergeben.",
+              "hook": "Umbenennung des Agassizhorns",
+              "children": [],
+              "source": {
+                "title": "Sklaven-Daguerreotypien von Louis Agassiz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sklaven-Daguerreotypien_von_Louis_Agassiz"
+              }
+            }
+          ]
+        }
+      ],
+      "source": {
+        "title": "Eiserne Lunge – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Eiserne_Lunge"
+      }
+    },
+    {
+      "id": "2026-12-08-2",
+      "category": "orte",
+      "title": "Der Natronsee",
+      "text": "Der Natronsee im Norden Tansanias ist ein flacher Salzsee. Gelöstes Natriumcarbonat macht sein Wasser so alkalisch, dass der pH-Wert bei rund 10 oder darüber liegt, und salzliebende Mikroorganismen färben ihn stellenweise blutrot. Gerade weil der See so lebensfeindlich ist, ist er das wichtigste Brutgebiet des Zwergflamingos, denn Raubtiere kommen kaum an die Nester heran. Unweit seines Südendes erhebt sich der Ol Doinyo Lengai, der einzige aktive Vulkan, der Natrokarbonatit-Lava ausstößt. Sie fließt dunkel aus und wird nach kurzer Zeit weiß.",
+      "children": [
+        {
+          "id": "2026-12-08-2-0",
+          "title": "Das Salz der Mumien",
+          "text": "Natriumcarbonat ist ein Hauptbestandteil von Natron. Mit diesem Mineralsalz trockneten die alten Ägypter ihre Toten aus. Die Balsamierer bedeckten den Körper rund 40 Tage lang mit trockenem Natron, das sie unter anderem aus dem Wadi El Natrun westlich des Nildeltas holten. Auch römische Glasmacher nutzten ägyptisches Natron als Flussmittel. Bis heute steckt das Wort im chemischen Symbol Na: Es steht für Natrium, das nach dem Natron benannt ist.",
+          "hook": "Gelöstes Natriumcarbonat",
+          "children": [
+            {
+              "id": "2026-12-08-2-0-0",
+              "title": "Die Mönche der Natronwüste",
+              "text": "Ins Wadi El Natrun kamen nicht nur Salzsammler. Ab dem 4. Jahrhundert suchten dort auch christliche Einsiedler die Abgeschiedenheit. Unter dem Namen Sketis wurde das Tal zu einer Wiege des Mönchtums, und vier koptische Klöster sind dort bis heute bewohnt. Im Kloster der Syrer lagerten jahrhundertelang Handschriften, von denen viele im 19. Jahrhundert nach London gelangten. Darunter ist ein syrischer Codex aus dem Jahr 411, eines der ältesten genau datierten Bücher der Welt.",
+              "hook": "aus dem Wadi El Natrun",
+              "children": [],
+              "source": {
+                "title": "Syrer-Kloster – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Syrer-Kloster"
+              }
+            },
+            {
+              "id": "2026-12-08-2-0-1",
+              "title": "Kochtöpfe auf Natronblöcken",
+              "text": "Römische Glasmacher brauchten Natron, weil reiner Quarzsand erst bei über 1700 Grad schmilzt. Das Salz senkte die Temperatur so weit, dass antike Öfen ausreichten. Plinius der Ältere erzählt die Legende von phönizischen Händlern, die am Strand ihre Kochtöpfe auf Natronblöcke stellten und danach Glas im Sand fanden. Um das 9. Jahrhundert versiegte der Nachschub, und man wich auf Pflanzenasche aus. Dieser Wechsel steckt noch im Glas selbst: Am Gehalt von Magnesium und Kalium erkennen Archäologen, ob ein Stück aus Natron- oder aus Ascheglas besteht.",
+              "hook": "Auch römische Glasmacher",
+              "children": [],
+              "source": {
+                "title": "Rehren & Freestone (2015): Ancient glass – from kaleidoscope to crystal ball, Journal of Archaeological Science 56 (UCL Discovery)",
+                "url": "https://discovery.ucl.ac.uk/id/eprint/1475222/1/RehrenFreestone%202015%20Ancient%20glass%20from%20kaleidoscope%20to%20crystal%20ball%20JAS%2056.pdf"
+              }
+            },
+            {
+              "id": "2026-12-08-2-0-2",
+              "title": "Warum Sodium Na heißt",
+              "text": "Das Na im Periodensystem geht auf den Schweden Jöns Jacob Berzelius zurück, der seine Elementsymbole aus lateinischen Namen bildete. Isoliert hatte das Metall allerdings 1807 der Engländer Humphry Davy. Er gewann es durch Elektrolyse aus Ätznatron und nannte es „sodium“. Deshalb passen Name und Symbol im Englischen nicht zusammen, ebenso beim Kalium, das dort „potassium“ heißt und trotzdem K abgekürzt wird. Kalium stammt vom arabischen al-qali für Pflanzenasche, und aus demselben Wort wurde „Alkali“.",
+              "hook": "im chemischen Symbol Na",
+              "children": [],
+              "source": {
+                "title": "Natrium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Natrium"
+              }
+            }
+          ],
+          "source": {
+            "title": "Soda (Mineral) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Soda_(Mineral)"
+          }
+        },
+        {
+          "id": "2026-12-08-2-1",
+          "title": "Spirulina vom Tschadsee",
+          "text": "Zwergflamingos ernähren sich vor allem von Arthrospira. Dieses spiralförmige Cyanobakterium wird als Nahrungsergänzungsmittel unter dem Namen Spirulina verkauft. Am Tschadsee schöpfen Frauen der Kanembu die blaugrüne Masse aus flachen Tümpeln und trocknen sie im Sand zu Fladen, die dihé heißen. Spanische Chronisten des 16. Jahrhunderts beschrieben, wie die Azteken auf dem Texcoco-See grünen Schlamm abschöpften und als tecuitlatl aßen. Vermutlich war es dieselbe Mikrobe.",
+          "hook": "das wichtigste Brutgebiet des Zwergflamingos",
+          "children": [
+            {
+              "id": "2026-12-08-2-1-0",
+              "title": "Erfinder des Sauerstoffs",
+              "text": "Arthrospira gehört zu den Cyanobakterien, und deren Vorfahren haben die Erde stärker verändert als fast jedes andere Lebewesen. Vor rund 2,4 Milliarden Jahren reicherte ihre Photosynthese die Atmosphäre erstmals dauerhaft mit Sauerstoff an. Geologen nennen das Große Sauerstoffereignis. Im Meer gelöstes Eisen oxidierte und sank zu Boden. Aus solchen Ablagerungen entstanden die Bändereisenerze, aus denen bis heute ein Großteil des weltweit geförderten Eisens stammt.",
+              "hook": "spiralförmige Cyanobakterium",
+              "children": [],
+              "source": {
+                "title": "Große Sauerstoffkatastrophe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Sauerstoffkatastrophe"
+              }
+            },
+            {
+              "id": "2026-12-08-2-1-1",
+              "title": "Die Stadt auf dem See",
+              "text": "Auf dem Texcoco-See lag auch die Aztekenhauptstadt Tenochtitlan, errichtet auf einer Insel und aufgeschüttetem Land. Ab der Kolonialzeit wurde der See trockengelegt, und auf seinem weichen Tonboden steht heute Mexiko-Stadt. Weil Brunnen das Grundwasser abpumpen, sinkt die Stadt stellenweise um mehrere Dezimeter pro Jahr. Der 1910 eingeweihte Unabhängigkeitsengel ruht auf tiefen Pfählen und scheint deshalb aus dem Boden zu wachsen. Man musste ihm nachträglich Stufen anbauen.",
+              "hook": "auf dem Texcoco-See",
+              "children": [],
+              "source": {
+                "title": "Texcoco-See – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Texcoco-See"
+              }
+            },
+            {
+              "id": "2026-12-08-2-1-2",
+              "title": "Grüner Proviant fürs All",
+              "text": "Was als Spirulina in Drogerien landet, gilt in der Raumfahrt als möglicher Baustein für lange Missionen. Seit 1989 erforscht die ESA im Projekt MELiSSA einen geschlossenen Kreislauf nach dem Vorbild eines Sees. Darin zersetzen Bakterien Abfälle, und Arthrospira verwandelt ausgeatmetes Kohlendioxid in Sauerstoff und essbare Biomasse. Erprobt wird das in einer Pilotanlage in Barcelona, bislang mit Ratten als Besatzung. So könnte die Mikrobe der Azteken eines Tages Astronauten auf dem Weg zum Mars ernähren.",
+              "hook": "unter dem Namen Spirulina verkauft",
+              "children": [],
+              "source": {
+                "title": "An ecosystem in a box – ESA",
+                "url": "https://www.esa.int/articles/an-ecosystem-in-a-box"
+              }
+            }
+          ],
+          "source": {
+            "title": "Spirulina – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Spirulina"
+          }
+        },
+        {
+          "id": "2026-12-08-2-2",
+          "title": "Die Lichtpumpe der Archaeen",
+          "text": "Zu den salzliebenden Mikroorganismen gehören Haloarchaeen wie Halobacterium salinarum. Ihre rote Farbe stammt von Carotinoiden. In ihrer Membran steckt außerdem das violette Protein Bakteriorhodopsin, das Dieter Oesterhelt und Walther Stoeckenius Anfang der 1970er-Jahre beschrieben. Es nutzt Licht, um Protonen aus der Zelle zu pumpen, und gewinnt so Energie ganz ohne Chlorophyll. Verwandte Proteine aus Grünalgen, die Kanalrhodopsine, wurden später zum Werkzeug der Optogenetik: Damit schalten Forscher Nervenzellen per Lichtimpuls.",
+          "hook": "salzliebende Mikroorganismen",
+          "children": [
+            {
+              "id": "2026-12-08-2-2-0",
+              "title": "Das Bild im toten Auge",
+              "text": "Bakteriorhodopsin trägt dasselbe lichtempfindliche Molekül wie der Sehpurpur unserer Netzhaut: Retinal. Der Heidelberger Physiologe Wilhelm Kühne nutzte in den 1870er-Jahren, dass Sehpurpur im Licht ausbleicht, und fixierte in Kaninchenaugen ein Abbild des Fensters, das die Tiere zuletzt gesehen hatten. 1880 untersuchte er die Netzhaut eines in Bruchsal Hingerichteten, fand aber nur ein unscharfes Muster. Trotzdem hielt sich der Glaube, das Auge eines Mordopfers speichere das Gesicht des Täters, noch jahrzehntelang.",
+              "hook": "das violette Protein Bakteriorhodopsin",
+              "children": [],
+              "source": {
+                "title": "Optographie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Optographie"
+              }
+            },
+            {
+              "id": "2026-12-08-2-2-1",
+              "title": "Der Karotten-Bluff",
+              "text": "Carotinoide sind nach der Karotte benannt, aus der Beta-Carotin 1831 erstmals isoliert wurde. Im Zweiten Weltkrieg verbreitete die britische Propaganda, Nachtjäger-Piloten wie John „Cat’s Eyes“ Cunningham fänden deutsche Bomber dank vieler Karotten im Dunkeln. Damit sollte offenbar auch das neue Bordradar verschleiert werden, wobei Historiker streiten, wie gezielt die Täuschung war. Der Körper baut Beta-Carotin zwar zu Vitamin A um, das die Netzhaut braucht, doch mehr Karotten machen gesunde Augen nicht nachtsichtiger.",
+              "hook": "Ihre rote Farbe stammt von Carotinoiden",
+              "children": []
+            },
+            {
+              "id": "2026-12-08-2-2-2",
+              "title": "Der Nobelpreis vom Landsitz",
+              "text": "Dass Zellen Energie über Protonen gewinnen, die sie durch eine Membran pumpen, hatte der Brite Peter Mitchell 1961 vorgeschlagen – zunächst gegen heftigen Widerspruch. Bakteriorhodopsin lieferte einen eleganten Beleg: 1974 bauten Efraim Racker und Walther Stoeckenius es mit einer ATP-Synthase in künstliche Bläschen ein, und Licht allein erzeugte ATP. Mitchell forschte da längst in seinem eigenen Labor in einem restaurierten Landhaus in Cornwall. 1978 erhielt der Privatgelehrte dafür allein den Chemie-Nobelpreis.",
+              "hook": "Protonen aus der Zelle zu pumpen",
+              "children": [],
+              "source": {
+                "title": "Peter Mitchell – Biographical – NobelPrize.org",
+                "url": "https://www.nobelprize.org/prizes/chemistry/1978/mitchell/biographical/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Bacteriorhodopsin – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Bacteriorhodopsin"
+          }
+        }
+      ],
+      "source": {
+        "title": "Natronsee (Tansania) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Natronsee_(Tansania)"
+      }
+    }
+  ]
+}
