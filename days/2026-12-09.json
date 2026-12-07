@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-07T00:37:46.732Z",
+  "topics": [
+    {
+      "id": "2026-12-09-0",
+      "category": "geschichte",
+      "title": "Tsutomu Yamaguchi",
+      "text": "Der Mitsubishi-Ingenieur Tsutomu Yamaguchi war am 6. August 1945 auf Dienstreise in Hiroshima, rund drei Kilometer vom Explosionsort der Atombombe entfernt. Mit schweren Verbrennungen fuhr er zurück in seine Heimatstadt Nagasaki und erlebte dort am 9. August die zweite Atombombe, wieder etwa drei Kilometer entfernt. Erst 2009 erkannte ihn Japan offiziell als doppelten Hibakusha an, als einzigen Menschen bis dahin. Er starb 2010 mit 93 Jahren.",
+      "children": [
+        {
+          "id": "2026-12-09-0-0",
+          "title": "Drei Rauten aus Tosa",
+          "text": "Yamaguchis Arbeitgeber Mitsubishi geht auf eine Reederei zurück, die Iwasaki Yatarō aus der Provinz Tosa um 1870 in Osaka aufbaute. Der Name bedeutet „drei Wasserkastanien“. Im Japanischen steht „hishi“ auch für die Rautenform. Das Logo verbindet das Wappen der Tosa-Fürsten Yamauchi, drei Eichenblätter, mit dem Familienwappen der Iwasaki, drei übereinandergestapelten Rauten. Auf der Mitsubishi-Werft in Nagasaki entstand später das Schlachtschiff Musashi, das 1940 vom Stapel lief.",
+          "hook": "Mitsubishi-Ingenieur",
+          "children": [
+            {
+              "id": "2026-12-09-0-0-0",
+              "title": "Die Nuss mit den Hörnern",
+              "text": "Mit den „drei Wasserkastanien“ im Firmennamen ist die Wassernuss Trapa gemeint. Das ist eine Schwimmpflanze, deren Früchte man in Europa und Asien seit der Jungsteinzeit isst. Mit der knackigen „Wasserkastanie“ aus dem China-Restaurant ist sie nicht verwandt, die stammt von einem Sauergras namens Eleocharis dulcis. In Deutschland ist die Wassernuss heute gefährdet, in Nordamerika gilt sie dagegen als invasive Plage. Ihr Gattungsname kommt von „calcitrapa“, der Fußangel, denn ihre gehörnten Nüsse sehen genau so aus.",
+              "hook": "drei Wasserkastanien",
+              "children": [],
+              "source": {
+                "title": "Wassernuss – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wassernuss"
+              }
+            },
+            {
+              "id": "2026-12-09-0-0-1",
+              "title": "Der Rebell aus Tosa",
+              "text": "Aus derselben Provinz Tosa stammte Sakamoto Ryōma, ein niederrangiger Samurai. Er verließ 1862 ohne Erlaubnis sein Lehen, was damals als Verbrechen galt. In Nagasaki gründete er eine Handels- und Schifffahrtsgesellschaft, die später Kaientai hieß und als eines der ersten modernen Unternehmen Japans gilt. Ihre Finanzen betreute zeitweise ausgerechnet Iwasaki Yatarō. Ende 1867 wurde Ryōma in einem Gasthaus in Kyōto ermordet, und wer die Täter waren, ist bis heute umstritten. Der Flughafen seiner Heimatstadt heißt heute Kōchi Ryōma Airport.",
+              "hook": "aus der Provinz Tosa",
+              "children": [],
+              "source": {
+                "title": "Sakamoto Ryōma – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sakamoto_Ry%C5%8Dma"
+              }
+            },
+            {
+              "id": "2026-12-09-0-0-2",
+              "title": "Das versteckte Riesenschiff",
+              "text": "Damit niemand das Schlachtschiff Musashi im Bau sah, verhängte man die Helling in Nagasaki mit riesigen Vorhängen aus Palmfasertauen. Angeblich wurde das Material danach auf ganz Kyūshū knapp. Mit rund 263 Metern Länge war die Musashi wie ihr Schwesterschiff Yamato eines der größten Schlachtschiffe der Geschichte. Im Oktober 1944 sank sie nach Dutzenden Bomben- und Torpedotreffern in der philippinischen Sibuyan-See. Das Wrack fand erst 2015 das Forschungsschiff von Microsoft-Mitgründer Paul Allen, in rund einem Kilometer Tiefe.",
+              "hook": "das Schlachtschiff Musashi",
+              "children": [],
+              "source": {
+                "title": "Musashi (Schiff, 1942) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Musashi_(Schiff,_1942)"
+              }
+            }
+          ],
+          "source": {
+            "title": "More about the Logo – Mitsubishi Electric",
+            "url": "https://www.mitsubishielectric.com/en/about/history/logo/logo-more/"
+          }
+        },
+        {
+          "id": "2026-12-09-0-1",
+          "title": "Die Stimme der Überlebenden",
+          "text": "Hibakusha heißt wörtlich „von der Bombe Betroffene“. Viele von ihnen schlossen sich 1956 zur Organisation Nihon Hidankyo zusammen. Jahrzehntelang erzählten ihre Mitglieder weltweit von Hiroshima und Nagasaki, damit Atomwaffen geächtet werden. Dafür erhielt Hidankyo 2024 den Friedensnobelpreis. Anerkannte Hibakusha bekommen in Japan ein eigenes Gesundheitsheft, das ihnen kostenlose Behandlung sichert. Ihr Durchschnittsalter liegt inzwischen bei über 85 Jahren.",
+          "hook": "offiziell als doppelten Hibakusha an",
+          "children": [
+            {
+              "id": "2026-12-09-0-1-0",
+              "title": "Der Vertrag ohne Japan",
+              "text": "Damit Atomwaffen geächtet werden, verabschiedeten 122 Staaten 2017 bei den Vereinten Nationen den Atomwaffenverbotsvertrag. Bei den Verhandlungen sprachen auch Hibakusha, etwa die Hiroshima-Überlebende Setsuko Thurlow. Der Vertrag trat im Januar 2021 in Kraft und verbietet Entwicklung, Besitz und Einsatz von Kernwaffen. Ausgerechnet Japan, das einzige Land, auf das je Atombomben fielen, ist ihm nicht beigetreten. Die Regierung verweist auf den Schutz durch den amerikanischen Atomschirm.",
+              "hook": "damit Atomwaffen geächtet werden",
+              "children": [],
+              "source": {
+                "title": "Atomwaffenverbotsvertrag – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Atomwaffenverbotsvertrag"
+              }
+            },
+            {
+              "id": "2026-12-09-0-1-1",
+              "title": "Untersucht, nicht behandelt",
+              "text": "Kostenlose Behandlung war lange nicht selbstverständlich: Die von den USA eingerichtete Atomic Bomb Casualty Commission, die 1947 ihre Arbeit aufnahm, untersuchte Überlebende gründlich, behandelte sie aber grundsätzlich nicht. Viele empfanden das als demütigend. Ihre seit 1975 bestehende Nachfolgerin, die japanisch-amerikanische Radiation Effects Research Foundation, führt die 1950 begonnene Life Span Study mit rund 120.000 Menschen fort. Auf diese Daten stützen sich bis heute maßgeblich die Risikomodelle und Grenzwerte des internationalen Strahlenschutzes.",
+              "hook": "das ihnen kostenlose Behandlung sichert",
+              "children": [],
+              "source": {
+                "title": "Frequently Asked Questions – Radiation Effects Research Foundation",
+                "url": "https://www.rerf.or.jp/en/faq/"
+              }
+            },
+            {
+              "id": "2026-12-09-0-1-2",
+              "title": "Erben der Erinnerung",
+              "text": "Weil das Durchschnittsalter der Hibakusha immer weiter steigt, bildet die Stadt Hiroshima seit 2012 sogenannte Denshōsha aus, „Erinnerungsnachfolger“. Diese Freiwilligen haben die Bombe selbst nicht erlebt. In etwa drei Jahren lernen sie die Geschichte eines bestimmten Überlebenden, oft in langen Gesprächen mit ihm selbst. Seit 2015 halten sie eigene Vorträge. So soll in Hiroshima auch dann noch vom 6. August 1945 erzählt werden, wenn kein Mensch mehr lebt, der den Tag gesehen hat.",
+              "hook": "Ihr Durchschnittsalter liegt inzwischen",
+              "children": [],
+              "source": {
+                "title": "Conveying the Realities of the Atomic Bombing to Future Generations – City of Hiroshima",
+                "url": "https://www.city.hiroshima.lg.jp/english/peace/1029867/1037832/1009846.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nihon Hidankyō – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nihon_Hidanky%C5%8D"
+          }
+        },
+        {
+          "id": "2026-12-09-0-2",
+          "title": "Dejima: Japans Schlüsselloch",
+          "text": "Yamaguchis Heimatstadt Nagasaki war über zwei Jahrhunderte lang Japans einziges Fenster nach Europa. Ab 1641 durften als einzige Europäer nur Niederländer Handel treiben, und zwar eingesperrt auf Dejima, einer künstlichen, fächerförmigen Insel im Hafen. Über sie gelangten Medizin, Astronomie und Anatomie ins Land. Die Japaner nannten dieses Wissen „Rangaku“, also Hollandkunde. Der deutsche Arzt Philipp Franz von Siebold lehrte dort und wurde 1829 ausgewiesen, weil er verbotene Landkarten Japans besaß.",
+          "hook": "seine Heimatstadt Nagasaki",
+          "children": [
+            {
+              "id": "2026-12-09-0-2-0",
+              "title": "Der Mann, der Japan abschritt",
+              "text": "Die verbotenen Landkarten Japans in Siebolds Besitz beruhten auf der Arbeit von Inō Tadataka. Der Kaufmann begann erst mit 55 Jahren, das Land zu vermessen, und legte in 17 Jahren rund 35.000 Kilometer zu Fuß zurück, wobei er Strecken mit gleichmäßigen Schritten und Messseilen bestimmte. Als er 1818 starb, war die Karte noch unvollendet. Seine Mitarbeiter hielten seinen Tod drei Jahre lang geheim und übergaben das Werk 1821 in seinem Namen dem Shogunat.",
+              "hook": "verbotene Landkarten Japans",
+              "children": [],
+              "source": {
+                "title": "Inō Tadataka – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/In%C5%8D_Tadataka"
+              }
+            },
+            {
+              "id": "2026-12-09-0-2-1",
+              "title": "Ein Lehrbuch aus Danzig",
+              "text": "Wie die Anatomie ins Land kam, zeigt Sugita Genpaku. 1771 sah der Arzt in Edo bei der Sektion einer Hingerichteten zu und stellte fest, dass ein niederländisches Anatomiebuch die Organe genau zeigte, die chinesischen Lehrbücher aber falsch. Ohne Wörterbuch übersetzte er es mit Kollegen über Jahre hinweg Wort für Wort. 1774 erschien es als „Kaitai Shinsho“. Überraschend ist die Herkunft der Vorlage: Ursprünglich stammte sie vom Danziger Arzt Johann Adam Kulmus.",
+              "hook": "Medizin, Astronomie und Anatomie",
+              "children": [],
+              "source": {
+                "title": "Kaitai Shinsho – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kaitai_Shinsho"
+              }
+            },
+            {
+              "id": "2026-12-09-0-2-2",
+              "title": "250 Jahre ohne Priester",
+              "text": "Die künstliche Insel Dejima wurde ursprünglich ab 1634 für portugiesische Händler aufgeschüttet, um sie vom Missionieren abzuhalten. 1639 wurden die Portugiesen vertrieben, doch das verbotene Christentum überlebte im Untergrund. Die „Kakure Kirishitan“ beteten rund 250 Jahre lang ohne Priester und tarnten Maria als buddhistische Kannon. 1865 gaben sich Gläubige aus Urakami einem französischen Priester zu erkennen. Ihre spätere Kathedrale stand 1945 nur etwa 500 Meter vom Explosionsort der Bombe entfernt.",
+              "hook": "künstlichen, fächerförmigen Insel im Hafen",
+              "children": [],
+              "source": {
+                "title": "Verborgene christliche Stätten in der Region Nagasaki – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Verborgene_christliche_St%C3%A4tten_in_der_Region_Nagasaki"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dejima – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Dejima"
+          }
+        }
+      ],
+      "source": {
+        "title": "Tsutomu Yamaguchi – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+      }
+    },
+    {
+      "id": "2026-12-09-1",
+      "category": "technik",
+      "title": "Die Mutter aller Demos",
+      "text": "Am 9. Dezember 1968 führte Douglas Engelbart in San Francisco vor rund tausend Fachleuten sein Computersystem NLS vor. Die etwa 90 Minuten gingen später als „Mother of All Demos“ in die Geschichte ein. Er zeigte Hypertext-Links, gemeinsames Bearbeiten von Texten und eine Videoschaltung zu Kollegen im rund 50 Kilometer entfernten Menlo Park. Gesteuert wurde das alles mit einem Holzkästchen mit zwei Rädern an der Unterseite. Es war die erste Computermaus, gebaut von Bill English.",
+      "children": [
+        {
+          "id": "2026-12-09-1-0",
+          "title": "Bushs Memex-Schreibtisch",
+          "text": "Die Idee hinter Engelbarts Hypertext-Links geht auf einen Essay zurück, den er 1945 als junger Radartechniker auf den Philippinen las: „As We May Think“ von Vannevar Bush, erschienen in der Zeitschrift The Atlantic. Bush hatte im Zweiten Weltkrieg die US-Militärforschung koordiniert. In dem Essay beschrieb er den Memex, einen Schreibtisch voller Mikrofilme, in dem man Dokumente zu „Pfaden“ verknüpfen und an andere weitergeben sollte. Gebaut wurde der Memex nie, doch der Essay gilt als Vorläufer des Hypertexts.",
+          "hook": "Hypertext-Links",
+          "children": [
+            {
+              "id": "2026-12-09-1-0-0",
+              "title": "Tauben mit Mikrofilm",
+              "text": "Bushs Mikrofilme waren keine neue Idee. Schon 1870/71, als deutsche Truppen Paris belagerten, verkleinerte der Fotograf René Dagron Tausende Nachrichten auf hauchdünne Filmhäutchen. Brieftauben trugen sie in einem Federkiel am Schwanz in die Stadt. Dort warf man die Bilder mit einer Laterna magica an die Wand, und Schreiber kopierten jede Zeile von Hand. Der erste große Einsatz von Mikrofilm war also eine Luftpost aus Federn.",
+              "hook": "einen Schreibtisch voller Mikrofilme",
+              "children": [],
+              "source": {
+                "title": "The Pigeon Post into Paris 1870-1871 – UCLA Southern Regional Library Facility",
+                "url": "https://www.srlf.ucla.edu/exhibit/text/hist_page4.htm"
+              }
+            },
+            {
+              "id": "2026-12-09-1-0-1",
+              "title": "Radar in der Küche",
+              "text": "Die Magnetrons, die Radargeräte wie Engelbarts antrieben, baute unter anderem die US-Firma Raytheon. Dort soll dem Ingenieur Percy Spencer in der Nähe einer laufenden Röhre ein Schokoriegel in der Tasche geschmolzen sein. So jedenfalls die Überlieferung. 1945 meldete Raytheon den Mikrowellenherd zum Patent an, das erste Modell „Radarange“ war rund 1,80 Meter hoch. Spencer bekam dafür keine Beteiligung, sondern der Überlieferung nach die übliche Patentprämie der Firma: zwei Dollar.",
+              "hook": "als junger Radartechniker auf den Philippinen",
+              "children": [],
+              "source": {
+                "title": "Mikrowellenherd – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mikrowellenherd"
+              }
+            },
+            {
+              "id": "2026-12-09-1-0-2",
+              "title": "Ein Rechner aus Meccano",
+              "text": "Lange vor dem Memex-Essay hatte Vannevar Bush etwas wirklich gebaut: 1931 stellte er am MIT seinen Differential Analyzer fertig, einen raumfüllenden mechanischen Rechner. Wellen, Zahnräder und Scheiben lösten Differentialgleichungen. In Manchester bauten der Physiker Douglas Hartree und sein Student Arthur Porter 1934 eine verkleinerte Version nach, und zwar aus Meccano, einem Metallbaukasten für Kinder. Die Maschine rechnete so genau, dass Hartree damit echte Forschung betrieb.",
+              "hook": "Vannevar Bush",
+              "children": [],
+              "source": {
+                "title": "Differentialanalysator – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Differentialanalysator"
+              }
+            }
+          ],
+          "source": {
+            "title": "As We May Think – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/As_We_May_Think"
+          }
+        },
+        {
+          "id": "2026-12-09-1-1",
+          "title": "Die Kugel aus Konstanz",
+          "text": "Engelbarts Maus lief auf zwei Rädern, doch fast zur selben Zeit setzte man in Konstanz auf eine Kugel. Bei Telefunken hatte ein Team um Rainer Mallebrein ab etwa 1966 die „Rollkugel RKS 100-86“ entwickelt, die nach dem Prinzip der späteren Kugelmaus funktionierte. Vorgestellt wurde sie im Oktober 1968. Gedacht war sie als Eingabegerät für den Großrechner TR 440 und sie wurde nur in kleiner Stückzahl gebaut. Ein Patent meldete Telefunken nicht an, und so geriet die deutsche Erfindung lange in Vergessenheit.",
+          "hook": "Holzkästchen mit zwei Rädern",
+          "children": [
+            {
+              "id": "2026-12-09-1-1-0",
+              "title": "Die Bowlingkugel der Marine",
+              "text": "Die Idee einer Rollkugel war 1968 nicht ganz neu: Schon 1952 baute die kanadische Marine für ihr Radar-Datensystem DATAR einen der ersten Trackballs. Die Ingenieure Tom Cranston, Fred Longstaff und Kenyon Taylor verwendeten dafür eine Kugel aus dem Five-Pin-Bowling, einer in Kanada verbreiteten Bowling-Variante. Mit ihr markierten die Bediener Ziele auf dem Bildschirm, die dann zwischen den Schiffen geteilt wurden. In Serie ging DATAR nie, und so blieb dieser frühe Trackball ein militärischer Prototyp.",
+              "hook": "Rollkugel RKS 100-86",
+              "children": [],
+              "source": {
+                "title": "DATAR trackball – Computer History Museum",
+                "url": "https://www.computerhistory.org/revolution/artifact/350/1881"
+              }
+            },
+            {
+              "id": "2026-12-09-1-1-1",
+              "title": "Drei Päpste, ein Konzil",
+              "text": "Ein halbes Jahrtausend vor der Rollkugel stand Konstanz schon einmal im Mittelpunkt Europas: Von 1414 bis 1418 tagte hier das Konstanzer Konzil. Es sollte die Kirchenspaltung beenden, denn zeitweise beanspruchten drei Männer gleichzeitig das Papstamt. 1415 ließ die Versammlung den böhmischen Reformer Jan Hus trotz zugesichertem freiem Geleit verbrennen. Im November 1417 wählte ein Konklave im Kaufhaus am Hafen Martin V. zum Papst, bis heute die einzige Papstwahl auf deutschem Boden.",
+              "hook": "setzte man in Konstanz",
+              "children": [],
+              "source": {
+                "title": "Konzil von Konstanz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Konzil_von_Konstanz"
+              }
+            },
+            {
+              "id": "2026-12-09-1-1-2",
+              "title": "Der Knopf, der zu spät kam",
+              "text": "Bei einer anderen Erfindung ließ sich Telefunken die Rechte sichern: Walter Bruch entwickelte in Hannover das Farbfernsehsystem PAL. Es glich Farbfehler aus, indem es die Phase des Farbsignals von Zeile zu Zeile umkehrte, und wurde in vielen Ländern zum Standard. Am 25. August 1967 sollte Willy Brandt auf der Berliner Funkausstellung das Farbfernsehen per Knopfdruck starten. Ein Techniker schaltete jedoch zu früh um, und die Farben erschienen, bevor Brandt den Knopf, eine bloße Attrappe, überhaupt gedrückt hatte.",
+              "hook": "Ein Patent meldete Telefunken nicht an",
+              "children": [],
+              "source": {
+                "title": "PAL (Fernsehnorm) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/PAL_(Fernsehnorm)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Rainer Mallebrein – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Rainer_Mallebrein"
+          }
+        },
+        {
+          "id": "2026-12-09-1-2",
+          "title": "Der Zauberer von Menlo Park",
+          "text": "Menlo Park, wohin Engelbarts Videoschaltung reichte, hat einen berühmten Namensvetter in New Jersey. Dort richtete Thomas Edison 1876 sein Forschungslabor ein, in dem 1877 der Phonograph und 1879 seine Glühlampe entstanden. Schon 1878, nach dem Phonographen, nannte ihn die Presse „Zauberer von Menlo Park“. Henry Ford ließ das Labor später abbauen und in Greenfield Village bei Detroit wieder aufstellen. Zur Einweihung 1929 kam der greise Edison selbst und stellte dort das Glühlampen-Experiment nach.",
+          "hook": "50 Kilometer entfernten Menlo Park",
+          "children": [
+            {
+              "id": "2026-12-09-1-2-0",
+              "title": "Das Lied, das niemand hörte",
+              "text": "Der Phonograph war nicht das erste Gerät, das Schall festhielt. Schon 1857 ließ sich der Pariser Drucker Édouard-Léon Scott de Martinville seinen Phonautographen patentieren. Das Gerät zeichnete Schallwellen als Linien auf rußgeschwärztes Papier. Abspielen ließen sich diese Spuren nicht, das war auch nie vorgesehen. Erst 2008 machten Forscher eine Aufnahme von 1860 per Computer hörbar: Jemand singt „Au clair de la lune“, wohl Scott selbst. Das geschah rund 17 Jahre vor Edisons Phonograph.",
+              "hook": "1877 der Phonograph",
+              "children": [],
+              "source": {
+                "title": "Phonautograph – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Phonautograph"
+              }
+            },
+            {
+              "id": "2026-12-09-1-2-1",
+              "title": "Licht aus japanischem Bambus",
+              "text": "Nach dem Erfolg mit seiner Glühlampe im Jahr 1879 suchte Edison einen haltbareren Glühfaden und testete Pflanzenfasern aus aller Welt. Am besten bewährte sich verkohlter Bambus aus der Gegend von Yawata bei Kyoto, mit dem die Lampen über tausend Stunden brannten. Etwa ein Jahrzehnt lang leuchteten Edison-Lampen mit japanischem Bambus, bis Fäden aus Zellulose ihn ablösten. Am Shinto-Schrein Iwashimizu Hachimangū in Yawata steht bis heute ein Denkmal für den amerikanischen Erfinder.",
+              "hook": "1879 seine Glühlampe",
+              "children": [],
+              "source": {
+                "title": "Thomas Edison Monument – Japan Tourism Agency/MLIT",
+                "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01481.html"
+              }
+            },
+            {
+              "id": "2026-12-09-1-2-2",
+              "title": "Edisons letzter Atemzug",
+              "text": "Dass Henry Ford das Labor umsetzen ließ, hatte mit Verehrung zu tun: Als junger Ingenieur hatte Ford für die Edison Illuminating Company in Detroit gearbeitet. 1896 ermutigte Edison ihn persönlich, an seinem Benzinauto weiterzubauen. Jahre später wurden die beiden enge Freunde. Als Edison 1931 starb, standen Reagenzgläser an seinem Bett. Sein Sohn Charles ließ sie versiegeln und schenkte eines davon Ford. Das Glas liegt heute im Henry Ford Museum und soll der Überlieferung nach Edisons letzten Atemzug enthalten.",
+              "hook": "Henry Ford ließ das Labor",
+              "children": [],
+              "source": {
+                "title": "Test Tube, \"Edison's Last Breath,\" 1931 – The Henry Ford",
+                "url": "https://www.thehenryford.org/collections/explore/artifact/225212"
+              }
+            }
+          ],
+          "source": {
+            "title": "Thomas Edison's Menlo Park Laboratory – The Henry Ford",
+            "url": "https://www.thehenryford.org/collections/explore/articles/thomas-edisons-menlo-park-laboratory"
+          }
+        }
+      ],
+      "source": {
+        "title": "The Mother of All Demos – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/The_Mother_of_All_Demos"
+      }
+    },
+    {
+      "id": "2026-12-09-2",
+      "category": "kultur",
+      "title": "Die Weihnachtsgurke",
+      "text": "In den USA gilt die gläserne Gurke am Christbaum als alter deutscher Brauch: Wer sie zwischen den Zweigen zuerst entdeckt, bekommt ein Extrageschenk. In Deutschland kennt diesen Brauch kaum jemand. Woher er stammt, ist unklar. Wahrscheinlich hängt er mit dem Glasschmuck aus dem thüringischen Lauscha zusammen, den Woolworth ab etwa 1880 importierte. Die Geschichte von einem deutschstämmigen Soldaten im Bürgerkrieg ist eine unbelegte Legende. Berrien Springs in Michigan nennt sich heute „Christmas Pickle Capital of the World“.",
+      "children": [
+        {
+          "id": "2026-12-09-2-0",
+          "title": "Augen aus Lauscha",
+          "text": "Lauscha ist nicht nur für Christbaumschmuck bekannt, sondern auch für künstliche Augen. In den 1830er-Jahren begann der Glasbläser Ludwig Müller-Uri dort mit Puppenaugen und bald auch mit Augenprothesen für Menschen. Später setzte sich Kryolithglas durch, dessen Rohstoff lange aus Ivittuut in Grönland kam. Als im Zweiten Weltkrieg in den USA deutsche Glasaugen fehlten, entwickelte man dort Prothesen aus Acrylkunststoff, die heute weltweit verbreitet sind.",
+          "hook": "thüringischen Lauscha",
+          "children": [
+            {
+              "id": "2026-12-09-2-0-0",
+              "title": "Splitter im Pilotenauge",
+              "text": "Dass Acrylglas im Auge gut verträglich ist, fiel zuerst bei Kampfpiloten auf. Der Londoner Augenarzt Harold Ridley behandelte im Zweiten Weltkrieg Piloten, denen Splitter ihrer Cockpitkanzeln aus Acrylglas ins Auge gedrungen waren, und bemerkte, dass sie kaum Entzündungen auslösten. Daraus entwickelte er eine künstliche Linse, die er 1949 im St Thomas' Hospital erstmals einsetzte. Heute bekommen jedes Jahr Millionen Menschen beim Grauen Star eine Kunstlinse.",
+              "hook": "Prothesen aus Acrylkunststoff",
+              "children": [],
+              "source": {
+                "title": "Intraokularlinse – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Intraokularlinse"
+              }
+            },
+            {
+              "id": "2026-12-09-2-0-1",
+              "title": "Das Mineral aus Ivittuut",
+              "text": "Begehrt war der Kryolith aus Ivittuut nicht so sehr für Glasaugen, sondern vor allem für die Aluminiumherstellung, bei der er als Schmelzmittel dient. Weil es das einzige große natürliche Vorkommen der Welt war, galt es im Zweiten Weltkrieg als kriegswichtig: Nach der deutschen Besetzung Dänemarks 1940 sicherten die USA die Grube, denn Aluminium brauchte man für Flugzeuge. Schon 1962 war die Lagerstätte im Wesentlichen erschöpft, Vorräte und Halden wurden aber noch bis 1987 verschifft. Heute stellt man Kryolith synthetisch her, und Ivittuut ist praktisch menschenleer.",
+              "hook": "aus Ivittuut in Grönland",
+              "children": [],
+              "source": {
+                "title": "Kryolith – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kryolith"
+              }
+            },
+            {
+              "id": "2026-12-09-2-0-2",
+              "title": "Die Weltspielwarenstadt",
+              "text": "Die Puppenaugen, mit denen Ludwig Müller-Uri anfing, wurden vor allem im nahen Sonneberg gebraucht, das um 1900 als Weltspielwarenstadt galt. Heimarbeiter in den umliegenden Dörfern fertigten dort Puppen und Figuren aus Pappmaché, Händler verkauften sie bis nach Amerika. Für die Weltausstellung 1910 in Brüssel entstand die Schaugruppe „Thüringer Kirmes“ mit Dutzenden Figuren, die einen Grand Prix gewann. Bis heute ist sie im Deutschen Spielzeugmuseum in Sonneberg zu sehen.",
+              "hook": "begann der Glasbläser Ludwig Müller-Uri",
+              "children": [],
+              "source": {
+                "title": "Deutsches Spielzeugmuseum – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Deutsches_Spielzeugmuseum"
+              }
+            }
+          ],
+          "source": {
+            "title": "Glasauge aus Lauscha – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Glasauge_aus_Lauscha"
+          }
+        },
+        {
+          "id": "2026-12-09-2-1",
+          "title": "Kathedrale des Kommerzes",
+          "text": "Mit Waren für fünf und zehn Cent, darunter Christbaumschmuck aus Lauscha, wurde Frank W. Woolworth so reich, dass er sich einen Wolkenkratzer bauen ließ. Das Woolworth Building in New York, entworfen von Cass Gilbert, war bei seiner Eröffnung 1913 mit rund 241 Metern das höchste Gebäude der Welt. Die Baukosten von etwa 13,5 Millionen Dollar soll Woolworth bar bezahlt haben. In der Lobby zeigt ihn eine kleine Steinfigur beim Münzenzählen.",
+          "hook": "den Woolworth ab etwa 1880 importierte",
+          "children": [
+            {
+              "id": "2026-12-09-2-1-0",
+              "title": "Ein Dime für Roosevelt",
+              "text": "Läden wie Woolworth hießen „Five and Dime“, und der Dime wurde 1946 zum Denkmal für einen Präsidenten. Franklin D. Roosevelt, seit 1921 gelähmt, gründete 1938 eine Stiftung gegen Kinderlähmung. Der Entertainer Eddie Cantor rief dazu auf, ihm Zehncentstücke ans Weiße Haus zu schicken. Die Aktion hieß „March of Dimes“, und Millionen Münzen trafen ein. Das Geld finanzierte später Jonas Salks Polio-Impfstoff, und der Dime trägt bis heute Roosevelts Gesicht.",
+              "hook": "für fünf und zehn Cent",
+              "children": [],
+              "source": {
+                "title": "March of Dimes – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/March_of_Dimes"
+              }
+            },
+            {
+              "id": "2026-12-09-2-1-1",
+              "title": "Der Architekt im Giebel",
+              "text": "Cass Gilbert entwarf nicht nur das Woolworth Building, sondern auch das Haus, in dem heute der Oberste Gerichtshof der USA sitzt. Bis 1935 hatte das Gericht kein eigenes Gebäude und tagte im Kapitol, bis der Oberste Richter und Ex-Präsident William Howard Taft einen Neubau durchsetzte. Gilbert erlebte die Eröffnung nicht mehr, er starb 1934. Verewigt ist er trotzdem: Im Giebel über dem Eingang meißelte ihn Bildhauer Robert Aitken als eine der Figuren in Marmor, und sich selbst gleich mit.",
+              "hook": "entworfen von Cass Gilbert",
+              "children": [],
+              "source": {
+                "title": "The West Pediment – Supreme Court of the United States",
+                "url": "https://www.supremecourt.gov/about/WestPediment9-10-21.pdf"
+              }
+            },
+            {
+              "id": "2026-12-09-2-1-2",
+              "title": "Die heimliche Turmspitze",
+              "text": "Den Titel als höchstes Gebäude der Welt verlor das Woolworth Building 1930 im Wettlauf zweier früherer Partner. H. Craig Severance baute 40 Wall Street, William Van Alen das Chrysler Building – und ließ heimlich eine stählerne Spitze im Inneren montieren. Im Oktober 1929 wurde sie in rund 90 Minuten aus der Kuppel nach oben gehievt, und Severance war überholt. Den Triumph genoss Van Alen kaum: Er musste Walter Chrysler auf sein Honorar verklagen, und schon 1931 war das Empire State Building höher.",
+              "hook": "das höchste Gebäude der Welt",
+              "children": [],
+              "source": {
+                "title": "Chrysler Building – The Skyscraper Museum",
+                "url": "https://www.skyscraper.org/tallest-towers/chrysler-building/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Woolworth Building – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Woolworth_Building"
+          }
+        },
+        {
+          "id": "2026-12-09-2-2",
+          "title": "Das Lager Andersonville",
+          "text": "Meist spielt die Soldatenlegende im Gefangenenlager Andersonville in Georgia, und anders als die Legende ist dieses Lager bestens dokumentiert. Im offiziell Camp Sumter genannten Lager der Konföderierten waren 1864 und 1865 insgesamt rund 45.000 Unionssoldaten eingesperrt, fast 13.000 starben an Hunger, Seuchen und Hitze. Kommandant war der aus Zürich stammende Heinrich Wirz. Er wurde im November 1865 in Washington gehängt, als einer der ganz wenigen, die nach dem Bürgerkrieg wegen Kriegsverbrechen hingerichtet wurden.",
+          "hook": "Soldaten im Bürgerkrieg",
+          "children": [
+            {
+              "id": "2026-12-09-2-2-0",
+              "title": "Die heimliche Totenliste",
+              "text": "Dass man die Zahl der Toten so genau kennt, ist einem jungen Gefangenen zu verdanken: Dorence Atwater musste in Andersonville das Totenregister führen und schrieb heimlich eine Kopie davon ab. 1865 reiste er mit der Krankenschwester Clara Barton zum Lager, und dank seiner Liste konnten fast alle Gräber mit Namen versehen werden. Weil er die Abschrift der Armee nicht einfach überlassen wollte, kam er vor ein Militärgericht und ins Gefängnis. Später wurde er US-Konsul auf Tahiti und heiratete dort eine Prinzessin aus der Königsfamilie.",
+              "hook": "fast 13.000 starben",
+              "children": [],
+              "source": {
+                "title": "Dorence Atwater – National Park Service",
+                "url": "https://www.nps.gov/people/dorence_atwater.htm"
+              }
+            },
+            {
+              "id": "2026-12-09-2-2-1",
+              "title": "Das Gefängnis am Kapitol",
+              "text": "Gehängt wurde Wirz im Hof des Old Capitol Prison, eines Backsteinbaus mit einer erstaunlichen Vorgeschichte. Nachdem britische Truppen 1814 das Kapitol niedergebrannt hatten, tagte hier einige Jahre lang der US-Kongress. Daher kommt der Name. Im Bürgerkrieg saßen dort Spione wie Rose Greenhow, die für die Südstaaten in Washington Geheimnisse ausgekundschaftet hatte. Später wurde der Bau abgerissen. Auf dem Grundstück steht heute der Oberste Gerichtshof der USA.",
+              "hook": "im November 1865 in Washington gehängt",
+              "children": [],
+              "source": {
+                "title": "Old Brick Capitol – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Old_Brick_Capitol"
+              }
+            },
+            {
+              "id": "2026-12-09-2-2-2",
+              "title": "Der Kampfhahn von Carolina",
+              "text": "Der Name Camp Sumter verweist auf den umliegenden Landkreis, der wie das berühmte Fort Sumter nach Thomas Sumter benannt ist, einem General des Unabhängigkeitskriegs. Wegen seiner Überfälle auf britische Truppen in South Carolina bekam er den Spitznamen „Gamecock“, Kampfhahn. Er starb 1832 im Alter von 97 Jahren und gilt als letzter überlebender General der Revolution. Sein Spitzname lebt bis heute weiter: Die Sportteams der University of South Carolina heißen Gamecocks.",
+              "hook": "offiziell Camp Sumter genannten Lager",
+              "children": [],
+              "source": {
+                "title": "Thomas Sumter – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Thomas_Sumter"
+              }
+            }
+          ],
+          "source": {
+            "title": "Andersonville National Historic Site – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Andersonville_National_Historic_Site"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtsgurke – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsgurke"
+      }
+    }
+  ]
+}
