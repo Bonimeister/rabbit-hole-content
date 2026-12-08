@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-08T00:39:40.305Z",
+  "topics": [
+    {
+      "id": "2026-12-10-0",
+      "category": "wissenschaft",
+      "title": "Der Saturnmond Iapetus",
+      "text": "Der Saturnmond Iapetus hat zwei Gesichter: Die Hälfte, die beim Umlauf vorausfliegt, ist fast so dunkel wie Kohle, die andere hell wie Schnee. Schon Giovanni Domenico Cassini fiel 1671 auf, dass er den Mond nur auf einer Seite des Saturn sehen konnte. Die Raumsonde Cassini entdeckte 2004 außerdem einen Gebirgskamm, der sich wie eine Naht fast genau am Äquator entlangzieht und stellenweise rund 20 Kilometer hoch ist. In Arthur C. Clarkes Roman „2001“ steht hier das Sternentor.",
+      "children": [
+        {
+          "id": "2026-12-10-0-0",
+          "title": "Warum Kubrick Saturn strich",
+          "text": "Im Film „2001“ liegt das Sternentor nicht bei Saturn, sondern bei Jupiter: Stanley Kubricks Effektteam bekam die Saturnringe nicht überzeugend genug hin. Der Effektkünstler Douglas Trumbull arbeitete trotzdem weiter an seinem Saturn und zeigte ihn 1972 in seinem eigenen Regiedebüt „Lautlos im Weltraum“. Clarke verlegte die Handlung in der Fortsetzung „2010: Odyssee II“ von 1982 ebenfalls zum Jupiter und folgte damit dem Film statt seinem eigenen Roman.",
+          "hook": "Arthur C. Clarkes Roman „2001“",
+          "children": [
+            {
+              "id": "2026-12-10-0-0-0",
+              "title": "Letzte Wälder, letzte Fahrt",
+              "text": "In „Lautlos im Weltraum“ fliegen die letzten Wälder der Erde in Glaskuppeln an Bord eines Raumfrachters. Gedreht wurde ein Großteil der Innenszenen auf dem ausgemusterten US-Flugzeugträger „Valley Forge“. Die kleinen Wartungsroboter spielten Darsteller ohne Beine, weil nur sie in die engen Kostüme passten. Kurz nach den Dreharbeiten wurde die „Valley Forge“ verschrottet: Das Schiff, das im Kino die letzten Wälder rettete, endete selbst als Altmetall.",
+              "hook": "Lautlos im Weltraum",
+              "children": [],
+              "source": {
+                "title": "Lautlos im Weltraum – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lautlos_im_Weltraum"
+              }
+            },
+            {
+              "id": "2026-12-10-0-0-1",
+              "title": "Die Maschine mit dem Schlitz",
+              "text": "Der Effektkünstler Douglas Trumbull baute für die Flugsequenz durch das Sternentor in „2001“ eine Apparatur, die als Slit-Scan bekannt wurde. Eine Kamera fuhr bei geöffnetem Verschluss auf einen schmalen Schlitz zu, hinter dem sich beleuchtete Bildvorlagen bewegten. Jedes einzelne Filmbild war eine Langzeitbelichtung. Wenige Jahre später nutzte die BBC dieselbe Technik für einen Tunnel ganz anderer Art: Der Vorspann von „Doctor Who“ entstand ab 1973 per Slit-Scan.",
+              "hook": "Der Effektkünstler Douglas Trumbull",
+              "children": [],
+              "source": {
+                "title": "Slitscan – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Slitscan"
+              }
+            },
+            {
+              "id": "2026-12-10-0-0-2",
+              "title": "Landeverbot auf Europa",
+              "text": "In „2010: Odyssee II“ verwandeln Außerirdische den Jupiter in eine zweite Sonne und warnen die Menschheit: Alle Welten gehören ihr, nur auf Europa soll sie nicht landen. Auch in der Wirklichkeit gilt der Jupitermond als aussichtsreicher Ort für Leben, denn unter seinem Eispanzer liegt vermutlich ein salziger Ozean. Deshalb lenkte die NASA ihre Sonde Galileo 2003 absichtlich in den Jupiter, damit sie nie auf Europa stürzt und irdische Keime einschleppt. Clarkes Landeverbot gilt also schon, nur aus Gründen des Planetenschutzes.",
+              "hook": "2010: Odyssee II",
+              "children": [],
+              "source": {
+                "title": "Europa (Mond) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Europa_(Mond)"
+              }
+            }
+          ],
+          "source": {
+            "title": "2001: Odyssee im Weltraum – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/2001:_Odyssee_im_Weltraum"
+          }
+        },
+        {
+          "id": "2026-12-10-0-1",
+          "title": "Die Cassini-Dynastie",
+          "text": "Mit Giovanni Domenico Cassini begann eine Dynastie: Vier Generationen seiner Familie standen nacheinander an der Spitze der Pariser Sternwarte. Sein Enkel César-François Cassini de Thury machte sich Mitte des 18. Jahrhunderts daran, ganz Frankreich per Triangulation zu vermessen. Als Ludwig XV. 1756 die Gelder strich, finanzierte er das Werk über eine Gesellschaft privater Geldgeber. Die „Carte de Cassini“ umfasste schließlich rund 180 Blätter im Maßstab 1:86.400.",
+          "hook": "Giovanni Domenico Cassini",
+          "children": [
+            {
+              "id": "2026-12-10-0-1-0",
+              "title": "Méchains Geheimnis",
+              "text": "Mit derselben Methode, der Triangulation, vermaßen Jean-Baptiste Delambre und Pierre Méchain ab 1792 den Meridianbogen von Dünkirchen bis Barcelona. Daraus sollte der neue Meter entstehen: ein Zehnmillionstel der Strecke vom Pol zum Äquator. Méchain fand in seinen Messungen bei Barcelona einen Widerspruch, den er nicht erklären konnte, und verschwieg ihn jahrelang. Der Urmeter von 1799 ist am Ende rund 0,2 Millimeter zu kurz, vor allem weil die Erde unregelmäßiger geformt ist als damals angenommen.",
+              "hook": "per Triangulation zu vermessen",
+              "children": [],
+              "source": {
+                "title": "Pierre Méchain – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pierre_M%C3%A9chain"
+              }
+            },
+            {
+              "id": "2026-12-10-0-1-1",
+              "title": "Streit um die Erdform",
+              "text": "Die Cassini-Dynastie hielt lange an einem Irrtum fest: Jacques Cassini, der Sohn des Gründers, schloss aus seinen Messungen, die Erde sei an den Polen in die Länge gezogen. Isaac Newton hatte das Gegenteil vorhergesagt. Um den Streit zu klären, schickte die Pariser Akademie Expeditionen nach Lappland und ins heutige Ecuador. Pierre Louis Moreau de Maupertuis kam 1737 aus dem Tornedal mit dem Ergebnis zurück, dass die Erde abgeplattet ist. Voltaire verspottete ihn in einem Vers: Er habe nur bestätigt, was Newton gewusst habe, ohne sein Haus zu verlassen.",
+              "hook": "Vier Generationen seiner Familie",
+              "children": [],
+              "source": {
+                "title": "Pierre Louis Moreau de Maupertuis – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pierre_Louis_Moreau_de_Maupertuis"
+              }
+            },
+            {
+              "id": "2026-12-10-0-1-2",
+              "title": "Neun Minuten, 21 Sekunden",
+              "text": "Durch die Pariser Sternwarte, die die Cassinis leiteten, verläuft der Pariser Meridian, für Frankreich lange der Nullmeridian. Als die Konferenz von Washington 1884 Greenwich zum weltweiten Bezugspunkt erklärte, enthielt sich Frankreich der Stimme und blieb bei seiner eigenen Linie. Erst 1911 übernahm das Land die Greenwich-Zeit, nannte sie im Gesetz aber nicht beim Namen. Dort heißt sie „Pariser mittlere Zeit, verzögert um 9 Minuten und 21 Sekunden“.",
+              "hook": "an der Spitze der Pariser Sternwarte",
+              "children": [],
+              "source": {
+                "title": "Meridian von Paris – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Meridian_von_Paris"
+              }
+            }
+          ],
+          "source": {
+            "title": "Carte de Cassini – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Carte_de_Cassini"
+          }
+        },
+        {
+          "id": "2026-12-10-0-2",
+          "title": "Der unsichtbare Riesenring",
+          "text": "Eine Erklärung, warum eine Seite von Iapetus fast so dunkel wie Kohle ist, lieferte 2009 das Weltraumteleskop Spitzer: Es entdeckte um Saturn einen riesigen, kaum sichtbaren Staubring weit außerhalb der bekannten Ringe. Er ist nach dem kleinen Mond Phoebe benannt, von dem der Staub vermutlich stammt. Wie Phoebe umkreist der Staub Saturn rückläufig, driftet langsam nach innen und trifft so auf die vorausfliegende Seite von Iapetus. Dort erwärmt sich das dunkle Eis stärker, verdampft und schlägt sich auf der hellen Seite nieder.",
+          "hook": "fast so dunkel wie Kohle",
+          "children": [
+            {
+              "id": "2026-12-10-0-2-0",
+              "title": "Der Mann hinter Spitzer",
+              "text": "Das Weltraumteleskop Spitzer ist nach dem Astrophysiker Lyman Spitzer benannt. Er schlug schon 1946 vor, Teleskope ins All zu bringen, über ein Jahrzehnt vor Sputnik. Deshalb gilt er auch als geistiger Vater des Hubble-Teleskops. Weniger bekannt ist sein zweites Lebenswerk: 1951 erfand er in Princeton den Stellarator, einen verdrillten Magnetkäfig für die Kernfusion. Dessen bislang größter Nachfahre, Wendelstein 7-X, steht heute in Greifswald.",
+              "hook": "Weltraumteleskop Spitzer",
+              "children": [],
+              "source": {
+                "title": "Lyman Spitzer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lyman_Spitzer"
+              }
+            },
+            {
+              "id": "2026-12-10-0-2-1",
+              "title": "Phoebe und der Phantommond",
+              "text": "Der kleine Mond Phoebe war der erste Mond, der auf Fotoplatten statt durchs Okular entdeckt wurde. William Henry Pickering fand ihn 1899 auf Aufnahmen aus einer Außenstation der Harvard-Sternwarte im peruanischen Arequipa. Beflügelt von diesem Erfolg meldete er 1905 einen weiteren Saturnmond, den er Themis taufte und der zwischen Titan und Hyperion kreisen sollte. Gesehen hat ihn danach nie wieder jemand, denn Themis gab es gar nicht.",
+              "hook": "dem kleinen Mond Phoebe",
+              "children": [],
+              "source": {
+                "title": "Themis (Mond) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Themis_(Mond)"
+              }
+            },
+            {
+              "id": "2026-12-10-0-2-2",
+              "title": "Tritons letzter Tanz",
+              "text": "Rückläufige Monde wie Phoebe gelten meist als eingefangene Wanderer. Der größte von ihnen ist Triton, der Neptun entgegen dessen Drehrichtung umkreist. Voyager 2 entdeckte dort 1989 Geysire, die dunkle Fahnen etwa acht Kilometer hoch in die dünne Atmosphäre treiben. Weil Gezeitenkräfte Triton bremsen, sinkt er langsam auf Neptun zu. In einigen Milliarden Jahren dürfte er zerrissen werden, und dann bekäme Neptun womöglich Ringe, die prächtiger sind als die des Saturn.",
+              "hook": "umkreist der Staub Saturn rückläufig",
+              "children": [],
+              "source": {
+                "title": "Triton (Mond) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Triton_(Mond)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Phoebe-Ring – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Phoebe-Ring"
+          }
+        }
+      ],
+      "source": {
+        "title": "Iapetus (Mond) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Iapetus_(Mond)"
+      }
+    },
+    {
+      "id": "2026-12-10-1",
+      "category": "orte",
+      "title": "Der Roraima",
+      "text": "Der Roraima ist ein Tafelberg im Dreiländereck von Venezuela, Brasilien und Guyana. Senkrechte Felswände, an vielen Stellen rund 400 Meter hoch, umgeben ein Gipfelplateau auf etwa 2800 Metern. Erst 1884 kamen Everard im Thurn und Harry Perkins dort oben an. Auf dem Plateau lebt eine winzige schwarze Kröte der Gattung Oreophrynella, die sich bei Gefahr zu einer Kugel einrollt und über die Felsen davonkullert. Der Berg gilt als ein Vorbild für Arthur Conan Doyles Roman „Die vergessene Welt“ von 1912.",
+      "children": [
+        {
+          "id": "2026-12-10-1-0",
+          "title": "Streit um den Essequibo",
+          "text": "Gleich neben dem Dreiländereck am Roraima beginnt einer der ältesten Grenzkonflikte Südamerikas: Venezuela beansprucht die Region Essequibo, rund zwei Drittel des Staatsgebiets von Guyana. 1899 hatte ein Schiedsgericht in Paris die Grenze weitgehend zugunsten der britischen Kolonie gezogen. Ein 1949 posthum veröffentlichtes Memorandum des US-Anwalts Severo Mallet-Prevost deutete auf geheime Absprachen hin. Seit 2018 liegt der Fall beim Internationalen Gerichtshof.",
+          "hook": "Dreiländereck von Venezuela, Brasilien und Guyana",
+          "children": [
+            {
+              "id": "2026-12-10-1-0-0",
+              "title": "Die Seerose des Grenzziehers",
+              "text": "Dass die Grenze zugunsten der britischen Kolonie verlief, ging auf eine Linie zurück, die der deutsche Forscher Robert Schomburgk um 1840 im Auftrag Londons vermessen hatte. Der Mann aus Freyburg an der Unstrut hatte das Land zuvor für die Royal Geographical Society erkundet und 1837 auf dem Fluss Berbice eine riesige Seerose gesehen. Die Pflanze wurde nach Queen Victoria benannt und in Europa zur Sensation. Die Rippen ihrer Blätter sollen Joseph Paxton später zur Konstruktion des Londoner Kristallpalasts inspiriert haben.",
+              "hook": "zugunsten der britischen Kolonie",
+              "children": [],
+              "source": {
+                "title": "Robert Hermann Schomburgk – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Robert_Hermann_Schomburgk"
+              }
+            },
+            {
+              "id": "2026-12-10-1-0-1",
+              "title": "Ölrausch im Stabroek-Block",
+              "text": "Venezuela beansprucht die Region Essequibo seit Jahrzehnten, doch seit 2015 geht es um weit mehr: Damals meldete ExxonMobil vor der Küste Guyanas einen großen Ölfund. Seitdem gehört das Land zu den am schnellsten wachsenden Volkswirtschaften der Welt, 2022 legte die Wirtschaftsleistung um mehr als 60 Prozent zu. Das Fördergebiet heißt Stabroek-Block. Der Name stammt aus der niederländischen Kolonialzeit: Stabroek hieß die heutige Hauptstadt Georgetown, bevor die Briten sie 1812 nach König Georg III. umbenannten.",
+              "hook": "Venezuela beansprucht die Region Essequibo",
+              "children": [],
+              "source": {
+                "title": "Petroleum industry in Guyana – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Petroleum_industry_in_Guyana"
+              }
+            },
+            {
+              "id": "2026-12-10-1-0-2",
+              "title": "Ein Palast für den Frieden",
+              "text": "Der Internationale Gerichtshof tagt im Friedenspalast in Den Haag, einem Bau, den der Stahlmagnat Andrew Carnegie mit 1,5 Millionen Dollar finanzierte. Ursprünglich war das Haus für den Ständigen Schiedshof gedacht, der nach der Haager Friedenskonferenz von 1899 entstand und bis heute dort sitzt. Viele Staaten steuerten Geschenke für die Ausstattung bei, von Wandteppichen bis zu Baumaterial. Eröffnet wurde der Palast am 28. August 1913, knapp ein Jahr vor dem Ausbruch des Ersten Weltkriegs.",
+              "hook": "Internationalen Gerichtshof",
+              "children": [],
+              "source": {
+                "title": "Friedenspalast – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Friedenspalast"
+              }
+            }
+          ],
+          "source": {
+            "title": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela) – Internationaler Gerichtshof",
+            "url": "https://www.icj-cij.org/case/171"
+          }
+        },
+        {
+          "id": "2026-12-10-1-1",
+          "title": "Panzer aus Keratin",
+          "text": "Nicht nur die Roraima-Kröte rollt sich zur Kugel ein. Das Schuppentier trägt dieses Verhalten sogar im Namen: „Pangolin“ geht auf ein malaiisches Wort für „der sich Einrollende“ zurück. Seine überlappenden Schuppen bestehen aus Keratin, demselben Stoff wie Fingernägel, und machen bis zu einem Fünftel seines Gewichts aus. Weil sie in der traditionellen chinesischen Medizin begehrt sind, ist der kommerzielle internationale Handel mit Schuppentieren seit 2017 verboten.",
+          "hook": "zu einer Kugel einrollt",
+          "children": [
+            {
+              "id": "2026-12-10-1-1-0",
+              "title": "Ein Wort läuft Amok",
+              "text": "Auch das Wort „Amok“ kommt aus dem Malaiischen. Es geht auf „amuk“ zurück, einen rasenden, todesbereiten Angriff. Portugiesische Seefahrer beschrieben im 16. Jahrhundert Krieger in Südostasien, die sich so in die Reihen ihrer Gegner stürzten. Im deutschen Sprachraum machte Stefan Zweig das Wort 1922 mit seiner Novelle „Der Amokläufer“ bekannt. Noch 1994 führte das US-Psychiatriehandbuch DSM-IV Amok als „kulturgebundenes Syndrom“, so als käme er vor allem in Südostasien vor.",
+              "hook": "ein malaiisches Wort",
+              "children": [],
+              "source": {
+                "title": "Amok – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Amok"
+              }
+            },
+            {
+              "id": "2026-12-10-1-1-1",
+              "title": "Ein Horn wie ein Nagel",
+              "text": "Auch das Horn des Nashorns besteht aus Keratin. Anders als Rinderhörner hat es keinen Knochenkern, sondern ist eine kompakte Masse aus verklebten Hornfasern. In Teilen Asiens schreibt man ihm Heilkraft zu, obwohl es chemisch kaum mehr bietet als ein Fingernagel. Namibia begann deshalb schon Ende der 1980er-Jahre, Nashörnern das Horn vorsorglich abzusägen, damit sie für Wilderer wertlos werden. Wer oberhalb der Wachstumszone sägt, verletzt das Tier nicht, und das Horn wächst nach wie ein Nagel.",
+              "hook": "Keratin, demselben Stoff wie Fingernägel",
+              "children": []
+            },
+            {
+              "id": "2026-12-10-1-1-2",
+              "title": "Das Rezept aus Kaltwasser",
+              "text": "Aus der traditionellen chinesischen Medizin stammt auch eines der wichtigsten Malariamittel. Für ein geheimes Militärprojekt durchsuchte die Pharmakologin Tu Youyou ab 1969 alte Rezepte. Bei Ge Hong, einem Gelehrten des 4. Jahrhunderts, las sie, man solle Einjährigen Beifuß in Wasser einweichen und auspressen. Ein schonendes Verfahren ohne Hitze brachte den Durchbruch, denn Hitze hatte den Wirkstoff Artemisinin zerstört. 2015 erhielt sie den Medizin-Nobelpreis, ohne Doktortitel und ohne Auslandsstudium.",
+              "hook": "in der traditionellen chinesischen Medizin",
+              "children": [],
+              "source": {
+                "title": "Tu Youyou – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Tu_Youyou"
+              }
+            }
+          ],
+          "source": {
+            "title": "Schuppentiere – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Schuppentiere"
+          }
+        },
+        {
+          "id": "2026-12-10-1-2",
+          "title": "Dinosaurier für Houdini",
+          "text": "Conan Doyles „Die vergessene Welt“ kam 1925 als Stummfilm ins Kino. Die Dinosaurier darin animierte Willis O'Brien Bild für Bild in Stop-Motion. Schon 1922 zeigte Conan Doyle Probeaufnahmen bei einem Treffen der Society of American Magicians in New York, an dem auch Harry Houdini teilnahm, und verriet nicht, woher sie stammten. Die Presse rätselte über die lebensecht wirkenden Urzeittiere. Acht Jahre später ließ O'Brien mit derselben Technik „King Kong“ lebendig werden.",
+          "hook": "„Die vergessene Welt“ von 1912",
+          "children": [
+            {
+              "id": "2026-12-10-1-2-0",
+              "title": "Houdinis letztes Codewort",
+              "text": "Harry Houdini und Conan Doyle waren befreundet, bis der Spiritismus sie entzweite. 1922 hielt Doyles Frau Jean in Atlantic City eine Séance ab und schrieb seitenweise Botschaften von Houdinis verstorbener Mutter nieder: auf Englisch, das die Rabbinerfrau kaum sprach, und mit einem Kreuz über dem Text. Houdini hatte mit seiner Frau Bess ein geheimes Codewort vereinbart. Nach seinem Tod an Halloween 1926 hielt sie jedes Jahr Séancen ab, bis sie 1936 aufgab. Überzeugend durchgegeben hat das Codewort bis heute niemand.",
+              "hook": "an dem auch Harry Houdini teilnahm",
+              "children": [],
+              "source": {
+                "title": "Harry Houdini – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Harry_Houdini"
+              }
+            },
+            {
+              "id": "2026-12-10-1-2-1",
+              "title": "Sieben Skelette, vier Monate",
+              "text": "Willis O'Brien fand seinen Nachfolger in Ray Harryhausen, der als Jugendlicher „King Kong“ sah und daraufhin selbst Modelle zu bauen begann. Gemeinsam arbeiteten sie an „Panik um King Kong“ von 1949, der O'Brien den Oscar für visuelle Effekte einbrachte. Harryhausens berühmteste Szene ist der Schwertkampf gegen sieben Skelette in „Jason und die Argonauten“ von 1963. Dafür bewegte er die Figuren über rund vier Monate hinweg Bild für Bild, und auf der Leinwand dauert der Kampf nur wenige Minuten.",
+              "hook": "animierte Willis O'Brien Bild für Bild",
+              "children": [],
+              "source": {
+                "title": "Jason und die Argonauten – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jason_und_die_Argonauten"
+              }
+            },
+            {
+              "id": "2026-12-10-1-2-2",
+              "title": "Ein Riese aus Kaninchenfell",
+              "text": "Der King Kong, der 1933 das Empire State Building erklomm, war meist nur ein rund 45 Zentimeter großes Modell: ein Metallskelett, gepolstert und mit Kaninchenfell überzogen. Weil die Animatoren das Fell bei jedem Handgriff berührten, lag es von Bild zu Bild anders, und im fertigen Film scheint es unablässig zu wogen. Manche Zuschauer sollen das als Zeichen von Kongs Wut gedeutet haben. Am Grund dieses Kaninchenbaus sitzt also tatsächlich ein Kaninchen, zumindest sein Fell.",
+              "hook": "„King Kong“ lebendig werden",
+              "children": [],
+              "source": {
+                "title": "King Kong (1933) – Behind the Camera – Turner Classic Movies",
+                "url": "https://www.tcm.com/articles/158010/behind-the-camera"
+              }
+            }
+          ],
+          "source": {
+            "title": "Die verlorene Welt (1925) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Die_verlorene_Welt_(1925)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Roraima-Tepui – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Roraima-Tepui"
+      }
+    },
+    {
+      "id": "2026-12-10-2",
+      "category": "kultur",
+      "title": "Der Zauberwürfel",
+      "text": "Der Zauberwürfel entstand 1974 in Budapest. Der Architekturdozent Ernő Rubik wollte damit räumliches Denken veranschaulichen und brauchte selbst etwa einen Monat, bis er sein Modell zum ersten Mal gelöst hatte. Der Würfel kennt mehr als 43 Trillionen Stellungen. 2010 bewiesen Forscher mit Rechenzeit von Google, dass sich jede davon in höchstens 20 Zügen lösen lässt. Diese Zahl nennt man die „Gotteszahl“.",
+      "children": [
+        {
+          "id": "2026-12-10-2-0",
+          "title": "Die U-Bahn unter der Allee",
+          "text": "Budapest, die Heimatstadt des Würfels, hat auch die älteste U-Bahn auf dem europäischen Festland. Die Linie M1, im Volksmund Földalatti genannt, wurde 1896 zur Tausendjahrfeier der ungarischen Landnahme eröffnet, gut drei Jahrzehnte nach der ersten Londoner U-Bahn. Gebaut hat sie die Firma Siemens & Halske. Sie liegt so knapp unter der Prachtstraße Andrássy út, dass man vom Gehweg aus nur wenige Stufen hinab zu den Bahnsteigen steigt. Seit 2002 gehört sie zum UNESCO-Welterbe.",
+          "hook": "1974 in Budapest",
+          "children": [
+            {
+              "id": "2026-12-10-2-0-0",
+              "title": "Die Häuser ohne Inneres",
+              "text": "Die erste Londoner U-Bahn, die Metropolitan Railway, fuhr ab 1863 zwischen Paddington und Farringdon. Sie fuhr mit Dampflokomotiven durch Tunnel, die man in offener Baugrube direkt unter den Straßen angelegt hatte. Damit Rauch und Dampf abziehen konnten, brauchte die Bahn offene Abschnitte. Als sie 1868 nach Westen verlängert wurde, musste dafür in der vornehmen Straße Leinster Gardens ein Häuserpaar weichen. Die Nummern 23 und 24 sind seither nur noch eine Attrappe: eine Fassade mit aufgemalten Fenstern, hinter der die Züge fahren.",
+              "hook": "ersten Londoner U-Bahn",
+              "children": [],
+              "source": {
+                "title": "23–24 Leinster Gardens – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/23%E2%80%9324_Leinster_Gardens"
+              }
+            },
+            {
+              "id": "2026-12-10-2-0-1",
+              "title": "Ein Draht bis Kalkutta",
+              "text": "Siemens & Halske begann 1847 als kleine Berliner Werkstatt, in der Werner Siemens und der Feinmechaniker Johann Georg Halske zunächst Zeigertelegrafen bauten. Ihr ehrgeizigstes Projekt war die Indo-Europäische Telegrafenlinie. Sie wurde 1870 fertig und verband London über rund 11.000 Kilometer mit Kalkutta, quer durch Preußen, Russland und Persien. Ein Brief war Wochen unterwegs, ein Telegramm kam nun in Minuten an. Die Leitung blieb bis 1931 in Betrieb, also rund sechzig Jahre lang.",
+              "hook": "Siemens & Halske",
+              "children": [],
+              "source": {
+                "title": "Indo-europäische Telegrafenlinie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Indo-europ%C3%A4ische_Telegrafenlinie"
+              }
+            },
+            {
+              "id": "2026-12-10-2-0-2",
+              "title": "Die Burg aus Pappe",
+              "text": "Das Datum der Tausendjahrfeier war unsicher, denn wann genau Árpáds Stämme ins Karpatenbecken zogen, ist nicht überliefert. Historiker sprechen meist von der Zeit um 895. Für die Millenniumsausstellung 1896 im Budapester Stadtwäldchen entstand eine Burg, die berühmte Bauten aus ganz Ungarn nachahmte und zunächst nur aus Holz und Pappe bestand. Die Burg Vajdahunyad gefiel so sehr, dass man sie bis 1908 in Stein neu baute. Ihr Hauptvorbild, die Burg der Familie Hunyadi, steht heute in Rumänien, in der Stadt Hunedoara.",
+              "hook": "Tausendjahrfeier der ungarischen Landnahme",
+              "children": [],
+              "source": {
+                "title": "Burg Vajdahunyad – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Burg_Vajdahunyad"
+              }
+            }
+          ],
+          "source": {
+            "title": "Linie M1 (Metró Budapest) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Linie_M1_(Metr%C3%B3_Budapest)"
+          }
+        },
+        {
+          "id": "2026-12-10-2-1",
+          "title": "Eine Eins, hundert Nullen",
+          "text": "Der Firmenname Google geht auf das Wort „Googol“ zurück, das für eine Eins mit hundert Nullen steht. Der Überlieferung nach erfand es um 1920 der neunjährige Milton Sirotta, ein Neffe des US-Mathematikers Edward Kasner. Kasner machte den Begriff 1940 in seinem Buch „Mathematics and the Imagination“ bekannt. Darin beschrieb er auch das noch größere Googolplex, eine Eins mit einem Googol Nullen. Laut einer oft erzählten, aber kaum belegten Anekdote entstand die abweichende Schreibweise des Firmennamens durch einen Tippfehler.",
+          "hook": "mit Rechenzeit von Google",
+          "children": [
+            {
+              "id": "2026-12-10-2-1-0",
+              "title": "Zu groß für das Universum",
+              "text": "Ein Googolplex lässt sich zwar definieren, aber nicht ausschreiben. Das beobachtbare Universum enthält nach gängigen Schätzungen nur etwa 10 hoch 80 Atome, also weit weniger als ein Googol. Selbst mit einer Ziffer pro Atom käme man nicht weit. Carl Sagan führte dieses Gedankenspiel 1980 in seiner Fernsehserie „Unser Kosmos“ vor. Ein Denkmal hat das Wort trotzdem bekommen: Die Google-Zentrale im kalifornischen Mountain View heißt „Googleplex“.",
+              "hook": "das noch größere Googolplex",
+              "children": [],
+              "source": {
+                "title": "Googolplex – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Googolplex"
+              }
+            },
+            {
+              "id": "2026-12-10-2-1-1",
+              "title": "Der Jurist hinter dem Googol",
+              "text": "„Mathematics and the Imagination“ hatte einen Co-Autor, den Juristen James R. Newman. Er beriet 1946 den Atomenergie-Sonderausschuss des US-Senats und war maßgeblich am Atomic Energy Act beteiligt, der die Atomforschung in den USA unter zivile Kontrolle stellte. Später gehörte er zur Redaktion des „Scientific American“. Seinen größten Erfolg hatte er 1956: Die vierbändige Sammlung „The World of Mathematics“ wurde zum Bestseller, was bei einem Mathematikbuch höchst ungewöhnlich ist.",
+              "hook": "„Mathematics and the Imagination“",
+              "children": [],
+              "source": {
+                "title": "James R. Newman (Autor) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/James_R._Newman_(Autor)"
+              }
+            },
+            {
+              "id": "2026-12-10-2-1-2",
+              "title": "Wenn eine Billion keine ist",
+              "text": "Wie man eine Eins mit hundert Nullen ausspricht, hängt von der Sprache ab. Im Deutschen gilt die lange Skala, in der jede neue „-illion“ sechs Nullen mehr hat. Hier ist ein Googol zehn Sedezilliarden. Das amerikanische Englisch zählt in Dreierschritten und kommt auf „ten duotrigintillion“. Deshalb entspricht eine englische „billion“ nur einer deutschen Milliarde. Großbritannien zählte lange ebenfalls nach der langen Skala. 1974 verkündete Premierminister Harold Wilson, die Regierung meine mit „billion“ künftig tausend Millionen.",
+              "hook": "eine Eins mit hundert Nullen",
+              "children": [],
+              "source": {
+                "title": "Lange und kurze Skala – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lange_und_kurze_Skala"
+              }
+            }
+          ],
+          "source": {
+            "title": "Googol – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Googol"
+          }
+        },
+        {
+          "id": "2026-12-10-2-2",
+          "title": "Wenn Billionen schrumpfen",
+          "text": "Die 43 Trillionen Stellungen des Würfels heißen auf Englisch „43 quintillion“, weil große Zahlen nicht überall gleich benannt werden. Die im Deutschen übliche lange Skala geht auf den Franzosen Nicolas Chuquet zurück, der 1484 Wörter wie „byllion“ und „tryllion“ für Potenzen der Million notierte. In der kurzen Skala der USA bedeutet „billion“ dagegen nur tausend Millionen, also eine deutsche Milliarde. Großbritannien übernahm diese Zählweise offiziell erst 1974, im selben Jahr, in dem auch der Zauberwürfel entstand.",
+          "hook": "mehr als 43 Trillionen Stellungen",
+          "children": [
+            {
+              "id": "2026-12-10-2-2-0",
+              "title": "Chuquets vergessenes Werk",
+              "text": "Nicolas Chuquet, der „byllion“ und „tryllion“ notierte, hatte in Paris Medizin studiert, arbeitete in Lyon aber als Rechenmeister und wird in Steuerlisten als „algoriste“ geführt. Sein „Triparty en la science des nombres“ von 1484 rechnete bereits mit negativen Zahlen und mit Exponenten, sogar mit null und negativen Hochzahlen. Gedruckt wurde das Werk zu seinen Lebzeiten nie. Stattdessen übernahm Estienne de La Roche 1520 große Teile davon in sein eigenes Rechenbuch. Den Triparty veröffentlichte erst 1880 Aristide Marre, weitere Teile des Manuskripts folgten noch später.",
+              "hook": "Nicolas Chuquet",
+              "children": [],
+              "source": {
+                "title": "Nicolas Chuquet – MacTutor History of Mathematics, University of St Andrews",
+                "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Chuquet/"
+              }
+            },
+            {
+              "id": "2026-12-10-2-2-1",
+              "title": "Lakh, Crore und Lack",
+              "text": "Wie unterschiedlich große Zahlen benannt werden, zeigt sich besonders in Indien: Dort zählt man jenseits der Tausend in Lakh und Crore. Ein Lakh sind 100.000, ein Crore zehn Millionen, und entsprechend setzt man die Trennzeichen anders: Zehn Millionen schreibt man als 1,00,00,000. Zeitungen in Indien, Pakistan oder Bangladesch melden Budgets deshalb in Crore. Das Hindi-Wort „lākh“ bezeichnet zugleich den Harz der Lackschildlaus, und über Persisch und Arabisch wurde daraus unser „Lack“.",
+              "hook": "weil große Zahlen nicht überall gleich benannt werden",
+              "children": [],
+              "source": {
+                "title": "Indian numbering system – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Indian_numbering_system"
+              }
+            },
+            {
+              "id": "2026-12-10-2-2-2",
+              "title": "Ein Neunjähriger und Google",
+              "text": "Selbst die 43 Trillionen Stellungen des Würfels sind winzig gegen eine Zahl, deren Namen ein Kind erfand. Der US-Mathematiker Edward Kasner fragte seinen neunjährigen Neffen Milton Sirotta, wie man eine Eins mit hundert Nullen nennen solle, und der Junge schlug „Googol“ vor. Kasner machte das Wort 1940 in seinem Buch „Mathematics and the Imagination“ bekannt. Als zwei Stanford-Studenten 1997 ihre Suchmaschine tauften, wurde daraus der Überlieferung nach durch einen Schreibfehler Google, also jene Firma, mit deren Rechenzeit später die Gotteszahl bewiesen wurde.",
+              "hook": "Die 43 Trillionen Stellungen des Würfels",
+              "children": [],
+              "source": {
+                "title": "Origin of the name \"Google\" – Stanford University",
+                "url": "https://graphics.stanford.edu/~dk/google_name_origin.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Lange und kurze Skala – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Lange_und_kurze_Skala"
+          }
+        }
+      ],
+      "source": {
+        "title": "Zauberwürfel – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Zauberw%C3%BCrfel"
+      }
+    }
+  ]
+}
