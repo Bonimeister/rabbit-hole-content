@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-10T00:46:38.680Z",
+  "topics": [
+    {
+      "id": "2026-12-12-0",
+      "category": "geschichte",
+      "title": "Die Tanzwut von 1518",
+      "text": "Im Juli 1518 begann in Straßburg eine Frau namens Troffea auf offener Straße zu tanzen und hörte tagelang nicht auf. Innerhalb weniger Wochen tanzten Dutzende weitere Menschen. Spätere Chroniken nennen bis zu 400, doch diese Zahl ist umstritten. Der Stadtrat ließ zunächst Musiker aufspielen, weil man glaubte, die Betroffenen müssten sich austanzen. Später brachte man sie zu einem Heiligtum des heiligen Veit bei Zabern. Als wahrscheinlichste Erklärung gilt heute eine psychogene Massenerkrankung.",
+      "children": [
+        {
+          "id": "2026-12-12-0-0",
+          "title": "Der Veitstanz in den Genen",
+          "text": "Weil der heilige Veit so eng mit unkontrollierten Bewegungen verbunden war, hieß „Veitstanz“ lange jede Art solcher Bewegungsstörungen. Eine davon beschrieb der junge amerikanische Arzt George Huntington 1872 so genau, dass sie heute seinen Namen trägt: Chorea Huntington. Die Ursache fand man erst 1993. Es ist die zu oft wiederholte Buchstabenfolge CAG in einem Gen auf Chromosom 4. Entscheidend für die Entdeckung waren Blutproben großer Familien am Maracaibo-See in Venezuela.",
+          "hook": "Heiligtum des heiligen Veit",
+          "children": [
+            {
+              "id": "2026-12-12-0-0-0",
+              "title": "Der Leuchtturm aus Blitzen",
+              "text": "Wo der Río Catatumbo in den Maracaibo-See mündet, ziehen nachts so regelmäßig Gewitter auf, dass Satellitendaten der NASA die Gegend als blitzreichsten Ort der Erde ausweisen. Dort trifft warme, feuchte Seeluft auf kühle Fallwinde aus den Anden. Seeleute nutzten das weithin sichtbare Wetterleuchten über Jahrhunderte als „Leuchtturm von Maracaibo“. Einer Legende nach verriet es 1595 sogar einen nächtlichen Angriff von Francis Drake. Heute zuckt der Blitz in der Flagge des Bundesstaats Zulia.",
+              "hook": "Maracaibo-See in Venezuela",
+              "children": [],
+              "source": {
+                "title": "Catatumbo-Gewitter – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Catatumbo-Gewitter"
+              }
+            },
+            {
+              "id": "2026-12-12-0-0-1",
+              "title": "Das erste Wort des Lebens",
+              "text": "Dass Dreiergruppen wie CAG überhaupt etwas bedeuten, in diesem Fall die Aminosäure Glutamin, weiß man erst seit den 1960er-Jahren. Das erste Wort des genetischen Codes entschlüsselte 1961 der junge deutsche Biochemiker Heinrich Matthaei in einem Labor bei Washington. Eine künstliche RNA nur aus Uracil ließ eine Eiweißkette nur aus Phenylalanin entstehen, also stand UUU für Phenylalanin. Den Nobelpreis 1968 erhielt dafür unter anderem sein Laborchef Marshall Nirenberg. Matthaei ging leer aus.",
+              "hook": "zu oft wiederholte Buchstabenfolge CAG",
+              "children": [],
+              "source": {
+                "title": "Poly-U-Experiment – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Poly-U-Experiment"
+              }
+            },
+            {
+              "id": "2026-12-12-0-0-2",
+              "title": "Als das Orchester tanzte",
+              "text": "Das Wort Chorea kommt vom griechischen „choreia“, dem Reigentanz. Daher stammen auch Chor und Choreografie. Im antiken Theater war der Chor eine Gruppe, die zugleich sang und tanzte. Ihr Platz war die runde Fläche vor der Bühne, die Orchestra, abgeleitet von „orcheisthai“ für tanzen. Erst in der Neuzeit ging das Wort auf den Platz der Musiker vor der Bühne über und schließlich auf die Musiker selbst. Das Orchester war ursprünglich also eine Tanzfläche.",
+              "hook": "Chorea Huntington",
+              "children": [],
+              "source": {
+                "title": "Orchestra (Architektur) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Orchestra_(Architektur)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Chorea Huntington – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Chorea_Huntington"
+          }
+        },
+        {
+          "id": "2026-12-12-0-1",
+          "title": "Die Lachepidemie von 1962",
+          "text": "Eine der bekanntesten psychogenen Massenerkrankungen des 20. Jahrhunderts begann 1962 nicht mit Tanzen, sondern mit Lachen. In einem Mädcheninternat in Kashasha im damaligen Tanganjika nahe dem Victoriasee bekamen Schülerinnen Lach- und Weinanfälle, die sie nicht kontrollieren konnten. Die Schule wurde geschlossen, doch die Anfälle verbreiteten sich mit den Mädchen in ihre Heimatdörfer. Erst nach vielen Monaten ebbte die Welle ab, und Ärzte fanden weder Gift noch Krankheitserreger.",
+          "hook": "psychogene Massenerkrankung",
+          "children": [
+            {
+              "id": "2026-12-12-0-1-0",
+              "title": "Der 40-Minuten-Krieg",
+              "text": "Tanganjika verschwand 1964 von der Landkarte, als es sich mit der Inselrepublik Sansibar zu Tansania vereinigte. Sansibar hält einen kuriosen Rekord: Am 27. August 1896 führte es gegen Großbritannien den kürzesten belegten Krieg der Geschichte, der nach etwa 40 Minuten Beschuss endete. Sultan Khalid floh ins deutsche Konsulat und wurde von dort nach Deutsch-Ostafrika gebracht. Er landete also ausgerechnet in dem Gebiet, das später Tanganjika heißen sollte.",
+              "hook": "im damaligen Tanganjika",
+              "children": [],
+              "source": {
+                "title": "Britisch-Sansibarischer Krieg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Britisch-Sansibarischer_Krieg"
+              }
+            },
+            {
+              "id": "2026-12-12-0-1-1",
+              "title": "Der See der Buntbarsche",
+              "text": "Der Victoriasee, an dem Kashasha liegt, ist erdgeschichtlich erstaunlich jung: Vor rund 15.000 Jahren war er nach heutigem Forschungsstand weitgehend ausgetrocknet. Seither entstanden darin trotzdem mehr als 500 Buntbarscharten, eine der schnellsten bekannten Artbildungen bei Wirbeltieren. In den 1950er-Jahren setzte man den räuberischen Nilbarsch aus, um die Fischerei anzukurbeln, und geschätzt rund 200 dieser Arten verschwanden. Im selben See spielten sich also eine rasante Evolution und eines der größten Artensterben der Neuzeit ab.",
+              "hook": "nahe dem Victoriasee",
+              "children": [],
+              "source": {
+                "title": "Victoriasee – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Victoriasee"
+              }
+            },
+            {
+              "id": "2026-12-12-0-1-2",
+              "title": "Warum Ratten lachen",
+              "text": "Die unkontrollierbaren Lach- und Weinanfälle zeigen auf drastische Weise, wie ansteckend Lachen ist. Der Psychologe Robert Provine belauschte über tausend alltägliche Lachepisoden. Nur etwa 10 bis 20 Prozent davon folgten auf etwas Witziges, meist lachten Menschen in Gesellschaft über ganz banale Bemerkungen. Dass Lachen älter ist als die Menschheit, zeigte Jaak Panksepp: Ratten, die man kitzelt, stoßen Ultraschallrufe um 50 Kilohertz aus und laufen der kitzelnden Hand danach regelrecht hinterher.",
+              "hook": "Lach- und Weinanfälle",
+              "children": [],
+              "source": {
+                "title": "Lachen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lachen"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tanganjika-Lachepidemie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Tanganjika-Lachepidemie"
+          }
+        },
+        {
+          "id": "2026-12-12-0-2",
+          "title": "Die Zabern-Affäre",
+          "text": "Zabern, das heutige Saverne im Elsass, wurde knapp 400 Jahre nach der Tanzwut zum Schauplatz einer Staatskrise im Kaiserreich. Im Herbst 1913 beschimpfte der junge Leutnant Günter von Forstner die Elsässer als „Wackes“. Als Bürger protestierten, ließ das Militär eigenmächtig Zivilisten festnehmen. Im Dezember sprach der Reichstag Reichskanzler Bethmann Hollweg mit 293 zu 54 Stimmen seine Missbilligung aus. Folgen hatte das kaum, denn Wilhelm II. stellte sich hinter seine Offiziere.",
+          "hook": "bei Zabern",
+          "children": [
+            {
+              "id": "2026-12-12-0-2-0",
+              "title": "Der Kardinal von Saverne",
+              "text": "In Saverne residierten die Fürstbischöfe von Straßburg. Kardinal Louis de Rohan ließ dort nach einem Brand 1779 ein prächtiges Schloss neu errichten. Kurz darauf stürzte er über die Halsbandaffäre: Die Betrügerin Jeanne de La Motte hatte ihm eingeredet, Marie-Antoinette wolle über ihn ein Diamantcollier für rund 1,6 Millionen Livres kaufen. Am 15. August 1785 wurde Rohan in Versailles im vollen Ornat verhaftet. Das Pariser Parlement sprach ihn frei. Blamiert war damit die Königin, deren Ruf sich nie mehr erholte.",
+              "hook": "das heutige Saverne im Elsass",
+              "children": [],
+              "source": {
+                "title": "Halsbandaffäre – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Halsbandaff%C3%A4re"
+              }
+            },
+            {
+              "id": "2026-12-12-0-2-1",
+              "title": "Ein Fetzen Papier",
+              "text": "Acht Monate nach der Zabern-Abstimmung prägte Reichskanzler Bethmann Hollweg eines der folgenreichsten Worte des Jahrhunderts. Am 4. August 1914 hielt ihm der britische Botschafter Edward Goschen vor, der deutsche Einmarsch breche den Vertrag von 1839 über Belgiens Neutralität. Laut Goschens Bericht klagte Bethmann, Großbritannien ziehe wegen eines „Fetzens Papier“ in den Krieg. Die britische Propaganda druckte daraufhin Werbeplakate für Rekruten. Darauf war der Vertrag abgebildet, samt Siegel und Unterschrift Preußens.",
+              "hook": "Reichskanzler Bethmann Hollweg",
+              "children": [],
+              "source": {
+                "title": "Kriegserklärung des Vereinigten Königreichs an Deutschland (1914) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kriegserkl%C3%A4rung_des_Vereinigten_K%C3%B6nigreichs_an_Deutschland_(1914)"
+              }
+            },
+            {
+              "id": "2026-12-12-0-2-2",
+              "title": "Der Kaiser als Holzfäller",
+              "text": "Fünf Jahre nachdem Wilhelm II. seine Offiziere gedeckt hatte, lebte er selbst im niederländischen Exil. Ab 1920 bewohnte er Haus Doorn bei Utrecht und widmete sich dort mit fast besessenem Eifer dem Holzhacken. Tausende Bäume soll er gefällt haben, und signierte Holzstücke verschenkte er gern an Besucher. Er starb 1941 im inzwischen von Deutschland besetzten Land. Auf eigenen Wunsch liegt er bis heute in Doorn begraben, denn zurück nach Deutschland wollte er erst nach einer Wiederherstellung der Monarchie.",
+              "hook": "Wilhelm II. stellte sich hinter",
+              "children": [],
+              "source": {
+                "title": "Wilhelm II. (Deutsches Reich) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wilhelm_II._(Deutsches_Reich)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Zabern-Affäre – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Zabern-Aff%C3%A4re"
+          }
+        }
+      ],
+      "source": {
+        "title": "Straßburger Tanzwut – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fburger_Tanzwut"
+      }
+    },
+    {
+      "id": "2026-12-12-1",
+      "category": "wissenschaft",
+      "title": "Sedna",
+      "text": "Sedna ist ein rötlicher Himmelskörper von rund 1000 Kilometern Durchmesser, den Mike Brown, Chad Trujillo und David Rabinowitz 2003 am Palomar-Observatorium entdeckten. Seine extrem gestreckte Bahn bringt ihn der Sonne nie näher als etwa 76 Astronomische Einheiten. Ein Umlauf dauert grob 11.000 Jahre. Warum die Bahn so weit draußen liegt, ist ungeklärt. Eine Hypothese ist ein unentdeckter „Planet Neun“. Benannt ist Sedna nach der Meeresgöttin der Inuit, die am Grund des eisigen Ozeans lebt.",
+      "children": [
+        {
+          "id": "2026-12-12-1-0",
+          "title": "Ein Spiegel im Sonderzug",
+          "text": "Am Palomar-Observatorium steht auch das Hale-Teleskop, dessen 5,08-Meter-Spiegel ab 1948 jahrzehntelang Maßstäbe setzte. Der Rohling wurde 1934 bei Corning im Bundesstaat New York aus Pyrex gegossen, kühlte monatelang ab und rollte 1936 per Sonderzug quer durch die USA nach Kalifornien. Das Schleifen in Pasadena unterbrach der Zweite Weltkrieg. Namensgeber George Ellery Hale erlebte die Einweihung nicht mehr, er starb 1938.",
+          "hook": "am Palomar-Observatorium entdeckten",
+          "children": [
+            {
+              "id": "2026-12-12-1-0-0",
+              "title": "Kuchen in der Batterieflasche",
+              "text": "Pyrex ist ein Borosilikatglas, das sich bei Wärme kaum ausdehnt. Deshalb wählte man es für den Palomar-Spiegel, der bei Temperaturwechseln seine Form halten muss. Corning hatte solches Glas ursprünglich für Eisenbahnlaternen entwickelt, die bei kaltem Regen nicht platzen durften. In die Küche kam es, als Bessie Littleton, die Frau eines Corning-Physikers, um 1913 in einem abgesägten Batterieglas einen Kuchen backte. Heute ist „pyrex“ mit kleinem p in den USA meist gehärtetes Kalk-Natron-Glas, während das europäische „PYREX“ weiterhin aus Borosilikat besteht.",
+              "hook": "aus Pyrex gegossen",
+              "children": [],
+              "source": {
+                "title": "Pyrex – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pyrex"
+              }
+            },
+            {
+              "id": "2026-12-12-1-0-1",
+              "title": "Der missratene Erstling",
+              "text": "Der Rohling von 1934 war schon der zweite Versuch. Beim ersten Guss im Frühjahr 1934 rissen sich Keramikblöcke los, die auf der Rückseite die wabenförmigen Hohlräume freihalten sollten, und trieben im flüssigen Glas nach oben. Noch im Dezember goss Corning eine neue Scheibe, deren Abkühlung 1935 auch noch ein Hochwasser des Chemung River gefährdete. Die fehlerhafte erste Scheibe wurde nie zerschlagen. Heute steht sie im Corning Museum of Glass, wo man ihre Fehler bis heute sehen kann.",
+              "hook": "Der Rohling wurde 1934 bei Corning",
+              "children": [],
+              "source": {
+                "title": "Palomar 200-inch Pyrex Disc – Linda Hall Library",
+                "url": "https://www.lindahall.org/about/news/scientist-of-the-day/palomar-200-inch-pyrex-disc/"
+              }
+            },
+            {
+              "id": "2026-12-12-1-0-2",
+              "title": "Der Mann mit dem Elfen",
+              "text": "George Ellery Hale baute das größte Teleskop seiner Zeit nicht nur einmal, sondern gleich viermal: den Yerkes-Refraktor, den 60- und den 100-Zoll-Spiegel auf dem Mount Wilson und schließlich das Palomar-Teleskop. Als Sonnenforscher wies er 1908 nach, dass Sonnenflecken starke Magnetfelder besitzen. Das war der erste Nachweis eines Magnetfelds außerhalb der Erde. Zugleich litt Hale an schweren Nervenkrisen. Laut seinen Biografen erschien ihm in solchen Phasen eine kleine, elfenhafte Gestalt, die ihm Ratschläge gab.",
+              "hook": "Namensgeber George Ellery Hale",
+              "children": [],
+              "source": {
+                "title": "George Ellery Hale – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/George_Ellery_Hale"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hale Telescope – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hale_Telescope"
+          }
+        },
+        {
+          "id": "2026-12-12-1-1",
+          "title": "Der erste Planet Neun",
+          "text": "Den Platz des neunten Planeten hatte bis 2006 Pluto inne. Dann stufte ihn die Internationale Astronomische Union zum Zwergplaneten herab, auch weil Mike Brown immer mehr ähnliche Körper fand. Entdeckt hatte Pluto 1930 der 24-jährige Farmersohn Clyde Tombaugh am Lowell-Observatorium in Flagstaff, indem er mit einem Blinkkomparator Fotoplatten verglich. Den Namen schlug die elfjährige Venetia Burney aus Oxford vor. Ein Teil von Tombaughs Asche flog 2015 mit der Sonde New Horizons an Pluto vorbei.",
+          "hook": "ein unentdeckter „Planet Neun“",
+          "children": [
+            {
+              "id": "2026-12-12-1-1-0",
+              "title": "Der einäugige 3D-Pionier",
+              "text": "Den Blinkkomparator, mit dem Tombaugh Pluto fand, hatte Carl Pulfrich um 1904 bei Zeiss in Jena entwickelt: Zwei Fotoplatten erscheinen im schnellen Wechsel, und nur was sich bewegt hat, springt hin und her. 1922 beschrieb Pulfrich eine Täuschung, die heute seinen Namen trägt. Dunkelt man ein Auge mit einem Filter ab, scheint ein seitlich schwingendes Pendel auf einer Ellipse in die Tiefe zu kreisen, weil das Gehirn schwächere Signale verzögert verarbeitet. Pulfrich selbst konnte den Effekt nie sehen, denn er war auf einem Auge blind.",
+              "hook": "mit einem Blinkkomparator Fotoplatten verglich",
+              "children": [],
+              "source": {
+                "title": "Carl Pulfrich – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Carl_Pulfrich"
+              }
+            },
+            {
+              "id": "2026-12-12-1-1-1",
+              "title": "Die Familie der Namensgeber",
+              "text": "Venetia Burneys Vorschlag gelangte über ihren Großvater Falconer Madan, Bibliothekar der Bodleian Library, zu den Astronomen. Dessen Bruder Henry Madan, Lehrer in Eton, hatte schon 1877 Namen vergeben: Phobos und Deimos, Furcht und Schrecken, für die gerade entdeckten Marsmonde. Phobos umkreist den Mars schneller, als der Planet sich dreht, und geht deshalb im Westen auf. Weil er dabei langsam nach innen sinkt, dürften ihn die Gezeitenkräfte in einigen zehn Millionen Jahren zerreißen oder auf den Mars stürzen lassen.",
+              "hook": "elfjährige Venetia Burney aus Oxford",
+              "children": [],
+              "source": {
+                "title": "Henry George Madan – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Henry_George_Madan"
+              }
+            },
+            {
+              "id": "2026-12-12-1-1-2",
+              "title": "Begraben auf dem Mond",
+              "text": "Tombaugh ist nicht der einzige Astronom, dessen Asche ins All flog: Der Geologe Eugene Shoemaker ist bislang der einzige Mensch, dessen Überreste auf dem Mond liegen. Shoemaker wollte Astronaut werden, wurde aber wegen der Addison-Krankheit nicht zugelassen und brachte stattdessen den Apollo-Astronauten Geologie bei. Nach seinem Tod bei einem Autounfall 1997 trug die NASA-Sonde Lunar Prospector eine Kapsel mit seiner Asche und schlug 1999 gezielt nahe dem Südpol des Mondes auf. So kam er doch noch auf den Mond.",
+              "hook": "Teil von Tombaughs Asche",
+              "children": [],
+              "source": {
+                "title": "Eugene Shoemaker – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eugene_Shoemaker"
+              }
+            }
+          ],
+          "source": {
+            "title": "Clyde Tombaugh – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Clyde_Tombaugh"
+          }
+        },
+        {
+          "id": "2026-12-12-1-2",
+          "title": "Ein Physiker im Eis",
+          "text": "Unter dem Namen Sedna kennt man die Meeresgöttin der Inuit vor allem durch den Deutschen Franz Boas. Er zeichnete ihre Geschichte 1883/84 bei Inuit am Cumberland Sound auf Baffin Island auf. Eigentlich war Boas Physiker und hatte 1881 in Kiel über die Farbe des Wassers promoviert. Der Winter in der Arktis führte ihn zur Völkerkunde. An der Columbia University in New York wurde er später zum Begründer der modernen amerikanischen Anthropologie.",
+          "hook": "nach der Meeresgöttin der Inuit",
+          "children": [
+            {
+              "id": "2026-12-12-1-2-0",
+              "title": "Warum Wasser blau ist",
+              "text": "Die Farbe des Wassers, über die Boas promovierte, ist tatsächlich eine Eigenfarbe und entsteht auf ungewöhnliche Weise. Die meisten Farben entstehen, wenn Elektronen Licht schlucken. Wasser dagegen absorbiert einen Teil des roten Lichts, weil seine Moleküle dabei in Schwingung geraten. In schwerem Wasser ersetzt Deuterium den Wasserstoff, die Moleküle schwingen langsamer und die Absorption rutscht ins Infrarot. Selbst in dicker Schicht wirkt schweres Wasser darum nahezu farblos.",
+              "hook": "über die Farbe des Wassers promoviert",
+              "children": [],
+              "source": {
+                "title": "Color of water – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Color_of_water"
+              }
+            },
+            {
+              "id": "2026-12-12-1-2-1",
+              "title": "Das erste Polarjahr",
+              "text": "Am Cumberland Sound auf Baffin Island betrieb Deutschland kurz vor Boas' Ankunft eine Forschungsstation im Kingua-Fjord. Sie war Teil des Ersten Internationalen Polarjahrs 1882/83. Die Idee stammte von Carl Weyprecht, einem Marineoffizier in österreichischen Diensten und Mitentdecker von Franz-Josef-Land. Statt Wettläufen zum Pol forderte er abgestimmte Messungen an vielen Orten zur gleichen Zeit. Elf Länder machten mit, doch Weyprecht erlebte den Start nicht mehr: Er starb 1881 an Tuberkulose.",
+              "hook": "Cumberland Sound auf Baffin Island",
+              "children": [],
+              "source": {
+                "title": "Erstes Internationales Polarjahr – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Erstes_Internationales_Polarjahr"
+              }
+            },
+            {
+              "id": "2026-12-12-1-2-2",
+              "title": "Papa Franz und Zora",
+              "text": "Zu Boas' Schülerinnen an der Columbia University in New York gehörte Zora Neale Hurston. Sie studierte am angeschlossenen Barnard College und nannte ihn „Papa Franz“. In Florida sammelte sie afroamerikanische Folklore und veröffentlichte sie 1935 als „Mules and Men“. Ihr Roman „Their Eyes Were Watching God“ gilt heute als Klassiker, trotzdem starb sie 1960 verarmt und wurde in einem unmarkierten Grab beigesetzt. Erst 1973 machte die Schriftstellerin Alice Walker das Grab ausfindig und ließ einen Stein setzen: „A Genius of the South“.",
+              "hook": "Columbia University in New York",
+              "children": [],
+              "source": {
+                "title": "Zora Neale Hurston – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Zora_Neale_Hurston"
+              }
+            }
+          ],
+          "source": {
+            "title": "Franz Boas – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Franz_Boas"
+          }
+        }
+      ],
+      "source": {
+        "title": "(90377) Sedna – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/(90377)_Sedna"
+      }
+    },
+    {
+      "id": "2026-12-12-2",
+      "category": "orte",
+      "title": "Der Río Tinto",
+      "text": "Der Río Tinto in Andalusien leuchtet rot bis orange, weil er viel gelöstes Eisen führt. Mit einem pH-Wert um 2 ist er etwa so sauer wie Zitronensaft. An seinen Ufern wird seit rund 5000 Jahren Erz abgebaut, ab 1873 in großem Stil von der britischen Rio Tinto Company, die das Gebiet damals kaufte. Trotzdem leben darin zahlreiche Mikroorganismen. Deshalb nutzt die NASA den Fluss als Modell für mögliches Leben auf dem Mars. Die britischen Bergleute brachten auch den Fußball mit: In Huelva entstand 1889 Recreativo, Spaniens ältester Fußballverein.",
+      "children": [
+        {
+          "id": "2026-12-12-2-0",
+          "title": "Das Bier hinter dem pH-Wert",
+          "text": "Die pH-Skala stammt aus einer Brauerei: 1909 führte sie der Däne Søren Sørensen am Carlsberg-Laboratorium in Kopenhagen ein, wo er untersuchte, wie Säure Enzyme beeinflusst. Wofür das „p“ steht, ist bis heute umstritten, gedeutet wird es etwa als Potenz. Das Labor hatte Brauereigründer J. C. Jacobsen 1875 eingerichtet. Dort züchtete Emil Christian Hansen 1883 erstmals reine Hefe, die Carlsberg nicht patentierte, sondern an andere Brauereien weitergab.",
+          "hook": "pH-Wert um 2",
+          "children": [
+            {
+              "id": "2026-12-12-2-0-0",
+              "title": "Die Hefe aus Patagonien",
+              "text": "Die Lagerhefe, von der Hansen 1883 als Erster eine Reinkultur züchtete, steckt heute in fast allen Lagerbieren der Welt. In freier Natur fand man sie nie, und Genanalysen zeigten, warum: Sie ist ein Mischling aus gewöhnlicher Bier- und Brothefe und einer kälteliebenden Art. Diese zweite Elternart, Saccharomyces eubayanus, entdeckten Forscher 2011 in Patagonien, in Wucherungen an Südbuchen. Später fand man sie auch in Tibet und Nordamerika. Woher genau der Elternteil des Lagerbiers stammt, ist daher offen.",
+              "hook": "züchtete Emil Christian Hansen 1883 erstmals reine Hefe",
+              "children": [],
+              "source": {
+                "title": "Untergärige Hefe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Unterg%C3%A4rige_Hefe"
+              }
+            },
+            {
+              "id": "2026-12-12-2-0-1",
+              "title": "Die Meerjungfrau vom Bier",
+              "text": "J. C. Jacobsen benannte seine Brauerei Carlsberg nach seinem Sohn Carl, der selbst Brauer und ein leidenschaftlicher Kunstsammler wurde. Carl Jacobsen schenkte Kopenhagen 1913 die Kleine Meerjungfrau, nachdem ihn ein Ballett nach Andersens Märchen begeistert hatte. Das Gesicht soll der Ballerina Ellen Price nachempfunden sein, den Körper modellierte Bildhauer Edvard Eriksen nach seiner Frau Eline. Ihren Kopf verlor die Bronzefigur trotzdem zweimal: 1964 und 1998 sägten Unbekannte ihn ab.",
+              "hook": "Brauereigründer J. C. Jacobsen",
+              "children": [],
+              "source": {
+                "title": "Kleine Meerjungfrau – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kleine_Meerjungfrau"
+              }
+            },
+            {
+              "id": "2026-12-12-2-0-2",
+              "title": "Der Stickstoff-Trick",
+              "text": "Am Carlsberg-Laboratorium entwickelte der Chemiker Johan Kjeldahl 1883 ein Verfahren, um den Eiweißgehalt von Gerste zu bestimmen. Es misst eigentlich nur Stickstoff und rechnet ihn in Protein um, ist aber so verlässlich, dass Lebensmittellabore es bis heute weltweit einsetzen. Genau diese Schwäche nutzten Betrüger in China 2008 aus: Sie mischten stickstoffreiches Melamin in Milchpulver, das dadurch auf dem Papier eiweißreicher wirkte. Rund 300.000 Babys erkrankten, mindestens sechs starben.",
+              "hook": "am Carlsberg-Laboratorium in Kopenhagen",
+              "children": [],
+              "source": {
+                "title": "Kjeldahlsche Stickstoffbestimmung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kjeldahlsche_Stickstoffbestimmung"
+              }
+            }
+          ],
+          "source": {
+            "title": "Carlsberg-Forschungszentrum – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Carlsberg-Forschungszentrum"
+          }
+        },
+        {
+          "id": "2026-12-12-2-1",
+          "title": "Sprengung in Juukan",
+          "text": "Die Rio Tinto Company gibt es bis heute: Als Rio Tinto zählt sie zu den größten Bergbaukonzernen der Welt. Im Mai 2020 sprengte sie in der Juukan-Schlucht in Westaustralien zwei Felsunterstände, um eine Eisenerzmine zu erweitern. Funde belegten dort rund 46.000 Jahre menschlicher Anwesenheit, darunter einen etwa 4000 Jahre alten Gürtel aus geflochtenem Menschenhaar. Die Sprengung war genehmigt, doch nach Protesten der Puutu Kunti Kurrama und Pinikura sowie von Investoren trat Konzernchef Jean-Sébastien Jacques zurück.",
+          "hook": "britischen Rio Tinto Company",
+          "children": [
+            {
+              "id": "2026-12-12-2-1-0",
+              "title": "Das Haar als Wetterfrosch",
+              "text": "Dass ein Gürtel aus Menschenhaar Jahrtausende übersteht, liegt am zähen Keratin. Doch Haar reagiert auch auf Feuchtigkeit, und das nutzte der Genfer Naturforscher Horace-Bénédict de Saussure 1783 für sein Haarhygrometer: Ein entfettetes Haar dehnt sich in feuchter Luft messbar und bewegt dabei einen Zeiger. Nach diesem Prinzip arbeiten noch heute viele analoge Wetterstationen. Saussure hatte schon 1760 einen Preis für die Erstbesteigung des Mont Blanc ausgesetzt. 1787 stand er selbst oben, mit Messgeräten im Gepäck.",
+              "hook": "Gürtel aus geflochtenem Menschenhaar",
+              "children": [],
+              "source": {
+                "title": "Haarhygrometer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Haarhygrometer"
+              }
+            },
+            {
+              "id": "2026-12-12-2-1-1",
+              "title": "Die Toten vom Lake Mungo",
+              "text": "Mit rund 46.000 Jahren gehört die Juukan-Schlucht zu Australiens ältesten Fundorten. Ähnlich alt sind die Funde am Lake Mungo in New South Wales. Dort stieß der Geologe Jim Bowler 1969 auf die verbrannten Reste einer Frau, die vor etwa 40.000 Jahren starb. Ihr Grab gilt als eine der ältesten bekannten Feuerbestattungen der Welt. Den 1974 gefundenen „Mungo Man“ hatte man mit rotem Ocker bestreut. Jahrzehntelang lagen seine Gebeine an einer Universität in Canberra, bis sie 2017 an die Nachfahren zurückgegeben wurden, an den längst ausgetrockneten See.",
+              "hook": "rund 46.000 Jahre menschlicher Anwesenheit",
+              "children": [],
+              "source": {
+                "title": "Mungo Lady – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mungo_Lady"
+              }
+            },
+            {
+              "id": "2026-12-12-2-1-2",
+              "title": "Ein Gesetz für fünf Wochen",
+              "text": "Genehmigt war die Sprengung seit 2013 nach Section 18 des westaustralischen Aboriginal Heritage Act von 1972: Der Minister durfte die Zerstörung von Kulturstätten erlauben, und die traditionellen Eigentümer konnten dagegen nicht vorgehen. Nach Juukan trat am 1. Juli 2023 ein strengeres Gesetz in Kraft, das auch Grundbesitzer zu Prüfungen verpflichtete. Vor allem Farmer liefen dagegen Sturm. Schon nach rund fünf Wochen kündigte die Regierung die Abschaffung an und kehrte zum nachgebesserten Gesetz von 1972 zurück.",
+              "hook": "Die Sprengung war genehmigt",
+              "children": [],
+              "source": {
+                "title": "Aboriginal Cultural Heritage Act 2021 – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Aboriginal_Cultural_Heritage_Act_2021"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mining company Rio Tinto apologises for destruction of 46,000-year-old Aboriginal site – The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2020/06/05/mining-company-rio-tinto-apologises-for-destruction-of-46000-year-old-aboriginal-site"
+          }
+        },
+        {
+          "id": "2026-12-12-2-2",
+          "title": "Southampton in Bilbao",
+          "text": "Britische Arbeiter brachten den Fußball auch ins baskische Bilbao. Dort gründeten sie zusammen mit Studenten, die aus England zurückkamen, um 1898 den Athletic Club. Der Überlieferung nach stammen die rot-weißen Streifen aus Southampton: Ein Mitglied sollte um 1909 in England Trikots von Blackburn Rovers kaufen, fand keine und nahm stattdessen welche vom Southampton FC mit. Der Madrider Ableger übernahm die Farben und heißt heute Atlético. Athletic setzt bis heute fast nur Spieler aus dem Baskenland ein.",
+          "hook": "brachten auch den Fußball mit",
+          "children": [
+            {
+              "id": "2026-12-12-2-2-0",
+              "title": "Weber gegen Eton",
+              "text": "Dass Blackburn Rovers als Vorbild galt, hatte Gründe: Der Klub aus der Textilstadt in Lancashire gewann den englischen FA Cup 1884, 1885 und 1886 dreimal in Folge. Den Weg hatte ihm der Lokalrivale Blackburn Olympic bereitet, eine Mannschaft aus Fabrikarbeitern und Handwerkern. Sie besiegte 1883 im Finale die Old Etonians, ehemalige Schüler des Eliteinternats Eton, mit 2:1 nach Verlängerung. Seitdem hat nie wieder ein Team aus Absolventen einer Privatschule den Pokal gewonnen.",
+              "hook": "Trikots von Blackburn Rovers kaufen",
+              "children": [],
+              "source": {
+                "title": "FA Cup 1882/83 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/FA_Cup_1882/83"
+              }
+            },
+            {
+              "id": "2026-12-12-2-2-1",
+              "title": "Die Stadt der Spitfire",
+              "text": "Southampton ist nicht nur Heimat des Fußballklubs, sondern auch die Wiege eines berühmten Flugzeugs: Im Stadtteil Woolston baute die Firma Supermarine Wasserflugzeuge. Mit Maschinen ihres Chefkonstrukteurs Reginald Mitchell gewann Großbritannien 1931 endgültig die Schneider-Trophäe, ein Rennen für Wasserflugzeuge. Aus diesen Rennmaschinen entwickelte Mitchell die Spitfire, deren Prototyp im März 1936 in Eastleigh bei Southampton zum ersten Mal abhob. Ihren Einsatz im Krieg erlebte er nicht mehr: Er starb 1937 mit 42 Jahren an Krebs.",
+              "hook": "vom Southampton FC",
+              "children": [],
+              "source": {
+                "title": "Reginald Joseph Mitchell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Reginald_Joseph_Mitchell"
+              }
+            },
+            {
+              "id": "2026-12-12-2-2-2",
+              "title": "Ein Erlass gegen Basken",
+              "text": "Die Basken, auf die Athletic setzt, sprechen mit Euskara eine Sprache, die mit keiner anderen lebenden Sprache verwandt ist. Ihre Seeleute jagten schon im 16. und 17. Jahrhundert Wale vor Neufundland und Island. Nachdem 1615 in den isländischen Westfjorden drei baskische Walfangschiffe gestrandet waren, töteten Einheimische mehr als 30 der Männer, gedeckt durch einen Erlass, der das Töten von Basken erlaubte. Aufgehoben wurde dieser Erlass erst 2015, rein symbolisch, vom obersten Beamten der Region.",
+              "hook": "Spieler aus dem Baskenland",
+              "children": [],
+              "source": {
+                "title": "Slaying of the Basques – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Slaying_of_the_Basques"
+              }
+            }
+          ],
+          "source": {
+            "title": "Athletic Bilbao – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Athletic_Bilbao"
+          }
+        }
+      ],
+      "source": {
+        "title": "Río Tinto – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/R%C3%ADo_Tinto"
+      }
+    }
+  ]
+}

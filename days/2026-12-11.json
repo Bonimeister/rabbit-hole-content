@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T00:39:21.363Z",
+  "topics": [
+    {
+      "id": "2026-12-11-0",
+      "category": "natur",
+      "title": "Die Weihnachtsinsel-Krabbe",
+      "text": "Auf der Weihnachtsinsel, einem australischen Außenposten im Indischen Ozean, leben zig Millionen Rote Landkrabben. Zu Beginn der Regenzeit, meist im Oktober oder November, wandern sie aus dem Wald an die Küste, um sich zu paaren. Die Weibchen geben ihre Eier im Morgengrauen bei Flut ins Meer ab, abgestimmt auf das letzte Mondviertel. Damit die Tiere nicht überfahren werden, werden Straßen gesperrt, außerdem gibt es eigene Krabbentunnel und sogar eine Krabbenbrücke.",
+      "children": [
+        {
+          "id": "2026-12-11-0-0",
+          "title": "Ameisen gegen Krabben",
+          "text": "Die Millionen Roten Landkrabben haben einen winzigen Gegner: die eingeschleppte Gelbe Spinnerameise (Anoplolepis gracilipes). Seit den 1990er Jahren bildet sie auf der Insel riesige Superkolonien und überwältigt Krabben mit Ameisensäure, die sie blendet und austrocknet. Schätzungen gehen von Millionen toten Tieren aus. Ihre Kraftquelle ist der Honigtau von Schildläusen, die sie in den Baumkronen hüten. Deshalb setzten Forscher 2016 eine nur millimetergroße Schlupfwespe aus Malaysia aus, die gezielt diese Schildläuse befällt.",
+          "hook": "zig Millionen Rote Landkrabben",
+          "children": [
+            {
+              "id": "2026-12-11-0-0-0",
+              "title": "Vögel im Säurebad",
+              "text": "Ihren Namen hat die Ameisensäure tatsächlich von Ameisen: Im 17. Jahrhundert gewannen Naturforscher sie erstmals, indem sie große Mengen der Insekten destillierten. Heute setzen Imker sie gegen die Varroamilbe ein, die Bienenvölker befällt. Manche Vögel nutzen sie auf eigene Faust: Beim sogenannten Einemsen legen sich Eichelhäher oder Amseln auf Ameisenhaufen oder streichen sich Ameisen durchs Gefieder. Warum sie das tun, ob gegen Parasiten oder um die Beute vor dem Fressen zu entsäuern, ist bis heute umstritten.",
+              "hook": "mit Ameisensäure",
+              "children": [],
+              "source": {
+                "title": "Einemsen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Einemsen"
+              }
+            },
+            {
+              "id": "2026-12-11-0-0-1",
+              "title": "Manna aus Läusekot",
+              "text": "Honigtau ist der zuckrige Kot von Pflanzensaftsaugern wie Schildläusen, und Bienen sammeln ihn ebenso eifrig wie Ameisen. Dunkler Waldhonig stammt großenteils nicht aus Blüten, sondern aus Honigtau, den Läuse auf Fichten und Tannen ausscheiden. Eine verbreitete Hypothese erklärt so sogar das biblische Manna: Auf dem Sinai sondern Schildläuse an Tamarisken süße Tropfen ab, die in der trockenen Wüstenluft zu Körnchen erstarren. Der Zoologe Friedrich Simon Bodenheimer erforschte 1927 auf einer Sinai-Expedition, wie Beduinen sie sammeln und „man“ nennen.",
+              "hook": "der Honigtau von Schildläusen",
+              "children": [],
+              "source": {
+                "title": "Manna – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Manna"
+              }
+            },
+            {
+              "id": "2026-12-11-0-0-2",
+              "title": "Wespe ohne Zellkerne",
+              "text": "Eine millimetergroße Schlupfwespe wirkt winzig, doch ihre Verwandten gehen noch weit kleiner. Die Erzwespe Megaphragma mymaripenne legt ihre Eier in die Eier von Fransenflüglern und misst nur rund 0,2 Millimeter, sie ist damit kleiner als manches Pantoffeltierchen. Ihr Nervensystem umfasst etwa 7400 Nervenzellen, doch die meisten verlieren im Laufe der Entwicklung ihren Zellkern. Trotzdem kann die erwachsene Wespe fliegen, sich orientieren und ihre Wirte aufspüren.",
+              "hook": "nur millimetergroße Schlupfwespe",
+              "children": [],
+              "source": {
+                "title": "Megaphragma mymaripenne – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Megaphragma_mymaripenne"
+              }
+            }
+          ],
+          "source": {
+            "title": "Gelbe Spinnerameise – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Gelbe_Spinnerameise"
+          }
+        },
+        {
+          "id": "2026-12-11-0-1",
+          "title": "Palolo – der Mondwurm",
+          "text": "Sich beim Laichen nach dem Mond zu richten, ist im Pazifik verbreitet, am berühmtesten beim Palolowurm (Palola viridis). Er lebt in Korallenriffen um Samoa und Fidschi. Um das letzte Mondviertel im Oktober oder November lösen sich seine mit Ei- oder Samenzellen gefüllten Hinterenden ab und steigen nachts massenhaft an die Oberfläche. Der Kopf bleibt im Riff und bildet ein neues Hinterende. Auf Samoa schöpft man die Schwärme mit Netzen ab und isst sie als Delikatesse, etwa roh, gebraten oder auf Toast.",
+          "hook": "abgestimmt auf das letzte Mondviertel",
+          "children": [
+            {
+              "id": "2026-12-11-0-1-0",
+              "title": "Korallen ohne Augen",
+              "text": "Die Korallen, zwischen denen der Palolo lebt, richten sich beim Laichen ebenfalls nach dem Mond. Am Great Barrier Reef geben viele Arten wenige Nächte nach einem Vollmond im späten Frühjahr gleichzeitig Ei- und Samenpakete ins Wasser ab. Forschende beschrieben dieses Massenlaichen erst Anfang der 1980er-Jahre genauer. Dabei haben Korallen keine Augen: Sie nehmen das schwache blaue Mondlicht vermutlich über Cryptochrome wahr, lichtempfindliche Proteine, die auch bei Tieren die innere Uhr steuern.",
+              "hook": "Er lebt in Korallenriffen",
+              "children": [],
+              "source": {
+                "title": "Key found to moonlight romance – The University of Queensland",
+                "url": "https://news.uq.edu.au/2007-10-18-key-found-moonlight-romance"
+              }
+            },
+            {
+              "id": "2026-12-11-0-1-1",
+              "title": "Der Tag, der fehlte",
+              "text": "Samoa, wo die Palolo-Schwärme jedes Jahr gefeiert werden, hat einmal einen ganzen Tag gestrichen. Auf Donnerstag, den 29. Dezember 2011, folgte direkt Samstag, der 31.: Das Land wechselte auf die andere Seite der Datumsgrenze, um im selben Tag zu leben wie die Handelspartner Australien und Neuseeland. Schon 1892 hatte Samoa die Seite gewechselt, damals amerikanischen Händlern zuliebe, und zweimal den 4. Juli erlebt. Heute zeigen die Uhren im benachbarten Amerikanisch-Samoa dieselbe Uhrzeit, aber ein anderes Datum.",
+              "hook": "Auf Samoa schöpft man",
+              "children": [],
+              "source": {
+                "title": "Time in Samoa – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Time_in_Samoa"
+              }
+            },
+            {
+              "id": "2026-12-11-0-1-2",
+              "title": "Die Prinzessin im Meer",
+              "text": "Auch vor Lombok in Indonesien steigen nachts massenhaft Würmer an die Oberfläche, Verwandte des Palolo, die dort Nyale heißen. Beim Fest Bau Nyale, meist im Februar oder März, ziehen Tausende mit Lampen und Netzen an die Südküste. Der Legende nach war Prinzessin Mandalika von so vielen Prinzen umworben, dass sie sich ins Meer stürzte, um einen Krieg zu verhindern, und als bunte Würmer zurückkehrt. Ihr Name hat inzwischen einen ganz anderen Klang: Die Rennstrecke, auf der dort seit 2022 die MotoGP fährt, heißt Mandalika.",
+              "hook": "steigen nachts massenhaft an die Oberfläche",
+              "children": [],
+              "source": {
+                "title": "Bau Nyale – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Bau_Nyale"
+              }
+            }
+          ],
+          "source": {
+            "title": "Samoa-Palolo – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Samoa-Palolo"
+          }
+        },
+        {
+          "id": "2026-12-11-0-2",
+          "title": "Brücken nur für Tiere",
+          "text": "Brücken für Tiere gibt es nicht nur für Krabben: Im kanadischen Banff-Nationalpark überspannen sechs begrünte Wildtierbrücken den Trans-Canada Highway, ergänzt durch 38 Unterführungen. Kameras haben dort seit Mitte der 1990er Jahre weit über 150.000 Querungen von Grizzlys, Wölfen, Hirschen und Pumas festgehalten. Zu den längsten Grünbrücken der Welt zählt die rund 800 Meter lange Natuurbrug Zanderij Crailoo bei Hilversum in den Niederlanden. Seit 2006 führt sie über Bahngleise, eine Straße und ein Gewerbegebiet.",
+          "hook": "sogar eine Krabbenbrücke",
+          "children": [
+            {
+              "id": "2026-12-11-0-2-0",
+              "title": "Der Name auf der Radioskala",
+              "text": "Hilversum, die Stadt neben der langen Grünbrücke, ist das Medienzentrum der Niederlande. Ab 1923 sendete dort die Nederlandsche Seintoestellen Fabriek Radioprogramme. Bald folgten Rundfunkvereine, die jeweils Katholiken, Protestanten, Sozialisten oder Liberale bedienten. Diese sogenannte Versäulung prägt den öffentlichen Rundfunk des Landes bis heute. Auf Radioskalen in ganz Europa stand jahrzehntelang einfach: Hilversum.",
+              "hook": "bei Hilversum in den Niederlanden",
+              "children": [],
+              "source": {
+                "title": "Hilversum – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Hilversum"
+              }
+            },
+            {
+              "id": "2026-12-11-0-2-1",
+              "title": "Ein Lauf quer durch Kanada",
+              "text": "Am Rand des Trans-Canada Highway lief 1980 Terry Fox, ein 21-Jähriger, dem wegen Knochenkrebs ein Bein amputiert worden war. Mit seiner Prothese startete er in Neufundland und lief fast jeden Tag eine Marathondistanz, um Geld für die Krebsforschung zu sammeln. Nach 143 Tagen und rund 5.300 Kilometern musste er bei Thunder Bay aufgeben, weil der Krebs gestreut hatte. Er starb 1981, doch der jährliche Terry-Fox-Lauf hat seither Hunderte Millionen Dollar eingebracht.",
+              "hook": "den Trans-Canada Highway",
+              "children": [],
+              "source": {
+                "title": "Terry Fox (Leichtathlet) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Terry_Fox_(Leichtathlet)"
+              }
+            },
+            {
+              "id": "2026-12-11-0-2-2",
+              "title": "Die Katze mit 40 Namen",
+              "text": "Der Puma hält einen kuriosen Rekord: Laut Guinness hat kein anderes Säugetier im Englischen so viele Namen, mehr als 40, darunter Cougar, Mountain Lion und Catamount. Sein Verbreitungsgebiet reicht von Kanada bis nach Patagonien. Trotz seiner Größe zählt er zu den Kleinkatzen und kann schnurren, aber nicht brüllen. 1948 lieh er einer Sportschuhfirma aus Herzogenaurach seinen Namen. Gegründet hatte sie Rudolf Dassler nach dem Streit mit seinem Bruder Adolf, dem Gründer von Adidas.",
+              "hook": "Hirschen und Pumas",
+              "children": [],
+              "source": {
+                "title": "Puma – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Puma"
+              }
+            }
+          ],
+          "source": {
+            "title": "Wildlife crossing structures and research – Parks Canada",
+            "url": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtsinsel-Krabbe – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsinsel-Krabbe"
+      }
+    },
+    {
+      "id": "2026-12-11-1",
+      "category": "technik",
+      "title": "Der Gotthard-Basistunnel",
+      "text": "Der Gotthard-Basistunnel führt auf rund 57 Kilometern unter den Schweizer Alpen hindurch und ist der längste Eisenbahntunnel der Welt. An der höchsten Stelle liegen etwa 2300 Meter Fels über den Röhren, im Gestein herrschen bis zu rund 45 Grad. Nach etwa 17 Jahren Bauzeit begann am 11. Dezember 2016 der reguläre Zugverkehr. Neun Arbeiter kamen beim Bau ums Leben.",
+      "children": [
+        {
+          "id": "2026-12-11-1-0",
+          "title": "Das tiefste Loch der Erde",
+          "text": "Die 45 Grad im Gotthard sind mild gegen das, was sowjetische Geologen auf der Halbinsel Kola fanden. Ab 1970 bohrten sie dort das tiefste Loch der Erde, das 1989 rund 12.262 Meter erreichte. Statt der erwarteten etwa 100 Grad maßen sie am Grund rund 180 Grad, und das Gestein gab unter dem Bohrer fast nach wie Knetmasse. Unterwegs fanden sie in mehreren Kilometern Tiefe winzige Mikrofossilien und Wasser, wo man trockenen Fels vermutet hatte.",
+          "hook": "bis zu rund 45 Grad",
+          "children": [
+            {
+              "id": "2026-12-11-1-0-0",
+              "title": "Der langsamste Tropfen",
+              "text": "Dass scheinbar fester Stoff fließen kann, zeigt sich auch bei Zimmertemperatur: 1927 füllte der Physiker Thomas Parnell im australischen Brisbane erhitztes Pech in einen Glastrichter. Das Material lässt sich mit dem Hammer zerschlagen wie Glas und tropft trotzdem, etwa alle acht bis dreizehn Jahre ein Tropfen. Bis 2014 waren es neun. Der langjährige Betreuer John Mainstone verpasste jeden einzelnen, im Jahr 2000 fiel ausgerechnet die Webcam aus. Er starb 2013, wenige Monate vor dem neunten Tropfen.",
+              "hook": "fast nach wie Knetmasse",
+              "children": [],
+              "source": {
+                "title": "Pechtropfenexperiment – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pechtropfenexperiment"
+              }
+            },
+            {
+              "id": "2026-12-11-1-0-1",
+              "title": "Felsen aus Algenpanzern",
+              "text": "Die Mikrofossilien aus Kola stammten von Plankton, und solche Winzlinge haben ganze Landschaften gebaut. Die weißen Klippen von Dover bestehen zu großen Teilen aus Coccolithen, mikroskopisch kleinen Kalkplättchen einzelliger Algen, die vor Dutzenden Millionen Jahren auf den Meeresboden rieselten. Ihre heutige Verwandte Emiliania huxleyi bildet Blüten, die vom All aus als milchig-türkise Schlieren im Meer zu sehen sind. Nach diesem Gestein ist die ganze Kreidezeit benannt, die Tafelkreide im Klassenzimmer besteht heute aber meist aus Gips.",
+              "hook": "winzige Mikrofossilien",
+              "children": [],
+              "source": {
+                "title": "Coccolithophorida – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Coccolithophorida"
+              }
+            },
+            {
+              "id": "2026-12-11-1-0-2",
+              "title": "Polarstadt mit Zarennamen",
+              "text": "Auf der Halbinsel Kola liegt auch Murmansk, mit rund 270.000 Einwohnern die größte Stadt nördlich des Polarkreises. Ein Ausläufer des Golfstroms hält ihren Hafen auch im Winter eisfrei. Deshalb liefen im Zweiten Weltkrieg die alliierten Nordmeer-Geleitzüge mit Kriegsmaterial dorthin. Von Anfang Dezember bis Mitte Januar geht die Sonne hier nicht auf. Gegründet wurde die Stadt 1916 als Romanow-na-Murmane, doch nach der Revolution 1917 hatte der Name der Zarenfamilie ausgedient.",
+              "hook": "auf der Halbinsel Kola",
+              "children": [],
+              "source": {
+                "title": "Murmansk – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Murmansk"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kola-Bohrung – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kola-Bohrung"
+          }
+        },
+        {
+          "id": "2026-12-11-1-1",
+          "title": "Ein Tunnel unter dem Meer",
+          "text": "Den Rekord als längster Eisenbahntunnel nahm der Gotthard dem japanischen Seikan-Tunnel ab, der seit 1988 die Inseln Honshu und Hokkaido verbindet. Rund 23 seiner knapp 54 Kilometer verlaufen unter der Tsugaru-Straße, der tiefste Punkt liegt etwa 240 Meter unter dem Meeresspiegel. Den Anstoß zum Bau gab 1954 der Untergang der Fähre Toya Maru in einem Taifun, bei dem über 1100 Menschen starben. Im Tunnel gab es sogar zwei Bahnhöfe unter dem Meer, die heute stillgelegt sind.",
+          "hook": "längste Eisenbahntunnel der Welt",
+          "children": [
+            {
+              "id": "2026-12-11-1-1-0",
+              "title": "Ein Vulkan im Weizenfeld",
+              "text": "Die Toya Maru war nach dem Toya-See auf Hokkaido benannt, an dessen Ufer ab Ende 1943 etwas Unerhörtes geschah: Auf einem Weizenfeld wuchs in rund zwei Jahren ein neuer Vulkan, der Showa-Shinzan. Weil im Krieg nicht darüber berichtet werden durfte, hielt der örtliche Postmeister Masao Mimatsu das Wachstum auf eigene Faust in Skizzen fest. Sein „Mimatsu-Diagramm“ gilt als Pionierarbeit der Vulkanologie. Nach dem Krieg kaufte er den Berg, um ihn zu schützen. Bis heute gehört er seiner Familie.",
+              "hook": "der Untergang der Fähre Toya Maru",
+              "children": [],
+              "source": {
+                "title": "Shōwa-shinzan – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa-shinzan"
+              }
+            },
+            {
+              "id": "2026-12-11-1-1-1",
+              "title": "Die Grenze der Affen",
+              "text": "Die Tsugaru-Straße trennt auch zwei Tierwelten. Das bemerkte in den 1880er-Jahren der britische Naturforscher Thomas Blakiston, der in Hakodate lebte. Nördlich der heute nach ihm benannten Blakiston-Linie lebt der Braunbär, südlich der Kragenbär, und Hokkaidos Tierwelt ähnelt eher der sibirischen. Japanmakaken gibt es nur auf der Südseite. Die Affen auf der Shimokita-Halbinsel direkt an der Meerenge sind deshalb die nördlichsten wild lebenden Primaten der Welt, vom Menschen einmal abgesehen.",
+              "hook": "unter der Tsugaru-Straße",
+              "children": [],
+              "source": {
+                "title": "Blakiston's Line – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Blakiston%27s_Line"
+              }
+            },
+            {
+              "id": "2026-12-11-1-1-2",
+              "title": "Ein Strand aus Tunnelschutt",
+              "text": "Unter dem Meer übertrifft der 1994 eröffnete Eurotunnel den Seikan-Tunnel: Rund 38 Kilometer verlaufen unter dem Ärmelkanal, so viel wie bei keinem anderen Tunnel. Auf britischer Seite schüttete man etwa fünf Millionen Kubikmeter Kreidemergel unterhalb der Shakespeare Cliff bei Dover ins Meer. Dort entstand neues Land von rund 30 Hektar, heute ein Naturgebiet. Sein Name Samphire Hoe spielt auf „König Lear“ an: Dort erzählt Edgar von einem Mann, der an der Klippe Meerfenchel sammelt, auf Englisch „samphire“.",
+              "hook": "Rund 23 seiner knapp 54 Kilometer",
+              "children": [],
+              "source": {
+                "title": "Samphire Hoe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Samphire_Hoe"
+              }
+            }
+          ],
+          "source": {
+            "title": "Seikan-Tunnel – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Seikan-Tunnel"
+          }
+        },
+        {
+          "id": "2026-12-11-1-2",
+          "title": "Die Heilige der Mineure",
+          "text": "Wie auf vielen Tunnelbaustellen wachte auch am Gotthard eine Statue der heiligen Barbara, der Schutzpatronin der Bergleute und Tunnelbauer. Der Legende nach sperrte ihr Vater sie in einen Turm und enthauptete sie wegen ihres Glaubens, worauf ihn ein Blitz erschlug. Deshalb gilt sie als Helferin gegen plötzlichen Tod und Explosionen. Ob es sie wirklich gab, ist so zweifelhaft, dass die katholische Kirche sie 1969 aus dem allgemeinen Kalender strich. An ihrem Tag, dem 4. Dezember, schneidet man bis heute Barbarazweige.",
+          "hook": "Neun Arbeiter kamen beim Bau ums",
+          "children": [
+            {
+              "id": "2026-12-11-1-2-0",
+              "title": "Kirschblüte zu Weihnachten",
+              "text": "Damit Barbarazweige an Weihnachten blühen, müssen ihre Knospen vorher Kälte erlebt haben: Obstbäume brauchen eine gewisse Zahl kühler Stunden, bevor sie ihre Winterruhe beenden. Der Botaniker Hans Molisch stellte 1908 einen Kniff vor, diese Ruhe künstlich zu brechen: ein mehrstündiges Bad der Zweige in warmem Wasser. Gärtner trieben mit seinem Warmbad-Verfahren Flieder für den Wintermarkt. Der Kältebedarf hinter dem alten Brauch macht heute Obstbauern Sorgen, denn in milden Wintern bekommen die Bäume oft nicht genug Kälte.",
+              "hook": "schneidet man bis heute Barbarazweige",
+              "children": [],
+              "source": {
+                "title": "Barbarazweig – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Barbarazweig"
+              }
+            },
+            {
+              "id": "2026-12-11-1-2-1",
+              "title": "Die Kammer namens Barbara",
+              "text": "Weil Barbara vor Explosionen schützen soll, wurde sie auch zur Patronin der Artilleristen. Nach ihr ist sogar die Pulverkammer von Kriegsschiffen benannt, auf Spanisch heißt sie „santabárbara“, auf Französisch „sainte-barbe“. Wie berechtigt die Angst war, zeigte sich 1798 in der Seeschlacht bei Abukir, als das französische Flaggschiff L'Orient brannte und explodierte. Dabei starb der junge Kapitänssohn Giocante Casabianca. Felicia Hemans machte ihn 1826 zum Helden ihres Gedichts „Casabianca“, das Generationen britischer Schulkinder auswendig lernten.",
+              "hook": "Helferin gegen plötzlichen Tod und Explosionen",
+              "children": [],
+              "source": {
+                "title": "Pulverkammer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pulverkammer"
+              }
+            },
+            {
+              "id": "2026-12-11-1-2-2",
+              "title": "Christophs Rettungsflüge",
+              "text": "Mit derselben Reform von 1969 verlor auch Christophorus seinen festen Platz im allgemeinen Kalender. Der Legende nach war er ein Riese, der das Jesuskind über einen Fluss trug. Als Patron der Reisenden blieb er trotzdem beliebt, etwa als Plakette am Armaturenbrett. In Deutschland lebt er sogar im Funkverkehr weiter, denn Rettungshubschrauber tragen den Rufnamen „Christoph“ mit einer Nummer. Der erste, „Christoph 1“, startete 1970 in München, nur ein Jahr nachdem sein Namenspatron aus dem Kalender gestrichen worden war.",
+              "hook": "aus dem allgemeinen Kalender strich",
+              "children": [],
+              "source": {
+                "title": "Christoph 1 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Christoph_1"
+              }
+            }
+          ],
+          "source": {
+            "title": "Barbara von Nikomedien – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Barbara_von_Nikomedien"
+          }
+        }
+      ],
+      "source": {
+        "title": "Gotthard-Basistunnel – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Gotthard-Basistunnel"
+      }
+    },
+    {
+      "id": "2026-12-11-2",
+      "category": "kultur",
+      "title": "Stille Nacht",
+      "text": "Am Heiligabend 1818 erklang in der Kirche St. Nikolaus in Oberndorf bei Salzburg zum ersten Mal „Stille Nacht! Heilige Nacht!“. Den Text hatte der Hilfspfarrer Joseph Mohr schon 1816 geschrieben, die Melodie stammt vom Lehrer und Organisten Franz Xaver Gruber, begleitet wurde nur auf der Gitarre. Dass die Orgel kaputt gewesen sei, ist eine verbreitete, aber unbelegte Legende. Heute gibt es das Lied in Hunderten Sprachen, und seit 2011 steht es im österreichischen Verzeichnis des immateriellen Kulturerbes der UNESCO.",
+      "children": [
+        {
+          "id": "2026-12-11-2-0",
+          "title": "Die Biedermeier-Gitarre",
+          "text": "Gitarrenbegleitung war 1818 weniger ungewöhnlich, als es heute klingt: Im Biedermeier war die Gitarre ein Modeinstrument bürgerlicher Stuben, und Wien war ein Zentrum des Gitarrenbaus. Dort entwickelte Johann Georg Stauffer 1823 den Arpeggione, eine Art Gitarre, die mit dem Bogen gestrichen wurde. Franz Schubert schrieb 1824 eine Sonate in a-Moll dafür. In Stauffers Werkstatt arbeitete auch Christian Frederick Martin. Er wanderte 1833 nach New York aus, und die von ihm gegründete Firma Martin baut bis heute Gitarren.",
+          "hook": "begleitet wurde nur auf der Gitarre",
+          "children": [
+            {
+              "id": "2026-12-11-2-0-0",
+              "title": "Ein Spottname wird Epoche",
+              "text": "Der Name „Biedermeier“ entstand erst Jahrzehnte später und war als Spott gemeint. Ab 1855 veröffentlichten der Dichter Ludwig Eichrodt und der Arzt Adolf Kussmaul in den „Fliegenden Blättern“ biedere Verse eines erfundenen Dorfschullehrers namens Gottlieb Biedermaier. Vorbild waren echte Gedichte des Lehrers Samuel Friedrich Sauter. Berühmt wurde Kussmaul aber als Mediziner: 1868 schob er in Freiburg einem Schwertschlucker ein starres Rohr bis in den Magen und gilt damit als ein Pionier der Magenspiegelung.",
+              "hook": "Im Biedermeier war die Gitarre",
+              "children": [],
+              "source": {
+                "title": "Biedermeier – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Biedermeier"
+              }
+            },
+            {
+              "id": "2026-12-11-2-0-1",
+              "title": "Weihnachten in Pennsylvania",
+              "text": "New York war für Martin nur eine Zwischenstation: Ende der 1830er-Jahre zog er nach Nazareth in Pennsylvania, einen Ort der Herrnhuter Brüdergemeine mit vielen deutschsprachigen Einwanderern. Dort sitzt die Firma bis heute. Die Herrnhuter gründeten auch die nahe Siedlung, deren Name den Kreis zum Heiligabend schließt. Am 24. Dezember 1741 gab Graf Nikolaus Ludwig von Zinzendorf ihr während einer Weihnachtsandacht den Namen Bethlehem. Heute nennt sich die Stadt „Christmas City USA“.",
+              "hook": "1833 nach New York aus",
+              "children": [],
+              "source": {
+                "title": "Bethlehem (Pennsylvania) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bethlehem_(Pennsylvania)"
+              }
+            },
+            {
+              "id": "2026-12-11-2-0-2",
+              "title": "Gitarre mit Schlachtschiff",
+              "text": "Martins bekanntestes Modell trägt den Namen eines Kriegsschiffs. Die Dreadnought ist eine große, basskräftige Gitarre, die um 1916 zuerst für ein Musikhaus gebaut wurde und ab 1931 unter Martins eigenem Namen erschien. Namensgeberin war die britische HMS Dreadnought von 1906. Sie war so revolutionär, dass ältere Schlachtschiffe fortan „Pre-Dreadnoughts“ hießen. 1910 ließ sich eine Gruppe um Horace de Vere Cole, als abessinische Prinzen verkleidet, an Bord führen. Mit dabei war Virginia Stephen, die spätere Virginia Woolf.",
+              "hook": "Firma Martin baut bis heute Gitarren",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Arpeggione – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Arpeggione"
+          }
+        },
+        {
+          "id": "2026-12-11-2-1",
+          "title": "Ein Fluss wird zur Grenze",
+          "text": "Oberndorf war bei der Uraufführung erst seit Kurzem österreichisch. Bis 1816 gehörte der Ort als Vorstadt zum Städtchen Laufen am anderen Ufer, dann machte der Vertrag von München die Salzach zur Grenze zwischen Bayern und Österreich. Laufen fiel an Bayern, Oberndorf mit seinen Salzschiffern an Österreich. Der Fluss brachte aber auch Hochwasser. Die alte Nikolauskirche wurde nach schweren Schäden abgetragen, und an ihrer Stelle steht heute die kleine Stille-Nacht-Kapelle, die 1937 geweiht wurde.",
+          "hook": "in Oberndorf bei Salzburg",
+          "children": [
+            {
+              "id": "2026-12-11-2-1-0",
+              "title": "Bayerns ferne Pfalz",
+              "text": "Der Vertrag von München von 1816 verschob nicht nur ein paar Ufer an der Salzach. Bayern gab den größten Teil Salzburgs und das Innviertel an Österreich ab und bekam zum Ausgleich unter anderem Gebiete links des Rheins, die spätere Rheinpfalz. So regierte München rund 130 Jahre lang ein Land, das gar nicht an Bayern grenzte. Erst die französische Besatzungsmacht trennte die Pfalz 1946 endgültig ab und schlug sie dem neu gegründeten Land Rheinland-Pfalz zu.",
+              "hook": "der Vertrag von München",
+              "children": [],
+              "source": {
+                "title": "Vertrag von München (1816) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vertrag_von_M%C3%BCnchen_(1816)"
+              }
+            },
+            {
+              "id": "2026-12-11-2-1-1",
+              "title": "Weißes Gold auf der Salzach",
+              "text": "Die Salzschiffer von Oberndorf und Laufen lebten jahrhundertelang vom Salz aus Hallein, das sie auf Holzbooten salzachabwärts zum Inn und weiter bis Passau brachten. Laufen lag dabei an einer heiklen Stelle: Der Ortsname geht vermutlich auf die Stromschnellen in der engen Flussschleife zurück, die nur erfahrene Schiffer sicher meisterten. Die Schifferschaft war streng organisiert, ihre Rechte gingen über Generationen weiter. Im 19. Jahrhundert machte die Eisenbahn sie überflüssig. Ein Zug brauchte keinen günstigen Pegelstand und keinen mühsamen Rückweg gegen die Strömung.",
+              "hook": "Oberndorf mit seinen Salzschiffern",
+              "children": [],
+              "source": {
+                "title": "Heinz Dopsch: Flusssystem macht Geschichte (Laufener Spezialbeiträge 1999, Bayerische Akademie für Naturschutz und Landschaftspflege)",
+                "url": "https://www.anl.bayern.de/publikationen/spezialbeitraege/doc/lsb1999_05_007_dopsch_flusssystem_macht_geschichte.pdf"
+              }
+            },
+            {
+              "id": "2026-12-11-2-1-2",
+              "title": "Ein Ort zieht um",
+              "text": "Die Hochwasser der Salzach trafen Oberndorf Ende des 19. Jahrhunderts, besonders 1899, so schwer, dass man das alte Schifferdorf am Ufer weitgehend aufgab. Auf höher gelegenem Gelände flussaufwärts entstand ein neuer Ortskern mit einer neuen Pfarrkirche. Dazu kam eine neue Verbindung nach Laufen: eine eiserne Salzachbrücke mit Jugendstil-Schmuck, die 1903 eröffnet wurde. Wer über sie geht, wechselt mitten auf der Brücke den Staat, genau dort, wo 1816 die Grenze in den Fluss gelegt wurde. Der Europasteg an der alten Übergangsstelle kam erst 2006 dazu.",
+              "hook": "Der Fluss brachte aber auch Hochwasser.",
+              "children": [],
+              "source": {
+                "title": "Salzachbrücke (Laufen–Oberndorf) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Salzachbr%C3%BCcke_(Laufen%E2%80%93Oberndorf)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nikolauskirche (Oberndorf bei Salzburg) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nikolauskirche_(Oberndorf_bei_Salzburg)"
+          }
+        },
+        {
+          "id": "2026-12-11-2-2",
+          "title": "Der Henker als Taufpate",
+          "text": "Bevor Joseph Mohr Hilfspfarrer wurde, musste er eine schwere Hürde nehmen: Er kam 1792 in Salzburg als uneheliches Kind einer Strickerin und eines Soldaten zur Welt, der die Familie verließ. Sein Taufpate war der Salzburger Scharfrichter Franz Joseph Wohlmuth, der einen gesellschaftlich gemiedenen, als „unehrlich“ geltenden Beruf hatte. Weil eine uneheliche Geburt eigentlich vom Priesteramt ausschloss, brauchte Mohr eine kirchliche Dispens. Er starb 1848 mittellos als Vikar in Wagrain, wo er sich für die Schulbildung armer Kinder eingesetzt hatte.",
+          "hook": "Hilfspfarrer Joseph Mohr",
+          "children": [
+            {
+              "id": "2026-12-11-2-2-0",
+              "title": "Der Henker als Heiler",
+              "text": "Scharfrichter wie Mohrs Taufpate lebten oft nicht nur vom Töten, sondern auch vom Heilen: Durch ihren Beruf kannten sie sich mit Knochen, Gelenken und Wunden aus und waren deshalb gefragte Wundärzte. Der Nürnberger Henker Franz Schmidt hielt in seinem Tagebuch Hunderte Hinrichtungen fest. Als Heiler behandelte er nach eigener Angabe mehr als 15.000 Menschen. 1624 erreichte er, dass Kaiser Ferdinand II. seiner Familie die bürgerliche Ehre zurückgab. Ein Henker wurde also per Kaiserbrief für „ehrlich“ erklärt.",
+              "hook": "Salzburger Scharfrichter Franz Joseph Wohlmuth",
+              "children": [],
+              "source": {
+                "title": "Franz Schmidt (Scharfrichter) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Franz_Schmidt_(Scharfrichter)"
+              }
+            },
+            {
+              "id": "2026-12-11-2-2-1",
+              "title": "Der Makel des Erasmus",
+              "text": "Auch einer der berühmtesten Gelehrten Europas brauchte eine solche Dispens: Erasmus von Rotterdam war der uneheliche Sohn eines Priesters. Der Makel seiner Geburt begleitete ihn jahrzehntelang. Erst 1517 befreite ihn Papst Leo X. davon und erlaubte ihm zugleich, außerhalb seines Klosters zu leben. Erasmus kritisierte die Kirche scharf, blieb aber katholisch und starb 1536 im inzwischen reformierten Basel. Begraben liegt er ausgerechnet im Basler Münster, einer protestantischen Kirche.",
+              "hook": "brauchte Mohr eine kirchliche Dispens",
+              "children": [],
+              "source": {
+                "title": "Erasmus von Rotterdam – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Erasmus_von_Rotterdam"
+              }
+            },
+            {
+              "id": "2026-12-11-2-2-2",
+              "title": "Als Stricken Männersache war",
+              "text": "Mohrs Mutter verdiente ihr Geld mit einem Handwerk, das lange als Männersache galt: Seit dem Spätmittelalter entstanden in vielen europäischen Städten Strickerzünfte, die meist nur Männer aufnahmen. Wer Meister werden wollte, musste mancherorts ein aufwendiges Meisterstück abliefern, etwa einen bunt gemusterten Strickteppich. Einige dieser Teppiche aus dem Elsass und aus Schlesien sind bis heute in Museen erhalten. Bedroht wurde das Handwerk schließlich von einer Maschine, dem Strumpfwirkstuhl, den der Engländer William Lee 1589 erfand.",
+              "hook": "einer Strickerin und eines Soldaten",
+              "children": [],
+              "source": {
+                "title": "Carpet (Strasbourg, 1781) – Victoria and Albert Museum",
+                "url": "https://collections.vam.ac.uk/item/O82262/carpet-unknown"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mohr, Joseph – Deutsche Biographie",
+            "url": "https://www.deutsche-biographie.de/sfz64222.html"
+          }
+        }
+      ],
+      "source": {
+        "title": "Stille Nacht, heilige Nacht – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht"
+      }
+    }
+  ]
+}
