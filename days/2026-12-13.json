@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-11T00:36:15.536Z",
+  "topics": [
+    {
+      "id": "2026-12-13-0",
+      "category": "natur",
+      "title": "Der Kakapo",
+      "text": "Der Kakapo aus Neuseeland ist der schwerste Papagei der Welt. Er kann nicht fliegen, ist nachts aktiv, und Männchen wiegen bis zu rund vier Kilogramm. Zur Balz graben sie Mulden in den Boden und stoßen tiefe, dröhnende Rufe aus, die kilometerweit zu hören sind. Gebrütet wird aber meist nur in Jahren, in denen die Rimu-Bäume besonders viele Früchte tragen. 1995 lebten nur noch 51 Tiere. Vor allem weil man sie auf rattenfreie Inseln umgesiedelt hat und intensiv betreut, sind es nach der Rekord-Brutsaison 2026 wieder rund 325, und jedes hat einen eigenen Namen.",
+      "children": [
+        {
+          "id": "2026-12-13-0-0",
+          "title": "Männchen im Weibchenkostüm",
+          "text": "Mit seinen Balzmulden betreibt der Kakapo als einziger Papagei eine sogenannte Lek-Balz: Männchen präsentieren sich auf einem gemeinsamen Balzplatz, und die Weibchen wählen aus. Ein besonders bekanntes Beispiel dafür ist der Kampfläufer, ein Watvogel mit drei Sorten Männchen. Neben den prächtigen Revierbesitzern und den hellen „Satelliten“ gibt es die seltenen „Faeder“, die wie Weibchen aussehen und sich so an Paarungen heranschleichen. Gesteuert wird das von einem Supergen, einem umgedrehten Chromosomenabschnitt, der rund 3,8 Millionen Jahre alt ist.",
+          "hook": "graben sie Mulden in den Boden",
+          "children": [
+            {
+              "id": "2026-12-13-0-0-0",
+              "title": "Ammer mit vier Geschlechtern",
+              "text": "Einen umgedrehten Chromosomenabschnitt trägt auch die Weißkehlammer, ein nordamerikanischer Singvogel. Bei ihr liegt er auf Chromosom 2. Wer ihn hat, trägt weiße Kopfstreifen, singt mehr und verteidigt sein Revier aggressiver. Wer ihn nicht hat, ist hellbraun gestreift und kümmert sich eifriger um die Brut. Fast immer verpaart sich ein weißer Vogel mit einem braunen. Weil Männchen und Weibchen so jeweils in zwei festen Sorten vorkommen, sprechen Forscher gern von einem Vogel mit vier Geschlechtern.",
+              "hook": "einem umgedrehten Chromosomenabschnitt",
+              "children": [],
+              "source": {
+                "title": "Weißkehlammer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fkehlammer"
+              }
+            },
+            {
+              "id": "2026-12-13-0-0-1",
+              "title": "101 Eier für Bismarck",
+              "text": "Wie der Kampfläufer ist auch der Kiebitz ein Watvogel, und seine Eier galten lange als Delikatesse. Die „Getreuen von Jever“, ein Kreis von Verehrern aus Friesland, schickten Otto von Bismarck jahrzehntelang zu seinem Geburtstag am 1. April genau 101 Kiebitzeier. In der niederländischen Provinz Friesland durften Kiebitzeier noch bis 2014 gesammelt werden, dann stoppten Gerichte die Ausnahmegenehmigungen. Heute steht der Kiebitz in Deutschland als stark gefährdet auf der Roten Liste, und Freiwillige suchen seine Nester nur noch, um sie vor Landmaschinen zu schützen.",
+              "hook": "ein Watvogel mit drei Sorten",
+              "children": [],
+              "source": {
+                "title": "Kiebitz (Art) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kiebitz_(Art)"
+              }
+            },
+            {
+              "id": "2026-12-13-0-0-2",
+              "title": "Fledermaus mit Riesenkehle",
+              "text": "Auf einem gemeinsamen Balzplatz werben auch die Männchen des Hammerkopf-Flughunds, der größten Fledermaus Afrikas. Abends hängen sie in Reihen in den Bäumen am Flussufer und stoßen laute, hupende Rufe aus, während die Weibchen an ihnen vorbeifliegen und auswählen. Für diesen Lärm ist der Kehlkopf der Männchen so stark vergrößert, dass er einen Großteil des Brustkorbs ausfüllt und Herz und Lunge zur Seite drängt. Damit gehört dieser Flughund zu den wenigen Säugetieren, die eine echte Lek-Balz betreiben.",
+              "hook": "auf einem gemeinsamen Balzplatz",
+              "children": [],
+              "source": {
+                "title": "Hammerkopf (Flughund) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hammerkopf_(Flughund)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kampfläufer – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kampfl%C3%A4ufer"
+          }
+        },
+        {
+          "id": "2026-12-13-0-1",
+          "title": "Hunger aus dem Bambuswald",
+          "text": "Dass Pflanzen nur in manchen Jahren massenhaft Früchte tragen, nennt man Mast, und beim Bambus Melocanna baccifera im indischen Bundesstaat Mizoram geschieht das nur etwa alle 48 Jahre, dann aber großflächig zur selben Zeit. Die Samenflut lässt die Rattenbestände explodieren, und wenn die Früchte aufgefressen sind, fallen die Tiere über die Reisfelder her. Auf die Blüte Ende der 1950er-Jahre folgte eine Hungersnot, die Mizo nennen das Phänomen „Mautam“. Der Unmut über die staatliche Hilfe trug zum Aufstand der Mizo National Front ab 1966 bei.",
+          "hook": "besonders viele Früchte tragen",
+          "children": [
+            {
+              "id": "2026-12-13-0-1-0",
+              "title": "Mast kommt vom Schwein",
+              "text": "Das Wort Mast erinnert an die Schweinehaltung: Bis in die Neuzeit trieb man Schweine im Herbst in die Wälder, wo sie sich an Eicheln und Bucheckern satt fraßen. Mastrechte waren so wertvoll, dass sie in Urkunden genau geregelt wurden, und Eichen blieben als Futterbäume gezielt stehen. So entstanden lichte Hutewälder, die heute oft unter Naturschutz stehen. In Spaniens Dehesas lebt der Brauch weiter: Der Jamón ibérico de bellota stammt von Schweinen, die im Winter Eicheln fressen. Bellota heißt Eichel.",
+              "hook": "nennt man Mast",
+              "children": [],
+              "source": {
+                "title": "Hutewald – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hutewald"
+              }
+            },
+            {
+              "id": "2026-12-13-0-1-1",
+              "title": "Bambus mit innerer Uhr",
+              "text": "Lange Zyklen wie die rund 48 Jahre von Melocanna sind beim Bambus keine Ausnahme. Der Ökologe Daniel Janzen erklärte das 1976 so: Wer selten, aber gemeinsam blüht, bildet mehr Samen, als Fressfeinde vertilgen können. Bei Phyllostachys bambusoides dauert ein Zyklus wohl rund 120 Jahre. In den 1960er-Jahren blühten Ableger derselben Pflanzen fast gleichzeitig in Japan, England und den USA, egal bei welchem Klima. Die Uhr tickt offenbar in der Pflanze selbst.",
+              "hook": "etwa alle 48 Jahre",
+              "children": [],
+              "source": {
+                "title": "Bamboo Mathematicians – National Geographic",
+                "url": "https://www.nationalgeographic.com/science/article/bamboo-mathematicians"
+              }
+            },
+            {
+              "id": "2026-12-13-0-1-2",
+              "title": "Vom Hungerhilfe zum Aufstand",
+              "text": "Die Mizo National Front ging aus einer Hilfsorganisation hervor, die während des Mautam Lebensmittel verteilte: der Mizo National Famine Front. Ihr Anführer Laldenga, ein früherer Soldat, rief im März 1966 die Unabhängigkeit aus. Daraufhin bombardierte die indische Luftwaffe die Stadt Aizawl, nach verbreiteter Darstellung der einzige Luftangriff Indiens auf eigenes Staatsgebiet. Nach 20 Jahren Guerillakrieg kam 1986 der Frieden. Laldenga wurde Regierungschef, und Mizoram gilt heute als einer der friedlichsten Bundesstaaten Indiens.",
+              "hook": "Aufstand der Mizo National Front",
+              "children": [],
+              "source": {
+                "title": "Laldenga – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Laldenga"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mautam – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mautam"
+          }
+        },
+        {
+          "id": "2026-12-13-0-2",
+          "title": "Hubschrauber gegen Ratten",
+          "text": "Inseln rattenfrei zu machen, gelingt inzwischen auch in gewaltigem Maßstab: Auf Südgeorgien im Südatlantik warfen Hubschrauber zwischen 2011 und 2015 Giftköder über mehr als 1000 Quadratkilometer ab. Eingeschleppt hatten die Nager Robben- und Walfänger seit dem 18. Jahrhundert. 2018 suchten Spürhunde die Insel ab und fanden keine Spur mehr, das Projekt gilt als größte Rattenausrottung der Welt. Seitdem breitet sich der Südgeorgienpieper wieder aus, der südlichste Singvogel der Erde.",
+          "hook": "auf rattenfreie Inseln umgesiedelt",
+          "children": [
+            {
+              "id": "2026-12-13-0-2-0",
+              "title": "Vom Kuhstall zum Präsidenten",
+              "text": "Die Köder auf Südgeorgien enthielten Brodifacoum. Dieser Gerinnungshemmer stammt aus einer Stofffamilie, deren Geschichte bei Kühen beginnt. In den 1920er-Jahren verbluteten in Nordamerika Rinder, die verschimmeltes Steinklee-Heu gefressen hatten. Der Chemiker Karl Paul Link fand an der University of Wisconsin die Ursache und entwickelte daraus Warfarin, benannt nach der Wisconsin Alumni Research Foundation, die es zuerst als Rattengift vermarktete. Wenige Jahre später wurde es zum Medikament: 1955 bekam es US-Präsident Eisenhower nach seinem Herzinfarkt.",
+              "hook": "Giftköder über mehr als 1000 Quadratkilometer",
+              "children": [],
+              "source": {
+                "title": "Warfarin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Warfarin"
+              }
+            },
+            {
+              "id": "2026-12-13-0-2-1",
+              "title": "Shackletons letzter Hafen",
+              "text": "Den Walfängern verdankt Südgeorgien nicht nur die Ratten, sondern auch seinen berühmtesten Toten. 1904 gründete der Norweger Carl Anton Larsen dort die Walfangstation Grytviken, die bis in die 1960er-Jahre in Betrieb war. Zur Nachbarstation Stromness schleppte sich 1916 Ernest Shackleton, nachdem er mit zwei Gefährten die nie zuvor durchquerte Gebirgsinsel zu Fuß überquert hatte, um Hilfe für seine gestrandeten Männer zu holen. Als er 1922 auf einer neuen Expedition vor Grytviken starb, ließ seine Witwe ihn dort begraben, auf dem Friedhof der Walfänger.",
+              "hook": "Robben- und Walfänger",
+              "children": [],
+              "source": {
+                "title": "Ernest Shackleton – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ernest_Shackleton"
+              }
+            },
+            {
+              "id": "2026-12-13-0-2-2",
+              "title": "Der Hund am Bug",
+              "text": "Spürhunde suchen nicht nur nach Ratten, manche finden sogar Walkot auf offenem Meer. Der schwarze Labrador Tucker stand am Bug eines Forschungsboots vor der Küste des US-Bundesstaats Washington und zeigte an, wo Kot von Schwertwalen trieb, laut den Forschern teils aus rund einer Seemeile Entfernung. Aus den Proben lasen Biologen die Hormonwerte der bedrohten Orcas im Puget Sound ab. Das Ergebnis überraschte: Am stärksten belastete die Tiere offenbar nicht der Bootslärm, sondern Hunger, weil ihnen der Königslachs fehlt.",
+              "hook": "Spürhunde die Insel ab",
+              "children": [],
+              "source": {
+                "title": "Too few salmon is far worse than too many boats for killer whales – UW News",
+                "url": "https://www.washington.edu/news/2012/06/06/too-few-salmon-is-far-worse-than-too-many-boats-for-killer-whales-with-slide-show/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Habitat Restoration Project - South Georgia Heritage Trust",
+            "url": "https://sght.org/habitat-restoration-project/"
+          }
+        }
+      ],
+      "source": {
+        "title": "Kakapo – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Kakapo"
+      }
+    },
+    {
+      "id": "2026-12-13-1",
+      "category": "geschichte",
+      "title": "Der Weihnachtsfrieden 1914",
+      "text": "Weihnachten 1914 schwiegen an Teilen der Westfront die Waffen, vor allem rund um Ypern. Kein General hatte das angeordnet. Deutsche Soldaten stellten Christbäume mit Kerzen auf die Schützengräben und sangen, die Briten antworteten. Bald trafen sich die Männer im Niemandsland, tauschten Tabak und Plumpudding und begruben gemeinsam ihre Toten. Ob es echte Fußballspiele gab, ist umstritten. In den folgenden Jahren verboten die Heeresleitungen solche Verbrüderungen ausdrücklich.",
+      "children": [
+        {
+          "id": "2026-12-13-1-0",
+          "title": "Prinzessin Marys Dose",
+          "text": "Den Tabak, den britische Soldaten 1914 im Niemandsland tauschten, trugen viele in einer Messingdose mit dem Porträt der 17-jährigen Prinzessin Mary. Ihr Spendenaufruf brachte über 160.000 Pfund ein. Meist steckten Pfeifentabak, Zigaretten und eine Weihnachtskarte darin. Nichtraucher bekamen Süßigkeiten und einen Bleistift in einer Patronenhülse, indische Soldaten oft Zuckerwerk und Gewürze, Krankenschwestern Schokolade.",
+          "hook": "tauschten Tabak und Plumpudding",
+          "children": [
+            {
+              "id": "2026-12-13-1-0-0",
+              "title": "Vasen aus Granathülsen",
+              "text": "Der Bleistift in der Patronenhülse war zwar ein Fabrikprodukt, aber ein enger Verwandter dessen, was Sammler heute „Trench Art“ nennen: Kunsthandwerk aus Kriegsschrott. Soldaten, Kriegsgefangene und Zivilisten hämmerten Artilleriehülsen zu verzierten Vasen, Feuerzeugen und Kruzifixen. Ein großer Teil entstand aber erst nach 1918 in Werkstätten rund um Ypern und Verdun, für die vielen Schlachtfeldtouristen der 1920er-Jahre. Manches „Andenken aus dem Schützengraben“ hat nie einen Schützengraben gesehen.",
+              "hook": "Bleistift in einer Patronenhülse",
+              "children": [],
+              "source": {
+                "title": "Grabenarbeit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Grabenarbeit"
+              }
+            },
+            {
+              "id": "2026-12-13-1-0-1",
+              "title": "Ein Palast als Lazarett",
+              "text": "Indische Soldaten kämpften ab Herbst 1914 auch bei Ypern, und viele Verwundete kamen an einen unerwarteten Ort: den Royal Pavilion in Brighton, das orientalisch verspielte Lustschloss Georgs IV. Das Lazarett richtete getrennte Küchen ein, damit Hindus, Sikhs und Muslime ihre Speisevorschriften einhalten konnten. Verstorbene Hindus und Sikhs wurden auf den Hügeln bei Patcham eingeäschert, wo heute das Denkmal Chattri steht. So füllte sich ein Bau, der Indien nur nachahmte, ausgerechnet mit Männern aus Indien.",
+              "hook": "indische Soldaten",
+              "children": [],
+              "source": {
+                "title": "The Chattri and the Royal Pavilion Indian Hospital – Brighton & Hove Museums",
+                "url": "https://brightonmuseums.org.uk/discovery/history-stories/the-chattri-and-the-royal-pavilion-indian-hospital/"
+              }
+            },
+            {
+              "id": "2026-12-13-1-0-2",
+              "title": "Die Madonnen von Pervyse",
+              "text": "Krankenschwestern bekamen Schokolade in der Dose, doch die meisten arbeiteten in Lazaretten weit hinter der Front. Zwei Britinnen gingen weiter: Elsie Knocker und die 18-jährige Mairi Chisholm richteten Ende 1914 im belgischen Dorf Pervijze einen Verbandsplatz ein, nur wenige Hundert Meter von den Gräben entfernt. Die Presse nannte sie die „Madonnen von Pervyse“. Ihren Einsatz beendete erst ein Gasangriff im Jahr 1918, mehr als drei Jahre nach ihrer Ankunft.",
+              "hook": "Krankenschwestern Schokolade",
+              "children": [],
+              "source": {
+                "title": "Elsie and Mairi Go to War – The Western Front Association",
+                "url": "https://www.westernfrontassociation.com/world-war-i-articles/2023/september/elsie-and-mairi-go-to-war/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Princess Mary Box – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Princess_Mary_Box"
+          }
+        },
+        {
+          "id": "2026-12-13-1-1",
+          "title": "Albert und der Tannenbaum",
+          "text": "Dass die Briten mit den deutschen Christbäumen sofort etwas anfangen konnten, lag auch an einem Deutschen: Prinz Albert von Sachsen-Coburg und Gotha, dem Ehemann von Queen Victoria. 1848 druckte die Illustrated London News ein Bild der Königsfamilie um einen geschmückten Baum auf Schloss Windsor, danach verbreitete sich der Brauch im Bürgertum. Ganz neu war er nicht, denn schon Königin Charlotte, ebenfalls aus Deutschland, hatte um 1800 Bäume aufstellen lassen.",
+          "hook": "stellten Christbäume mit Kerzen auf",
+          "children": [
+            {
+              "id": "2026-12-13-1-1-0",
+              "title": "Albert verliert den Bart",
+              "text": "Das Bild aus der Illustrated London News reiste über den Atlantik: 1850 druckte es das amerikanische Frauenmagazin Godey's Lady's Book nach, allerdings retuschiert. Victoria fehlte das Diadem, Albert verlor Schnurrbart und Ordensschärpe. Aus der britischen Königsfamilie war so eine wohlhabende Durchschnittsfamilie geworden, mit der sich die amerikanischen Leserinnen identifizieren konnten. Deutsche Einwanderer kannten den Weihnachtsbaum schon vorher, doch populär wurde er in der jungen Republik auch durch ein Bild, aus dem man die Monarchie herausradiert hatte.",
+              "hook": "druckte die Illustrated London News",
+              "children": []
+            },
+            {
+              "id": "2026-12-13-1-1-1",
+              "title": "Charlottes Paradiesvogel",
+              "text": "Königin Charlotte stammte aus Mecklenburg-Strelitz, einem kleinen norddeutschen Herzogtum, und interessierte sich leidenschaftlich für Botanik. Joseph Banks, der die königlichen Gärten in Kew prägte, benannte ihr zu Ehren eine Pflanze aus Südafrika: Strelitzia reginae, die Paradiesvogelblume. Ihre orange-blauen Blüten sehen aus wie ein Vogelkopf und werden in der Natur von Nektarvögeln bestäubt, die sich auf den Blütenstand setzen. Heute ist die Blume, die nach einem winzigen deutschen Herzogtum heißt, die offizielle Blume der Stadt Los Angeles.",
+              "hook": "schon Königin Charlotte",
+              "children": [],
+              "source": {
+                "title": "Paradiesvogelblume – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Paradiesvogelblume"
+              }
+            },
+            {
+              "id": "2026-12-13-1-1-2",
+              "title": "Aus Coburg wird Windsor",
+              "text": "Alberts Familienname Sachsen-Coburg und Gotha ging auf das britische Königshaus über, bis der Erste Weltkrieg ihn untragbar machte. Im Juni 1917 griffen deutsche Bomber vom Typ Gotha London an. Damit trugen die Flugzeuge des Feindes denselben Namen wie die eigene Dynastie. Im Juli 1917 benannte Georg V. sein Haus nach dem Schloss um, in dem einst der berühmte Christbaum stand: Windsor. Einer Anekdote zufolge spottete Kaiser Wilhelm II., er wolle nun Shakespeares „Die lustigen Weiber von Sachsen-Coburg-Gotha“ sehen.",
+              "hook": "Prinz Albert von Sachsen-Coburg und Gotha",
+              "children": [],
+              "source": {
+                "title": "Haus Windsor – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Haus_Windsor"
+              }
+            }
+          ],
+          "source": {
+            "title": "Albert von Sachsen-Coburg und Gotha – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Albert_von_Sachsen-Coburg_und_Gotha"
+          }
+        },
+        {
+          "id": "2026-12-13-1-2",
+          "title": "Katzen vom Glockenturm",
+          "text": "Um Ypern wurde jahrelang erbittert gekämpft, dabei wurde die mittelalterliche Tuchhalle mit ihrem Belfried fast völlig zerstört. Ihr Wiederaufbau dauerte bis 1967. Von diesem Turm warf man früher lebende Katzen in die Tiefe, ein Brauch, der bis 1817 belegt ist. Seine Gründe sind ungeklärt, als Erklärungen gelten zu viele Katzen in den Tuchlagern oder Aberglaube. Heute erinnert der Kattenstoet daran, ein Umzug alle drei Jahre im Mai, bei dem Plüschkatzen vom Belfried fliegen.",
+          "hook": "vor allem rund um Ypern",
+          "children": [
+            {
+              "id": "2026-12-13-1-2-0",
+              "title": "Ein König aus Wollnot",
+              "text": "In der Tuchhalle von Ypern wurde vor allem Tuch aus englischer Wolle gehandelt. Als Eduard III. von England 1336 die Wollausfuhr nach Flandern stoppte, verloren die Weber dort ihre Arbeit, und Gent unter Jacob van Artevelde schlug sich auf Englands Seite. Doch die Flamen waren Lehnsleute des französischen Königs. Damit sie ihren Eid nicht brechen mussten, nahm Eduard 1340 in Gent einfach selbst den Titel König von Frankreich an. Die englischen und später britischen Monarchen führten ihn bis 1801.",
+              "hook": "die mittelalterliche Tuchhalle",
+              "children": [],
+              "source": {
+                "title": "Eduard III. (England) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eduard_III._(England)"
+              }
+            },
+            {
+              "id": "2026-12-13-1-2-1",
+              "title": "Jeden Abend um acht",
+              "text": "Während der Wiederaufbau der Tuchhalle sich hinzog, stand am Ostrand von Ypern schon 1927 das Menentor. Es trägt die Namen von rund 54.000 Commonwealth-Soldaten ohne bekanntes Grab. Weil nicht alle Platz fanden, stehen weitere Namen auf dem Friedhof Tyne Cot. Seit 1928 blasen Hornisten der Feuerwehr dort jeden Abend um 20 Uhr den Last Post. Nur unter deutscher Besatzung wich die Zeremonie ins englische Brookwood aus. Im September 1944 erklang sie wieder in Ypern, noch am Abend der Befreiung.",
+              "hook": "Ihr Wiederaufbau dauerte bis 1967",
+              "children": [],
+              "source": {
+                "title": "Menenpoort – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Menenpoort"
+              }
+            },
+            {
+              "id": "2026-12-13-1-2-2",
+              "title": "Der Papst und die Katze",
+              "text": "Wer den Katzenwurf mit Aberglauben erklärt, landet schnell bei der Bulle „Vox in Rama“, die Papst Gregor IX. 1233 gegen angebliche Ketzer im Rheinland erließ. Darin wird ein Ritual beschrieben, bei dem die Mitglieder einer Sekte einer schwarzen Katze das Hinterteil küssen. Daraus entstand die verbreitete Erzählung, der Papst habe die Ausrottung der Katzen befohlen, deshalb hätten sich die Ratten vermehrt und die Pest gebracht. Die Bulle ordnet aber nirgends an, Katzen zu töten. Die Geschichte ist eine moderne Legende.",
+              "hook": "oder Aberglaube",
+              "children": [],
+              "source": {
+                "title": "Vox in Rama – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vox_in_Rama"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kattenstoet – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kattenstoet"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtsfrieden (Erster Weltkrieg) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsfrieden_(Erster_Weltkrieg)"
+      }
+    },
+    {
+      "id": "2026-12-13-2",
+      "category": "technik",
+      "title": "Der Antikythera-Mechanismus",
+      "text": "1901 holten Schwammtaucher vor der griechischen Insel Antikythera einen verkrusteten Bronzeklumpen aus einem antiken Schiffswrack. Er gilt heute als ältester bekannter Analogrechner. Das Gerät entstand vermutlich im 2. oder 1. Jahrhundert vor Christus, von seinen Zahnrädern sind rund 30 erhalten. Mit einer Kurbel ließen sich der Stand von Sonne und Mond, die Mondphasen und Finsternisse anzeigen, sogar der Vierjahresrhythmus der Olympischen Spiele. Vieles davon verstand man erst durch Röntgen-Computertomografien ab 2005.",
+      "children": [
+        {
+          "id": "2026-12-13-2-0",
+          "title": "Die Wirtschaft aus Wasser",
+          "text": "Ein Analogrechner bildet Größen durch physikalische Vorgänge ab. Beim Antikythera-Mechanismus waren es Zahnräder, bei einer Maschine von 1949 fließendes Wasser. Der neuseeländische Ökonom Bill Phillips baute in London den MONIAC, ein mannshohes Gestell aus Plexiglastanks und Rohren. Darin strömte gefärbtes Wasser als Geld durch Konsum, Steuern und Ersparnisse. Etwa ein Dutzend Exemplare entstanden, eines steht im Science Museum in London. Berühmt wurde Phillips später mit der Phillips-Kurve von 1958.",
+          "hook": "ältester bekannter Analogrechner",
+          "children": [
+            {
+              "id": "2026-12-13-2-0-0",
+              "title": "Linsen aus dem Cockpit",
+              "text": "Acrylglas, in Deutschland als Plexiglas, in Großbritannien als Perspex verkauft, hatte vor dem MONIAC schon Kriegsdienst geleistet: als Cockpithaube von Kampfflugzeugen. Der Londoner Augenarzt Harold Ridley bemerkte, dass Splitter davon in den Augen verletzter Piloten kaum Abwehrreaktionen auslösten. Daraus entwickelte er eine künstliche Augenlinse, die er im November 1949 im St Thomas' Hospital erstmals einsetzte. Zum Ritter geschlagen wurde er erst im Jahr 2000. Da war seine Erfindung längst Standard bei Millionen Grauer-Star-Operationen jährlich.",
+              "hook": "Plexiglastanks und Rohren",
+              "children": [],
+              "source": {
+                "title": "Harold Ridley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Harold_Ridley"
+              }
+            },
+            {
+              "id": "2026-12-13-2-0-1",
+              "title": "Babbages späte Maschine",
+              "text": "Im Science Museum steht auch eine Rechenmaschine, die ihr Erfinder nie zu sehen bekam: Charles Babbages Differenzmaschine Nr. 2. Babbage entwarf sie Ende der 1840er-Jahre, gebaut wurde sie erst zu seinem 200. Geburtstag 1991, aus rund 8000 Teilen und etwa fünf Tonnen schwer. Die Konstrukteure hielten sich an Fertigungsgenauigkeiten, die schon im 19. Jahrhundert erreichbar gewesen wären. Die Maschine funktionierte. Babbage war also nicht an der viktorianischen Technik gescheitert, sondern an Geld und Streit.",
+              "hook": "eines steht im Science Museum",
+              "children": []
+            },
+            {
+              "id": "2026-12-13-2-0-2",
+              "title": "Krokodiljäger, Ökonom",
+              "text": "Bevor der neuseeländische Ökonom Bill Phillips überhaupt Wirtschaft studierte, schlug er sich unter anderem als Krokodiljäger in Australien durch. Im Zweiten Weltkrieg geriet er 1942 auf Java in japanische Gefangenschaft und baute im Lager unter Lebensgefahr ein heimliches Radio, mit dem die Gefangenen Kriegsnachrichten hörten. Von Mitgefangenen lernte er dort Chinesisch. Jahrzehnte später, längst berühmt, ging er 1967 nach Canberra, um sich der chinesischen Wirtschaft zu widmen.",
+              "hook": "Der neuseeländische Ökonom Bill Phillips",
+              "children": [],
+              "source": {
+                "title": "Alban W. Phillips – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Alban_W._Phillips"
+              }
+            }
+          ],
+          "source": {
+            "title": "MONIAC – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/MONIAC"
+          }
+        },
+        {
+          "id": "2026-12-13-2-1",
+          "title": "Zeit in Olympiaden",
+          "text": "Der Vierjahresrhythmus der Olympischen Spiele diente den Griechen auch zur Zeitrechnung: Jahre zählte man nach Olympiaden. Als Startpunkt galt 776 v. Chr., gestützt auf eine Siegerliste, die Hippias von Elis um 400 v. Chr. zusammenstellte. Für die frühen Jahre gilt sie Historikern als unzuverlässig. Als erster Sieger ist ein Koroibos im Stadionlauf verzeichnet. Zum gelehrten Standard machte die Olympiadenzählung erst der Historiker Timaios von Tauromenion im Hellenismus.",
+          "hook": "Vierjahresrhythmus der Olympischen Spiele",
+          "children": [
+            {
+              "id": "2026-12-13-2-1-0",
+              "title": "Der Mann, der alles konnte",
+              "text": "Hippias von Elis, der Verfasser der Siegerliste, war einer der berühmtesten Sophisten seiner Zeit und zog als bezahlter Lehrer durch Griechenland. Platon widmete ihm zwei Dialoge und stellte ihn darin als eitlen Alleswisser dar. Dort rühmt sich Hippias, fünfzig Namen nach einmaligem Hören aufsagen zu können. Außerdem will er einmal in Olympia erschienen sein, nur in Dingen, die er selbst hergestellt hatte: Siegelring, Gewand, Gürtel und sogar Schuhe.",
+              "hook": "Hippias von Elis",
+              "children": [],
+              "source": {
+                "title": "Hippias von Elis – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hippias_von_Elis"
+              }
+            },
+            {
+              "id": "2026-12-13-2-1-1",
+              "title": "Die Erde in Stadien",
+              "text": "Der Stadionlauf ging über ein Stadion, ein Längenmaß von 600 Fuß. In Olympia waren das rund 192 Meter, und nach dieser Strecke heißen bis heute die Sportarenen. Eratosthenes von Kyrene berechnete im 3. Jahrhundert v. Chr. den Erdumfang auf 250.000 Stadien. Wie genau er damit lag, ist bis heute umstritten. Ein Stadion war nämlich nicht überall gleich lang, und je nach Umrechnung lag er fast genau richtig oder rund 15 Prozent daneben.",
+              "hook": "im Stadionlauf",
+              "children": [],
+              "source": {
+                "title": "Eratosthenes – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eratosthenes"
+              }
+            },
+            {
+              "id": "2026-12-13-2-1-2",
+              "title": "Karthagos geliehenes Datum",
+              "text": "Timaios von Tauromenion, dem heutigen Taormina auf Sizilien, lebte rund 50 Jahre im Exil in Athen und schrieb dort eine umfangreiche Geschichte des griechischen Westens. Polybios verspottete ihn später ausführlich als Stubengelehrten ohne praktische Erfahrung. Ein Datum von ihm hat sich trotzdem gehalten: Er setzte die Gründung Karthagos 38 Jahre vor der ersten Olympiade an, also 814 v. Chr. Rom ließ er übrigens im selben Jahr gegründet werden.",
+              "hook": "Timaios von Tauromenion",
+              "children": [],
+              "source": {
+                "title": "Timaios von Tauromenion – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Timaios_von_Tauromenion"
+              }
+            }
+          ],
+          "source": {
+            "title": "Olympiade – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Olympiade"
+          }
+        },
+        {
+          "id": "2026-12-13-2-2",
+          "title": "Die Krankheit der Tiefe",
+          "text": "Die Schwammtaucher der Ägäis nutzten um 1900 oft schon schwere Helmtauchanzüge, mit denen sie tiefer und länger tauchen konnten. Viele bezahlten das mit Lähmungen oder dem Tod durch die Taucherkrankheit. Der Physiologe Paul Bert zeigte 1878, dass beim zu schnellen Auftauchen Stickstoffbläschen im Blut entstehen. Dasselbe Leiden traf Arbeiter in den Druckkammern unter Brückenpfeilern. Beim Bau der Brooklyn Bridge erkrankte Chefingenieur Washington Roebling schwer, seine Frau Emily übernahm bis zur Eröffnung 1883 einen großen Teil der Bauleitung.",
+          "hook": "Schwammtaucher",
+          "children": [
+            {
+              "id": "2026-12-13-2-2-0",
+              "title": "Tod in 8000 Metern Höhe",
+              "text": "Paul Bert erforschte nicht nur den Überdruck der Tiefe, sondern auch den Unterdruck großer Höhen und empfahl Ballonfahrern, Sauerstoff mitzunehmen. Im April 1875 stieg der Ballon „Zénith“ mit Sauerstoffbeuteln an Bord auf rund 8000 Meter. Die drei Männer wurden ohnmächtig, bevor sie den Sauerstoff atmen konnten. Joseph Crocé-Spinelli und Théodore Sivel starben, nur Gaston Tissandier überlebte. Auf dem Pariser Friedhof Père-Lachaise liegen die beiden Toten bis heute als lebensgroße Bronzefiguren Seite an Seite auf ihrem Grab.",
+              "hook": "Der Physiologe Paul Bert",
+              "children": [],
+              "source": {
+                "title": "Zénith (balloon) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Z%C3%A9nith_(balloon)"
+              }
+            },
+            {
+              "id": "2026-12-13-2-2-1",
+              "title": "Ein Modename für die Qual",
+              "text": "Die Druckkammern hießen Caissons: riesige, unten offene Kästen, in denen Arbeiter unter Druckluft den Flussgrund ausgruben, während das Fundament langsam absank. Wer danach mit schmerzenden Gelenken gekrümmt ging, wurde von Kollegen verspottet. Man verglich die Haltung mit dem „Grecian Bend“, einer Damenmode um 1870, bei der Korsett und Tournüre den Oberkörper nach vorn neigten. Nach verbreiteter Erklärung kommt daher der englische Name der Taucherkrankheit, „the bends“. Stimmt das, trägt ein Leiden aus der Tiefe den Namen eines Modetrends.",
+              "hook": "Druckkammern unter Brückenpfeilern",
+              "children": [],
+              "source": {
+                "title": "Grecian bend – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Grecian_bend"
+              }
+            },
+            {
+              "id": "2026-12-13-2-2-2",
+              "title": "Ein Stein namens Roebling",
+              "text": "Washington Roebling verfolgte den Bau der Brücke nach seiner Erkrankung oft durch ein Fernrohr von seinem Fenster in Brooklyn Heights aus. Er lebte danach noch mehr als 40 Jahre, bis 1926, und widmete sich einer stillen Leidenschaft: dem Sammeln von Mineralien. Seine Sammlung umfasste rund 16.000 Stücke und kam nach seinem Tod an die Smithsonian Institution in Washington. Ein seltenes Mineral aus Franklin in New Jersey trägt seinen Namen: Roeblingit.",
+              "hook": "Chefingenieur Washington Roebling",
+              "children": [],
+              "source": {
+                "title": "Washington Augustus Roebling – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Washington_Augustus_Roebling"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dekompressionskrankheit – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Dekompressionskrankheit"
+          }
+        }
+      ],
+      "source": {
+        "title": "Mechanismus von Antikythera – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Mechanismus_von_Antikythera"
+      }
+    }
+  ]
+}
