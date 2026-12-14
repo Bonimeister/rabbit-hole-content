@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:37:59.429Z",
+  "topics": [
+    {
+      "id": "2026-12-14-0",
+      "category": "natur",
+      "title": "Das Bärtierchen",
+      "text": "Bärtierchen sind achtbeinige Tiere, meist kleiner als ein Millimeter, die in Moospolstern, Dachrinnen und im Meer leben. Der Quedlinburger Pfarrer Johann August Ephraim Goeze beschrieb sie 1773 als „kleine Wasserbären“. Wenn sie austrocknen, ziehen sie sich zu einem sogenannten Tönnchen zusammen und fahren ihren Stoffwechsel fast auf null herunter. Diesen Zustand nennt man Kryptobiose. Im Jahr 2007 überlebten einige Tiere an Bord der Raumkapsel Foton-M3 sogar zehn Tage ungeschützt im Vakuum des Weltraums.",
+      "children": [
+        {
+          "id": "2026-12-14-0-0",
+          "title": "Der Bruder des Entdeckers",
+          "text": "Johann August Ephraim Goeze hatte einen älteren Bruder, der viel berühmter wurde: Johann Melchior Goeze, Hauptpastor an St. Katharinen in Hamburg. Ab 1777 stritt er erbittert mit Gotthold Ephraim Lessing, weil dieser religionskritische Fragmente von Hermann Samuel Reimarus veröffentlicht hatte. Lessing antwortete mit elf Streitschriften namens „Anti-Goeze“, bis der Herzog von Braunschweig ihm 1778 weitere Veröffentlichungen dazu untersagte. Daraufhin wich Lessing auf die Bühne aus und schrieb „Nathan der Weise“.",
+          "hook": "Johann August Ephraim Goeze",
+          "children": [
+            {
+              "id": "2026-12-14-0-0-0",
+              "title": "Störtebekers Gold",
+              "text": "Die Turmspitze von St. Katharinen trägt eine goldene Krone. Der Legende nach soll sie mit Gold aus dem Schatz des Seeräubers Klaus Störtebeker vergoldet worden sein. Störtebeker wurde um 1400 auf dem Hamburger Grasbrook hingerichtet und soll laut einer weiteren Legende ohne Kopf noch an seinen Männern vorbeigelaufen sein. 1878 fand man dort einen von einem Nagel durchbohrten Schädel, der als seiner gilt. 2010 wurde er aus dem Museum gestohlen und tauchte rund ein Jahr später wieder auf.",
+              "hook": "Hauptpastor an St. Katharinen in Hamburg",
+              "children": [],
+              "source": {
+                "title": "Klaus Störtebeker – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Klaus_St%C3%B6rtebeker"
+              }
+            },
+            {
+              "id": "2026-12-14-0-0-1",
+              "title": "Von Reimarus zu Schweitzer",
+              "text": "Hermann Samuel Reimarus lehrte orientalische Sprachen am Hamburger Akademischen Gymnasium. Jahrzehntelang schrieb er heimlich an einer radikalen Bibelkritik, der „Apologie oder Schutzschrift für die vernünftigen Verehrer Gottes“. Darin behauptete er unter anderem, die Jünger hätten den Leichnam Jesu beiseitegeschafft. Vollständig gedruckt wurde das Werk erst 1972. Albert Schweitzer ließ 1906 seine berühmte Geschichte der Leben-Jesu-Forschung mit Reimarus beginnen und nannte sie „Von Reimarus zu Wrede“.",
+              "hook": "Hermann Samuel Reimarus",
+              "children": [],
+              "source": {
+                "title": "Reimarus, Hermann Samuel – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/gnd118599259.html"
+              }
+            },
+            {
+              "id": "2026-12-14-0-0-2",
+              "title": "Das Vorbild für Nathan",
+              "text": "Als Vorbild für den weisen Nathan gilt Lessings Freund Moses Mendelssohn. Der Sohn eines Toraschreibers aus Dessau kam 1743 als Vierzehnjähriger nach Berlin und brachte sich Latein, Mathematik und Philosophie weitgehend selbst bei. 1763 gewann er die Preisfrage der Preußischen Akademie der Wissenschaften und setzte sich dabei gegen einen gewissen Immanuel Kant durch. Sein Enkel Felix Mendelssohn Bartholdy brachte 1829 Bachs Matthäus-Passion zum ersten Mal seit dem Tod des Komponisten wieder zur Aufführung.",
+              "hook": "wich Lessing auf die Bühne aus",
+              "children": [],
+              "source": {
+                "title": "Moses Mendelssohn – Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/ENTRIES/mendelssohn/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Fragmentenstreit – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Fragmentenstreit"
+          }
+        },
+        {
+          "id": "2026-12-14-0-1",
+          "title": "Bärtierchen auf dem Mond",
+          "text": "Nach der Foton-M3 reisten Bärtierchen noch weiter: Die israelische Mondsonde Beresheet trug 2019 Tausende ausgetrocknete Tiere mit sich, eingebettet in Epoxidharz neben einem Datenarchiv der Arch Mission Foundation. Am 11. April 2019 zerschellte die Sonde nach einem Triebwerksproblem auf dem Mond. Britische Forscher feuerten daraufhin Bärtierchen mit einer Gaskanone ab: Einschläge bis etwa 825 Meter pro Sekunde überlebten einige, der Absturz von Beresheet war nach ihrer Einschätzung aber wohl zu heftig.",
+          "hook": "an Bord der Raumkapsel Foton-M3",
+          "children": [
+            {
+              "id": "2026-12-14-0-1-0",
+              "title": "Die Bibliothek auf dem Mond",
+              "text": "Das Datenarchiv der Arch Mission Foundation hieß „Lunar Library“: ein Stapel hauchdünner Nickelscheiben mit rund 30 Millionen Seiten, darunter die englische Wikipedia. Die obersten Lagen sind als winzige Bilder eingeprägt und lassen sich mit einem Mikroskop lesen, ganz ohne Computer. Schon 2018 hatte die Stiftung eine Quarzglasscheibe ins All geschickt, die bis heute im Tesla Roadster des ersten Falcon-Heavy-Starts um die Sonne kreist. Darauf steht Asimovs „Foundation“-Trilogie, eine Romanreihe über die Rettung des Wissens einer untergehenden Zivilisation.",
+              "hook": "Datenarchiv der Arch Mission Foundation",
+              "children": [],
+              "source": {
+                "title": "Arch Mission Foundation – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Arch_Mission_Foundation"
+              }
+            },
+            {
+              "id": "2026-12-14-0-1-1",
+              "title": "Kanonen Richtung Weltall",
+              "text": "Gaskanonen wie die der britischen Forscher sind Laborgeräte, doch der Gedanke, Lasten mit Kanonen ins All zu schießen, wurde schon einmal ernsthaft verfolgt. Im kanadisch-amerikanischen Projekt HARP feuerte der Ingenieur Gerald Bull in den 1960er-Jahren Geschosse aus verlängerten Schiffsgeschützen ab, 1966 erreichte eines in Arizona rund 180 Kilometer Höhe. Später entwarf Bull für den Irak die Riesenkanone „Projekt Babylon“. Im März 1990 wurde er vor seiner Wohnung in Brüssel erschossen. Der Mord ist bis heute nicht offiziell aufgeklärt.",
+              "hook": "mit einer Gaskanone ab",
+              "children": [],
+              "source": {
+                "title": "High Altitude Research Project – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/High_Altitude_Research_Project"
+              }
+            },
+            {
+              "id": "2026-12-14-0-1-2",
+              "title": "Ein Meteorit vom Mars",
+              "text": "Die Grenze von etwa 825 Metern pro Sekunde betrifft auch die Panspermie-Hypothese, also die Idee, dass Leben zwischen Planeten reisen könnte. Großen Auftrieb bekam sie 1996: NASA-Forscher deuteten wurmförmige Strukturen im Marsmeteoriten ALH84001 als mögliche Mikrofossilien. Der Stein war 1984 in der Antarktis gefunden worden, sogar Präsident Bill Clinton äußerte sich zu dem Fund. Die meisten Fachleute halten die Gebilde heute für unbelebte Mineralstrukturen. Unbestritten bleibt aber, dass Gestein vom Mars den Weg zur Erde schafft.",
+              "hook": "bis etwa 825 Meter pro Sekunde",
+              "children": [],
+              "source": {
+                "title": "ALH 84001 (Meteorit) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/ALH_84001_(Meteorit)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tardigrades in space – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+          }
+        },
+        {
+          "id": "2026-12-14-0-2",
+          "title": "46.000 Jahre im Eis",
+          "text": "Noch länger als jedes bekannte Bärtierchen haben Fadenwürmer in der Kryptobiose durchgehalten. Russische Forscher tauten um 2018 Würmer aus dem Permafrost am sibirischen Fluss Kolyma auf, die wieder zu kriechen begannen. Die Radiokarbondatierung ergab ein Alter von rund 46.000 Jahren, also aus der Zeit, als in Europa noch Neandertaler lebten. Die 2023 als Panagrolaimus kolymaensis beschriebene Art pflanzt sich ohne Männchen fort und schützt sich beim Austrocknen unter anderem mit dem Zucker Trehalose.",
+          "hook": "Diesen Zustand nennt man Kryptobiose",
+          "children": [
+            {
+              "id": "2026-12-14-0-2-0",
+              "title": "Der Zucker aus Käferkokons",
+              "text": "Ihren Namen hat die Trehalose von einer Kuriosität: Der Chemiker Marcellin Berthelot benannte sie in den 1850er-Jahren nach dem „Trehala-Manna“, süßen Kokons eines Rüsselkäfers aus dem Nahen Osten. Lange war der Zucker teuer, bis die japanische Firma Hayashibara in den 1990er-Jahren lernte, ihn billig aus Stärke herzustellen. Seitdem steckt er in Eis und Fertiggerichten. Eine Studie in Nature legte 2018 nahe, dass dieser Boom zwei gefährlichen Stämmen des Darmkeims Clostridioides difficile geholfen haben könnte. Die These ist bis heute umstritten.",
+              "hook": "dem Zucker Trehalose",
+              "children": [],
+              "source": {
+                "title": "Trehalose – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Trehalose"
+              }
+            },
+            {
+              "id": "2026-12-14-0-2-1",
+              "title": "Ein evolutionärer Skandal",
+              "text": "Ohne Männchen kommen auch die Bdelloiden aus, winzige Rädertierchen, bei denen nie ein Männchen gefunden wurde. Der Biologe John Maynard Smith nannte sie einen „evolutionären Skandal“, denn nach gängiger Lehre sterben Arten ohne Sex rasch aus. Diese aber gibt es seit vielen Millionen Jahren. Möglicherweise hilft ihnen, dass sie Gene von Bakterien, Pilzen und Pflanzen in ihr Erbgut einbauen. Auch die Kryptobiose beherrschen sie: 2021 erwachten Rädertierchen aus sibirischem Permafrost, die rund 24.000 Jahre alt waren.",
+              "hook": "pflanzt sich ohne Männchen fort",
+              "children": [],
+              "source": {
+                "title": "Bdelloidea – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bdelloidea"
+              }
+            },
+            {
+              "id": "2026-12-14-0-2-2",
+              "title": "Atombomben als Zeitstempel",
+              "text": "Mit rund 46.000 Jahren liegen die Würmer nahe an der Grenze der Radiokarbondatierung, denn nach etwa 50.000 Jahren ist kaum noch Kohlenstoff-14 übrig. Ausgerechnet Atombomben haben der Methode ein neues Feld eröffnet: Durch die oberirdischen Tests verdoppelte sich der C-14-Gehalt der Luft bis 1963 fast. Seither trägt jedes Gewebe einen Zeitstempel seines Entstehungsjahres. So zeigte ein Team um Jonas Frisén 2013, dass im Hippocampus Erwachsener täglich rund 700 neue Nervenzellen entstehen.",
+              "hook": "Die Radiokarbondatierung ergab ein Alter",
+              "children": [],
+              "source": {
+                "title": "Kernwaffen-Effekt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kernwaffen-Effekt"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nematode from the ice age – Max-Planck-Gesellschaft",
+            "url": "https://www.mpg.de/20673509/nematode-from-the-ice-age"
+          }
+        }
+      ],
+      "source": {
+        "title": "Bärtierchen – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/B%C3%A4rtierchen"
+      }
+    },
+    {
+      "id": "2026-12-14-1",
+      "category": "wissenschaft",
+      "title": "Die Geminiden",
+      "text": "Die Geminiden sind ein Meteorstrom, der jedes Jahr um den 13. und 14. Dezember am stärksten ist. Unter dunklem Himmel sind dann über hundert Sternschnuppen pro Stunde möglich. Ungewöhnlich ist ihre Herkunft: Sie stammen nicht von einem Kometen, sondern vom Asteroiden (3200) Phaethon, den der Infrarotsatellit IRAS 1983 entdeckte. Phaethon kommt der Sonne näher als Merkur, heizt sich dabei auf mehrere hundert Grad auf und bröckelt vermutlich. Die japanische Sonde DESTINY+ soll ihn aus der Nähe untersuchen.",
+      "children": [
+        {
+          "id": "2026-12-14-1-0",
+          "title": "Der Sturz des Sonnensohns",
+          "text": "Seinen Namen hat der Asteroid von einer Figur der griechischen Mythologie: Phaethon, Sohn des Sonnengottes Helios, der sich einen Tag lang den Sonnenwagen seines Vaters erbat. Ovid erzählt in den „Metamorphosen“, wie er die Pferde nicht bändigen konnte, die Erde versengte und von Zeus mit einem Blitz in den Fluss Eridanos geschleudert wurde. Seine trauernden Schwestern, die Heliaden, verwandelten sich in Pappeln, und ihre Tränen erstarrten zu Bernstein.",
+          "hook": "vom Asteroiden (3200) Phaethon",
+          "children": [
+            {
+              "id": "2026-12-14-1-0-0",
+              "title": "Ein Fluss am Südhimmel",
+              "text": "Der Eridanos fließt nicht nur durch Mythen, sondern auch über den Himmel: Als Sternbild Eridanus windet er sich vom Fuß des Orion weit nach Süden und zählt zu den größten Sternbildern überhaupt. Sein Ende markiert Achernar, arabisch für „Ende des Flusses“. Der Stern rotiert so schnell, dass er deutlich abgeplattet ist. In derselben Himmelsregion liegt außerdem der „Cold Spot“, ein auffällig kalter Fleck in der kosmischen Hintergrundstrahlung. Woher er kommt, ist bis heute umstritten.",
+              "hook": "in den Fluss Eridanos geschleudert",
+              "children": [],
+              "source": {
+                "title": "Eridanus (Sternbild) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eridanus_(Sternbild)"
+              }
+            },
+            {
+              "id": "2026-12-14-1-0-1",
+              "title": "Die Tränen im Elektron",
+              "text": "Die Griechen nannten Bernstein „ēlektron“, und dass geriebener Bernstein Staub und Federn anzieht, war schon in der Antike bekannt. Der englische Arzt William Gilbert leitete daraus um 1600 in seinem Werk „De Magnete“ das lateinische Wort „electricus“ ab, also „bernsteinartig“. 1891 schlug der irische Physiker George Johnstone Stoney „Electron“ als Namen für die Grundeinheit der elektrischen Ladung vor. So steckt in jedem Elektron, ob im Handy oder im Stromnetz, bis heute der Name der erstarrten Tränen der Heliaden.",
+              "hook": "ihre Tränen erstarrten zu Bernstein",
+              "children": [],
+              "source": {
+                "title": "Elektron – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Elektron"
+              }
+            },
+            {
+              "id": "2026-12-14-1-0-2",
+              "title": "Ovids späte Begnadigung",
+              "text": "Kurz nachdem Ovid die „Metamorphosen“ fertiggestellt hatte, verbannte ihn Kaiser Augustus im Jahr 8 n. Chr. nach Tomis am Schwarzen Meer, ins heutige Constanța in Rumänien. Als Grund nannte Ovid selbst nur rätselhaft „carmen et error“, also ein Gedicht und einen Fehler. Was genau geschah, ist bis heute unbekannt. Trotz vieler Bittbriefe durfte er nie zurückkehren und starb um 17 n. Chr. im Exil. Erst 2017 hob der Stadtrat von Rom die Verbannung symbolisch auf, rund zwei Jahrtausende zu spät.",
+              "hook": "Ovid erzählt in den „Metamorphosen“",
+              "children": [],
+              "source": {
+                "title": "Ovid – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ovid"
+              }
+            }
+          ],
+          "source": {
+            "title": "Phaethon (Mythologie) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Phaethon_(Mythologie)"
+          }
+        },
+        {
+          "id": "2026-12-14-1-1",
+          "title": "Ein Teleskop im Heliumbad",
+          "text": "IRAS, ein Gemeinschaftsprojekt der USA, der Niederlande und Großbritanniens, durchmusterte 1983 als erstes Weltraumteleskop fast den gesamten Himmel im Infrarotlicht. Damit die eigene Wärme die Messungen nicht überstrahlte, kühlte superflüssiges Helium die Instrumente auf wenige Grad über dem absoluten Nullpunkt. Nach rund zehn Monaten war der Vorrat aufgebraucht. Bis dahin fand IRAS Hunderttausende Quellen, darunter eine Staubscheibe um den Stern Wega, einen frühen Hinweis auf planetenbildendes Material.",
+          "hook": "Infrarotsatellit IRAS 1983",
+          "children": [
+            {
+              "id": "2026-12-14-1-1-0",
+              "title": "Helium, das bergauf fließt",
+              "text": "Superflüssig wird Helium-4, wenn man es unter etwa 2,17 Kelvin abkühlt. Dann verliert es jede innere Reibung. Entdeckt wurde dieser Zustand um 1938 fast gleichzeitig von Pjotr Kapiza in Moskau sowie von John Allen und Don Misener in Cambridge. Beide Arbeiten erschienen im selben Heft der Zeitschrift Nature. Die Flüssigkeit zwängt sich durch winzigste Poren und bildet einen hauchdünnen Film, der an Gefäßwänden hinaufkriecht. Ein offenes Becherglas leert sich dadurch von selbst über den Rand.",
+              "hook": "superflüssiges Helium",
+              "children": [],
+              "source": {
+                "title": "Suprafluidität – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Suprafluidit%C3%A4t"
+              }
+            },
+            {
+              "id": "2026-12-14-1-1-1",
+              "title": "Wega, Polarstern von morgen",
+              "text": "Die Wega im Sternbild Leier hat schon lange vor der Entdeckung ihrer Staubscheibe Astronomiegeschichte geschrieben. 1850 wurde sie an der Harvard-Sternwarte als erster Stern nach der Sonne fotografiert, und zwar auf einer Daguerreotypie. Lange diente sie außerdem als Nullpunkt der Helligkeitsskala. Weil die Erdachse wie ein Kreisel taumelt und für eine Runde rund 26.000 Jahre braucht, wandert der Himmelsnordpol langsam zwischen den Sternen. In etwa 12.000 Jahren wird die Wega unser Polarstern sein, wie schon einmal gegen Ende der letzten Eiszeit.",
+              "hook": "eine Staubscheibe um den Stern Wega",
+              "children": [],
+              "source": {
+                "title": "Wega – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wega"
+              }
+            },
+            {
+              "id": "2026-12-14-1-1-2",
+              "title": "Der Komet mit drei Vätern",
+              "text": "Unter den vielen Quellen, die IRAS 1983 aufspürte, war auch ein Komet. Kurz darauf entdeckten ihn unabhängig voneinander der Japaner Genichi Araki und der englische Lehrer George Alcock. Deshalb trägt er bis heute alle drei Namen: IRAS-Araki-Alcock. Im Mai 1983 zog er in knapp fünf Millionen Kilometern Abstand an der Erde vorbei, so nah wie seit über 200 Jahren kein anderer Komet. Zuletzt näher gekommen war Lexells Komet im Jahr 1770, der später an Jupiter vorbeiflog und danach nie wieder gesehen wurde.",
+              "hook": "Hunderttausende Quellen",
+              "children": [],
+              "source": {
+                "title": "C/1983 H1 (IRAS-Araki-Alcock) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/C/1983_H1_(IRAS-Araki-Alcock)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Infrared Astronomical Satellite – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Infrared_Astronomical_Satellite"
+          }
+        },
+        {
+          "id": "2026-12-14-1-2",
+          "title": "Vulkan, der Geisterplanet",
+          "text": "Innerhalb der Merkurbahn vermuteten Astronomen im 19. Jahrhundert einen eigenen Planeten. Urbain Le Verrier, der 1846 die Position des Neptun vorausberechnet hatte, erklärte damit ab 1859, warum sich Merkurs Bahn minimal schneller dreht, als Newtons Gravitationsgesetz erlaubt. Der Planet bekam den Namen Vulkan, einige Beobachter meldeten ihn sogar, bestätigt wurde er aber nie. Erst Einsteins Allgemeine Relativitätstheorie erklärte 1915 die fehlenden rund 43 Bogensekunden pro Jahrhundert ganz ohne zusätzlichen Planeten.",
+          "hook": "kommt der Sonne näher als Merkur",
+          "children": [
+            {
+              "id": "2026-12-14-1-2-0",
+              "title": "Galilei sah Neptun zuerst",
+              "text": "Le Verriers Rechnung führte am 23. September 1846 zum Ziel: Johann Gottfried Galle fand Neptun an der Berliner Sternwarte nur rund ein Grad von der vorhergesagten Stelle entfernt. Gesehen hatte ihn allerdings schon jemand gut 230 Jahre früher. Galileo Galilei notierte im Dezember 1612 und Januar 1613 einen schwachen Punkt neben Jupiter, hielt ihn aber für einen Fixstern. Weil Neptun für einen Umlauf rund 165 Jahre braucht, vollendete er erst 2011 seine erste volle Runde seit seiner Entdeckung.",
+              "hook": "die Position des Neptun vorausberechnet",
+              "children": [],
+              "source": {
+                "title": "Neptun (Planet) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Neptun_(Planet)"
+              }
+            },
+            {
+              "id": "2026-12-14-1-2-1",
+              "title": "Der Landarzt und sein Planet",
+              "text": "Der bekannteste Zeuge war Edmond Lescarbault, ein Landarzt aus Orgères-en-Beauce, der im März 1859 einen dunklen Punkt über die Sonnenscheibe wandern sah. Le Verrier reiste persönlich an, prüfte die selbstgebaute Sternwarte und war überzeugt. Der Arzt erhielt dafür die Ehrenlegion. Der Astronom Emmanuel Liais erklärte dagegen, er habe die Sonne zur selben Zeit in Brasilien beobachtet und nichts gesehen. So wurde Lescarbault für einen Planeten ausgezeichnet, den es nicht gibt.",
+              "hook": "einige Beobachter meldeten ihn sogar",
+              "children": [],
+              "source": {
+                "title": "Edmond Modeste Lescarbault – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Edmond_Modeste_Lescarbault"
+              }
+            },
+            {
+              "id": "2026-12-14-1-2-2",
+              "title": "Einstein im Navi",
+              "text": "Dieselbe Theorie, die Merkurs Bahnrätsel löste, steckt heute in jedem Navi. GPS-Satelliten kreisen in rund 20.200 Kilometern Höhe, wo die Schwerkraft schwächer ist. Ihre Uhren gehen deshalb pro Tag etwa 45 Mikrosekunden vor. Die hohe Bahngeschwindigkeit bremst sie laut Spezieller Relativitätstheorie um rund 7 Mikrosekunden. Darum stellt man die Atomuhren vor dem Start minimal unter 10,23 Megahertz ein. Ohne diese Korrektur würde die Ortung pro Tag um etwa zehn Kilometer abdriften.",
+              "hook": "Einsteins Allgemeine Relativitätstheorie",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Vulkan (Planet) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Vulkan_(Planet)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Geminiden – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Geminiden"
+      }
+    },
+    {
+      "id": "2026-12-14-2",
+      "category": "orte",
+      "title": "Die Hans-Insel",
+      "text": "Die Hans-Insel ist ein kahler Kalksteinfelsen von gut einem Quadratkilometer. Sie liegt in der Nares-Straße zwischen Grönland und der kanadischen Ellesmere-Insel. Jahrzehntelang beanspruchten Dänemark und Kanada die Insel. Besucher beider Seiten hissten dort ihre Flaggen und ließen, so die oft erzählte Anekdote, für die Gegenseite Flaschen mit Schnaps oder Whisky zurück. Ihren Namen trägt die Insel nach dem grönländischen Polarreisenden Hans Hendrik. Im Juni 2022 einigten sich beide Länder darauf, sie zu teilen. Seitdem haben Kanada und Dänemark eine gemeinsame Landgrenze.",
+      "children": [
+        {
+          "id": "2026-12-14-2-0",
+          "title": "Sechs Monate auf der Scholle",
+          "text": "Hans Hendrik wurde um 1834 in Südwestgrönland geboren und war Jäger und Hundeschlittenführer für gleich vier amerikanische und britische Arktisexpeditionen. Bei der Polaris-Expedition von Charles Francis Hall trieb er 1872/73 mit Frau, Kindern und weiteren Gestrandeten rund sechs Monate auf einer Eisscholle nach Süden. Erst vor Labrador nahm ein Robbenfänger die Gruppe auf. Seine Erinnerungen erschienen 1878 auf Englisch und gehören zu den ersten Büchern eines grönländischen Autors.",
+          "hook": "dem grönländischen Polarreisenden Hans Hendrik",
+          "children": [
+            {
+              "id": "2026-12-14-2-0-0",
+              "title": "Frobishers falsches Gold",
+              "text": "Charles Francis Hall, ein Zeitungsverleger aus Cincinnati, hatte schon von 1860 bis 1862 auf der Baffininsel bei Inuit gelebt. Sie erzählten ihm von fremden Schiffen, die vor langer Zeit gekommen waren. Auf der kleinen Insel Kodlunarn fand er tatsächlich Spuren der Expeditionen von Martin Frobisher aus den 1570er-Jahren. Frobisher hatte von dort über tausend Tonnen schwarzes Gestein nach England gebracht, das man für goldhaltig hielt. Das Gestein war wertlos und wurde unter anderem in einer Mauer im englischen Dartford verbaut.",
+              "hook": "Charles Francis Hall",
+              "children": [],
+              "source": {
+                "title": "Kodlunarn Island – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Kodlunarn_Island"
+              }
+            },
+            {
+              "id": "2026-12-14-2-0-1",
+              "title": "Tod auf dem Robbeneis",
+              "text": "Der Robbenfänger, der die Gruppe rettete, kam aus Neufundland. Von dort fuhr jedes Frühjahr eine ganze Flotte zur Robbenjagd ins Packeis. 1914 endete diese Jagd in einer Katastrophe: Männer vom Dampfer SS Newfoundland gerieten auf dem Eis in einen Schneesturm, 78 von ihnen erfroren. Zuvor hatte sie Abram Kean, der Kapitän der Stephano, wieder aufs Eis geschickt. Er war ausgerechnet der Vater ihres eigenen Kapitäns. Kean fuhr noch rund zwei Jahrzehnte zur See und rühmte sich später, über eine Million Robben erbeutet zu haben.",
+              "hook": "nahm ein Robbenfänger die Gruppe auf",
+              "children": []
+            },
+            {
+              "id": "2026-12-14-2-0-2",
+              "title": "Ein Buchstabe namens Kra",
+              "text": "Hans Hendrik schrieb seine Erinnerungen auf Grönländisch. Ins Englische übersetzt wurden sie auf Grundlage einer Übertragung des dänischen Grönlandkenners Hinrich Rink. Die grönländische Schriftsprache hatte vor allem Samuel Kleinschmidt geprägt, ein Sohn deutscher Herrnhuter Missionare, der 1851 eine Grammatik des Grönländischen veröffentlichte. Seine Rechtschreibung hatte einen eigenen Buchstaben, das Kra (ĸ), für einen weit hinten im Rachen gebildeten k-Laut. Erst die Reform von 1973 ersetzte es durch q, doch im Unicode-Zeichensatz gibt es das Kra bis heute.",
+              "hook": "Seine Erinnerungen erschienen 1878 auf Englisch",
+              "children": [],
+              "source": {
+                "title": "ĸ – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C4%B8"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hans Hendrik – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hans_Hendrik"
+          }
+        },
+        {
+          "id": "2026-12-14-2-1",
+          "title": "Das Meer des uralten Eises",
+          "text": "Die Nares-Straße ist nach dem britischen Marineoffizier George Nares benannt, der 1875 mit HMS Alert und HMS Discovery durch diese Meerenge nach Norden fuhr. Ein Schlittentrupp unter Albert Hastings Markham erreichte im Mai 1876 etwa 83 Grad 20 Minuten Nord, damals ein Rekord. Doch Skorbut zermürbte die Mannschaften, und Nares brach die Expedition vorzeitig ab. Das dicke, jahrealte Packeis nannte er „Paläokrystische See“.",
+          "hook": "in der Nares-Straße",
+          "children": [
+            {
+              "id": "2026-12-14-2-1-0",
+              "title": "Der falsche Zitronensaft",
+              "text": "Wegen des Skorbuts auf der Nares-Expedition setzte die Admiralität 1877 einen Untersuchungsausschuss ein. Er rügte vor allem, dass die Schlittentrupps keinen Zitronensaft mitgenommen hatten. Doch auch die Vorräte an Bord waren schwach: Die Royal Navy war im 19. Jahrhundert von Mittelmeerzitronen auf westindische Limetten umgestiegen, die deutlich weniger Vitamin C enthalten. Das Vitamin selbst isolierte erst um 1930 der Ungar Albert Szent-Györgyi. Er gewann es in großen Mengen aus Paprika aus Szeged und erhielt dafür 1937 den Nobelpreis.",
+              "hook": "Skorbut zermürbte die Mannschaften",
+              "children": [],
+              "source": {
+                "title": "Skorbut – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Skorbut"
+              }
+            },
+            {
+              "id": "2026-12-14-2-1-1",
+              "title": "Der Rekord der Verhungernden",
+              "text": "Markhams Rekord hielt nur sechs Jahre. Im Mai 1882 erreichten James Lockwood und David Brainard von der US-Expedition unter Adolphus Greely 83 Grad 24 Minuten Nord, also nur wenige Kilometer weiter. Weil die Versorgungsschiffe ausblieben, starben die meisten der 25 Männer an Hunger und Kälte. Nur sechs kehrten lebend zurück. Unter den Rettungsschiffen, die sie 1884 fanden, war ausgerechnet Nares' alte HMS Alert, die Großbritannien den USA dafür überlassen hatte.",
+              "hook": "etwa 83 Grad 20 Minuten Nord",
+              "children": [],
+              "source": {
+                "title": "Lady Franklin Bay Expedition – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Lady_Franklin_Bay_Expedition"
+              }
+            },
+            {
+              "id": "2026-12-14-2-1-2",
+              "title": "Wo das Eis nie schmilzt",
+              "text": "Nares' Paläokrystische See heißt heute „Last Ice Area“. Gemeint ist das Gebiet nördlich von Grönland und Ellesmere, in dem Winde und Strömungen das dickste und älteste Meereis der Arktis zusammenschieben. Forscher erwarten, dass dort im Sommer am längsten Eis überdauert. Kanada erklärte seinen Teil 2019 zum Meeresschutzgebiet Tuvaijuittuq, was auf Inuktitut etwa „der Ort, wo das Eis nie schmilzt“ bedeutet. Schon im August 2020 öffnete sich jedoch in der benachbarten Wandelsee überraschend viel offenes Wasser.",
+              "hook": "„Paläokrystische See“",
+              "children": [],
+              "source": {
+                "title": "Meeresschutzgebiet Tuvaijuittuq – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Meeresschutzgebiet_Tuvaijuittuq"
+              }
+            }
+          ],
+          "source": {
+            "title": "British Arctic Expedition – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/British_Arctic_Expedition"
+          }
+        },
+        {
+          "id": "2026-12-14-2-2",
+          "title": "Eine Grenze aus einem Sturm",
+          "text": "Auch anderswo können Landgrenzen winzig sein. Der spanische Felsen Peñón de Vélez de la Gomera vor der Küste Marokkos war lange eine Insel, bis ein Sturm 1934 Sand anspülte und ihn mit dem Festland verband. Seitdem trennt eine nur rund 85 Meter lange Linie Spanien und Marokko, eine der kürzesten Landgrenzen der Welt. Spanien hält den Felsen seit 1564, heute ist dort nur eine kleine Militärbesatzung stationiert.",
+          "hook": "eine gemeinsame Landgrenze",
+          "children": [
+            {
+              "id": "2026-12-14-2-2-0",
+              "title": "Wenn Sand Inseln anbindet",
+              "text": "Was 1934 vor Marokko geschah, hat in der Geologie einen Namen: Ein Tombolo ist ein Sandstreifen, den Wellen und Strömungen zwischen einer Insel und dem Festland aufschütten. Auch die flache Landenge, die Gibraltar mit Spanien verbindet, ist im Kern ein solcher Sandwall. Besonders eindrucksvoll ist die Halbinsel Giens bei Hyères in Südfrankreich: Die einstige Insel hängt gleich an zwei parallelen Sandarmen. Dazwischen liegen Salzteiche, in denen heute Flamingos stehen.",
+              "hook": "ein Sturm 1934 Sand anspülte",
+              "children": []
+            },
+            {
+              "id": "2026-12-14-2-2-1",
+              "title": "Fast ein Vierländereck",
+              "text": "Um den Titel der kürzesten Landgrenze konkurriert der Peñón mit einer Stelle am Sambesi: Bei Kazungula berühren sich Botswana und Sambia auf nur etwa 150 Metern. Lange war sogar umstritten, ob die beiden Länder überhaupt eine gemeinsame Grenze haben, denn Namibia und Simbabwe liegen nur einen Steinwurf entfernt. Seit 2021 ersetzt die Kazungula-Brücke die alte Fähre zwischen beiden Staaten. Beinahe treffen hier vier Länder in einem Punkt aufeinander, nur eben nicht ganz.",
+              "hook": "eine der kürzesten Landgrenzen der Welt",
+              "children": [],
+              "source": {
+                "title": "Kazungula (Sambia) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kazungula_(Sambia)"
+              }
+            },
+            {
+              "id": "2026-12-14-2-2-2",
+              "title": "Krieg um die Petersilie",
+              "text": "Nicht jeder spanische Felsen vor Marokko hat eine Besatzung: Die Isla de Perejil, die Petersilieninsel nahe Ceuta, ist unbewohnt. Im Juli 2002 besetzte eine Handvoll marokkanischer Soldaten das Eiland, wenige Tage später holten spanische Spezialkräfte sie ohne einen Schuss wieder herunter. Am Ende vermittelte US-Außenminister Colin Powell, und beide Seiten verständigten sich darauf, die Insel unbesetzt zu lassen. Seither weiden auf dem umkämpften Felsen wieder vor allem Ziegen.",
+              "hook": "eine kleine Militärbesatzung stationiert",
+              "children": [],
+              "source": {
+                "title": "Petersilienkrieg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Petersilienkrieg"
+              }
+            }
+          ],
+          "source": {
+            "title": "Peñón de Vélez de la Gomera – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera"
+          }
+        }
+      ],
+      "source": {
+        "title": "Hans-Insel – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Hans-Insel"
+      }
+    }
+  ]
+}

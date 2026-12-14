@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-14T00:56:27.811Z",
+  "topics": [
+    {
+      "id": "2026-12-16-0",
+      "category": "natur",
+      "title": "Der Riesen-Hallimasch",
+      "text": "Im Malheur National Forest in Oregon wächst ein Dunkler Hallimasch (Armillaria ostoyae), der als eines der größten Lebewesen der Erde gilt. Sein Pilzgeflecht durchzieht unterirdisch fast zehn Quadratkilometer Waldboden. Sein Alter wird auf etwa 1.900 bis 8.650 Jahre geschätzt. Mit schwarzen, schnürsenkelartigen Strängen, den Rhizomorphen, wandert er von Baum zu Baum und lässt Nadelbäume absterben. Manche Hallimasch-Geflechte leuchten im Dunkeln schwach grünlich. Im Englischen heißt dieses Leuchten von Totholz „Foxfire“.",
+      "children": [
+        {
+          "id": "2026-12-16-0-0",
+          "title": "Ein Wald aus einem Baum",
+          "text": "Den Titel des größten Lebewesens macht dem Hallimasch eine Zitterpappel streitig: Pando im Fishlake National Forest in Utah. Was wie ein Wald aus rund 47.000 Stämmen aussieht, ist ein einziger genetischer Klon mit gemeinsamem Wurzelsystem auf etwa 43 Hektar und einer geschätzten Masse von 6.000 Tonnen. Der Name kommt aus dem Lateinischen und bedeutet „ich breite mich aus“. Wie alt Pando ist, ist stark umstritten. Heute wachsen kaum noch junge Triebe nach, weil Maultierhirsche und Weidevieh sie abfressen.",
+          "hook": "eines der größten Lebewesen der Erde",
+          "children": [
+            {
+              "id": "2026-12-16-0-0-0",
+              "title": "Klonarmee im Obstregal",
+              "text": "Wie Pando ist auch fast jede Supermarktbanane ein genetischer Klon: Die Sorte Cavendish bildet keine keimfähigen Samen und wird nur über Ableger vermehrt. Genau das macht sie verwundbar, denn ein Erreger, der eine Pflanze befällt, kann alle befallen. Um die Mitte des 20. Jahrhunderts vernichtete die Panamakrankheit, ein Bodenpilz, die Plantagen der Vorgängersorte Gros Michel. Heute bedroht eine neue Variante desselben Pilzes, Tropical Race 4, ausgerechnet die Cavendish.",
+              "hook": "ein einziger genetischer Klon",
+              "children": [],
+              "source": {
+                "title": "Cavendish (Banane) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cavendish_(Banane)"
+              }
+            },
+            {
+              "id": "2026-12-16-0-0-1",
+              "title": "Zittern wie Espenlaub",
+              "text": "Ihren Namen verdankt die Zitterpappel einem physikalischen Trick: Ihre Blattstiele sind seitlich abgeflacht, sodass schon ein leichter Lufthauch die Blätter flattern lässt. Daher stammt auch die Redewendung „zittern wie Espenlaub“, denn Espe ist der zweite Name der europäischen Zitterpappel. Eine christliche Legende erklärt das Beben anders: Das Kreuz Christi sei aus Espenholz gewesen, seither zittere der Baum vor Scham. Belegt ist allerdings nur der flache Stiel.",
+              "hook": "eine Zitterpappel",
+              "children": [],
+              "source": {
+                "title": "Espe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Espe"
+              }
+            },
+            {
+              "id": "2026-12-16-0-0-2",
+              "title": "Der Hirsch mit Eselsohren",
+              "text": "Die Maultierhirsche, die Pandos Nachwuchs abfressen, verdanken ihren Namen ihren riesigen Ohren, die an Maultiere erinnern. Auch der wissenschaftliche Artname Odocoileus hemionus spielt darauf an: Hemionos, wörtlich „Halbesel“, nannten die Griechen das Maultier. Auf der Flucht springen die Tiere oft mit allen vier Beinen gleichzeitig ab, Fachleute nennen das „Stotting“. Der Hüpfgang wirkt umständlich, erlaubt aber abrupte Richtungswechsel im steilen Gelände.",
+              "hook": "Maultierhirsche und Weidevieh",
+              "children": [],
+              "source": {
+                "title": "Maultierhirsch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Maultierhirsch"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pando (Baum) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pando_(Baum)"
+          }
+        },
+        {
+          "id": "2026-12-16-0-1",
+          "title": "Ein Fluss namens Unglück",
+          "text": "Der Name des Malheur National Forest ist französisch und bedeutet „Unglück“. Er geht auf den Malheur River zurück. Den Namen gaben ihm wohl frankokanadische Pelzjäger, nachdem man ihnen dort ein Versteck mit Fellen geplündert hatte. Erstmals belegt ist er 1826 im Tagebuch des Pelzhändlers Peter Skene Ogden. Im nahen Malheur National Wildlife Refuge, das Theodore Roosevelt 1908 als Vogelschutzgebiet gegründet hatte, kam es 2016 erneut zu einem Unglück. Bewaffnete Regierungsgegner um Ammon Bundy besetzten damals 41 Tage lang die Verwaltungsgebäude.",
+          "hook": "Malheur National Forest in Oregon",
+          "children": [
+            {
+              "id": "2026-12-16-0-1-0",
+              "title": "Vom Fellversteck zum Cache",
+              "text": "Solche Verstecke nannten die Pelzjäger „cache“, nach dem französischen „cacher“, verstecken. Über die Trapper Nordamerikas kam das Wort ins Englische und später in die Informatik, wo ein Cache ein schneller Zwischenspeicher ist. Am 2. Mai 2000 schaltete die US-Regierung die künstliche Ungenauigkeit des GPS-Signals ab. Schon am nächsten Tag versteckte Dave Ulmer einen Eimer mit Tauschgegenständen und stellte die Koordinaten ins Netz. Es war der Urahn aller Geocaches, und er lag in Oregon.",
+              "hook": "ein Versteck mit Fellen",
+              "children": [],
+              "source": {
+                "title": "Geocaching – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Geocaching"
+              }
+            },
+            {
+              "id": "2026-12-16-0-1-1",
+              "title": "Krieg der Federhüte",
+              "text": "Roosevelts Vogelschutzgebiete waren die Antwort auf eine Mode. Um 1900 trugen Frauen Hüte mit Federn, Flügeln oder sogar ganzen ausgestopften Vögeln, und Jäger schossen für die Prachtfedern ganze Reiherkolonien leer. In Boston riefen Harriet Hemenway und Minna Hall 1896 zum Boykott auf und gründeten die Massachusetts Audubon Society. Das erste Schutzgebiet des Bundes war 1903 Pelican Island in Florida. Sein erster Wächter, der Einwanderer Paul Kroegel, bekam dafür einen Dollar im Monat.",
+              "hook": "Theodore Roosevelt 1908 als Vogelschutzgebiet",
+              "children": [],
+              "source": {
+                "title": "Plume hunting – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Plume_hunting"
+              }
+            },
+            {
+              "id": "2026-12-16-0-1-2",
+              "title": "Die begnadigten Rancher",
+              "text": "Ammon Bundy ist ein Sohn von Cliven Bundy. Dieser hatte sich 2014 in Nevada mit bewaffneten Unterstützern gegen die Beschlagnahme seiner Rinder gewehrt, weil er seit Jahren keine Weidegebühren gezahlt hatte. Auslöser der Besetzung in Oregon war ein anderer Fall: Die Rancher Dwight und Steven Hammond mussten wegen Brandstiftung auf Bundesland erneut ins Gefängnis. Im Oktober 2016 sprach eine Jury in Portland Ammon Bundy vom Hauptvorwurf frei. Im Juli 2018 begnadigte Präsident Donald Trump schließlich die beiden Hammonds.",
+              "hook": "Bewaffnete Regierungsgegner um Ammon Bundy",
+              "children": [],
+              "source": {
+                "title": "Besetzung des Malheur National Wildlife Refuge – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Besetzung_des_Malheur_National_Wildlife_Refuge"
+              }
+            }
+          ],
+          "source": {
+            "title": "Malheur River – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Malheur_River"
+          }
+        },
+        {
+          "id": "2026-12-16-0-2",
+          "title": "Ein U-Boot im Pilzlicht",
+          "text": "Das schwache Leuchten von Totholz erhellte 1776 einen der ersten militärischen U-Boot-Einsätze der Geschichte. David Bushnell hatte die „Turtle“ gebaut, ein eiförmiges Ein-Mann-Boot aus Holz. Kompass und Tiefenmesser markierte er mit leuchtendem Holz, denn eine Kerze hätte den knappen Sauerstoff verbraucht. Im September 1776 versuchte Sergeant Ezra Lee im Hafen von New York, eine Sprengladung am britischen Flaggschiff HMS Eagle anzubringen. Der Angriff scheiterte, und bei Kälte ließ auch das Foxfire als Lichtquelle nach.",
+          "hook": "dieses Leuchten von Totholz",
+          "children": [
+            {
+              "id": "2026-12-16-0-2-0",
+              "title": "Drebbels Tauchboot",
+              "text": "Das Problem der knappen Luft unter Wasser beschäftigte schon rund 150 Jahre vor Bushnell den Niederländer Cornelis Drebbel. Um 1620 ließ er in London ein Ruderboot aus Holz und gefettetem Leder unter der Oberfläche der Themse fahren. Robert Boyle berichtete später, Drebbel habe die Luft mit einer geheimen Flüssigkeit aufgefrischt. Ob er dafür wirklich Sauerstoff aus Salpeter gewann, ist bis heute umstritten. Sicherer belegt ist ein anderes Erbe: ein leuchtendes Scharlachrot aus Cochenille und Zinn, das seine Schwiegersöhne als Färberei vermarkteten.",
+              "hook": "eine Kerze hätte den knappen Sauerstoff verbraucht",
+              "children": [],
+              "source": {
+                "title": "Cornelis Jacobszoon Drebbel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cornelis_Jacobszoon_Drebbel"
+              }
+            },
+            {
+              "id": "2026-12-16-0-2-1",
+              "title": "Franklin, Adams und ein Bett",
+              "text": "Die HMS Eagle war das Flaggschiff von Admiral Richard Howe, und der suchte im September 1776 auch den Frieden. Nur wenige Tage nach Ezra Lees Angriff traf er sich am 11. September auf Staten Island mit Benjamin Franklin, John Adams und Edward Rutledge. Das Gespräch scheiterte, weil Howe die Unabhängigkeit nicht anerkennen durfte. Auf der Anreise hatten sich Franklin und Adams in einem Gasthaus ein Bett teilen müssen. Laut Adams' Tagebuch stritten sie über das offene Fenster, bis Adams über Franklins Vortrag zur gesunden kalten Luft einschlief.",
+              "hook": "britischen Flaggschiff HMS Eagle",
+              "children": [],
+              "source": {
+                "title": "Staten Island Peace Conference – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Staten_Island_Peace_Conference"
+              }
+            },
+            {
+              "id": "2026-12-16-0-2-2",
+              "title": "Der Erfinder, der verschwand",
+              "text": "David Bushnell, der Erfinder der „Turtle“, tauchte nach dem Unabhängigkeitskrieg selbst ab. Im Januar 1778 ließ er noch Fässer mit Sprengladungen den Delaware hinabtreiben. Daraufhin feuerten britische Truppen bei Philadelphia auf alles, was im Fluss trieb, verspottet in der Ballade „The Battle of the Kegs“. Später lebte er in Georgia unter dem Namen „Dr. Bush“ als Lehrer und Arzt. Erst nach seinem Tod um 1824 verriet sein Testament den Nachbarn, wer er wirklich war.",
+              "hook": "David Bushnell hatte die „Turtle“ gebaut",
+              "children": [],
+              "source": {
+                "title": "David Bushnell (Erfinder) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/David_Bushnell_(Erfinder)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Turtle (U-Boot) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Turtle_(U-Boot)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Dunkler Hallimasch – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Dunkler_Hallimasch"
+      }
+    },
+    {
+      "id": "2026-12-16-1",
+      "category": "geschichte",
+      "title": "Die Boston Tea Party",
+      "text": "Am Abend des 16. Dezember 1773 stiegen Bostoner Kolonisten, teils notdürftig als Mohawk verkleidet, auf drei Schiffe am Griffin's Wharf: die Dartmouth, die Eleanor und die Beaver. In rund drei Stunden kippten sie 342 Kisten Tee der Britischen Ostindien-Kompanie ins Hafenbecken. Der Protest richtete sich gegen den Tea Act, der den Tee sogar billiger machte, aber das Recht des Londoner Parlaments bekräftigte, die Kolonien zu besteuern. Den Namen „Boston Tea Party“ bekam das Ereignis erst Jahrzehnte später.",
+      "children": [
+        {
+          "id": "2026-12-16-1-0",
+          "title": "Ein Konzern mit Privatarmee",
+          "text": "Die Britische Ostindien-Kompanie, deren Tee in Boston im Hafen landete, war weit mehr als ein Handelshaus. Elisabeth I. hatte ihr am 31. Dezember 1600 ein königliches Privileg ausgestellt. Nach der Schlacht von Plassey 1757 beherrschte die Kompanie Bengalen, und um 1800 war ihre Privatarmee größer als das reguläre britische Heer. Den Tee kaufte sie in China und bezahlte ihn zunehmend mit indischem Opium, das Zwischenhändler über Kanton ins Land schmuggelten.",
+          "hook": "Tee der Britischen Ostindien-Kompanie",
+          "children": [
+            {
+              "id": "2026-12-16-1-0-0",
+              "title": "Der Verrat von Plassey",
+              "text": "Die Schlacht von Plassey am 23. Juni 1757 wurde weniger auf dem Feld als durch einen Verrat entschieden. Robert Clive stand mit rund 3.000 Mann einem vielfach größeren Heer des Nawabs Siraj ud-Daula gegenüber. Doch dessen Befehlshaber Mir Jafar hatte sich heimlich mit den Briten verbündet und hielt seine Truppen aus dem Kampf heraus. Zum Lohn wurde er neuer Nawab. In Bengalen und Bangladesch ist „Mir Jafar“ bis heute ein gängiges Schimpfwort für Verräter.",
+              "hook": "Nach der Schlacht von Plassey 1757",
+              "children": [],
+              "source": {
+                "title": "Schlacht bei Plassey – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Plassey"
+              }
+            },
+            {
+              "id": "2026-12-16-1-0-1",
+              "title": "Sepoys und das Wort „loot“",
+              "text": "Die Privatarmee der Kompanie bestand ganz überwiegend aus indischen Soldaten, den Sepoys. Das Wort geht auf das persische „sipahi“ zurück, Soldat. Ihr Aufstand von 1857 erschütterte die britische Herrschaft so sehr, dass die Krone 1858 die Verwaltung Indiens übernahm. 1874 wurde die Kompanie aufgelöst. Ein sprachliches Andenken an ihre Zeit hat überdauert: Das englische Wort „loot“ für Beute stammt aus dem Hindi, wo „lut“ Plünderung bedeutet.",
+              "hook": "war ihre Privatarmee größer",
+              "children": [],
+              "source": {
+                "title": "Sepoy – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sepoy"
+              }
+            },
+            {
+              "id": "2026-12-16-1-0-2",
+              "title": "Lin Zexu gegen das Opium",
+              "text": "Gegen das indische Opium griff der Kaiserhof 1839 durch. Sein Sonderkommissar Lin Zexu ließ in Kanton rund 20.000 Kisten ausländischer Händler beschlagnahmen. In Humen wurde die Droge wochenlang in Gruben mit Salz und Kalk zersetzt und ins Meer gespült. Großbritannien antwortete mit dem Ersten Opiumkrieg, und 1842 musste China die Insel Hongkong abtreten. Lin gilt heute als Nationalheld. Den 26. Juni, den Internationalen Tag gegen Drogenmissbrauch der UN, bringt man oft mit dem Ende seiner Vernichtungsaktion in Verbindung.",
+              "hook": "mit indischem Opium",
+              "children": [],
+              "source": {
+                "title": "Lin Zexu – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lin_Zexu"
+              }
+            }
+          ],
+          "source": {
+            "title": "Britische Ostindien-Kompanie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Britische_Ostindien-Kompanie"
+          }
+        },
+        {
+          "id": "2026-12-16-1-1",
+          "title": "Mohawk in luftiger Höhe",
+          "text": "Die Mohawk, als die sich die Bostoner verkleideten, gehören zur Irokesen-Konföderation der Haudenosaunee. In den 1880er-Jahren fanden Männer aus dem Reservat Kahnawake bei Montreal Arbeit im Stahlbau, zuerst bei einer Eisenbahnbrücke über den Sankt-Lorenz-Strom. Als 1907 die Québec-Brücke im Bau einstürzte, starben 75 Arbeiter, darunter 33 Mohawk aus Kahnawake. Trotzdem arbeiteten noch Generationen von Mohawk im Stahlbau, in New York etwa am Empire State Building und am World Trade Center.",
+          "hook": "teils notdürftig als Mohawk verkleidet",
+          "children": [
+            {
+              "id": "2026-12-16-1-1-0",
+              "title": "Lacrosse mit eigenem Pass",
+              "text": "Lacrosse geht auf Ballspiele indigener Völker Nordamerikas zurück, für die Haudenosaunee ist es bis heute ein „Medizinspiel“, ein Geschenk des Schöpfers. Ihr Team tritt bei internationalen Turnieren als eigene Nation an, ein seltener Sonderstatus. 2010 scheiterte trotzdem die Reise zur Weltmeisterschaft nach Manchester: Großbritannien erkannte ihre eigenen Pässe nicht an, und die Spieler lehnten US- oder kanadische Papiere ab. So fehlte ausgerechnet eines der Völker, auf die das Spiel zurückgeht.",
+              "hook": "Irokesen-Konföderation der Haudenosaunee",
+              "children": [],
+              "source": {
+                "title": "Iroquois Nationals – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iroquois_Nationals"
+              }
+            },
+            {
+              "id": "2026-12-16-1-1-1",
+              "title": "Der eiserne Ring",
+              "text": "Der Einsturz der Québec-Brücke wurde für Kanadas Ingenieure zu einer bitteren Lehre, denn falsche Berechnungen hatten das Eigengewicht der Konstruktion unterschätzt. Seit 1925 bekommen Absolventen in einer Zeremonie namens „The Ritual of the Calling of an Engineer“ einen Ring für den kleinen Finger der Arbeitshand. Den Text des Rituals schrieb Rudyard Kipling. Bis heute hält sich die Legende, die ersten Ringe seien aus dem Stahl der eingestürzten Brücke geschmiedet worden. Belegt ist das nicht. Gedacht ist der Ring aber genau als Mahnung an solche Katastrophen.",
+              "hook": "Québec-Brücke im Bau einstürzte",
+              "children": [],
+              "source": {
+                "title": "Iron Ring – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Iron_Ring"
+              }
+            },
+            {
+              "id": "2026-12-16-1-1-2",
+              "title": "Die blockierte Brücke",
+              "text": "Mitten durch das Reservat Kahnawake führt die Honoré-Mercier-Brücke, eine wichtige Verbindung nach Montreal. Im Sommer 1990 blockierten Mohawk sie fast zwei Monate lang. Damit unterstützten sie die Mohawk von Kanesatake westlich von Montreal, wo die Nachbargemeinde Oka einen Golfplatz in einen Kiefernwald mit Mohawk-Friedhof hinein erweitern wollte. Der Konflikt dauerte 78 Tage, ein Polizist kam ums Leben, und am Ende rückte die kanadische Armee an. Gebaut wurde die Erweiterung nie, denn die Bundesregierung kaufte das umstrittene Land.",
+              "hook": "Reservat Kahnawake bei Montreal",
+              "children": [],
+              "source": {
+                "title": "Oka-Krise – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Oka-Krise"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-1-2",
+          "title": "Der Tee aus den Wuyi-Bergen",
+          "text": "Der Großteil der 342 Kisten enthielt Bohea, einen billigen Schwarztee. Sein Name geht auf die Wuyi-Berge in der chinesischen Provinz Fujian zurück. In diesen Felsbergen, seit 1999 UNESCO-Welterbe, wächst auch der berühmte Da Hong Pao, der „Große Rote Mantel“. Einer Legende nach hängte ein dankbarer Gelehrter seine rote Robe über die Teesträucher. Die wenigen alten Mutterbüsche an einer Felswand werden seit 2006 nicht mehr abgeerntet, um sie zu schützen.",
+          "hook": "342 Kisten Tee",
+          "children": [
+            {
+              "id": "2026-12-16-1-2-0",
+              "title": "Der Teespion mit Zopf",
+              "text": "1848 schickte die Ostindien-Kompanie einen Spion nach China: den schottischen Botaniker Robert Fortune. Mit rasiertem Kopf, falschem Zopf und chinesischer Kleidung reiste er durch Teegebiete, die für Ausländer gesperrt waren, 1849 auch in die Bohea-Berge. Er schmuggelte Tausende Teepflanzen und Samen nach Indien, dazu erfahrene chinesische Teearbeiter. Nebenbei bewies er, dass grüner und schwarzer Tee vom selben Strauch stammen.",
+              "hook": "Bohea, einen billigen Schwarztee",
+              "children": [],
+              "source": {
+                "title": "Robert Fortune – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Robert_Fortune"
+              }
+            },
+            {
+              "id": "2026-12-16-1-2-1",
+              "title": "Te oder Cha",
+              "text": "Aus Fujian stammt auch das deutsche Wort „Tee“: Im dortigen Minnan-Dialekt heißt das Getränk „te“. Niederländische Händler, die ihren Tee von Seeleuten aus Fujian kauften, brachten das Wort im 17. Jahrhundert nach Europa. Wo Tee dagegen über Land oder über das kantonesischsprachige Macau ankam, setzte sich „cha“ durch, daher russisch „tschai“, türkisch „çay“ und portugiesisch „chá“. Bis heute verrät das Wort meist, über welche Handelsroute der Tee ein Land erreichte.",
+              "hook": "chinesischen Provinz Fujian",
+              "children": [],
+              "source": {
+                "title": "Etymologie des Begriffs Tee – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Etymologie_des_Begriffs_Tee"
+              }
+            },
+            {
+              "id": "2026-12-16-1-2-2",
+              "title": "Der Philosoph im Teeberg",
+              "text": "Einen echten berühmten Gelehrten hatten die Wuyi-Berge tatsächlich: Zhu Xi, den einflussreichsten Denker des Neokonfuzianismus. 1183 gründete er dort die Akademie Wuyi Jingshe und lehrte jahrelang zwischen Felsen und Teegärten. Ab 1313 wurden seine Kommentare zu den konfuzianischen Klassikern zur Grundlage der kaiserlichen Beamtenprüfungen. So prägte ein Mann aus den Teebergen fast 600 Jahre lang das Denken der chinesischen Beamten, bis die Prüfungen 1905 abgeschafft wurden.",
+              "hook": "ein dankbarer Gelehrter",
+              "children": [],
+              "source": {
+                "title": "Zhu Xi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Zhu_Xi"
+              }
+            }
+          ],
+          "source": {
+            "title": "Da Hong Pao – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Da_Hong_Pao"
+          }
+        }
+      ],
+      "source": {
+        "title": "Boston Tea Party – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Boston_Tea_Party"
+      }
+    },
+    {
+      "id": "2026-12-16-2",
+      "category": "wissenschaft",
+      "title": "Das Wow!-Signal",
+      "text": "Am 15. August 1977 fing das Radioteleskop „Big Ear“ der Ohio State University ein schmalbandiges Signal aus Richtung des Sternbilds Schütze auf, das rund 72 Sekunden lang aufgezeichnet wurde. Der Astronom Jerry Ehman kreiste die Zeichenfolge „6EQUJ5“ auf dem Computerausdruck ein und schrieb „Wow!“ daneben. Das Signal lag nahe der Wasserstofflinie bei etwa 1420 Megahertz. SETI-Forscher halten diese Frequenz für einen naheliegenden Kanal für interstellare Botschaften. Trotz vieler Nachsuchen wurde das Signal nie wieder empfangen.",
+      "children": [
+        {
+          "id": "2026-12-16-2-0",
+          "title": "Rauschen aus dem Schützen",
+          "text": "Dass aus dem Schützen Radiowellen kommen, entdeckte Karl Jansky Anfang der 1930er-Jahre per Zufall. Der Ingenieur der Bell Telephone Laboratories suchte in New Jersey nach Störquellen für den transatlantischen Funkverkehr. Weil seine drehbare Antenne auf Rädern eines Ford Model T lief, hieß sie „Merry-go-round“. Das Rauschen, das sie empfing, kam aus dem Zentrum der Milchstraße. Dort sitzt das Schwarze Loch Sagittarius A* mit rund vier Millionen Sonnenmassen.",
+          "hook": "Richtung des Sternbilds Schütze",
+          "children": [
+            {
+              "id": "2026-12-16-2-0-0",
+              "title": "Tauben in der Hornantenne",
+              "text": "Drei Jahrzehnte nach Jansky stießen zwei weitere Forscher der Bell Telephone Laboratories auf ein Rauschen, das sie nicht loswurden. Arno Penzias und Robert Wilson empfingen 1964 mit einer großen Hornantenne in Holmdel, New Jersey, ein schwaches Signal, das gleichmäßig aus allen Richtungen kam. Zuerst verdächtigten sie Tauben, die in der Antenne nisteten, und entfernten deren Kot. Das Rauschen blieb: Es war die kosmische Hintergrundstrahlung, das Nachglühen des Urknalls, und brachte den beiden 1978 den Physik-Nobelpreis ein.",
+              "hook": "Bell Telephone Laboratories",
+              "children": [],
+              "source": {
+                "title": "Hintergrundstrahlung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hintergrundstrahlung"
+              }
+            },
+            {
+              "id": "2026-12-16-2-0-1",
+              "title": "Fords bunte Anfänge",
+              "text": "Die Räder unter Janskys Antenne stammten vom meistgebauten Auto seiner Zeit: Der Ford Model T lief von 1908 bis 1927 mehr als 15 Millionen Mal vom Band. Ab 1913 setzte Ford in Highland Park das Fließband ein, und die Montagezeit eines Fahrgestells sank von über zwölf auf rund anderthalb Stunden. In seiner Autobiografie schrieb Henry Ford, jeder Kunde könne jede Farbe haben, solange sie schwarz sei. Dabei waren die ersten Model T grau, grün, rot oder dunkelblau lackiert, und Schwarz wurde erst ab 1914 zur Regel.",
+              "hook": "Rädern eines Ford Model T",
+              "children": [],
+              "source": {
+                "title": "Ford Modell T – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ford_Modell_T"
+              }
+            },
+            {
+              "id": "2026-12-16-2-0-2",
+              "title": "Das Sternchen im Namen",
+              "text": "Ihren Namen Sagittarius A* bekam die Radioquelle im Zentrum der Milchstraße erst lange nach Jansky. 1974 spürten Bruce Balick und Robert Brown sie als kompakten Punkt mit einem Interferometer in Green Bank, West Virginia, auf. Dass dort ein Schwarzes Loch sitzt, belegten die Teams von Reinhard Genzel und Andrea Ghez, die jahrzehntelang Sterne auf engen Bahnen um das Zentrum verfolgten, und erhielten dafür 2020 den Nobelpreis. Das Sternchen fügte Brown 1982 hinzu. In der Atomphysik markiert es einen angeregten Zustand, und Brown fand die Quelle schlicht aufregend.",
+              "hook": "Sagittarius A*",
+              "children": [],
+              "source": {
+                "title": "Sagittarius A* – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sagittarius_A*"
+              }
+            }
+          ],
+          "source": {
+            "title": "Karl Guthe Jansky – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Karl_Guthe_Jansky"
+          }
+        },
+        {
+          "id": "2026-12-16-2-1",
+          "title": "Vorhersage unter Besatzung",
+          "text": "Die Wasserstofflinie, auch 21-Zentimeter-Linie genannt, sagte der niederländische Student Hendrik van de Hulst 1944 voraus. Das war mitten in der deutschen Besatzung, bei einem Kolloquium, das Jan Oort in Leiden organisierte. Nachgewiesen haben sie Harold Ewen und Edward Purcell 1951 in Harvard, mit einer Hornantenne, die aus einem Laborfenster ragte. Bald darauf kartierten Oort und Kollegen mit der Linie die Spiralarme der Milchstraße, denn die Radiowellen dringen durch Staub, der sichtbares Licht verschluckt.",
+          "hook": "nahe der Wasserstofflinie",
+          "children": [
+            {
+              "id": "2026-12-16-2-1-0",
+              "title": "Die Wolke, die keiner sah",
+              "text": "Der Leidener Astronom Jan Oort hinterließ seinen Namen auch am äußersten Rand des Sonnensystems. 1950 schloss er aus den Bahnen langperiodischer Kometen, dass die Sonne von einer gewaltigen Wolke eisiger Brocken umhüllt ist, die bis über ein Lichtjahr weit reicht. Gesehen hat diese Oortsche Wolke bis heute niemand, ihre Objekte sind zu klein und zu dunkel. Belegt ist sie nur indirekt: durch die Kometen, die gelegentlich aus ihr zu uns stürzen.",
+              "hook": "Jan Oort in Leiden",
+              "children": [],
+              "source": {
+                "title": "Oortsche Wolke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+              }
+            },
+            {
+              "id": "2026-12-16-2-1-1",
+              "title": "Taubendreck und Urknall",
+              "text": "Mit einer Hornantenne gelang 1965 eine noch größere Entdeckung: In Holmdel, New Jersey, störte Arno Penzias und Robert Wilson ein Rauschen, das aus allen Richtungen kam. Sie verjagten Tauben, die in der Antenne nisteten, und entfernten deren Kot, doch das Rauschen blieb. Es war die kosmische Hintergrundstrahlung, das Nachglühen des Urknalls. 1978 erhielten die beiden dafür den Physik-Nobelpreis, für ein Signal, das sie zunächst für eine Störung gehalten hatten.",
+              "hook": "mit einer Hornantenne",
+              "children": [],
+              "source": {
+                "title": "Arno Penzias – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Arno_Penzias"
+              }
+            },
+            {
+              "id": "2026-12-16-2-1-2",
+              "title": "Die Rede mit dem Koffer",
+              "text": "Als Jan Oort 1944 sein Kolloquium abhielt, war die Universität Leiden längst geschlossen, und zwar wegen einer Rede. Am 26. November 1940 protestierte der Rechtsdekan Rudolph Cleveringa öffentlich gegen die Entlassung seines jüdischen Lehrers Eduard Meijers. Den Koffer für die Haft hatte er schon gepackt. Am nächsten Tag wurde er verhaftet, Studenten streikten, die Besatzer schlossen die Universität. Meijers überlebte Theresienstadt und entwarf nach dem Krieg das neue niederländische Zivilgesetzbuch.",
+              "hook": "mitten in der deutschen Besatzung",
+              "children": [],
+              "source": {
+                "title": "Rudolph Cleveringa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Rudolph_Cleveringa"
+              }
+            }
+          ],
+          "source": {
+            "title": "HI-Linie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/HI-Linie"
+          }
+        },
+        {
+          "id": "2026-12-16-2-2",
+          "title": "Vom Funkohr zum Golfplatz",
+          "text": "Das „Big Ear“ hatte der Ingenieur John Kraus entworfen, der schon 1946 die Helixantenne erfunden hatte, eine Drahtspirale, die bis heute im Satellitenfunk dient. Sein Teleskop bei Delaware, Ohio, hatte keine Reflektoren aus Aluminium, sondern zwei große Spiegel aus Stahldrahtgeflecht; mit Aluminium war die Bodenfläche dazwischen belegt. Die Anlage war etwa so groß wie drei Fußballfelder. Das Gelände ging an Bauträger, und 1998 wurde das Teleskop für die Erweiterung eines Golfplatzes abgerissen.",
+          "hook": "Radioteleskop „Big Ear“",
+          "children": [
+            {
+              "id": "2026-12-16-2-2-0",
+              "title": "Der Architekt der Röhre",
+              "text": "Eine Drahtspirale wie die der Helixantenne steckt auch im Herzen der Wanderfeldröhre, eines Verstärkers für Mikrowellen. Als ihr Erfinder gilt der Wiener Rudolf Kompfner, ein gelernter Architekt, der als Emigrant in England zur Radarforschung kam und 1943 seine erste Röhre baute; erste Ansätze gab es schon in den 1930er-Jahren. Später holten ihn die Bell Labs, wo er an frühen Nachrichtensatelliten mitarbeitete. Auch Telstar übertrug 1962 die ersten Live-Fernsehbilder über den Atlantik mithilfe einer solchen Röhre.",
+              "hook": "die Helixantenne erfunden",
+              "children": [],
+              "source": {
+                "title": "Wanderfeldröhre – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wanderfeldr%C3%B6hre"
+              }
+            },
+            {
+              "id": "2026-12-16-2-2-1",
+              "title": "Silber aus Lehm",
+              "text": "Dass man beim „Big Ear“ eine riesige Bodenfläche einfach mit Aluminium belegen konnte, geht auf eine Entdeckung in Ohio zurück. Noch um 1850 galt das Metall als Kostbarkeit und war teurer als Silber. 1886 fand der junge Chemiker Charles Martin Hall in Oberlin, Ohio, ein Elektrolyseverfahren, das Aluminium billig machte, fast zeitgleich mit dem Franzosen Paul Héroult. Die beiden Erfinder wurden im selben Jahr geboren, 1863, und starben auch im selben Jahr, 1914.",
+              "hook": "Reflektoren aus Aluminium",
+              "children": [],
+              "source": {
+                "title": "Hall-Héroult-Prozess – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hall-H%C3%A9roult-Prozess"
+              }
+            },
+            {
+              "id": "2026-12-16-2-2-2",
+              "title": "Abschlag auf dem Mond",
+              "text": "Lange bevor in Ohio ein Golfplatz einem Teleskop den Platz streitig machte, war Golf schon im All angekommen. Im Februar 1971 schlug Alan Shepard bei Apollo 14 zwei Bälle über den Mondboden. Den Kopf eines Eisen-6 hatte er an den Stiel eines Werkzeugs für Gesteinsproben montiert. Der zweite Ball sei meilenweit geflogen, behauptete er. Eine Auswertung der Bilder kam 2021 auf eher bescheidene knapp 40 Meter.",
+              "hook": "die Erweiterung eines Golfplatzes",
+              "children": [],
+              "source": {
+                "title": "Alan Shepard – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Alan_Shepard"
+              }
+            }
+          ],
+          "source": {
+            "title": "Ohio State University Radio Observatory – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ohio_State_University_Radio_Observatory"
+          }
+        }
+      ],
+      "source": {
+        "title": "Wow!-Signal – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wow!-Signal"
+      }
+    }
+  ]
+}

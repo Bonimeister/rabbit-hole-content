@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T00:47:50.922Z",
+  "topics": [
+    {
+      "id": "2026-12-15-0",
+      "category": "geschichte",
+      "title": "Die Melasseflut von Boston",
+      "text": "Am 15. Januar 1919 barst im Bostoner Viertel North End ein riesiger Tank der Purity Distilling Company, gefüllt mit rund 8,7 Millionen Litern Melasse. Eine klebrige braune Welle, nach Schätzungen mehrere Meter hoch und bis zu 55 km/h schnell, zerdrückte Häuser und beschädigte die Stützen einer Hochbahn. 21 Menschen starben, rund 150 wurden verletzt. Aus der Melasse sollte Industriealkohol werden, ein Grundstoff für Munition. Laut einer Lokallegende roch es an heißen Tagen noch Jahrzehnte später süßlich.",
+      "children": [
+        {
+          "id": "2026-12-15-0-0",
+          "title": "Ein Tag später: trocken",
+          "text": "Nur einen Tag nach der Flut, am 16. Januar 1919, ratifizierte Nebraska als 36. Bundesstaat den 18. Verfassungszusatz – damit war die Prohibition in den USA beschlossen. Ein Jahr später trat sie in Kraft, die Details regelte der Volstead Act. Weil Schmuggler vergällten Industriealkohol zu Schnaps aufbereiteten, ließ die Regierung ab Mitte der 1920er giftigere Zusätze wie Methanol vorschreiben. Wie viele Menschen an solchem Fusel starben, ist umstritten; Schätzungen reichen bis in die Tausende.",
+          "hook": "Am 15. Januar 1919",
+          "children": [
+            {
+              "id": "2026-12-15-0-0-0",
+              "title": "Wein aus dem Ziegelstein",
+              "text": "Der Volstead Act erklärte alles mit mehr als 0,5 Prozent Alkohol für berauschend, enthielt aber eine folgenreiche Lücke: Fruchtsäfte, die Familien zu Hause für den Eigenbedarf herstellten, blieben erlaubt. Findige Weinbauern verkauften daraufhin gepresste Blöcke aus Traubenkonzentrat, sogenannte Wine Bricks. Auf der Packung stand sinngemäß die Warnung, man solle sie nicht in Wasser auflösen und stehen lassen, weil sonst Wein entstehe. Die Rebfläche in Kalifornien wuchs in den ersten Jahren der Prohibition sogar deutlich.",
+              "hook": "die Details regelte der Volstead Act",
+              "children": []
+            },
+            {
+              "id": "2026-12-15-0-0-1",
+              "title": "Das Gegengift heißt Schnaps",
+              "text": "Methanol ist an sich nicht viel giftiger als Trinkalkohol. Gefährlich wird erst, was die Leber daraus macht. Dasselbe Enzym, das Ethanol abbaut, verwandelt Methanol in Formaldehyd, aus dem rasch Ameisensäure entsteht. Vor allem diese greift den Sehnerv an und führt oft erst nach vielen Stunden zu Erblindung oder Tod. Weil das Enzym Ethanol bevorzugt, ist das klassische Gegengift ausgerechnet Alkohol. Wo das moderne Mittel Fomepizol fehlt, bekommen Vergiftete bis heute Ethanol, im Notfall sogar in Form von Spirituosen.",
+              "hook": "giftigere Zusätze wie Methanol",
+              "children": [],
+              "source": {
+                "title": "Methanolvergiftung – DocCheck Flexikon",
+                "url": "https://flexikon.doccheck.com/de/Methanolvergiftung"
+              }
+            },
+            {
+              "id": "2026-12-15-0-0-2",
+              "title": "Ausgerechnet Utah",
+              "text": "Der 18. Verfassungszusatz galt knapp 14 Jahre. Bis heute ist er der einzige, der durch einen späteren Zusatz wieder aufgehoben wurde, nämlich durch den 21. Zusatz von 1933. Weil man den eher trockenen Landesparlamenten misstraute, ließ der Kongress ihn von eigens gewählten Versammlungen in den Bundesstaaten ratifizieren. Dieses Verfahren wurde sonst nie genutzt. Wie einst bei Nebraska entschied wieder der 36. Staat: Am 5. Dezember 1933 kam die letzte nötige Zustimmung ausgerechnet aus Utah, dem Kernland der abstinenten Mormonen.",
+              "hook": "den 18. Verfassungszusatz",
+              "children": [],
+              "source": {
+                "title": "21. Zusatzartikel zur Verfassung der Vereinigten Staaten – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/21._Zusatzartikel_zur_Verfassung_der_Vereinigten_Staaten"
+              }
+            }
+          ],
+          "source": {
+            "title": "Prohibition in den Vereinigten Staaten – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Prohibition_in_den_Vereinigten_Staaten"
+          }
+        },
+        {
+          "id": "2026-12-15-0-1",
+          "title": "Bakterien für Granaten",
+          "text": "Ein Grundstoff für Munition war im Ersten Weltkrieg auch Aceton, das Großbritannien als Lösungsmittel für das Treibmittel Kordit brauchte. Der Chemiker Chaim Weizmann in Manchester entwickelte dafür ein Gärverfahren, bei dem das Bakterium Clostridium acetobutylicum Maisstärke in Aceton umwandelt. 1949 wurde Weizmann erster Präsident Israels. Dass die Balfour-Erklärung von 1917 ein Dank für sein Aceton gewesen sei, stammt aus Lloyd Georges Memoiren und gilt als Legende.",
+          "hook": "ein Grundstoff für Munition",
+          "children": [
+            {
+              "id": "2026-12-15-0-1-0",
+              "title": "Vom Sprengstoff zur Thermos",
+              "text": "Das Treibmittel Kordit hatten 1889 Frederick Abel und James Dewar erfunden. Der Name kommt von seiner schnurartigen Form. Dewar, ein Spezialist für extreme Kälte, entwickelte 1892 ein doppelwandiges Glasgefäß mit Vakuum, um verflüssigte Gase aufzubewahren, und ließ es nicht patentieren. Ab 1904 verkaufte eine Berliner Firma das Prinzip als „Thermos“. Dewar klagte und verlor. Ironischerweise war zuvor schon Alfred Nobels Firma gescheitert, als sie Kordit vor Gericht als Kopie ihres Ballistits angriff.",
+              "hook": "das Treibmittel Kordit",
+              "children": [],
+              "source": {
+                "title": "Dewargefäß – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Dewargef%C3%A4%C3%9F"
+              }
+            },
+            {
+              "id": "2026-12-15-0-1-1",
+              "title": "Wurstgift und Tintenkleckse",
+              "text": "Clostridium acetobutylicum hat einen berüchtigten Verwandten: Clostridium botulinum, dessen Gift heute als Botox bekannt ist. Der Name kommt vom lateinischen botulus für Wurst. Um 1820 beschrieb der württembergische Arzt Justinus Kerner als Erster genau, wie Menschen an verdorbenen Würsten erkrankten. Schon er überlegte, ob das Gift in winzigen Mengen als Heilmittel taugen könnte. Nebenbei war Kerner Dichter und machte aus gefalteten Tintenklecksen Fantasiebilder, die als Vorläufer des Rorschachtests gelten.",
+              "hook": "Clostridium acetobutylicum",
+              "children": [],
+              "source": {
+                "title": "Justinus Kerner – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Justinus_Kerner"
+              }
+            },
+            {
+              "id": "2026-12-15-0-1-2",
+              "title": "Einsteins abgelehntes Amt",
+              "text": "Chaim Weizmann starb im November 1952 als erster Präsident Israels. Danach bot die Regierung Ben-Gurion das Amt Albert Einstein an. Die beiden kannten sich: 1921 waren sie gemeinsam durch die USA gereist, um Geld für die geplante Hebräische Universität in Jerusalem zu sammeln. Einstein lehnte ab, weil ihm nach eigener Aussage das Geschick im Umgang mit Menschen und mit Amtsgeschäften fehlte. Der Universität blieb er trotzdem verbunden: In seinem Testament vermachte er ihr seinen schriftlichen Nachlass.",
+              "hook": "erster Präsident Israels",
+              "children": [],
+              "source": {
+                "title": "Als Albert Einstein beinahe Präsident Israels geworden wäre – Der Standard",
+                "url": "https://www.derstandard.at/story/3000000300259/als-albert-einstein-beinahe-praesident-israels-geworden-waere"
+              }
+            }
+          ],
+          "source": {
+            "title": "Chaim Weizmann – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Chaim_Weizmann"
+          }
+        },
+        {
+          "id": "2026-12-15-0-2",
+          "title": "Rum, Zoll und Revolution",
+          "text": "Mit Melasse kannte sich Neuengland schon seit dem 17. Jahrhundert aus: Brennereien in Boston und Rhode Island machten daraus Rum. Der Molasses Act von 1733 belegte Melasse aus französischen und anderen fremden Kolonien mit sechs Pence Zoll pro Gallone, wurde aber durch Schmuggel weitgehend umgangen. Der Sugar Act von 1764 senkte den Satz auf drei Pence, wollte ihn aber tatsächlich eintreiben – der Protest dagegen gilt als ein Vorspiel der Amerikanischen Revolution.",
+          "hook": "rund 8,7 Millionen Litern Melasse",
+          "children": [
+            {
+              "id": "2026-12-15-0-2-0",
+              "title": "Rum gegen Menschen",
+              "text": "Rum aus den Brennereien in Boston und Rhode Island diente als Tauschware im Sklavenhandel. Kaufleute aus Newport brachten ihn nach Westafrika, tauschten ihn gegen versklavte Menschen und verkauften diese meist in der Karibik, wo sie Melasse luden. So wurde Rhode Island zum Zentrum des nordamerikanischen Sklavenhandels. Beteiligt war auch die Familie Brown, Namensgeberin der Brown University. Die Universität legte ihre eigene Verstrickung 2006 in einem Bericht offen.",
+              "hook": "Brennereien in Boston und Rhode Island",
+              "children": [],
+              "source": {
+                "title": "Slavery and Justice Report – Executive Summary (Brown University)",
+                "url": "https://slaveryandjusticereport.brown.edu/sections/executive-summary/"
+              }
+            },
+            {
+              "id": "2026-12-15-0-2-1",
+              "title": "Die Gallone der Königin",
+              "text": "Die Gallone, in der 1733 der Zoll auf Melasse bemessen wurde, misst man in den USA bis heute. Die US-Gallone mit 231 Kubikzoll, rund 3,785 Liter, ist die alte englische Weingallone aus der Zeit von Königin Anne. Großbritannien ersetzte sie 1824 durch die Imperial Gallon mit rund 4,546 Litern. Die längst unabhängigen USA machten die Reform nicht mit. Deshalb ist eine amerikanische Gallone bis heute etwa ein Sechstel kleiner als eine britische.",
+              "hook": "sechs Pence Zoll pro Gallone",
+              "children": []
+            },
+            {
+              "id": "2026-12-15-0-2-2",
+              "title": "Hancocks Schiff Liberty",
+              "text": "Dass Zölle durch Schmuggel umgangen wurden, warf man auch John Hancock vor, einem der reichsten Kaufleute Bostons und später erstem Unterzeichner der Unabhängigkeitserklärung. 1768 beschlagnahmten Zollbeamte seine Schaluppe Liberty, weil angeblich Madeira-Wein ohne Abgaben entladen worden war. Darauf folgten Krawalle. Hancocks Anwalt war John Adams, und 1769 wurde die Anklage fallen gelassen. Die Briten nutzten die Liberty danach als Zollschiff, bis aufgebrachte Kolonisten sie 1769 in Newport verbrannten.",
+              "hook": "durch Schmuggel weitgehend umgangen",
+              "children": [],
+              "source": {
+                "title": "HMS Liberty (1768) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/HMS_Liberty_(1768)"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Molasses Act: A Brief History – Journal of the American Revolution",
+            "url": "https://allthingsliberty.com/2019/01/the-molasses-act-a-brief-history/"
+          }
+        }
+      ],
+      "source": {
+        "title": "Melassekatastrophe von Boston – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Melassekatastrophe_von_Boston"
+      }
+    },
+    {
+      "id": "2026-12-15-1",
+      "category": "wissenschaft",
+      "title": "Das Fremdakzent-Syndrom",
+      "text": "Nach einem Schlaganfall oder einer Hirnverletzung sprechen manche Menschen plötzlich mit einem scheinbar ausländischen Akzent, obwohl sie die betreffende Sprache nie gelernt haben. Der französische Neurologe Pierre Marie beschrieb das Phänomen 1907. Der bekannteste Fall ist die Norwegerin Astrid L.: 1941 traf sie in Oslo ein Bombensplitter am Kopf, danach klang ihr Norwegisch deutsch, weshalb sie im besetzten Norwegen gemieden wurde. Dahinter steckt meist eine gestörte Sprachmelodie, die Zuhörer als fremden Akzent deuten.",
+      "children": [
+        {
+          "id": "2026-12-15-1-0",
+          "title": "Wenn Hände weiterwachsen",
+          "text": "Pierre Marie hat der Medizin noch einen zweiten Begriff hinterlassen: 1886 prägte er das Wort Akromegalie, griechisch für „große Enden“. Meist schüttet dabei ein gutartiger Tumor der Hirnanhangdrüse zu viel Wachstumshormon aus, und bei Erwachsenen wachsen dann über Jahre Hände, Füße, Kinn und Nase. Oft merken Betroffene es erst, wenn Ringe nicht mehr passen oder die Schuhgröße steigt. Auch der Wrestler André the Giant hatte die Krankheit. Er starb 1993 mit 46 Jahren.",
+          "hook": "Pierre Marie",
+          "children": [
+            {
+              "id": "2026-12-15-1-0-0",
+              "title": "Mit Beckett zur Schule",
+              "text": "Der Wrestler André the Giant hieß eigentlich André Roussimoff und wuchs auf einem Bauernhof bei Molien östlich von Paris auf. Laut einer viel erzählten Anekdote war er schon als Junge so groß, dass er nicht in den Schulbus passte. Deshalb soll ihn ein Nachbar mit seinem Lastwagen zur Schule gefahren haben: der Schriftsteller Samuel Beckett, der in der Nähe ein Landhaus besaß. Der spätere Nobelpreisträger und der künftige Riese sollen sich unterwegs vor allem über Cricket unterhalten haben.",
+              "hook": "der Wrestler André the Giant",
+              "children": [],
+              "source": {
+                "title": "André the Giant – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Andr%C3%A9_the_Giant"
+              }
+            },
+            {
+              "id": "2026-12-15-1-0-1",
+              "title": "Schleim aus dem Gehirn",
+              "text": "Die Hirnanhangdrüse heißt im Englischen bis heute „pituitary gland“, nach dem lateinischen Wort pituita für Schleim. Seit dem antiken Arzt Galen glaubte man, sie leite überschüssigen Schleim aus dem Gehirn in die Nase ab. Erst im 17. Jahrhundert zeigten der Wittenberger Arzt Conrad Victor Schneider und der Engländer Richard Lower, dass Nasenschleim in der Nasenschleimhaut selbst entsteht. Der Irrtum ist seit über 300 Jahren widerlegt, im englischen Namen der Drüse lebt er weiter.",
+              "hook": "Tumor der Hirnanhangdrüse",
+              "children": [],
+              "source": {
+                "title": "Hypophyse – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hypophyse"
+              }
+            },
+            {
+              "id": "2026-12-15-1-0-2",
+              "title": "Hormone von Verstorbenen",
+              "text": "Was bei Akromegalie zu viel vorhanden ist, fehlt manchen Kindern. Sie bleiben deshalb ohne Behandlung sehr klein. Ab 1958 erhielten sie Wachstumshormon, das aus den Hirnanhangdrüsen Verstorbener gewonnen wurde. 1985 wurde bekannt, dass frühere Patienten an der Creutzfeldt-Jakob-Krankheit gestorben waren, übertragen durch verunreinigte Präparate, und mehrere Länder stoppten ihre Programme. Im selben Jahr ließen die USA das erste gentechnisch hergestellte Wachstumshormon zu. Seitdem stellen vor allem Bakterien das Hormon her, das zuvor von Toten stammte.",
+              "hook": "zu viel Wachstumshormon",
+              "children": [],
+              "source": {
+                "title": "Somatropin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Somatropin"
+              }
+            }
+          ],
+          "source": {
+            "title": "Akromegalie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Akromegalie"
+          }
+        },
+        {
+          "id": "2026-12-15-1-1",
+          "title": "Quisling, der Verräter",
+          "text": "Im besetzten Norwegen wurde ein Politiker zum Inbegriff der Kollaboration: Vidkun Quisling. Am 9. April 1940, dem Tag des deutschen Überfalls, erklärte sich der Chef der Partei Nasjonal Samling im Radio selbst zum Regierungschef. Nach knapp einer Woche ließen ihn die Deutschen wieder fallen. Britische Zeitungen machten seinen Namen noch im selben Jahr zum Wort für Landesverräter. Ab 1942 durfte er unter deutscher Aufsicht als „Ministerpräsident“ regieren, 1945 wurde er auf der Festung Akershus in Oslo erschossen.",
+          "hook": "im besetzten Norwegen gemieden wurde",
+          "children": [
+            {
+              "id": "2026-12-15-1-1-0",
+              "title": "Die Burg, die nie fiel",
+              "text": "Die Festung Akershus, auf der Quisling starb, ließ König Håkon V. um 1300 über dem Oslofjord errichten. In über sieben Jahrhunderten hielt sie mehreren Belagerungen stand, 1716 auch dem Heer des Schwedenkönigs Karl XII., und wurde nie von einem fremden Heer erobert. Erst 1940 fiel sie kampflos an die Wehrmacht. Heute ruht ihr Bauherr im Königlichen Mausoleum der Burg, nur wenige Schritte von Haakon VII. entfernt. Dieser König hatte sich 1940 geweigert, Quisling als Regierungschef anzuerkennen.",
+              "hook": "Festung Akershus in Oslo",
+              "children": [],
+              "source": {
+                "title": "Festung Akershus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Festung_Akershus"
+              }
+            },
+            {
+              "id": "2026-12-15-1-1-1",
+              "title": "Der Mann namens Boykott",
+              "text": "Wie Quisling wurde auch Charles Boycott zu einem Wort, nur sechzig Jahre früher. Der Engländer war Gutsverwalter im irischen County Mayo und wollte 1880 Pächter vertreiben. Daraufhin rief die Landliga dazu auf, ihn völlig zu meiden: Erntehelfer, Ladenbesitzer und sogar der Postbote verweigerten ihm den Dienst. Um seine Ernte einzubringen, kamen Freiwillige aus Ulster unter dem Schutz von rund tausend Soldaten, was ein Vielfaches der Ernte kostete. Binnen weniger Monate hieß diese Ächtung „Boykott“, ein Wort, das es bis ins Deutsche schaffte.",
+              "hook": "zum Wort für Landesverräter",
+              "children": [],
+              "source": {
+                "title": "Charles Cunningham Boycott – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Charles_Cunningham_Boycott"
+              }
+            },
+            {
+              "id": "2026-12-15-1-1-2",
+              "title": "Deutsche Kanonen im Fjord",
+              "text": "Am Morgen des deutschen Überfalls fuhr der Schwere Kreuzer Blücher durch den Oslofjord, an Bord Truppen und Beamte für die Besetzung der Hauptstadt. In der Meerenge von Drøbak ließ Oberst Birger Eriksen von der Festung Oscarsborg aus das Feuer eröffnen, mit jahrzehntealten Kanonen und Torpedos. Die Blücher sank, und die gewonnene Zeit reichte König, Regierung und Goldreserven zur Flucht aus Oslo. Die großen Geschütze, darunter Moses und Aron, stammten aus Deutschland: Krupp hatte sie 1893 geliefert.",
+              "hook": "dem Tag des deutschen Überfalls",
+              "children": [],
+              "source": {
+                "title": "Oscarsborg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Oscarsborg"
+              }
+            }
+          ],
+          "source": {
+            "title": "Vidkun Quisling – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Vidkun_Quisling"
+          }
+        },
+        {
+          "id": "2026-12-15-1-2",
+          "title": "Norwegens singende Wörter",
+          "text": "Im Norwegischen fällt eine gestörte Sprachmelodie besonders auf, denn die Sprache hat einen Tonhöhenakzent. Die meisten Dialekte unterscheiden zwei Tonmuster, die sonst gleich klingende Wörter trennen: Im Ostnorwegischen unterscheiden sich „bønder“ (Bauern) und „bønner“ (Bohnen) nur durch die Melodie. Im Schwedischen gibt es das ebenfalls, etwa bei „anden“, das mit dem einen Ton „die Ente“ und mit dem anderen „der Geist“ bedeutet. Das Standarddänische kennt diese Töne nicht und hat stattdessen einen knarrenden Kehlkopflaut, den Stød.",
+          "hook": "eine gestörte Sprachmelodie",
+          "children": [
+            {
+              "id": "2026-12-15-1-2-0",
+              "title": "Wenn Babys Dänisch lernen",
+              "text": "Der Stød ist nur ein Grund, warum gesprochenes Dänisch selbst für Norweger und Schweden schwer zu verstehen ist: Viele Konsonanten werden abgeschwächt oder verschluckt, dafür gibt es ungewöhnlich viele Vokale. Das macht offenbar auch Kleinkindern zu schaffen. Ein Team um die Sprachforscherin Dorthe Bleses verglich 2008 Daten aus vielen Sprachen und stellte fest, dass dänische Kleinkinder im Schnitt weniger Wörter verstehen als Gleichaltrige anderswo. Die Forscher vermuten, dass die Lautstruktur ihrer Muttersprache ihnen den Einstieg erschwert.",
+              "hook": "einen knarrenden Kehlkopflaut, den Stød",
+              "children": [],
+              "source": {
+                "title": "Early vocabulary development in Danish and other languages: A CDI-based comparison – Journal of Child Language (Cambridge Core)",
+                "url": "https://www.cambridge.org/core/journals/journal-of-child-language/article/abs/early-vocabulary-development-in-danish-and-other-languages-a-cdibased-comparison/D12A283664A8BA4A695D0DDF3378555A"
+              }
+            },
+            {
+              "id": "2026-12-15-1-2-1",
+              "title": "Die Ente in der Zeitung",
+              "text": "Auch im Deutschen hat „die Ente“ eine zweite Bedeutung, denn eine Zeitungsente ist eine Falschmeldung. Vermutlich kommt der Ausdruck aus dem Französischen, wo „canard“ seit Langem für eine erfundene Geschichte steht. Die beliebte Herleitung vom Kürzel „n. t.“ für „non testatum“ gilt dagegen als Legende. 1915, mitten im Ersten Weltkrieg, wurde aus dem Spottwort der Titel der Satirezeitung „Le Canard enchaîné“, die gegen Zensur und Kriegspropaganda anschrieb. Bis heute kommt sie ganz ohne Werbung aus und finanziert sich nur über ihre Leser.",
+              "hook": "„die Ente“",
+              "children": [],
+              "source": {
+                "title": "Zeitungsente – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Zeitungsente"
+              }
+            },
+            {
+              "id": "2026-12-15-1-2-2",
+              "title": "Sprachen zum Pfeifen",
+              "text": "Wenn eine Sprache Bedeutung über die Tonhöhe trägt, lässt sie sich sogar pfeifen. Im mexikanischen Oaxaca führen Mazateken ganze Gespräche nur mit Pfiffen, die die Töne ihrer Sprache nachbilden. Der Linguist George Cowan beschrieb das 1948. Noch erstaunlicher ist das Silbo Gomero von der Kanareninsel La Gomera: Es pfeift Spanisch, eine Sprache ganz ohne Töne, und überträgt Vokale und Konsonanten in Tonhöhenverläufe, die über Schluchten hinweg kilometerweit tragen. Seit 1999 ist es dort Schulfach.",
+              "hook": "die Sprache hat einen Tonhöhenakzent",
+              "children": [],
+              "source": {
+                "title": "El Silbo – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/El_Silbo"
+              }
+            }
+          ],
+          "source": {
+            "title": "Akzente in den skandinavischen Sprachen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Akzente_in_den_skandinavischen_Sprachen"
+          }
+        }
+      ],
+      "source": {
+        "title": "Fremdsprachen-Akzent-Syndrom – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Fremdsprachen-Akzent-Syndrom"
+      }
+    },
+    {
+      "id": "2026-12-15-2",
+      "category": "kultur",
+      "title": "Der Gävlebock",
+      "text": "Seit 1966 stellt die schwedische Stadt Gävle zum ersten Advent einen riesigen Julbock aus Stroh auf. Der erste war 13 Meter hoch, wog rund drei Tonnen und brannte schon in der Silvesternacht ab. Seither wurde der Bock Dutzende Male angezündet, umgefahren oder auf andere Weise zerstört, heute schützen ihn Wachleute, Zäune und eine feuerhemmende Imprägnierung. Der Julbock ist eine alte skandinavische Weihnachtsfigur, die früher die Geschenke brachte, bevor der Jultomte diese Rolle übernahm.",
+      "children": [
+        {
+          "id": "2026-12-15-2-0",
+          "title": "Ein Wagenrad voller Kerzen",
+          "text": "Der Gävlebock wird zum ersten Advent aufgestellt. Das bekannteste Symbol dieser Zeit ist überraschend jung: der Adventskranz. Ihn erfand 1839 der Hamburger Theologe Johann Hinrich Wichern im „Rauhen Haus“, einem Heim für arme Jungen. Auf ein Wagenrad setzte er für jeden Tag bis Weihnachten eine Kerze, der Überlieferung nach kleine rote für die Werktage und große weiße für die Sonntage. Später schrumpfte der Kranz auf vier Kerzen und eroberte von Norddeutschland aus die Welt.",
+          "hook": "zum ersten Advent",
+          "children": [
+            {
+              "id": "2026-12-15-2-0-0",
+              "title": "Eine Rede in Wittenberg",
+              "text": "Vom „Rauhen Haus“ aus schrieb Wichern Kirchengeschichte: 1848 hielt er auf dem Kirchentag in Wittenberg eine berühmte Stegreifrede, die zur Gründung der „Inneren Mission“ führte. Seine Forderung: Die evangelische Kirche müsse sich um Armut, Verwahrlosung und soziale Not kümmern, statt nur zu predigen. Aus dieser Bewegung ging die heutige Diakonie hervor. Mit rund 600.000 hauptamtlichen Mitarbeitenden zählt sie heute zu den größten Arbeitgebern Deutschlands.",
+              "hook": "„Rauhen Haus“, einem Heim für arme Jungen",
+              "children": [],
+              "source": {
+                "title": "Johann Hinrich Wichern – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johann_Hinrich_Wichern"
+              }
+            },
+            {
+              "id": "2026-12-15-2-0-1",
+              "title": "Die rosa Kerze",
+              "text": "Wicherns Kerzen waren rot und weiß, in vielen katholischen Gegenden tragen Adventskränze dagegen drei violette und eine rosa Kerze. Violett ist die liturgische Farbe der Buß- und Erwartungszeit. Rosa gehört zum dritten Advent, dem Sonntag „Gaudete“, benannt nach dem lateinischen Eröffnungsvers „Freut euch“. An diesem Tag darf der Priester rosafarbene Gewänder tragen, das gibt es nur zweimal im Jahr: Das zweite Mal ist der Sonntag Laetare mitten in der Fastenzeit vor Ostern.",
+              "hook": "kleine rote für die Werktage",
+              "children": [],
+              "source": {
+                "title": "Liturgische Farben – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Liturgische_Farben"
+              }
+            },
+            {
+              "id": "2026-12-15-2-0-2",
+              "title": "24 Bilder aus München",
+              "text": "Wicherns Idee, die Tage bis Weihnachten sichtbar zu zählen, fand ihre bekannteste Form im Adventskalender. Als Pionier gilt der Münchner Verleger Gerhard Lang, der Anfang des 20. Jahrhunderts einen Bogen mit 24 Bildern zum Ausschneiden und Aufkleben druckte. Die Anregung soll laut Familienüberlieferung von seiner Mutter stammen, die ihm als Kind 24 Wibele, winzige schwäbische Biskuits, auf einen Karton genäht hatte. Anders als Wicherns Rad beginnt der Kalender aber meist am 1. Dezember, ganz gleich, wann der erste Advent fällt.",
+              "hook": "für jeden Tag bis Weihnachten",
+              "children": [],
+              "source": {
+                "title": "Gerhard Lang (Verleger) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gerhard_Lang_(Verleger)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Adventskranz – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Adventskranz"
+          }
+        },
+        {
+          "id": "2026-12-15-2-1",
+          "title": "Thors unsterbliche Böcke",
+          "text": "Wie alt die skandinavische Weihnachtsfigur des Julbocks wirklich ist, ist umstritten. Oft wird sie mit Tanngrisnir und Tanngnjóstr in Verbindung gebracht, den Ziegenböcken, die den Wagen des Gottes Thor ziehen. In der Prosa-Edda von Snorri Sturluson aus dem 13. Jahrhundert schlachtet Thor die beiden zum Abendessen und erweckt sie am Morgen mit seinem Hammer Mjölnir wieder zum Leben. Weil der Bauernsohn Thjalfi einen Knochen aufgebrochen hatte, um an das Mark zu kommen, hinkte danach einer der Böcke. Als Buße nahm Thor Thjalfi und seine Schwester Röskva als Diener mit.",
+          "hook": "eine alte skandinavische Weihnachtsfigur",
+          "children": [
+            {
+              "id": "2026-12-15-2-1-0",
+              "title": "Snorris letzte Worte",
+              "text": "Die Prosa-Edda von Snorri Sturluson war eigentlich ein Lehrbuch: Junge Dichter sollten darin die alten Mythen und die kunstvollen Umschreibungen der Skaldendichtung lernen. Snorri selbst gehörte zu den mächtigsten Männern Islands. Auf seinem Hof in Reykholt ließ er ein Becken anlegen, das von einer heißen Quelle gespeist wurde. Die Snorralaug ist bis heute erhalten. 1241 wurde er dort im Keller seines Hauses von Gegnern erschlagen. Seine überlieferten letzten Worte lauten „Eigi skal höggva“, auf Deutsch: „Nicht zuschlagen“.",
+              "hook": "Prosa-Edda von Snorri Sturluson",
+              "children": [],
+              "source": {
+                "title": "Snorri Sturluson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Snorri_Sturluson"
+              }
+            },
+            {
+              "id": "2026-12-15-2-1-1",
+              "title": "Ein Schmied, zwei Götter",
+              "text": "Thors Hammer Mjölnir wurde in der späten Wikingerzeit zum Schmuckstück. In Skandinavien fanden Archäologen zahlreiche kleine Anhänger in Hammerform. Viele Forscher sehen darin eine heidnische Antwort auf die Kreuze, die Christen um den Hals trugen. Wie durchlässig die Grenze war, zeigt eine Gussform aus Speckstein aus dem 10. Jahrhundert, die in Trendgården in Nordjütland gefunden wurde. Darin konnte ein Schmied in einem Arbeitsgang zwei Kreuze und einen Thorshammer gießen. Er bediente offenbar beide Kundschaften.",
+              "hook": "seinem Hammer Mjölnir",
+              "children": [],
+              "source": {
+                "title": "Mjölnir – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mj%C3%B6lnir"
+              }
+            },
+            {
+              "id": "2026-12-15-2-1-2",
+              "title": "Die Steinzeit-Konserve",
+              "text": "Mit seiner Gier nach Mark war Thjalfi in bester Gesellschaft: Menschen schlagen seit Hunderttausenden Jahren Tierknochen auf, um an das fettreiche Innere zu kommen. In der Qesem-Höhle in Israel fanden Forscher Knochen von Damhirschen, an denen offenbar absichtlich die Haut gelassen worden war. Wie in einer Konservendose blieb das Mark darin wochenlang genießbar, auch wenn das Fleisch längst gegessen war. Die Funde sind etwa 200.000 bis 400.000 Jahre alt. Sie gelten als einer der frühesten Hinweise darauf, dass Menschen Essen für später aufhoben.",
+              "hook": "an das Mark zu kommen",
+              "children": [],
+              "source": {
+                "title": "Qesem-Höhle – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Qesem-H%C3%B6hle"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tanngnjostr und Tanngrisnir – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Tanngnjostr_und_Tanngrisnir"
+          }
+        },
+        {
+          "id": "2026-12-15-2-2",
+          "title": "Der Hofgeist mit Butterwunsch",
+          "text": "Bevor der Jultomte Geschenke brachte, war der Tomte ein launischer Hofgeist, der unsichtbar über Stall und Vieh wachte. Wer ihm an Weihnachten keine Grütze mit einem Klecks Butter hinstellte, musste der Überlieferung nach mit kranken Tieren oder Unglück rechnen. Zum gutmütigen Gabenbringer mit roter Zipfelmütze wurde er im späten 19. Jahrhundert. Maßgeblich dazu beigetragen haben Viktor Rydbergs Erzählung „Lille Viggs äventyr på julafton“ und die Illustratorin Jenny Nyström, die ihn auf unzähligen Weihnachtskarten zeichnete.",
+          "hook": "bevor der Jultomte diese Rolle übernahm",
+          "children": [
+            {
+              "id": "2026-12-15-2-2-0",
+              "title": "Die Mandel im Reisbrei",
+              "text": "Die Schale Grütze für den Hofgeist hat sich in Skandinavien gehalten: Bis heute ist Reisbrei dort ein festes Weihnachtsgericht. In Dänemark entstand daraus gegen Ende des 19. Jahrhunderts die Risalamande, ein Dessert aus Reisbrei, Schlagsahne und gehackten Mandeln. Darin versteckt man eine ganze Mandel. Wer sie findet, bekommt das „Mandelgeschenk“, oft ein Marzipanschwein. Der Name klingt nach dem französischen „riz à l'amande“, doch in Frankreich ist das Gericht kaum bekannt.",
+              "hook": "Grütze mit einem Klecks Butter",
+              "children": [],
+              "source": {
+                "title": "Mandelgave – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mandelgave"
+              }
+            },
+            {
+              "id": "2026-12-15-2-2-1",
+              "title": "Die Mütze der Revolution",
+              "text": "Die rote Zipfelmütze des Tomte sieht einer Kopfbedeckung mit erstaunlicher politischer Karriere ähnlich: der phrygischen Mütze, benannt nach einer antiken Landschaft in Anatolien. In der Französischen Revolution wurde sie zum Symbol der Freiheit, weil man sie mit dem Pileus gleichsetzte, der Filzkappe freigelassener Sklaven im alten Rom. Marianne, Symbolfigur der Französischen Republik, trägt sie bis heute. Bei den Olympischen und Paralympischen Spielen 2024 in Paris waren die Maskottchen zwei rote phrygische Mützen namens Phryges.",
+              "hook": "roter Zipfelmütze",
+              "children": [],
+              "source": {
+                "title": "Phrygische Mütze – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Phrygische_M%C3%BCtze"
+              }
+            },
+            {
+              "id": "2026-12-15-2-2-2",
+              "title": "Die erste Weihnachtskarte",
+              "text": "Als Jenny Nyström ihre Tomtar auf Karten zeichnete, war die Weihnachtskarte noch eine recht junge Erfindung. Die erste kommerzielle Karte ließ der Londoner Beamte und Reformer Henry Cole 1843 drucken. Gestaltet hatte sie der Maler John Callcott Horsley, gedruckt wurden rund tausend Stück. Das Motiv stieß auf Kritik, weil darauf auch Kinder zu sehen sind, die mit der Familie Wein trinken. Cole wurde später der erste Direktor des Museums, aus dem das heutige Victoria and Albert Museum hervorging.",
+              "hook": "auf unzähligen Weihnachtskarten",
+              "children": [],
+              "source": {
+                "title": "Weihnachtskarte – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Weihnachtskarte"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nisse – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nisse"
+          }
+        }
+      ],
+      "source": {
+        "title": "Gävlebocken – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/G%C3%A4vlebocken"
+      }
+    }
+  ]
+}
