@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-15T00:37:29.142Z",
+  "topics": [
+    {
+      "id": "2026-12-17-0",
+      "category": "natur",
+      "title": "Der Schleimpilz Physarum",
+      "text": "Physarum polycephalum ist trotz seines Namens kein Pilz, sondern ein gelber Einzeller mit unzähligen Zellkernen, der als Netz über den Waldboden kriecht. Der japanische Forscher Toshiyuki Nakagaki zeigte im Jahr 2000 in „Nature“, dass er ohne Gehirn den kürzesten Weg durch ein Labyrinth findet. 2010 legten Forscher Haferflocken so aus wie die Städte rund um Tokio. Das Netz, das der Einzeller zwischen ihnen bildete, ähnelte dem echten Bahnnetz verblüffend.",
+      "children": [
+        {
+          "id": "2026-12-17-0-0",
+          "title": "Das Virus in der Plazenta",
+          "text": "Auch im Menschen gibt es Gewebe, in dem viele Zellkerne in einer gemeinsamen Zellhülle liegen: den Synzytiotrophoblasten, die äußere Schicht der Plazenta. Damit Zellen dort verschmelzen können, braucht es das Protein Syncytin-1. Sein Bauplan stammt ursprünglich von einem Retrovirus, das sich vor Millionen Jahren ins Erbgut unserer Vorfahren eingeschleust hat. Mäuse nutzen dafür eigene Syncytin-Gene, die von ganz anderen Viren stammen.",
+          "hook": "unzähligen Zellkernen",
+          "children": [
+            {
+              "id": "2026-12-17-0-0-0",
+              "title": "Zellen vom eigenen Kind",
+              "text": "Die Plazenta ist keine undurchlässige Grenze: Während der Schwangerschaft gelangen einzelne Zellen des Kindes in den Körper der Mutter. Die US-Genetikerin Diana Bianchi fand 1996 männliche Zellen im Blut von Frauen, deren Söhne Jahrzehnte zuvor geboren worden waren. Später entdeckte man solche Zellen auch in Herz, Leber und sogar im Gehirn. Viele Mütter tragen so lebenslang Spuren ihrer Kinder in sich.",
+              "hook": "die äußere Schicht der Plazenta",
+              "children": [],
+              "source": {
+                "title": "Mikrochimärismus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mikrochim%C3%A4rismus"
+              }
+            },
+            {
+              "id": "2026-12-17-0-0-1",
+              "title": "Das Virus namens Phoenix",
+              "text": "Solche eingeschleusten Viren sind keine Ausnahme: Rund acht Prozent des menschlichen Erbguts bestehen aus Resten endogener Retroviren. Die meisten sind durch Mutationen längst funktionsunfähig. 2006 setzte das Team des französischen Forschers Thierry Heidmann aus vielen defekten Kopien der Familie HERV-K die ursprüngliche Sequenz wieder zusammen. Das Ergebnis infizierte im Labor tatsächlich Zellen, und die Forscher tauften ihr wiederbelebtes Urzeitvirus „Phoenix“.",
+              "hook": "ins Erbgut unserer Vorfahren eingeschleust",
+              "children": []
+            },
+            {
+              "id": "2026-12-17-0-0-2",
+              "title": "Das Virus im Gedächtnis",
+              "text": "Dass Tiere Virengene mehrfach unabhängig zähmten, zeigt sich auch im Gehirn. Das Gen Arc, wichtig für das Langzeitgedächtnis, stammt von einem uralten virusähnlichen Erbgutelement ab. 2018 zeigten Forscher um Jason Shepherd in Utah, dass Arc-Proteine virusartige Kapseln bilden und darin RNA zwischen Nervenzellen transportieren. Fliegen besitzen ein ähnliches Gen, das unabhängig entstand – die Evolution holte denselben Virentrick zweimal ins Nervensystem.",
+              "hook": "von ganz anderen Viren stammen",
+              "children": [],
+              "source": {
+                "title": "Memory Gene Goes Viral – National Institute of Mental Health (NIMH)",
+                "url": "https://www.nimh.nih.gov/news/science-updates/2018/memory-gene-goes-viral"
+              }
+            }
+          ],
+          "source": {
+            "title": "Syncytin – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Syncytin"
+          }
+        },
+        {
+          "id": "2026-12-17-0-1",
+          "title": "Zwanzig Minuten im Café",
+          "text": "Für Computer ist der kürzeste Weg eine Grundaufgabe. Das bekannteste Verfahren dafür entstand 1956 auf einer Café-Terrasse in Amsterdam. Der Informatiker Edsger W. Dijkstra entwarf es nach eigener Aussage in etwa zwanzig Minuten ohne Papier und Bleistift, während einer Einkaufstour mit seiner Verlobten. Mit dem Verfahren wollte er den Rechner ARMAC vorführen, und zwar anhand einer vereinfachten Karte niederländischer Städte. Veröffentlicht wurde der Algorithmus erst 1959.",
+          "hook": "den kürzesten Weg durch ein Labyrinth",
+          "children": [
+            {
+              "id": "2026-12-17-0-1-0",
+              "title": "Ein Leben mit dem Füller",
+              "text": "Den Algorithmus fand Dijkstra ohne Papier und Bleistift, doch sonst war Papier sein wichtigstes Werkzeug. Über Jahrzehnte schrieb er mehr als 1300 Aufsätze, Notizen und Reiseberichte mit dem Füller. Sie trugen die Nummernkennung EWD und gingen als Fotokopien an Kollegen in aller Welt. Seine gleichmäßige Handschrift war so markant, dass der Informatiker Luca Cardelli daraus eine Computerschrift machte. Sie heißt schlicht „Dijkstra“.",
+              "hook": "ohne Papier und Bleistift",
+              "children": [],
+              "source": {
+                "title": "Edsger W. Dijkstra – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Edsger_W._Dijkstra"
+              }
+            },
+            {
+              "id": "2026-12-17-0-1-1",
+              "title": "Monty Python in Amsterdam",
+              "text": "Gebaut wurde der ARMAC am Mathematisch Centrum in Amsterdam, einem Institut, das seit 1983 Centrum Wiskunde & Informatica heißt. Dort begann der Programmierer Guido van Rossum in den Weihnachtsferien 1989, als Freizeitprojekt eine eigene Programmiersprache zu schreiben. Heute gehört sie zu den meistgenutzten Sprachen der Welt, etwa für Datenanalyse und künstliche Intelligenz. Mit Schlangen hat ihr Name Python allerdings nichts zu tun: Van Rossum war Fan der britischen Komikertruppe Monty Python.",
+              "hook": "den Rechner ARMAC",
+              "children": [],
+              "source": {
+                "title": "Python (Programmiersprache) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Python_(Programmiersprache)"
+              }
+            },
+            {
+              "id": "2026-12-17-0-1-2",
+              "title": "Beruf: gibt es nicht",
+              "text": "Dijkstras Verlobte auf jener Einkaufstour war Maria „Ria“ Debets, die beiden heirateten 1957. Bei der Trauung stieß der Bräutigam auf ein unerwartetes Problem: Als Beruf wollte er „Programmeur“ eintragen lassen. Die Amsterdamer Behörden lehnten ab, weil es diesen Beruf offiziell gar nicht gab. In der Heiratsurkunde eines der Gründerväter der Informatik steht deshalb „theoretischer Physiker“.",
+              "hook": "Einkaufstour mit seiner Verlobten",
+              "children": [],
+              "source": {
+                "title": "E.W. Dijkstra: brilliant, colourful, and opinionated – CWI",
+                "url": "https://www.cwi.nl/en/about/history/e-w-dijkstra-brilliant-colourful-and-opinionated/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dijkstra-Algorithmus – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Dijkstra-Algorithmus"
+          }
+        },
+        {
+          "id": "2026-12-17-0-2",
+          "title": "Pferdefutter für Schotten",
+          "text": "Haferflocken galten nicht überall als Essen für Menschen. Samuel Johnson definierte Hafer 1755 in seinem „Dictionary of the English Language“ als Getreide, das in England meist Pferden gegeben werde, in Schottland aber das Volk ernähre. An dem Wörterbuch arbeitete er rund neun Jahre und sammelte dafür über 100.000 Belegzitate aus der Literatur. Einer Anekdote nach soll ein Schotte gekontert haben: Deshalb habe England so gute Pferde und Schottland so gute Männer.",
+          "hook": "Forscher Haferflocken so aus",
+          "children": [
+            {
+              "id": "2026-12-17-0-2-0",
+              "title": "Der harmlose Schufter",
+              "text": "Samuel Johnson verspottete in seinem Wörterbuch nicht nur die Schotten, sondern auch sich selbst. Das Wort „Lexicographer“ definierte er als „harmless drudge“, als harmlosen Schufter, der sich mit dem Aufspüren von Wortbedeutungen abplage. Fehler blieben trotzdem nicht aus: Die Fessel des Pferdes, englisch „pastern“, erklärte er fälschlich zum Knie. Als eine Dame ihn fragte, wie das passieren konnte, antwortete er laut seinem Biografen James Boswell nur: „Ignorance, madam, pure ignorance.“",
+              "hook": "Samuel Johnson",
+              "children": [],
+              "source": {
+                "title": "Dictionary of the English Language – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Dictionary_of_the_English_Language"
+              }
+            },
+            {
+              "id": "2026-12-17-0-2-1",
+              "title": "Ferien fürs Hafermehl",
+              "text": "Wie sehr der Hafer in Schottland das Volk ernährte, zeigt der Kalender seiner Universitäten. Studenten aus ärmeren Familien brachten im 18. und 19. Jahrhundert oft einen Sack Hafermehl mit in die Stadt und lebten das Semester über vor allem davon. Damit sie zu Hause Nachschub holen konnten, gaben Universitäten wie St Andrews, Edinburgh und Glasgow mitten im Semester einen freien Tag. Dieser „Meal Monday“ blieb noch lange im Kalender, als längst niemand mehr Mehlsäcke schleppte.",
+              "hook": "in Schottland aber das Volk ernähre",
+              "children": [],
+              "source": {
+                "title": "Meal Monday – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Meal_Monday"
+              }
+            },
+            {
+              "id": "2026-12-17-0-2-2",
+              "title": "Der Helfer aus Broadmoor",
+              "text": "Belegzitate sammelte über hundert Jahre nach Johnsons 100.000 auch das Oxford English Dictionary, nur in viel größerem Maßstab. Ab 1879 bat Herausgeber James Murray die Öffentlichkeit, Zitate auf Zettel zu schreiben und einzusenden. Zu den fleißigsten Helfern gehörte der amerikanische Militärarzt William Chester Minor, der Tausende Belege beisteuerte. Er schrieb sie in der Anstalt Broadmoor, in die man ihn nach einem Mord in London 1872 eingewiesen hatte. Erst 1928 war das Wörterbuch fertig. Minor erlebte das nicht mehr, er starb 1920.",
+              "hook": "über 100.000 Belegzitate",
+              "children": [],
+              "source": {
+                "title": "William C. Minor – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/William_C._Minor"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dictionary of the English Language – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Dictionary_of_the_English_Language"
+          }
+        }
+      ],
+      "source": {
+        "title": "Physarum polycephalum – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Physarum_polycephalum"
+      }
+    },
+    {
+      "id": "2026-12-17-1",
+      "category": "wissenschaft",
+      "title": "Die Huygens-Sonde",
+      "text": "Die europäische Sonde Huygens reiste huckepack auf der NASA-Sonde Cassini zum Saturn. Am 14. Januar 2005 schwebte sie rund zweieinhalb Stunden an Fallschirmen durch die dichte Atmosphäre des Mondes Titan. Bis heute ist das die fernste Landung, die je gelungen ist. Am Boden fotografierte sie rundliche Brocken aus Wassereis, glatt wie Flusskiesel. Ein Empfangskanal auf Cassini wurde nie eingeschaltet, deshalb gingen die Daten eines Windexperiments zunächst verloren. Radioteleskope auf der Erde retteten sie zum Teil.",
+      "children": [
+        {
+          "id": "2026-12-17-1-0",
+          "title": "Meere aus Methan",
+          "text": "Die rund geschliffenen Eisbrocken zeigen, dass auf Titan Flüssigkeit fließt, allerdings kein Wasser, sondern Methan und Ethan. Ab 2006 entdeckte Cassinis Radar am Nordpol ganze Seen und Meere, darunter das Ligeia Mare, das größer als der Obere See ist und stellenweise rund 160 Meter tief. Dort tauchte zeitweise eine rätselhafte „Magic Island“ auf und verschwand wieder, vermutlich Wellen oder Gasblasen. Ein schwimmender Lander namens TiME, der sie erkunden sollte, unterlag 2012 im Auswahlverfahren der Marssonde InSight.",
+          "hook": "glatt wie Flusskiesel",
+          "children": [
+            {
+              "id": "2026-12-17-1-0-0",
+              "title": "Der Maulwurf, der aufgab",
+              "text": "Die Marssonde InSight, die TiME ausstach, landete 2018 mit einem deutschen Instrument an Bord: dem „Maulwurf“ des DLR, einem selbsthämmernden Stab, der bis zu fünf Meter tief graben sollte. Doch der Marsboden bot zu wenig Reibung, der Maulwurf hüpfte auf der Stelle und kam kaum voran. Fast zwei Jahre lang kämpfte das Team um ihn und drückte ihn schließlich mit der Schaufel des Roboterarms nach, bis er knapp unter der Oberfläche verschwand. Anfang 2021 gab das DLR auf: Weiter als rund 40 Zentimeter kam er nie.",
+              "hook": "der Marssonde InSight",
+              "children": [],
+              "source": {
+                "title": "Logbuch InSight: Der Mars-Maulwurf im Herbst seiner Mission – DLR",
+                "url": "https://www.dlr.de/de/blog/archiv/2021/logbuch-insight-der-mars-maulwurf-im-herbst-seiner-mission"
+              }
+            },
+            {
+              "id": "2026-12-17-1-0-1",
+              "title": "Ein Meer namens Kraken",
+              "text": "Das Ligeia Mare ist nach einer Sirene der griechischen Sage benannt, denn Titans Meere tragen Namen mythischer Meereswesen; das größte heißt Kraken Mare. Den Kraken machte der Bischof Erik Pontoppidan um 1750 berühmt: In seiner Naturgeschichte Norwegens beschrieb er ein Tier, das Seeleute für eine Insel hielten. Als Vorbild gilt der Riesenkalmar, der über zehn Meter lang werden kann. Lebend fotografiert wurde er erst 2004, vor den japanischen Ogasawara-Inseln.",
+              "hook": "darunter das Ligeia Mare",
+              "children": [],
+              "source": {
+                "title": "Riesenkraken (Mythologie) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Riesenkraken_(Mythologie)"
+              }
+            },
+            {
+              "id": "2026-12-17-1-0-2",
+              "title": "Die Insel, die nie da war",
+              "text": "Wie die „Magic Island“ auf Titan gibt es auch auf der Erde Inseln, die auftauchen und wieder verschwinden, allerdings nur auf Landkarten. Sandy Island im Korallenmeer zwischen Australien und Neukaledonien stand seit dem späten 19. Jahrhundert in Seekarten und später sogar in Google Earth. Im November 2012 steuerte das australische Forschungsschiff Southern Surveyor die Stelle an und fand nur offenes Meer, rund 1400 Meter tief. Vermutlich war die Insel ein Fehler, der sich über ein Jahrhundert von Karte zu Karte vererbt hatte.",
+              "hook": "eine rätselhafte „Magic Island“",
+              "children": [],
+              "source": {
+                "title": "Île de Sable (Phantominsel) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%8Ele_de_Sable_(Phantominsel)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Methanseen auf Titan – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Methanseen_auf_Titan"
+          }
+        },
+        {
+          "id": "2026-12-17-1-1",
+          "title": "Der Mann, der zweifelte",
+          "text": "Der vergessene Kanal war nicht der einzige Fehler in Cassinis Empfangsanlage, und der erste wäre noch schlimmer gewesen. Im Jahr 2000 setzte der ESA-Ingenieur Boris Smeds einen realistischen Test durch, bei dem Cassini auf dem Weg zum Saturn ein simuliertes Huygens-Signal empfing. Dabei zeigte sich, dass der Empfänger die Dopplerverschiebung bei der hohen Relativgeschwindigkeit nicht verkraftete und die meisten Daten verloren hätte. Die Lösung war eine neue Flugbahn: Cassini überflog Titan in viel größerem Abstand, und die Landung rückte von November 2004 auf Januar 2005.",
+          "hook": "Ein Empfangskanal auf Cassini",
+          "children": [
+            {
+              "id": "2026-12-17-1-1-0",
+              "title": "Trompeten auf dem Zug",
+              "text": "Die Dopplerverschiebung, an der Cassinis Empfänger scheiterte, beschrieb der Salzburger Christian Doppler 1842 in Prag. 1845 prüfte der Niederländer Buys Ballot die Idee bei Utrecht: Hornisten spielten auf einem fahrenden Zug, Musiker am Gleis beurteilten die Tonhöhe. Dopplers eigentliches Anliegen war allerdings falsch. Er wollte die Farben von Doppelsternen erklären, doch die verraten die Temperatur. Sein Effekt spürt heute trotzdem Planeten um fremde Sonnen auf.",
+              "hook": "Dopplerverschiebung",
+              "children": [],
+              "source": {
+                "title": "Christian Doppler – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Christian_Doppler"
+              }
+            },
+            {
+              "id": "2026-12-17-1-1-1",
+              "title": "Der Mond mit zwei Gesichtern",
+              "text": "Die Sonde Cassini trägt den Namen von Giovanni Domenico Cassini, einem Italiener, den Ludwig XIV. an die neue Pariser Sternwarte holte. 1675 entdeckte er die dunkle Lücke in den Saturnringen, die heute Cassinische Teilung heißt. Schon 1671 hatte er den Mond Iapetus gefunden und sich gewundert, dass er ihn nur auf einer Seite des Saturns sah. Er folgerte richtig, dass eine Hälfte viel dunkler ist. Gut 300 Jahre später fotografierte die Sonde genau diese Region. Sie heißt heute Cassini Regio.",
+              "hook": "Cassini auf dem Weg zum Saturn",
+              "children": [],
+              "source": {
+                "title": "Iapetus (Mond) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iapetus_(Mond)"
+              }
+            },
+            {
+              "id": "2026-12-17-1-1-2",
+              "title": "Ein Jahr der Marspannen",
+              "text": "Ein realistischer Test fehlte bei zwei NASA-Missionen, die nur Monate vor Smeds' Versuch verloren gingen. Der Mars Climate Orbiter verschwand im September 1999, weil die Software eines Zulieferers Schubwerte in angloamerikanischen Einheiten lieferte, die Navigation aber metrische erwartete. Im Dezember verstummte der Mars Polar Lander. Vermutlich hielt er das Ausklappen der Beine für das Aufsetzen und schaltete die Triebwerke zu früh ab. Sein fast fertiger Nachfolger kam ins Lager und landete 2008 als Phoenix in der Nordpolarregion des Mars.",
+              "hook": "einen realistischen Test durch",
+              "children": [],
+              "source": {
+                "title": "Mars Surveyor '98 – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Mars_Surveyor_%2798"
+              }
+            }
+          ],
+          "source": {
+            "title": "Modest hero sparks team response – ESA",
+            "url": "https://www.esa.int/articles/about-us/directorates/operations/modest-hero-sparks-team-response"
+          }
+        },
+        {
+          "id": "2026-12-17-1-2",
+          "title": "Das Dorf ohne Funk",
+          "text": "Eines der Radioteleskope, die das schwache Signal von Huygens auffingen, steht in Green Bank, West Virginia, mitten in der National Radio Quiet Zone. Seit 1958 sind Funksender in diesem etwa 33.000 Quadratkilometer großen Gebiet stark eingeschränkt, nahe der Sternwarte sind sogar WLAN und Mikrowellen tabu. Die Schüssel des Green Bank Telescope misst rund 100 mal 110 Meter. Sie ersetzt ein Vorgängerteleskop, das 1988 über Nacht in sich zusammenbrach. Die Funkstille lockt inzwischen Menschen an, die sich für elektrosensibel halten.",
+          "hook": "Radioteleskope auf der Erde retteten sie",
+          "children": [
+            {
+              "id": "2026-12-17-1-2-0",
+              "title": "Störsender in der Teeküche",
+              "text": "Dass Mikrowellen Radioastronomen wirklich stören, zeigte sich am Parkes-Radioteleskop in Australien. Ab 1998 registrierte es rätselhafte Funkblitze, die man „Perytons“ taufte. Sie ähnelten entfernt den echten schnellen Radioblitzen aus fernen Galaxien und weckten Zweifel an deren Entdeckung. 2015 fand ein Team um Emily Petroff die Quelle: Jemand hatte in der Teeküche der Sternwarte die Mikrowelle geöffnet, bevor sie fertig war. Deshalb traten die Signale vor allem zur Mittagszeit auf.",
+              "hook": "WLAN und Mikrowellen tabu",
+              "children": [],
+              "source": {
+                "title": "Peryton (Astronomie) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Peryton_(Astronomie)"
+              }
+            },
+            {
+              "id": "2026-12-17-1-2-1",
+              "title": "Der Orden des Delfins",
+              "text": "In Green Bank begann 1960 auch die Suche nach Außerirdischen: Mit dem Projekt Ozma lauschte Frank Drake nach Signalen von den Sternen Tau Ceti und Epsilon Eridani. 1961 lud er rund ein Dutzend Fachleute zu einem Treffen ein und skizzierte dafür die Drake-Gleichung, mit der sich die Zahl funkender Zivilisationen abschätzen lässt. Unter den Gästen waren der junge Carl Sagan und der Delfinforscher John Lilly. Ihm zu Ehren nannte sich die Runde danach „Order of the Dolphin“, also Orden des Delfins.",
+              "hook": "Green Bank, West Virginia",
+              "children": [],
+              "source": {
+                "title": "Drake-Gleichung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Drake-Gleichung"
+              }
+            },
+            {
+              "id": "2026-12-17-1-2-2",
+              "title": "Strom im Schnabel",
+              "text": "Ob Menschen, die sich für elektrosensibel halten, elektromagnetische Felder tatsächlich wahrnehmen, wurde in vielen Doppelblindversuchen getestet. Echte Felder erkannten sie dabei nicht häufiger, als es der Zufall erwarten ließe. Ein Säugetier hat diesen Sinn wirklich: Der Schnabel des Schnabeltiers trägt rund 40.000 Elektrorezeptoren. Beim Tauchen schließt es Augen, Ohren und Nasenlöcher und spürt die schwachen Muskelströme von Krebsen und Larven auf. Als Ende des 18. Jahrhunderts das erste Präparat nach Großbritannien kam, hielten Fachleute es zunächst für eine Fälschung.",
+              "hook": "die sich für elektrosensibel halten",
+              "children": [],
+              "source": {
+                "title": "Schnabeltier – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Schnabeltier"
+              }
+            }
+          ],
+          "source": {
+            "title": "Green-Bank-Observatorium – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Green-Bank-Observatorium"
+          }
+        }
+      ],
+      "source": {
+        "title": "Cassini-Huygens – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Cassini-Huygens"
+      }
+    },
+    {
+      "id": "2026-12-17-2",
+      "category": "kultur",
+      "title": "Die Saturnalien",
+      "text": "Am 17. Dezember begannen im antiken Rom die Saturnalien, das ausgelassenste Fest des Jahres zu Ehren des Gottes Saturn. Sklaven aßen mit ihren Herren an einem Tisch und wurden manchmal sogar von ihnen bedient. Man trug die Filzkappe Pileus und schenkte sich Kerzen und kleine Tonfiguren, die Sigillaria. Aus einem einzigen Festtag wurden in der Kaiserzeit bis zu sieben Tage. Der Dichter Catull nannte das Fest „den besten der Tage“. Ob Bräuche daraus in Weihnachten weiterleben, ist unter Historikern umstritten.",
+      "children": [
+        {
+          "id": "2026-12-17-2-0",
+          "title": "Die Mütze der Freigelassenen",
+          "text": "Der Pileus war in Rom vor allem das Zeichen freigelassener Sklaven: Bei der Freilassung wurde ihnen der Kopf geschoren und die Filzkappe aufgesetzt. Nach dem Mord an Caesar ließ Brutus deshalb Münzen prägen, die einen Pileus zwischen zwei Dolchen zeigen, dazu die Inschrift EID MAR für die Iden des März. Im 18. Jahrhundert verschmolz die Freiheitskappe mit der ähnlichen phrygischen Mütze zur roten Jakobinermütze. Bis heute trägt Marianne sie, und die Maskottchen der Olympischen Spiele von Paris 2024 hießen nach ihr „Phryges“.",
+          "hook": "die Filzkappe Pileus",
+          "children": [
+            {
+              "id": "2026-12-17-2-0-0",
+              "title": "Picknick an den Iden",
+              "text": "Die Iden des März, der 15. März, waren in Rom ursprünglich kein düsteres Datum, sondern das Fest der Anna Perenna, einer Göttin des Jahreskreislaufs. Laut Ovid lagerte das Volk am Tiberufer und trank so viele Becher, wie es noch Jahre leben wollte. 1999 stießen Bauarbeiter an der Piazza Euclide in Rom beim Bau einer Tiefgarage auf ihr Quellheiligtum. Im Brunnen lagen Fluchtäfelchen und Figürchen in Bleibehältern: Schadenszauber am Ort einer fröhlichen Festgöttin.",
+              "hook": "für die Iden des März",
+              "children": [],
+              "source": {
+                "title": "Anna Perenna – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Anna_Perenna"
+              }
+            },
+            {
+              "id": "2026-12-17-2-0-1",
+              "title": "Die Mütze der Schlümpfe",
+              "text": "Die phrygische Mütze stammt aus Phrygien in Anatolien. Griechische und römische Künstler setzten sie Gestalten aus dem Osten auf, etwa dem Trojaner Paris oder dem Gott Mithras, der auf unzähligen Reliefs mit dieser Mütze einen Stier tötet. Einen ihrer bekanntesten modernen Auftritte hat sie seit 1958, als der belgische Zeichner Peyo die Schlümpfe erfand. Ihre weißen Zipfelmützen sind phrygische Mützen, und die rote von Papa Schlumpf ähnelt auffällig der Jakobinermütze.",
+              "hook": "mit der ähnlichen phrygischen Mütze",
+              "children": [],
+              "source": {
+                "title": "Phrygische Mütze – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Phrygische_M%C3%BCtze"
+              }
+            },
+            {
+              "id": "2026-12-17-2-0-2",
+              "title": "Mariannes berühmte Gesichter",
+              "text": "Marianne verkörpert die Französische Republik, und ihre Büste steht in vielen französischen Rathäusern. Ab 1969 bekam sie berühmte Gesichter: Der Bildhauer Aslan formte eine Büste nach Brigitte Bardot, später dienten unter anderem Mireille Mathieu, Catherine Deneuve und Laetitia Casta als Vorbilder. Der Name war damals ein verbreiteter Frauenname aus dem Volk. Belegt ist er 1792 in einem republikanischen Lied, Gegner der Republik benutzten ihn aber auch spöttisch. Heute steckt Marianne in vielen Geldbörsen: Sie ist auf den französischen 1-, 2- und 5-Cent-Münzen abgebildet.",
+              "hook": "Bis heute trägt Marianne sie",
+              "children": [],
+              "source": {
+                "title": "Marianne – Élysée (Französisches Präsidialamt)",
+                "url": "https://www.elysee.fr/de/franzoesisches-praesidialamt/marianne"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pileus (Kleidung) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pileus_(Kleidung)"
+          }
+        },
+        {
+          "id": "2026-12-17-2-1",
+          "title": "Wo Saturn überlebt hat",
+          "text": "Der Gott Saturn steckt bis heute in einem Wochentag: Das englische Saturday geht auf das lateinische Saturni dies zurück, den Tag des Saturn, ebenso das niederländische zaterdag. Die Römer übernahmen eine Woche, deren sieben Tage den sieben damals bekannten Wandelsternen zugeordnet waren, zu denen auch Sonne und Mond zählten. Im Deutschen setzte sich stattdessen „Samstag“ durch, das über das Griechische auf den hebräischen Sabbat zurückgeht. Im Norden und Osten hält sich daneben „Sonnabend“, ursprünglich der Vorabend des Sonntags.",
+          "hook": "zu Ehren des Gottes Saturn",
+          "children": [
+            {
+              "id": "2026-12-17-2-1-0",
+              "title": "Die Stunde der Planeten",
+              "text": "Die Reihenfolge, in der die sieben Wandelsterne auf die Wochentage verteilt sind, ergibt sich aus einer Rechnung mit Stunden. Antike Astrologen ordneten die Planeten nach ihrer vermuteten Entfernung: Saturn, Jupiter, Mars, Sonne, Venus, Merkur, Mond. Jeder regierte reihum eine Stunde, und wer die erste Stunde eines Tages beherrschte, gab ihm den Namen. Nach 24 Stunden rückt die Folge drei Plätze weiter, von Saturn zur Sonne und von der Sonne zum Mond. Deshalb folgt bis heute auf Saturday der Sunday und auf diesen der Monday.",
+              "hook": "sieben damals bekannten Wandelsternen",
+              "children": [],
+              "source": {
+                "title": "Planetenstunde – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Planetenstunde"
+              }
+            },
+            {
+              "id": "2026-12-17-2-1-1",
+              "title": "Die Woche ohne Sonntag",
+              "text": "Mit dem Sabbat wurde ein gemeinsamer Ruhetag im Sieben-Tage-Takt zur Norm, und genau den wollte die Sowjetunion 1929 abschaffen. Mit der „Nepreryvka“, der ununterbrochenen Woche, liefen die Fabriken an jedem Tag. Die Beschäftigten wurden in Gruppen eingeteilt, die an verschiedenen Tagen einer Fünf-Tage-Woche frei hatten, sodass sich Ehepaare und Freunde oft kaum noch sahen. Nach Chaos in den Betrieben kam 1931 die Sechs-Tage-Woche. 1940 kehrte das Land dann zur alten Sieben-Tage-Woche zurück.",
+              "hook": "auf den hebräischen Sabbat zurückgeht",
+              "children": [],
+              "source": {
+                "title": "Sowjetischer Revolutionskalender – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sowjetischer_Revolutionskalender"
+              }
+            },
+            {
+              "id": "2026-12-17-2-1-2",
+              "title": "Als der Tag abends begann",
+              "text": "Dass „Sonnabend“ einen Vorabend bezeichnet, verweist auf eine alte Zählweise, nach der ein Tag nicht um Mitternacht, sondern mit dem Sonnenuntergang beginnt. Im Judentum gilt sie bis heute, und auch die Kirche übernahm sie für ihre Feste, deren Liturgie schon mit der Vesper am Vortag beginnt. Daher wird in Deutschland am Heiligabend gefeiert und nicht erst am 25. Dezember. Auch Halloween ist ein solcher Vorabend: Der Name kommt vom schottischen „All Hallows' Even“, dem Abend vor Allerheiligen.",
+              "hook": "ursprünglich der Vorabend des Sonntags",
+              "children": [],
+              "source": {
+                "title": "Sonnenuntergang, der – Lexikon, Bistum Essen",
+                "url": "https://www.bistum-essen.de/pressemenue/lexikon/s-lexikon/sonnenuntergang-der"
+              }
+            }
+          ],
+          "source": {
+            "title": "Samstag – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Samstag"
+          }
+        },
+        {
+          "id": "2026-12-17-2-2",
+          "title": "Catull am seidenen Faden",
+          "text": "Catulls Lob der Saturnalien steht ausgerechnet in einem Spottgedicht: Er beklagt sich, dass ihm sein Freund Calvus zum Fest ein Bündel miserabler Verse geschenkt habe. Der Dichter aus Verona lebte etwa von 84 bis 54 v. Chr. und besang eine Geliebte namens Lesbia, hinter der man meist die Adlige Clodia vermutet. Sein ganzes Werk überlebte nur knapp: Fast alles geht auf eine einzige Handschrift zurück, die um 1300 in Verona auftauchte und danach wieder verloren ging. Carl Orff vertonte seine Gedichte 1943 in den „Catulli Carmina“.",
+          "hook": "Der Dichter Catull nannte das Fest",
+          "children": [
+            {
+              "id": "2026-12-17-2-2-0",
+              "title": "Ein Mann beim Frauenfest",
+              "text": "Clodias Bruder Publius Clodius Pulcher löste 62 v. Chr. einen der größten Skandale Roms aus. Als Harfenspielerin verkleidet schlich er sich in das Fest der Bona Dea, zu dem nur Frauen Zutritt hatten. Gefeiert wurde ausgerechnet in Caesars Haus, und Clodius galt als Liebhaber von dessen Frau Pompeia. Vor Gericht wurde er freigesprochen, angeblich weil die Richter bestochen waren. Caesar ließ sich trotzdem scheiden und begründete das laut Plutarch so: Seine Frau müsse über jeden Verdacht erhaben sein.",
+              "hook": "die Adlige Clodia",
+              "children": [],
+              "source": {
+                "title": "Rome 62 B.C. (Plutarch, Life of Caesar 9-10) – Desecration of the Rites of the Bona Dea – Diotima",
+                "url": "https://diotima-doctafemina.org/translations/anthologies/womens-life-in-greece-and-rome-selections/x-religion/413-desecration-of-the-rites-of-the-bona-dea/"
+              }
+            },
+            {
+              "id": "2026-12-17-2-2-1",
+              "title": "Der Bücherjäger von 1417",
+              "text": "Ähnlich knapp überlebte ein Zeitgenosse Catulls: Lukrez. Sein Lehrgedicht „De rerum natura“ über Atome und die Leere galt lange als verschollen. Erst 1417 stieß der Florentiner Humanist Poggio Bracciolini in einer deutschen Klosterbibliothek auf eine Abschrift, möglicherweise in Fulda. Solche Funde schrieb Poggio in einer klaren Schrift ab, die er mit Freunden entwickelt hatte. Aus dieser humanistischen Minuskel gingen die Antiqua-Druckschriften hervor, auf die auch die Kleinbuchstaben dieses Textes zurückgehen.",
+              "hook": "auf eine einzige Handschrift zurück",
+              "children": [],
+              "source": {
+                "title": "Poggio Bracciolini – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Poggio_Bracciolini"
+              }
+            },
+            {
+              "id": "2026-12-17-2-2-2",
+              "title": "Lieder, nicht aus Beuern",
+              "text": "Orffs „Catulli Carmina“ gehören zu einer Trilogie, deren berühmtester Teil die „Carmina Burana“ von 1937 ist. Ihre Texte stammen aus einer Handschrift des 13. Jahrhunderts mit rund 250 Liedern und Gedichten, die 1803 bei der Säkularisation im Kloster Benediktbeuern auftauchte. Den Namen „Lieder aus Beuern“ gab ihr erst 1847 der Sprachforscher Johann Andreas Schmeller. Nach heutigem Forschungsstand entstand die Handschrift jedoch gar nicht in Beuern, sondern vermutlich weiter südlich im Alpenraum, etwa in Tirol oder Kärnten.",
+              "hook": "Carl Orff vertonte seine Gedichte 1943",
+              "children": [],
+              "source": {
+                "title": "Carmina Burana – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Carmina_Burana"
+              }
+            }
+          ],
+          "source": {
+            "title": "Catull – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Catull"
+          }
+        }
+      ],
+      "source": {
+        "title": "Saturnalien – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Saturnalien"
+      }
+    }
+  ]
+}
