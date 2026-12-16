@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-16T00:39:02.838Z",
+  "topics": [
+    {
+      "id": "2026-12-18-0",
+      "category": "geschichte",
+      "title": "Der Emu-Krieg",
+      "text": "Ende 1932 schickte Australien Soldaten unter Major G. P. W. Meredith in den Weizengürtel Westaustraliens. Dort zerstörten rund 20.000 Emus die Felder, die oft Veteranen des Ersten Weltkriegs gehörten. Die Truppe hatte zwei Lewis-Maschinengewehre und etwa 10.000 Schuss Munition, doch die Vögel zerstreuten sich immer wieder in kleine Gruppen. Meredith meldete knapp 1.000 getötete Tiere, und die Presse spottete über einen Krieg, den die Armee gegen Vögel verloren habe.",
+      "children": [
+        {
+          "id": "2026-12-18-0-0",
+          "title": "Das MG aus dem Doppeldecker",
+          "text": "Die Lewis-Maschinengewehre, mit denen Merediths Männer auf Emus schossen, gingen auf den US-Offizier Isaac Newton Lewis zurück. Die US-Armee lehnte seine Waffe zunächst ab. Deshalb ging Lewis 1913 nach Belgien, und ab 1914 wurde sie bei BSA in Birmingham in großen Stückzahlen gebaut. Schon 1912 hatte Captain Charles Chandler bei College Park in Maryland damit aus einem Wright-Doppeldecker gefeuert. Das war einer der ersten Einsätze eines Maschinengewehrs aus der Luft.",
+          "hook": "zwei Lewis-Maschinengewehre",
+          "children": [
+            {
+              "id": "2026-12-18-0-0-0",
+              "title": "Luftwaffe mit drei Mann",
+              "text": "Captain Charles Chandler, der 1912 das Lewis-MG in die Luft brachte, hatte schon fünf Jahre zuvor eine ganze Luftstreitmacht geleitet, wenn auch eine winzige. Am 1. August 1907 gründete das Signal Corps der US-Armee eine Aeronautical Division und setzte Chandler an ihre Spitze. Dazu gehörten anfangs nur er und zwei Soldaten, und Flugzeuge besaß die Abteilung keine. Die US Air Force sieht in dieser Mini-Einheit trotzdem ihren Ursprung. Einer der beiden Soldaten soll sich kurz darauf unerlaubt von der Truppe entfernt haben.",
+              "hook": "Captain Charles Chandler",
+              "children": [],
+              "source": {
+                "title": "Aeronautical Division, U.S. Signal Corps – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Aeronautical_Division,_U.S._Signal_Corps"
+              }
+            },
+            {
+              "id": "2026-12-18-0-0-1",
+              "title": "Der älteste Flugplatz",
+              "text": "Der Platz bei College Park, auf dem Chandler 1912 schoss, ist kaum jünger als die Motorfliegerei selbst: 1909 bildete Wilbur Wright dort die ersten Piloten der US-Armee aus. College Park gilt deshalb als ältester durchgehend betriebener Flughafen der Welt. Nach dem 11. September 2001 war er monatelang weitgehend geschlossen, und seither liegt er in der Flugbeschränkungszone rund um Washington. Wer dort landen will, muss sich vorher einer Sicherheitsüberprüfung unterziehen.",
+              "hook": "College Park in Maryland",
+              "children": [],
+              "source": {
+                "title": "College Park Airport – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/College_Park_Airport"
+              }
+            },
+            {
+              "id": "2026-12-18-0-0-2",
+              "title": "Gewehre, dann Motorräder",
+              "text": "BSA, wo die Lewis-Gewehre vom Band liefen, steht für Birmingham Small Arms. 1861 schlossen sich Büchsenmacher aus dem Gun Quarter der Stadt zusammen, um Gewehre zu fertigen. Später kamen Fahrräder und schließlich Motorräder dazu, und in den 1950er-Jahren galt BSA als größter Motorradhersteller der Welt. Anfang der 1970er brach die Motorradsparte zusammen, auch wegen der japanischen Konkurrenz und einer verfehlten Modellpolitik. 2016 kaufte der indische Mahindra-Konzern die Marke, und das Logo zeigt bis heute drei aneinandergelehnte Gewehre.",
+              "hook": "bei BSA in Birmingham",
+              "children": [],
+              "source": {
+                "title": "Birmingham Small Arms Company – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Birmingham_Small_Arms_Company"
+              }
+            }
+          ],
+          "source": {
+            "title": "Lewis-Maschinengewehr – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Lewis-Maschinengewehr"
+          }
+        },
+        {
+          "id": "2026-12-18-0-1",
+          "title": "Mehr Weizen, weniger Geld",
+          "text": "Die Farmer im Weizengürtel steckten schon vor den Emus in der Krise. 1930 hatte die Bundesregierung unter James Scullin sie mit der Kampagne „Grow More Wheat“ aufgerufen, ihre Anbauflächen zu vergrößern. In Aussicht gestellt war ein garantierter Preis von vier Schilling pro Bushel, doch das Gesetz scheiterte im Senat. Gleichzeitig brachen in der Weltwirtschaftskrise die Weizenpreise ein, und viele Farmer blieben auf Rekordernten sitzen, die kaum Geld einbrachten.",
+          "hook": "Weizengürtel Westaustraliens",
+          "children": [
+            {
+              "id": "2026-12-18-0-1-0",
+              "title": "Ein König gibt nach",
+              "text": "Während die Weizenfarmer litten, reiste James Scullin Ende 1930 zur Reichskonferenz nach London. Dort setzte er gegen den Widerstand von König Georg V. durch, dass Isaac Isaacs Generalgouverneur wurde. Bis dahin hatte London für dieses Amt stets britische Adlige geschickt. Isaacs war Sohn eines jüdischen Schneiders aus Polen und der erste in Australien geborene Generalgouverneur. Seit seinem Amtsantritt 1931 bestimmt Australien selbst, wer die Krone im Land vertritt.",
+              "hook": "Bundesregierung unter James Scullin",
+              "children": [],
+              "source": {
+                "title": "First Australian-born Governor-General – Parliamentary Education Office",
+                "url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/first-australian-born-governor-general"
+              }
+            },
+            {
+              "id": "2026-12-18-0-1-1",
+              "title": "Ein Scheffel voll Weizen",
+              "text": "Der versprochene Preis pro Bushel verrät eine Eigenheit des Getreidehandels: Ursprünglich ist der Bushel ein Hohlmaß, also ein Scheffel. Die USA nutzen bis heute den Winchester-Bushel, benannt nach alten Normgefäßen aus der englischen Stadt Winchester. Großbritannien führte 1824 einen etwas größeren imperialen Bushel ein. Weil Körner unterschiedlich dicht liegen, rechnet der Handel längst nach Gewicht: Ein Bushel Weizen gilt als 60 Pfund. In Chicago wird Weizen bis heute in Kontrakten zu 5.000 Bushel gehandelt.",
+              "hook": "vier Schilling pro Bushel",
+              "children": [],
+              "source": {
+                "title": "Bushel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bushel"
+              }
+            },
+            {
+              "id": "2026-12-18-0-1-2",
+              "title": "Fast hieß er Royal",
+              "text": "Die vier Schilling waren ein Teil des australischen Pfunds, das 1910 eingeführt worden war und sich wie das britische Vorbild in 20 Schilling zu je 12 Pence teilte. Als die Regierung Menzies 1963 die Umstellung auf das Dezimalsystem beschloss, schlug sie für die neue Währung den Namen „Royal“ vor. Der Vorschlag erntete so viel Spott, dass man ihn bald fallen ließ. Am 14. Februar 1966 kam deshalb der Dollar.",
+              "hook": "vier Schilling",
+              "children": [],
+              "source": {
+                "title": "Australischer Dollar – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Australischer_Dollar"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Wheat Crisis of the 1930s – ANU Press",
+            "url": "https://press-files.anu.edu.au/downloads/press/p223611/pdf/ch056.pdf"
+          }
+        },
+        {
+          "id": "2026-12-18-0-2",
+          "title": "Der Zaun gegen Kaninchen",
+          "text": "Gegen wandernde Emus setzte Westaustralien neben Abschussprämien auch auf Zäune, die ursprünglich gegen Kaninchen gebaut worden waren. Der Rabbit-Proof Fence Nr. 1 entstand zwischen 1901 und 1907 und verlief über rund 1.800 Kilometer von der Südküste bis zur Eighty Mile Beach im Nordwesten. Berühmt wurde er durch drei Aborigine-Mädchen, die 1931 aus der Moore River Native Settlement flohen und sich am Zaun entlang nach Hause durchschlagen wollten. Zwei von ihnen schafften es. Doris Pilkington Garimara erzählte ihre Geschichte 1996 in einem Buch, das 2002 verfilmt wurde.",
+          "hook": "rund 20.000 Emus",
+          "children": [
+            {
+              "id": "2026-12-18-0-2-0",
+              "title": "Der Strand der Zugvögel",
+              "text": "Am nördlichen Ende des Zauns liegt die Eighty Mile Beach, eines der wichtigsten Rastgebiete für Watvögel weltweit. Seit 1990 ist sie ein Ramsar-Schutzgebiet. In manchen Jahreszeiten rasten dort Schätzungen zufolge bis zu einer halben Million Vögel, darunter Große Knutts und Pfuhlschnepfen, die aus ihren Brutgebieten in Sibirien und der Arktis über den Ostasiatisch-Australischen Zugweg kommen. Der Name stimmt allerdings nicht: Der Strand ist rund 220 Kilometer lang, also eher 140 Meilen als achtzig.",
+              "hook": "Eighty Mile Beach im Nordwesten",
+              "children": [],
+              "source": {
+                "title": "Eighty Mile Beach – Ramsar Sites Information Service",
+                "url": "https://rsis.ramsar.org/ris/480"
+              }
+            },
+            {
+              "id": "2026-12-18-0-2-1",
+              "title": "24 Kaninchen zur Jagd",
+              "text": "Dass Australien kilometerlange Zäune gegen Kaninchen brauchte, geht vor allem auf Thomas Austin zurück. Er ließ 1859 auf seinem Gut Barwon Park bei Geelong in Victoria 24 Wildkaninchen aus England frei, um sie zu jagen. Innerhalb weniger Jahrzehnte breiteten sie sich über weite Teile des Kontinents aus. Später setzte man Krankheiten gegen sie ein, 1950 die Myxomatose. Das Calicivirus entkam 1995 sogar aus einem Feldversuch auf Wardang Island in Südaustralien und verbreitete sich danach von selbst auf dem Festland.",
+              "hook": "ursprünglich gegen Kaninchen gebaut",
+              "children": [],
+              "source": {
+                "title": "Rabbits in Australia – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Rabbits_in_Australia"
+              }
+            },
+            {
+              "id": "2026-12-18-0-2-2",
+              "title": "Das zurückgelassene Kind",
+              "text": "Doris Pilkington Garimara war die Tochter von Molly Craig, der ältesten der drei geflohenen Mädchen. Um 1940 wurde Molly mit ihren beiden kleinen Töchtern erneut nach Moore River gebracht. Sie floh ein zweites Mal und trug dabei die jüngere Tochter Annabelle. Doris blieb zurück und sah ihre Mutter erst rund zwei Jahrzehnte später wieder. Annabelle wurde Molly mit etwa drei Jahren dennoch weggenommen, und sie sah sie nie wieder. Die Autorin der berühmten Fluchtgeschichte war also selbst das Kind, das bei der zweiten Flucht zurückbleiben musste.",
+              "hook": "Doris Pilkington Garimara",
+              "children": [],
+              "source": {
+                "title": "Molly Craig – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Molly_Craig"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Rabbit-Proof Fence – State Library of Western Australia",
+            "url": "https://slwa.wa.gov.au/stories/wa-history/rabbit-proof-fence"
+          }
+        }
+      ],
+      "source": {
+        "title": "Emu War – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Emu_War"
+      }
+    },
+    {
+      "id": "2026-12-18-1",
+      "category": "orte",
+      "title": "Der Spotted Lake",
+      "text": "Im Sommer verdunstet der Spotted Lake bei Osoyoos in British Columbia so stark, dass Hunderte runde Becken zurückbleiben, jedes in einem anderen Grün-, Gelb- oder Blauton. Die Farben stammen von gelösten Mineralen, vor allem von Magnesiumsulfat, besser bekannt als Bittersalz. Für die Syilx, das Volk der Okanagan, ist der See unter dem Namen Kłlilxw ein heiliger Heilort, und 2001 kaufte die Okanagan Nation Alliance das Gelände. Im Ersten Weltkrieg sollen hier Salze für die Munitionsherstellung abgebaut worden sein.",
+      "children": [
+        {
+          "id": "2026-12-18-1-0",
+          "title": "Bittere Quelle von Epsom",
+          "text": "Seinen englischen Namen „Epsom salt“ verdankt das Bittersalz einer Kleinstadt in Surrey, wo eine Quelle bitteres, abführend wirkendes Wasser lieferte. Der Überlieferung nach fiel einem Bauern namens Henry Wicker 1618 auf, dass seine Kühe das Wasser trotz Dürre verschmähten. Epsom wurde daraufhin zum Kurort, und 1695 beschrieb der Botaniker Nehemiah Grew das Salz erstmals wissenschaftlich. Als das Bäderfieber abklang, blieb der Ort vor allem für ein Pferderennen bekannt: das Derby, das dort seit 1780 gelaufen wird.",
+          "hook": "besser bekannt als Bittersalz",
+          "children": [
+            {
+              "id": "2026-12-18-1-0-0",
+              "title": "Diomed, der erste Sieger",
+              "text": "Benannt ist das Derby nach dem 12. Earl of Derby. Der Legende nach entschied ein Münzwurf zwischen ihm und Sir Charles Bunbury über den Namen, doch Bunbury bekam einen Trost: Sein Hengst Diomed gewann 1780 das erste Rennen. In England enttäuschte Diomed als Deckhengst und wurde mit über 20 Jahren nach Virginia verkauft. Dort wurde er zu einem Stammvater der amerikanischen Vollblutzucht. Der erste Derbysieger prägte so ausgerechnet in Amerika die Rennpferde der Zukunft.",
+              "hook": "das Derby, das dort seit 1780",
+              "children": [],
+              "source": {
+                "title": "Diomed – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Diomed"
+              }
+            },
+            {
+              "id": "2026-12-18-1-0-1",
+              "title": "Der Salzforscher und die Haut",
+              "text": "Nehemiah Grew war nicht nur Salzforscher, sondern auch einer der Begründer der Pflanzenanatomie: Unter dem Mikroskop beschrieb er Gewebe von Wurzeln, Stängeln und Blüten und deutete die Staubblätter als männliche Organe. 1684 veröffentlichte er in den Philosophical Transactions der Royal Society eine genaue Beschreibung der Hautleisten und Poren an den Fingerkuppen. Damit gehört er zu den Ersten, die Fingerabdrücke wissenschaftlich untersuchten. Die Polizei nutzte sie erst rund 200 Jahre später.",
+              "hook": "Nehemiah Grew",
+              "children": [],
+              "source": {
+                "title": "Nehemiah Grew – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nehemiah_Grew"
+              }
+            },
+            {
+              "id": "2026-12-18-1-0-2",
+              "title": "Spa, das Bad aller Bäder",
+              "text": "Wenn Engländer einen Kurort „spa“ nennen, verwenden sie den Namen eines Vorbilds: Das Wort stammt vom belgischen Städtchen Spa in den Ardennen, dessen eisenhaltige Quellen schon im 16. Jahrhundert Gäste anzogen. Die beliebte Deutung als Abkürzung für „sanus per aquam“, also „gesund durch Wasser“, wurde erst nachträglich erfunden. 1717 kurte dort sogar Zar Peter der Große. Heute kennen viele Spa vor allem aus dem Motorsport. Wie Epsom mit seinem Derby wurde auch Spa am Ende durch Rennen berühmt, hier auf der Strecke von Spa-Francorchamps.",
+              "hook": "Epsom wurde daraufhin zum Kurort",
+              "children": [],
+              "source": {
+                "title": "Spa (Belgien) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Spa_(Belgien)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-1-1",
+          "title": "Das Monster im Nachbarsee",
+          "text": "Weiter nördlich im Okanagan-Tal liegt der Okanagan Lake, in dem nach der Überlieferung der Syilx ein Wasserwesen namens N’ha-a-itk lebt, dem man vor einer Überfahrt Opfergaben brachte. Europäische Siedler machten daraus ein Seeungeheuer, und den Namen Ogopogo lieferte ein britisches Spaßlied aus den 1920er-Jahren. In der Stadt Kelowna steht heute eine Ogopogo-Statue am Ufer. In der Kryptozoologie gilt das Wesen neben Nessie als eines der bekanntesten Seemonster der Welt.",
+          "hook": "das Volk der Okanagan",
+          "children": [
+            {
+              "id": "2026-12-18-1-1-0",
+              "title": "Nessies Aal-Problem",
+              "text": "Nessie, das berühmteste Seeungeheuer überhaupt, wurde 2018 genetisch überprüft: Ein Team um den neuseeländischen Genetiker Neil Gemmell nahm rund 250 Wasserproben aus dem Loch Ness und untersuchte die darin enthaltene Umwelt-DNA. Spuren von Reptilien, etwa von einem überlebenden Plesiosaurier, fanden sich nicht. Auffällig viel war dagegen Erbgut von Aalen. Ein ungewöhnlich großer Aal war deshalb die einzige Monster-Erklärung, die Gemmell nicht ausschließen wollte. Das berühmteste Ungeheuer der Welt könnte also schlicht ein Fisch sein.",
+              "hook": "neben Nessie",
+              "children": [],
+              "source": {
+                "title": "Ungeheuer von Loch Ness – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ungeheuer_von_Loch_Ness"
+              }
+            },
+            {
+              "id": "2026-12-18-1-1-1",
+              "title": "Ein Fossil im Fischernetz",
+              "text": "Wenn die Kryptozoologie belegen will, dass totgeglaubte Tiere wieder auftauchen können, verweist sie gern auf den Quastenflosser. Man kannte ihn nur aus Fossilien und hielt ihn seit dem Ende der Kreidezeit für ausgestorben, bis die Museumskuratorin Marjorie Courtenay-Latimer 1938 im südafrikanischen East London ein Exemplar im Fang eines Fischkutters entdeckte. Ihr zu Ehren heißt die Gattung Latimeria. Eine zweite Art fand ein Biologe 1997 in Indonesien, und zwar zufällig auf einem Fischmarkt.",
+              "hook": "In der Kryptozoologie gilt das Wesen",
+              "children": [],
+              "source": {
+                "title": "Quastenflosser – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Quastenflosser"
+              }
+            },
+            {
+              "id": "2026-12-18-1-1-2",
+              "title": "Rückwärts nach Pompeji",
+              "text": "Ogopogo liest sich vorwärts wie rückwärts. Solche Palindrome liebten schon die Römer. Das berühmteste ist das Sator-Quadrat, SATOR AREPO TENET OPERA ROTAS: fünf Wörter, die übereinander geschrieben in alle Richtungen dasselbe ergeben. Eine Ritzung davon fand man in Pompeji, sie muss also älter sein als der Vesuvausbruch von 79 n. Chr., und was AREPO bedeutet, ist bis heute ungeklärt. 2020 baute Christopher Nolan alle fünf Wörter in seinen Film „Tenet“ ein, als Titel und als Namen von Figuren, einer Firma und eines Schauplatzes.",
+              "hook": "den Namen Ogopogo lieferte",
+              "children": [],
+              "source": {
+                "title": "Sator-Quadrat – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sator-Quadrat"
+              }
+            }
+          ],
+          "source": {
+            "title": "Ogopogo – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Ogopogo"
+          }
+        },
+        {
+          "id": "2026-12-18-1-2",
+          "title": "Kastanien für die Front",
+          "text": "Im Ersten Weltkrieg wurden Rohstoffe für Munition überall knapp, in Großbritannien vor allem Aceton, das man für das rauchlose Treibmittel Kordit brauchte. Der Chemiker Chaim Weizmann entwickelte in Manchester ein Verfahren, bei dem ein Bakterium Stärke zu Aceton vergärt. Als 1917 das Getreide knapp wurde, sammelten britische Schulkinder Rosskastanien als Ersatz, die unter anderem in einer Fabrik in King’s Lynn verarbeitet wurden. Weizmann wurde später der erste Präsident Israels.",
+          "hook": "Salze für die Munitionsherstellung",
+          "children": [
+            {
+              "id": "2026-12-18-1-2-0",
+              "title": "Dewars kalte Flasche",
+              "text": "Kordit ließen sich 1889 Frederick Abel und James Dewar patentieren. Der Name kommt von den schnurartigen Strängen, in die man den Sprengstoff presste. Eigentlich forschte Dewar an extrem tiefen Temperaturen und baute 1892 für verflüssigte Gase ein doppelwandiges Glasgefäß mit einem Vakuum zwischen den Wänden. Ein Patent darauf meldete er nicht an. In Berlin brachte der Glasbläser Reinhold Burger die Idee in Serie, und 1904 wurde der Name „Thermos“ geschützt. So steht Dewars Laborgerät heute als Thermoskanne in fast jeder Küche.",
+              "hook": "das rauchlose Treibmittel Kordit",
+              "children": [],
+              "source": {
+                "title": "Dewargefäß – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Dewargef%C3%A4%C3%9F"
+              }
+            },
+            {
+              "id": "2026-12-18-1-2-1",
+              "title": "Der Abfall wurde Autolack",
+              "text": "Das Bakterium aus Weizmanns Verfahren, Clostridium acetobutylicum, erzeugt nicht nur Aceton, sondern etwa doppelt so viel Butanol. Im Krieg galt dieser Alkohol als lästiges Nebenprodukt und wurde in großen Tanks gelagert. Nach 1918 fand man eine Verwendung dafür: Aus Butanol lässt sich Butylacetat herstellen, ein Lösungsmittel für schnell trocknende Nitrolacke. So half der Abfall der Munitionsproduktion in den 1920er-Jahren dabei, Autos in Massen viel schneller zu lackieren als mit den alten Firnissen.",
+              "hook": "ein Bakterium Stärke zu Aceton vergärt",
+              "children": [],
+              "source": {
+                "title": "Aceton-Butanol-Ethanol-Gärung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Aceton-Butanol-Ethanol-G%C3%A4rung"
+              }
+            },
+            {
+              "id": "2026-12-18-1-2-2",
+              "title": "Die Mystikerin von Lynn",
+              "text": "King’s Lynn hieß bis zur Reformation Bishop’s Lynn und war ein bedeutender Hafen an der Nordseebucht The Wash. Um 1400 lebte dort die Kaufmannsfrau Margery Kempe. Sie bekam 14 Kinder, pilgerte dann nach Jerusalem, Rom und Santiago und fiel durch heftiges Weinen in Kirchen auf. Weil sie nicht schreiben konnte, diktierte sie ihre Erlebnisse. Das Buch gilt als älteste Autobiografie in englischer Sprache. Die einzige erhaltene Handschrift blieb jahrhundertelang verschollen, bis sie 1934 in einem englischen Landhaus wieder auftauchte.",
+              "hook": "einer Fabrik in King’s Lynn",
+              "children": [],
+              "source": {
+                "title": "Margery Kempe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Margery_Kempe"
+              }
+            }
+          ],
+          "source": {
+            "title": "Acetone production during the First World War – Microbiology Society",
+            "url": "https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html"
+          }
+        }
+      ],
+      "source": {
+        "title": "Spotted Lake – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spotted_Lake"
+      }
+    },
+    {
+      "id": "2026-12-18-2",
+      "category": "kultur",
+      "title": "Der Schwibbogen",
+      "text": "Der Schwibbogen ist ein bogenförmiger Lichterleuchter aus dem Erzgebirge, der im Advent in vielen sächsischen Fenstern steht. Der älteste bekannte wurde 1740 vom Bergschmied Johann Teller in Johanngeorgenstadt aus Eisen geschmiedet. Ob die Form an ein Stollenmundloch oder an das Himmelsgewölbe erinnern soll, ist eine spätere Deutung und nicht belegt. Das heute verbreitete Motiv mit Bergleuten, Schnitzer und Klöpplerin entwarf Paula Jordan erst 1937 für die Heimatschau „Feierohmd“ in Schwarzenberg.",
+      "children": [
+        {
+          "id": "2026-12-18-2-0",
+          "title": "Schlägel, Eisen und Unicode",
+          "text": "Ein Bergschmied wie Johann Teller fertigte und schärfte vor allem das Gezähe, wie Bergleute ihr Werkzeug nennen. Das wichtigste Paar waren Schlägel und Eisen: Mit dem Hammer trieb der Hauer das spitze Eisen in den Fels. Dabei wurde es schnell stumpf und musste immer wieder nachgeschmiedet werden. Gekreuzt wurden beide Werkzeuge zum Symbol des Bergbaus, das bis heute auf Landkarten Bergwerke markiert und sogar als Zeichen U+2692 im Unicode steht.",
+          "hook": "vom Bergschmied Johann Teller",
+          "children": [
+            {
+              "id": "2026-12-18-2-0-0",
+              "title": "Kobolde im Periodensystem",
+              "text": "Bergleute hatten nicht nur für ihr Werkzeug eigene Wörter, sondern auch für Erze, die ihnen Ärger machten. Im Erzgebirge nannten sie ein silbrig glänzendes Mineral „Kobold“. Es gab kein Silber her und setzte beim Verhütten giftige Arsendämpfe frei, als hätten Berggeister das Erz vertauscht. Der Schwede Georg Brandt fand um 1735 darin ein neues Metall: das Kobalt. Nickel geht auf das trügerische „Kupfernickel“ zurück, und „Nickel“ war ebenfalls ein Name für einen Kobold. Zwei chemische Elemente tragen also die Namen von Kobolden.",
+              "hook": "wie Bergleute ihr Werkzeug nennen",
+              "children": [],
+              "source": {
+                "title": "Cobalt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cobalt"
+              }
+            },
+            {
+              "id": "2026-12-18-2-0-1",
+              "title": "Rekord mit Presslufthammer",
+              "text": "Im 20. Jahrhundert ersetzte der Presslufthammer Schlägel und Eisen, und ein Hauer im erzgebirgischen Steinkohlenrevier wurde damit zur Propagandafigur. Am 13. Oktober 1948 förderte Adolf Hennecke in Oelsnitz in einer einzigen Schicht 24,4 Kubikmeter Steinkohle, das waren 387 Prozent der Norm. Der sorgfältig vorbereitete Rekord begründete die Aktivistenbewegung der DDR, doch viele Kollegen sahen in ihm einen Normbrecher. Sein sowjetisches Vorbild Alexei Stachanow wurde so berühmt, dass eine Stadt in der Ukraine jahrzehntelang seinen Namen trug.",
+              "hook": "trieb der Hauer das spitze Eisen",
+              "children": [],
+              "source": {
+                "title": "13. Oktober 1948 – Deutschland-Chronik, bpb",
+                "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131227/13-oktober-1948/"
+              }
+            },
+            {
+              "id": "2026-12-18-2-0-2",
+              "title": "Streit ums Badezeichen",
+              "text": "Im selben Unicode-Block wie Schlägel und Eisen steht ein weiteres Kartenzeichen: U+2668, das japanische Symbol für heiße Quellen, ein dampfendes Becken. Der Badeort Isobe Onsen in der Präfektur Gunma hält sich für seinen Ursprung und beruft sich auf eine Karte zu einem Grenzstreit aus dem Jahr 1661. Vor den Olympischen Spielen in Tokio wollte Japans Wirtschaftsministerium das Zeichen 2016 durch ein Piktogramm mit badenden Menschen ersetzen, weil Touristen es für heißes Essen halten könnten. Nach Protesten der Badebetreiber sind seit 2017 beide Varianten erlaubt.",
+              "hook": "Zeichen U+2692 im Unicode",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Schlägel und Eisen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Schl%C3%A4gel_und_Eisen"
+          }
+        },
+        {
+          "id": "2026-12-18-2-1",
+          "title": "Die Stadt der Flüchtlinge",
+          "text": "Johanngeorgenstadt, wo der älteste Schwibbogen entstand, wurde 1654 von protestantischen Glaubensflüchtlingen aus dem böhmischen Platten gegründet, die vor der Gegenreformation geflohen waren. Ihren Namen trägt die Stadt nach dem sächsischen Kurfürsten Johann Georg I., der die Ansiedlung erlaubte. Nach 1945 machte die Wismut den Ort zu einem Zentrum des Uranbergbaus, und die Einwohnerzahl stieg zeitweise auf ein Vielfaches. Weil die Bergschäden so groß waren, riss man einen Großteil der Altstadt in den 1950er-Jahren ab.",
+          "hook": "Johanngeorgenstadt aus Eisen geschmiedet",
+          "children": [
+            {
+              "id": "2026-12-18-2-1-0",
+              "title": "Der Lehrer der Völker",
+              "text": "Protestantische Glaubensflüchtlinge aus Böhmen nannte man Exulanten, und der berühmteste von ihnen war der Theologe Johann Amos Comenius. Nach der Niederlage der Protestanten am Weißen Berg 1620 musste er Böhmen 1628 verlassen. Danach lebte er in Polen, im schwedisch beherrschten Elbing, in Ungarn und zuletzt in Amsterdam. In seiner „Didactica magna“ forderte er Schulbildung für alle Kinder, auch für Mädchen und Arme. Er starb 1670 und liegt im niederländischen Naarden begraben, wo Tschechen bis heute das Grab ihres „Lehrers der Völker“ besuchen.",
+              "hook": "protestantischen Glaubensflüchtlingen",
+              "children": [],
+              "source": {
+                "title": "Johann Amos Comenius – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johann_Amos_Comenius"
+              }
+            },
+            {
+              "id": "2026-12-18-2-1-1",
+              "title": "Der Kurfürst mit dem Krug",
+              "text": "Kurfürst Johann Georg I., der den Flüchtlingen eine neue Heimat gab, regierte Sachsen von 1611 bis 1656, also während des gesamten Dreißigjährigen Kriegs. Wegen seiner Trinkfreude trug er den Spottnamen „Bierjörge“. Er wechselte mehrfach die Seite: 1631 verbündete er sich mit Schweden, 1635 schloss er mit dem Kaiser den Prager Frieden und erhielt dafür die Lausitz. Dabei hatte er 1620 selbst dem katholischen Kaiser geholfen, den Aufstand der böhmischen Protestanten niederzuschlagen, dessen Scheitern die Flüchtlinge erst vertrieb.",
+              "hook": "Kurfürsten Johann Georg I.",
+              "children": [],
+              "source": {
+                "title": "Johann Georg I. (Sachsen) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johann_Georg_I._(Sachsen)"
+              }
+            },
+            {
+              "id": "2026-12-18-2-1-2",
+              "title": "Ein Element vom Planeten",
+              "text": "Dass Johanngeorgenstadt zum Zentrum des Uranbergbaus wurde, hat eine lange Vorgeschichte. 1789 entdeckte der Berliner Chemiker Martin Heinrich Klaproth das Element Uran in Pechblende aus einer Grube dieser Stadt. Er benannte es nach dem Planeten Uranus, der acht Jahre zuvor entdeckt worden war. Lange nutzte man Uran nur, um Glas und Glasuren gelb-grün zu färben. Rund 150 Jahre später lieferte dasselbe Gebirge einen Teil des Urans für die erste sowjetische Atombombe.",
+              "hook": "Zentrum des Uranbergbaus",
+              "children": [],
+              "source": {
+                "title": "Uran – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Uran"
+              }
+            }
+          ],
+          "source": {
+            "title": "Johanngeorgenstadt – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Johanngeorgenstadt"
+          }
+        },
+        {
+          "id": "2026-12-18-2-2",
+          "title": "Barbara Uthmanns Spitzen",
+          "text": "Die Klöpplerin im Schwibbogen steht für ein Handwerk, das vielen erzgebirgischen Familien das Überleben sicherte, als der Silberbergbau nachließ. Mit Dutzenden Holzklöppeln flechten Klöpplerinnen Fäden auf einem gepolsterten Klöppelsack nach einem Klöppelbrief zu feiner Spitze. Einer Legende zufolge brachte die Annaberger Unternehmerin Barbara Uthmann das Klöppeln im 16. Jahrhundert in die Region. Belegt ist allerdings nur, dass sie einen großen Bortenhandel führte, doch in Annaberg-Buchholz erinnert trotzdem ein Denkmal an sie als Pionierin des Klöppelns.",
+          "hook": "Schnitzer und Klöpplerin",
+          "children": [
+            {
+              "id": "2026-12-18-2-2-0",
+              "title": "Vom Taler zum Radium",
+              "text": "Bevor der Silberbergbau im Erzgebirge nachließ, hinterließ er der Welt ein Wort. Im böhmischen Joachimsthal ließen die Grafen Schlick ab 1520 große Silbermünzen prägen, die Joachimsthaler, kurz Taler. Über das niederländische „daalder“ wurde daraus der Dollar. Jahrhunderte später lieferten dieselben Gruben einen ganz anderen Stoff: Pechblende. Aus Joachimsthaler Erz gewannen Marie und Pierre Curie die Proben, in denen sie 1898 Polonium und Radium entdeckten.",
+              "hook": "als der Silberbergbau nachließ",
+              "children": [],
+              "source": {
+                "title": "Joachimstaler – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joachimstaler"
+              }
+            },
+            {
+              "id": "2026-12-18-2-2-1",
+              "title": "Maschinen gegen Spitze",
+              "text": "Feine Spitze von Hand zu klöppeln dauerte Wochen, deshalb suchten Erfinder nach einer maschinellen Lösung. Der Engländer John Heathcoat ließ sich 1809 eine Maschine für Bobbinet patentieren. Das ist ein Tüllnetz, das dem Grund handgeklöppelter Spitze gleicht. 1816 stürmten Ludditen seine Fabrik in Loughborough und zerschlugen Dutzende Maschinen. Ihren Namen hatte die Bewegung von Ned Ludd, einem Anführer, den es vermutlich nie gegeben hat. Heathcoat zog nach Tiverton in Devon, wo sein Unternehmen bis heute Textilien herstellt.",
+              "hook": "zu feiner Spitze",
+              "children": [],
+              "source": {
+                "title": "John Heathcoat – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/John_Heathcoat"
+              }
+            },
+            {
+              "id": "2026-12-18-2-2-2",
+              "title": "Adam Ries rechnet Brot",
+              "text": "In Annaberg, dem heutigen Annaberg-Buchholz, lebte zur Zeit Barbara Uthmanns auch Adam Ries, der bekannteste Rechenmeister Deutschlands. Er arbeitete dort als Bergbeamter und führte eine Rechenschule. Seine Bücher brachten das Rechnen mit indisch-arabischen Ziffern auf Deutsch statt auf Latein unter die Leute. Für die Stadt berechnete er Tabellen, die festlegten, wie schwer ein Brot je nach Getreidepreis sein musste. Bis heute lebt er in der Redewendung „nach Adam Riese“ fort, obwohl er sich selbst meist Ries schrieb.",
+              "hook": "in Annaberg-Buchholz",
+              "children": [],
+              "source": {
+                "title": "Ries, Adam – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/sfz76562.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Barbara Uthmann – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Barbara_Uthmann"
+          }
+        }
+      ],
+      "source": {
+        "title": "Erzgebirgischer Schwibbogen – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Erzgebirgischer_Schwibbogen"
+      }
+    }
+  ]
+}
