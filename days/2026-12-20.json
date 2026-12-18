@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-18T00:47:16.675Z",
+  "topics": [
+    {
+      "id": "2026-12-20-0",
+      "category": "natur",
+      "title": "Das Rentier",
+      "text": "Das Rentier ist die einzige Hirschart, bei der auch die Weibchen regelmäßig ein Geweih tragen. Weil die Bullen ihres meist im Spätherbst abwerfen, sind die Rentiere mit Geweih auf Weihnachtsbildern streng genommen eher Kühe. Im arktischen Winter färbt sich die spiegelnde Schicht hinter der Netzhaut, das Tapetum lucidum, von Gold zu Blau, wie ein Team um den Londoner Forscher Glen Jeffery 2013 beschrieb. Außerdem sehen Rentiere UV-Licht, und beim Laufen klicken ihre Beine hörbar. Ob das Geräusch von Sehnen am Fuß oder am Knie kommt, ist nicht abschließend geklärt.",
+      "children": [
+        {
+          "id": "2026-12-20-0-0",
+          "title": "Blüten mit Geheimmuster",
+          "text": "Was Rentiere im UV-Licht erkennen, nutzen viele Blüten als Werbung: Sie tragen Muster, die für Menschen unsichtbar sind. Der Sonnenhut Rudbeckia wirkt auf uns einheitlich gelb, unter der UV-Kamera zeigt er eine dunkle Zielscheibe um die Mitte. Bienen sehen UV, Rot dagegen kaum, und folgen solchen Saftmalen zum Nektar. Den Begriff prägte der Spandauer Rektor Christian Konrad Sprengel schon 1793, lange bevor jemand ahnte, dass manche davon ultraviolett sind.",
+          "hook": "sehen Rentiere UV-Licht",
+          "children": [
+            {
+              "id": "2026-12-20-0-0-0",
+              "title": "Atlantis lag in Schweden",
+              "text": "Seinen Namen bekam der Sonnenhut Rudbeckia von Carl von Linné. Er ehrte damit Olof Rudbeck den Jüngeren, seinen Förderer in Uppsala, und dessen gleichnamigen Vater. Rudbeck der Ältere gehörte um 1650 zu den Ersten, die das Lymphgefäßsystem beschrieben, und ließ auf das Gustavianum eine Kuppel mit anatomischem Theater setzen, die bis heute steht. Berühmt-berüchtigt wurde er aber durch die „Atlantica“: In vier dicken Bänden wollte er beweisen, dass das sagenhafte Atlantis in Wahrheit Schweden gewesen sei.",
+              "hook": "Der Sonnenhut Rudbeckia",
+              "children": [],
+              "source": {
+                "title": "Olof Rudbeck der Ältere – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Olof_Rudbeck_der_%C3%84ltere"
+              }
+            },
+            {
+              "id": "2026-12-20-0-0-1",
+              "title": "Der unerwartete Kolibri",
+              "text": "Dass Bienen Rot kaum wahrnehmen, nutzen viele amerikanische Pflanzen: Ihre leuchtend roten Röhrenblüten fallen Vögeln auf, Bienen dagegen kaum. So bleibt der Nektar den Kolibris. Solche Blüten duften oft kaum, denn Vögel orientieren sich vor allem mit den Augen. Heute leben Kolibris nur in Amerika, doch 2004 beschrieb der Frankfurter Paläontologe Gerald Mayr rund 30 Millionen Jahre alte Kolibri-Fossilien aus einer Tongrube bei Wiesloch in Baden-Württemberg. Ihr Name: Eurotrochilus inexpectatus, der „Unerwartete“.",
+              "hook": "Bienen sehen UV, Rot dagegen kaum",
+              "children": [],
+              "source": {
+                "title": "Eurotrochilus – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Eurotrochilus"
+              }
+            },
+            {
+              "id": "2026-12-20-0-0-2",
+              "title": "Das ignorierte Geheimnis",
+              "text": "Christian Konrad Sprengel veröffentlichte seine Beobachtungen 1793 unter dem selbstbewussten Titel „Das entdeckte Geheimniß der Natur“. Darin beschrieb er auch, dass bei vielen Blüten Pollen und Narbe zu verschiedenen Zeiten reif werden, sodass sich die Blüte nicht selbst bestäubt. Die Fachwelt ignorierte das Buch, Sprengel verlor bald darauf sein Schulamt und starb 1816 weitgehend vergessen in Berlin. Erst Charles Darwin griff seine Ideen Jahrzehnte später auf und machte ihn nachträglich zu einem Gründervater der Bestäubungsbiologie.",
+              "hook": "Christian Konrad Sprengel schon 1793",
+              "children": [],
+              "source": {
+                "title": "Sprengel, Konrad – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/gnd119151871.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Saftmal – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Saftmal"
+          }
+        },
+        {
+          "id": "2026-12-20-0-1",
+          "title": "Katzenaugen im Asphalt",
+          "text": "Ein Tapetum lucidum lässt auch Katzenaugen im Scheinwerferlicht aufleuchten, und genau das soll den Engländer Percy Shaw inspiriert haben. Der Straßenbauunternehmer aus Halifax ließ sich 1934 reflektierende Straßennägel patentieren, die bis heute „cat’s eyes“ heißen. Dass ihn eine Katze am Straßenrand nachts vor einem Unfall bewahrte, ist eine Legende. Shaw selbst erzählte später auch andere Versionen, etwa von spiegelnden Straßenbahnschienen. Clever ist die Technik: Beim Überfahren drückt eine Gummihülle die Glaslinsen nach unten und wischt sie dabei sauber.",
+          "hook": "das Tapetum lucidum",
+          "children": [
+            {
+              "id": "2026-12-20-0-1-0",
+              "title": "Gummi, Ruin und Ruhm",
+              "text": "Dass die Gummihülle der Katzenaugen elastisch bleibt, geht auf Charles Goodyear zurück: Er erhitzte um 1839 Kautschuk mit Schwefel und machte ihn so dauerhaft haltbar. Heute heißt das Vulkanisation. Reich wurde Goodyear damit nicht, Patentstreit und Schulden begleiteten ihn bis zu seinem Tod 1860. Der Reifenkonzern Goodyear entstand erst 1898 und wurde nur zu seinen Ehren benannt, mit ihm oder seiner Familie hatte die Firma nichts zu tun.",
+              "hook": "eine Gummihülle",
+              "children": [],
+              "source": {
+                "title": "Charles Goodyear – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Charles_Goodyear"
+              }
+            },
+            {
+              "id": "2026-12-20-0-1-1",
+              "title": "Das Fallbeil von Halifax",
+              "text": "Shaws Heimatstadt Halifax war schon Jahrhunderte vor den Katzenaugen für eine Erfindung berüchtigt: den Halifax Gibbet, ein Fallbeil für Diebe. Nach örtlichem Gewohnheitsrecht traf es Menschen, die Waren über einem bestimmten Wert stahlen. Allein zwischen 1541 und 1650 sind über 50 Hinrichtungen belegt. Nach seinem Vorbild entstand in Edinburgh die „Scottish Maiden“. Eines ihrer prominentesten Opfer war 1581 James Douglas, Earl of Morton, dem die Überlieferung ihre Einführung zuschreibt.",
+              "hook": "Der Straßenbauunternehmer aus Halifax",
+              "children": [],
+              "source": {
+                "title": "Halifax Gibbet – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Halifax_Gibbet"
+              }
+            },
+            {
+              "id": "2026-12-20-0-1-2",
+              "title": "Katzenaugen auf dem Mond",
+              "text": "Katzenaugen leuchten im Scheinwerferlicht, weil sie das Licht genau dorthin zurückwerfen, woher es kommt. Dieses Prinzip der Retroreflexion nutzt auch die Raumfahrt: Die Crew von Apollo 11 stellte 1969 auf dem Mond ein Feld aus 100 Glasprismen auf, das bis heute Laserpulse von der Erde zurückschickt. Aus der Laufzeit des Lichts lässt sich die Entfernung auf wenige Millimeter genau messen. So weiß man, dass sich der Mond jedes Jahr um etwa 3,8 Zentimeter von der Erde entfernt.",
+              "hook": "im Scheinwerferlicht aufleuchten",
+              "children": [],
+              "source": {
+                "title": "Lunar Laser Ranging – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lunar_Laser_Ranging"
+              }
+            }
+          ],
+          "source": {
+            "title": "Katzenauge – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Katzenauge"
+          }
+        },
+        {
+          "id": "2026-12-20-0-2",
+          "title": "Rudolphs Werbekarriere",
+          "text": "Das berühmteste Rentier der Weihnachtsbilder ist jünger, als man denkt: Rudolph mit der roten Nase entstand 1939 als Werbegeschenk der US-Kaufhauskette Montgomery Ward. Der Werbetexter Robert L. May schrieb die Geschichte, das Heft wurde im ersten Jahr rund 2,4 Millionen Mal verteilt. 1947 überließ die Firma May die Rechte an der Figur. Sein Schwager Johnny Marks machte daraus ein Lied, das 1949 in der Version von Gene Autry zum Millionenseller wurde.",
+          "hook": "auf Weihnachtsbildern streng genommen eher Kühe",
+          "children": [
+            {
+              "id": "2026-12-20-0-2-0",
+              "title": "Der Katalog für die Prärie",
+              "text": "Montgomery Ward, die Firma hinter Rudolph, gilt als einer der ersten großen Versandhändler der Welt: Aaron Montgomery Ward begann 1872 in Chicago mit einer einzigen Preisliste für Farmer im Mittleren Westen. Weil die Landbevölkerung Waren aus der Ferne misstraute, versprach er ab 1875 „Zufriedenheit garantiert oder Geld zurück“. Aus dem Blatt wurde ein dicker Katalog, der das Landleben veränderte. 1946 nahm der New Yorker Grolier Club ihn in seine Liste der 100 einflussreichsten amerikanischen Bücher auf.",
+              "hook": "US-Kaufhauskette Montgomery Ward",
+              "children": [],
+              "source": {
+                "title": "Montgomery Ward (Unternehmen) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Montgomery_Ward_(Unternehmen)"
+              }
+            },
+            {
+              "id": "2026-12-20-0-2-1",
+              "title": "65 Jahre bis Platz eins",
+              "text": "Johnny Marks, der Schwager von Robert L. May, wurde nach Rudolph zum Spezialisten für Weihnachtslieder, obwohl er selbst jüdisch war. Er schrieb auch „A Holly Jolly Christmas“ und „Rockin' Around the Christmas Tree“, das die 13-jährige Brenda Lee 1958 aufnahm. Der Song lief jahrzehntelang jedes Jahr wieder im Radio, ohne je ganz oben zu stehen. Im Dezember 2023 erreichte er erstmals Platz eins der Billboard Hot 100, 65 Jahre nach der Aufnahme. Brenda Lee, damals 78, wurde so zur ältesten Künstlerin an der Spitze dieser Charts.",
+              "hook": "Sein Schwager Johnny Marks",
+              "children": [],
+              "source": {
+                "title": "Rockin’ Around the Christmas Tree – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Rockin%E2%80%99_Around_the_Christmas_Tree"
+              }
+            },
+            {
+              "id": "2026-12-20-0-2-2",
+              "title": "Ein Cowboy, fünf Sterne",
+              "text": "Gene Autry, dessen Aufnahme Rudolph zum Millionenseller machte, kannte das amerikanische Publikum vor allem als „Singing Cowboy“ aus Dutzenden Westernfilmen. Er ist der einzige Mensch mit fünf Sternen auf dem Hollywood Walk of Fame, je einem für Film, Fernsehen, Radio, Schallplatte und Live-Auftritte. Später wurde er Unternehmer und gründete 1961 das Baseballteam, aus dem die heutigen Los Angeles Angels hervorgingen. Schon 1941 hatte sich der Ort Berwyn in Oklahoma ihm zu Ehren in Gene Autry umbenannt. Diesen Namen trägt er bis heute.",
+              "hook": "Version von Gene Autry",
+              "children": [],
+              "source": {
+                "title": "Autry, Gene – Encyclopedia of the Great Plains (University of Nebraska–Lincoln)",
+                "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.005.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Rudolph, the Red-Nosed Reindeer – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Rudolph,_the_Red-Nosed_Reindeer"
+          }
+        }
+      ],
+      "source": {
+        "title": "Ren – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Ren"
+      }
+    },
+    {
+      "id": "2026-12-20-1",
+      "category": "orte",
+      "title": "Newgrange",
+      "text": "Newgrange im irischen Boyne-Tal ist ein Ganggrab aus der Zeit um 3200 v. Chr. und damit älter als Stonehenge und die Pyramiden von Gizeh. Über dem Eingang liegt eine schmale Öffnung, die „Dachbox“. Um die Wintersonnenwende scheint die aufgehende Sonne durch diese Öffnung den rund 19 Meter langen Gang entlang bis in die Kammer, und das für etwa 17 Minuten. Der Archäologe Michael O’Kelly erlebte das 1967 als erster Forscher. Heute werden die wenigen Plätze in der Kammer jedes Jahr per Lotterie vergeben.",
+      "children": [
+        {
+          "id": "2026-12-20-1-0",
+          "title": "Die Schlacht am Boyne",
+          "text": "Nur wenige Kilometer flussabwärts von Newgrange, bei Oldbridge nahe Drogheda, fand 1690 eine Schlacht statt, die Irland bis heute prägt. Der protestantische Wilhelm III. von Oranien besiegte dort seinen katholischen Schwiegervater Jakob II., der um die englische Krone kämpfte. Nach dem damals gültigen julianischen Kalender war das der 1. Juli, die nordirischen Oranier feiern aber am 12. Juli. Erklärt wird das meist mit der Kalenderumrechnung und der Schlacht von Aughrim 1691, die ebenfalls auf einen 12. Juli fiel.",
+          "hook": "im irischen Boyne-Tal",
+          "children": [
+            {
+              "id": "2026-12-20-1-0-0",
+              "title": "Elf verlorene Tage",
+              "text": "Am julianischen Kalender hielt Großbritannien noch lange fest, nachdem Papst Gregor XIII. ihn 1582 reformiert hatte. Erst 1752 zog das Land nach: Auf Mittwoch, den 2. September, folgte direkt Donnerstag, der 14. September. Das Steuerjahr begann traditionell am 25. März. Damit der Staatskasse keine elf Tage Abgaben entgingen, verlängerte man das Steuerjahr, und der Stichtag rückte auf den 5. April. Weil 1800 nach julianischer Rechnung ein Schaltjahr gewesen wäre, kam meist erklärt noch ein Tag hinzu: Seither beginnt das britische Steuerjahr am 6. April.",
+              "hook": "damals gültigen julianischen Kalender",
+              "children": [],
+              "source": {
+                "title": "Calendar (New Style) Act 1750 – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
+              }
+            },
+            {
+              "id": "2026-12-20-1-0-1",
+              "title": "Oranien liegt in Frankreich",
+              "text": "Der Beiname von Wilhelm III. von Oranien führt nicht in die Niederlande, sondern in die Provence: Das Fürstentum Orange lag nördlich von Avignon. 1544 erbte Wilhelm von Nassau, später „der Schweiger“ genannt, den Titel. So wurde ein südfranzösischer Kleinstaat zum Namensgeber einer niederländischen Dynastie. Frankreich gewann das Gebiet 1713 endgültig, Orange blieb aber die Nationalfarbe der Niederlande. Dass die Holländer die orange Karotte eigens zu Ehren des Fürstenhauses gezüchtet hätten, ist dagegen eine Legende.",
+              "hook": "Wilhelm III. von Oranien",
+              "children": [],
+              "source": {
+                "title": "Fürstentum Orange – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/F%C3%BCrstentum_Orange"
+              }
+            },
+            {
+              "id": "2026-12-20-1-0-2",
+              "title": "Ein Kopf in Drogheda",
+              "text": "In Drogheda, der Stadt nahe dem Schlachtfeld, wird eine ungewöhnliche Reliquie verehrt: der Kopf von Oliver Plunkett, dem katholischen Erzbischof von Armagh. Während der Hysterie um die erfundene „Papistenverschwörung“ wurde er angeklagt und 1681 im Londoner Tyburn hingerichtet. Der Kopf wurde geborgen und liegt heute in einem Schrein in der Kirche St. Peter. 1975 wurde Plunkett heiliggesprochen. Hingerichtet wurde er an einem 1. Juli, also auf den Tag genau neun Jahre vor der Schlacht am Boyne.",
+              "hook": "bei Oldbridge nahe Drogheda",
+              "children": [],
+              "source": {
+                "title": "Shrine of St Oliver, St Peter’s Drogheda – Archdiocese of Armagh",
+                "url": "https://www.armagharchdiocese.org/shrineofstoliverplunkettdrogheda/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Schlacht am Boyne – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Schlacht_am_Boyne"
+          }
+        },
+        {
+          "id": "2026-12-20-1-1",
+          "title": "Wikinger-Graffiti auf Orkney",
+          "text": "Um die Wintersonnenwende fällt auch in Maeshowe auf den schottischen Orkney-Inseln Licht in die Grabkammer, hier allerdings von der untergehenden Sonne. Das Kammergrab ist knapp 5000 Jahre alt. Berühmt wurde es aber durch späte Besucher: Im 12. Jahrhundert brachen Nordmänner ein und ritzten rund 30 Runeninschriften in die Wände, eine der größten Sammlungen außerhalb Skandinaviens. Die Orkneyinga-Saga erzählt, Jarl Harald habe hier mit seinen Männern einen Schneesturm abgewartet und zwei von ihnen hätten den Verstand verloren.",
+          "hook": "Um die Wintersonnenwende",
+          "children": [
+            {
+              "id": "2026-12-20-1-1-0",
+              "title": "Runen auf einem Marmorlöwen",
+              "text": "Nordmänner ritzten Runen nicht nur auf Orkney in fremde Steine, sondern bis ans Mittelmeer. Ein rund drei Meter hoher Marmorlöwe aus dem Hafen von Piräus trägt auf den Flanken Runenbänder, vermutlich im 11. Jahrhundert von skandinavischen Söldnern eingeritzt und heute nur bruchstückhaft lesbar. Der Venezianer Francesco Morosini nahm den Löwen 1687 als Beute mit. Im selben Feldzug traf eine venezianische Granate das Pulverlager im Parthenon und machte den Tempel zur heutigen Ruine.",
+              "hook": "rund 30 Runeninschriften in die Wände",
+              "children": [],
+              "source": {
+                "title": "Löwe von Piräus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/L%C3%B6we_von_Pir%C3%A4us"
+              }
+            },
+            {
+              "id": "2026-12-20-1-1-1",
+              "title": "Ein Archipel als Pfand",
+              "text": "Die Orkneyinga-Saga entstand um 1200 auf Island. Damals gehörte Orkney noch zu Norwegen. Das änderte sich 1468: König Christian I. von Dänemark und Norwegen schuldete eine Mitgift für die Ehe seiner Tochter Margarethe mit Jakob III. von Schottland, hatte aber das Geld nicht. Also verpfändete er Orkney und im Jahr darauf auch Shetland. Ausgelöst wurde das Pfand nie, obwohl dänische Könige es noch Jahrhunderte später versuchten. Die Inseln kamen also nicht durch Eroberung zu Schottland, sondern durch eine nie beglichene Schuld.",
+              "hook": "Die Orkneyinga-Saga erzählt",
+              "children": [],
+              "source": {
+                "title": "Why are Orkney and Shetland not Scandinavian today? – Vikingeskibsmuseet",
+                "url": "https://www.vikingeskibsmuseet.dk/en/news/why-are-orkney-and-shetland-not-scandinavian-today-1"
+              }
+            },
+            {
+              "id": "2026-12-20-1-1-2",
+              "title": "Der Bewohner im Hügel",
+              "text": "Dass Männer ausgerechnet in einem Grabhügel den Verstand verlieren, passte zum Weltbild der Nordmänner. In alten Hügeln vermuteten sie den haugbúi, einen untoten Hügelbewohner, der seine Schätze bewacht. In der Grettis-Saga steigt der Held Grettir in einen solchen Hügel und ringt mit dem Toten um dessen Grabschatz. Auf Orkney lebte die Gestalt im Volksglauben weiter: Als „hogboon“ galt sie als Hügelgeist. Bauern stellten ihm noch bis in die Neuzeit Milch oder Bier hin, damit er Hof und Vieh in Ruhe ließ.",
+              "hook": "hätten den Verstand verloren",
+              "children": [],
+              "source": {
+                "title": "Maeshowe – the mummies, the giant and the mound-dweller… – Ness of Brodgar",
+                "url": "https://www.nessofbrodgar.co.uk/maeshowe-mummies-giant-mound-dweller/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Maes Howe – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Maes_Howe"
+          }
+        },
+        {
+          "id": "2026-12-20-1-2",
+          "title": "Die Losmaschine von Athen",
+          "text": "Plätze per Los zu vergeben, hat eine lange Tradition: Im antiken Athen galt das Los als demokratischer als die Wahl, weil Reichtum und Redekunst dabei keine Rolle spielten. Für die Besetzung der Gerichte gab es sogar eine steinerne Losmaschine, das Kleroterion. Die Bürger steckten ihre Bronzeplättchen, die Pinakia, in Reihen von Schlitzen. Dann entschieden schwarze und weiße Würfel aus einer Röhre, welche Reihe zum Dienst musste. Beschrieben wird das Verfahren in der Aristoteles zugeschriebenen Schrift über die Verfassung der Athener.",
+          "hook": "jedes Jahr per Lotterie vergeben",
+          "children": [
+            {
+              "id": "2026-12-20-1-2-0",
+              "title": "Irlands Bürger per Los",
+              "text": "Dass das Los demokratischer sein kann als die Wahl, hat Irland in jüngster Zeit erneut erprobt. 2016 trat in Dublin eine Bürgerversammlung aus 99 zufällig ausgewählten Bürgern zusammen. Den Vorsitz führte die Richterin am Obersten Gericht Mary Laffoy. Die Versammlung empfahl, das weitgehende Abtreibungsverbot in der Verfassung zu ersetzen, und 2018 stimmten rund zwei Drittel der Abstimmenden dafür. So kam das Athener Losprinzip ausgerechnet im Land von Newgrange wieder zu politischem Gewicht.",
+              "hook": "demokratischer als die Wahl",
+              "children": [],
+              "source": {
+                "title": "Citizens' Assembly (Ireland) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Citizens%27_Assembly_(Ireland)"
+              }
+            },
+            {
+              "id": "2026-12-20-1-2-1",
+              "title": "Scherben gegen Themistokles",
+              "text": "Neben Bronzeplättchen wie den Pinakia hatte Athen ein noch billigeres Abstimmungsmittel: Tonscherben, die Ostraka. Beim Scherbengericht ritzten die Bürger den Namen eines Politikers ein, der für zehn Jahre verbannt werden sollte. 1937 fanden Archäologen am Nordhang der Akropolis rund 190 Scherben mit dem Namen Themistokles. Sie waren von nur wenigen Händen beschriftet worden, offenbar vorbereitete Stimmzettel für eine Kampagne. Wahlmanipulation ist also kaum jünger als die Demokratie selbst.",
+              "hook": "Bronzeplättchen, die Pinakia",
+              "children": [],
+              "source": {
+                "title": "Scherbengericht – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Scherbengericht"
+              }
+            },
+            {
+              "id": "2026-12-20-1-2-2",
+              "title": "Aristoteles auf Rechnungen",
+              "text": "Die Aristoteles zugeschriebene Schrift über die Verfassung der Athener galt jahrhundertelang als verloren. Um 1890 erwarb das British Museum Papyrusrollen aus Ägypten, auf deren Rückseite sie stand. Die Vorderseite enthielt die Abrechnungen eines Gutsverwalters aus dem 1. Jahrhundert n. Chr. Frederic Kenyon veröffentlichte den Text 1891. Ausgerechnet die Schlusskapitel über die Gerichte sind schwer beschädigt. Erschlossen wurden sie später auch mithilfe von Bruchstücken echter Kleroteria, die Archäologen auf der Athener Agora ausgegraben hatten.",
+              "hook": "Aristoteles zugeschriebenen Schrift",
+              "children": [],
+              "source": {
+                "title": "Athenaion politeia – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Athenaion_politeia"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kleroterion – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kleroterion"
+          }
+        }
+      ],
+      "source": {
+        "title": "Newgrange – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Newgrange"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "category": "kultur",
+      "title": "Jólabókaflóð",
+      "text": "In Island heißt die Vorweihnachtszeit auch Jólabókaflóð, die „Weihnachtsbücherflut“. Viele Neuerscheinungen des Jahres kommen im Herbst heraus, und an Heiligabend schenkt man sich traditionell Bücher, die oft noch am selben Abend gelesen werden. Seit 1944, dem Jahr der isländischen Unabhängigkeit, verschickt der Verlegerverband dazu den Katalog Bókatíðindi an die Haushalte. Entstanden ist der Brauch im Zweiten Weltkrieg: Importe waren streng beschränkt, Papier war aber vergleichsweise leicht zu bekommen.",
+      "children": [
+        {
+          "id": "2026-12-20-2-0",
+          "title": "Republik im Regen",
+          "text": "Mit der Unabhängigkeit von 1944 endete eine Bindung an die dänische Krone, die über die Kalmarer Union bis ins 14. Jahrhundert zurückreichte. Seit 1918 war Island zwar schon ein souveränes Königreich in Personalunion mit Dänemark, doch erst nach 25 Jahren durfte der Vertrag gekündigt werden. Im Mai 1944 stimmten bei einer Beteiligung von über 98 Prozent rund 99 Prozent für die Republik. Ausgerufen wurde sie am 17. Juni im Regen in Þingvellir, am Geburtstag des Nationalhelden Jón Sigurðsson.",
+          "hook": "dem Jahr der isländischen Unabhängigkeit",
+          "children": [
+            {
+              "id": "2026-12-20-2-0-0",
+              "title": "Parlament im Grabenbruch",
+              "text": "Þingvellir war kein zufälliger Ort für die Ausrufung: Hier trat ab etwa 930 das Althing zusammen, eine der ältesten Volksversammlungen Europas. Die Ebene liegt in einer Grabenzone, in der die Nordamerikanische und die Eurasische Platte um rund zwei Zentimeter pro Jahr auseinanderdriften. Vom Lögberg, dem Gesetzesfelsen, trug der Gesetzessprecher das geltende Recht auswendig vor, ein Drittel pro Jahr. Heute tauchen Touristen in der Spalte Silfra durch eiskaltes, extrem klares Schmelzwasser zwischen zwei Kontinenten.",
+              "hook": "im Regen in Þingvellir",
+              "children": [],
+              "source": {
+                "title": "Þingvellir – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%9Eingvellir"
+              }
+            },
+            {
+              "id": "2026-12-20-2-0-1",
+              "title": "Union, Blutbad, Skilauf",
+              "text": "Island gehörte seit 1262 zu Norwegen und geriet so in die Kalmarer Union, die Königin Margarete I. 1397 im schwedischen Kalmar besiegelte. Schweden sagte sich los, nachdem Christian II. 1520 beim Stockholmer Blutbad rund 80 Adlige und Bürger hinrichten ließ; Gustav Wasa führte den Aufstand und wurde 1523 König. Der Legende nach holten ihn zwei Skiläufer zurück, als er schon nach Norwegen fliehen wollte. Daran erinnert seit 1922 der Wasalauf, mit 90 Kilometern einer der längsten Skilangläufe der Welt.",
+              "hook": "über die Kalmarer Union",
+              "children": [],
+              "source": {
+                "title": "Stockholmer Blutbad – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Stockholmer_Blutbad"
+              }
+            },
+            {
+              "id": "2026-12-20-2-0-2",
+              "title": "Ein Held aus Kopenhagen",
+              "text": "Jón Sigurðsson, 1811 in den Westfjorden geboren, verbrachte den Großteil seines Lebens in Kopenhagen, wo er als Philologe altisländische Handschriften edierte. Von dort führte er die Unabhängigkeitsbewegung an; als der dänische Statthalter 1851 eine Nationalversammlung in Reykjavík auflöste, protestierten die Abgeordneten mit dem Ruf „Vér mótmælum allir“ – „Wir protestieren alle“. Seine Kopenhagener Wohnung, das Jónshús, gehört heute dem isländischen Parlament und dient als Kulturzentrum.",
+              "hook": "Nationalhelden Jón Sigurðsson",
+              "children": [],
+              "source": {
+                "title": "Jón Sigurðsson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/J%C3%B3n_Sigur%C3%B0sson"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-2-1",
+          "title": "Invasion ohne Schuss",
+          "text": "Als der Bücherbrauch im Zweiten Weltkrieg entstand, war Island längst besetzt: Am 10. Mai 1940 landeten britische Truppen in Reykjavík, ohne dass ein Schuss fiel. Die Regierung protestierte offiziell gegen die „Operation Fork“, arrangierte sich aber mit den Briten. Ab Juli 1941 übernahmen die damals noch neutralen USA den Schutz der Insel. Zeitweise standen mehrere zehntausend Soldaten rund 120.000 Isländern gegenüber, und Beziehungen zwischen einheimischen Frauen und Soldaten nannte man bald nur „ástandið“, „der Zustand“.",
+          "hook": "Entstanden ist der Brauch im Zweiten Weltkrieg",
+          "children": [
+            {
+              "id": "2026-12-20-2-1-0",
+              "title": "Das Rollfeld der Besatzer",
+              "text": "Die britischen Truppen in Reykjavík brauchten vor allem einen Flugplatz, und so legten sie ihn ab 1940 einfach am Rand der Innenstadt an, im Sumpfgebiet Vatnsmýri. Nach dem Krieg ging das Rollfeld 1946 an Island über. Bis heute starten dort Inlandsflüge, etwa nach Akureyri oder Ísafjörður. Seit Jahrzehnten streitet Reykjavík, ob auf dem wertvollen Gelände nicht besser Wohnungen stehen sollten. Trotzdem landen Flugzeuge noch immer auf der Piste, die eine Besatzungsarmee mitten in die Hauptstadt gelegt hat.",
+              "hook": "britische Truppen in Reykjavík",
+              "children": [],
+              "source": {
+                "title": "Flughafen Reykjavík – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Flughafen_Reykjav%C3%ADk"
+              }
+            },
+            {
+              "id": "2026-12-20-2-1-1",
+              "title": "NATO-Mitglied ohne Armee",
+              "text": "Dass die damals noch neutralen USA Truppen nach Island schickten, begründete Präsident Roosevelt mit der Verteidigung der westlichen Hemisphäre. Bei Keflavík bauten die Amerikaner einen großen Flugplatz; ab 1951 war dort wieder ein US-Stützpunkt, der bis 2006 bestand. Island trat 1949 als Gründungsmitglied der NATO bei, obwohl es kein eigenes Militär hatte – und hat bis heute keines. Fast jeder Islandreisende landet heute auf dem Flugfeld, das amerikanische Soldaten im Krieg angelegt haben.",
+              "hook": "die damals noch neutralen USA",
+              "children": [],
+              "source": {
+                "title": "Militärische Situation Islands – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Milit%C3%A4rische_Situation_Islands"
+              }
+            },
+            {
+              "id": "2026-12-20-2-1-2",
+              "title": "Die Akte „ástandið“",
+              "text": "Was man „ástandið“ nannte, wurde schnell zur Staatsaffäre: 1941 untersuchte eine eigens eingesetzte Kommission die Kontakte zwischen Isländerinnen und Soldaten. Die Polizei listete Hunderte Frauen auf, die Soldaten aber nahm kaum jemand ins Visier. 1942 wurde in Kleppjárnsreykir im Westen der Insel ein Heim eingerichtet, in das junge Mädchen eingewiesen wurden. Hunderte Isländerinnen heirateten dennoch Soldaten und zogen mit ihnen ins Ausland. Bis heute steht das Wort „ástandið“ in Island für diese Zeit.",
+              "hook": "„ástandið“, „der Zustand“",
+              "children": [],
+              "source": {
+                "title": "Ástandið – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/%C3%81standi%C3%B0"
+              }
+            }
+          ],
+          "source": {
+            "title": "Britische Besetzung Islands – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Britische_Besetzung_Islands"
+          }
+        },
+        {
+          "id": "2026-12-20-2-2",
+          "title": "Gefressen ohne neue Kleider",
+          "text": "Neben Büchern gehört an Heiligabend in Island auch Kleidung zu den Geschenken. Wer nichts Neues zum Anziehen bekommt, wird laut Volkssage vom Jólakötturinn gefressen, der Weihnachtskatze. Sie lebt bei der Trollfrau Grýla, der Mutter der dreizehn Jólasveinar, die vor dem Fest einer nach dem anderen aus den Bergen kommen. Berühmt wurde die Katze durch ein Gedicht von Jóhannes úr Kötlum aus dem Jahr 1932. Oft wird die Drohung als Ansporn gedeutet, denn wer im Herbst fleißig Wolle verarbeitete, bekam neue Kleider.",
+          "hook": "an Heiligabend schenkt man sich",
+          "children": [
+            {
+              "id": "2026-12-20-2-2-0",
+              "title": "Verbotene Schreckgestalten",
+              "text": "Die dreizehn Jólasveinar waren ursprünglich keine Gabenbringer. Sie waren diebische Unholde mit Namen wie Skyrgámur, der Skyr-Vielfraß, oder Kertasníkir, der Kerzenschnorrer. Sie galten als so furchterregend, dass ein königlich-dänischer Erlass von 1746 den Isländern verbot, Kinder mit ihnen zu ängstigen. Erst im 20. Jahrhundert wurden sie freundlicher, auch unter dem Einfluss des Weihnachtsmanns. Heute stellen Kinder ab dem 12. Dezember einen Schuh ins Fenster, und wer unartig war, findet darin morgens eine Kartoffel.",
+              "hook": "der dreizehn Jólasveinar",
+              "children": [],
+              "source": {
+                "title": "Jólasveinar – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/J%C3%B3lasveinar"
+              }
+            },
+            {
+              "id": "2026-12-20-2-2-1",
+              "title": "Ein Land ohne Nachnamen",
+              "text": "Jóhannes úr Kötlum hieß eigentlich Jóhannes Bjarni Jónasson. Sein Beiname verweist auf einen Hof in Westisland. Echte Familiennamen sind in Island bis heute die Ausnahme: Man heißt nach Vater oder Mutter, etwa Jónsson oder Jónsdóttir, und seit 2019 dürfen nichtbinäre Menschen die Endung -bur wählen. Neue Vornamen, die noch nicht auf der amtlichen Liste stehen, muss die Mannanafnanefnd genehmigen, ein staatliches Namenskomitee. Weil sich so viele Nachnamen gleichen, ist das isländische Telefonbuch nach Vornamen sortiert.",
+              "hook": "ein Gedicht von Jóhannes úr Kötlum",
+              "children": [],
+              "source": {
+                "title": "Isländischer Personenname – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Isl%C3%A4ndischer_Personenname"
+              }
+            },
+            {
+              "id": "2026-12-20-2-2-2",
+              "title": "Jünger als die Republik",
+              "text": "Wer in Island Wolle verarbeitete, hatte einen besonderen Rohstoff. Das Vlies des Islandschafs besteht aus zwei Schichten: dem langen, wasserabweisenden Tog und dem feinen, wärmenden Þel. Die Rasse stammt von den Tieren der ersten Siedler ab und blieb weitgehend unvermischt, weil Island Tierimporte seit Langem streng beschränkt. Aus der ungesponnenen Wolle, dem Lopi, wird die Lopapeysa mit ihrer runden Musterpasse gestrickt. Der scheinbar uralte Islandpullover kam aber wohl erst in den 1950er-Jahren auf und ist damit jünger als die Republik selbst.",
+              "hook": "fleißig Wolle verarbeitete",
+              "children": [],
+              "source": {
+                "title": "Islandpullover – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Islandpullover"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jólakötturinn – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/J%C3%B3lak%C3%B6tturinn"
+          }
+        }
+      ],
+      "source": {
+        "title": "Icelandic Christmas book flood – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood"
+      }
+    }
+  ]
+}

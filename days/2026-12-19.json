@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T00:37:49.556Z",
+  "topics": [
+    {
+      "id": "2026-12-19-0",
+      "category": "natur",
+      "title": "Der Bombardierkäfer",
+      "text": "Bombardierkäfer wie die Gattung Brachinus wehren sich mit einer chemischen Explosion. In einer Kammer im Hinterleib mischen sie Hydrochinon und Wasserstoffperoxid mit Enzymen. Das Gemisch erhitzt sich auf nahezu 100 Grad und schießt als ätzender, heißer Sprühstoß heraus. Hochgeschwindigkeitsaufnahmen des Insektenforschers Thomas Eisner zeigten, dass der Strahl in Hunderten winziger Pulse pro Sekunde abgefeuert wird. Die bewegliche Hinterleibsspitze zielt dabei sogar über den eigenen Rücken.",
+      "children": [
+        {
+          "id": "2026-12-19-0-0",
+          "title": "Käfergift im Fotolabor",
+          "text": "Hydrochinon, das der Käfer zu ätzendem Benzochinon oxidiert, war lange ein Arbeitstier der Dunkelkammer. Dort gibt es Elektronen an belichtetes Silberbromid ab und verwandelt es in schwarzes, metallisches Silber. Der Brite William Abney beschrieb diese Entwicklerwirkung um 1880. Zusammen mit Metol ergab es die klassischen MQ-Entwickler, darunter Kodaks D-76 von 1927, den es bis heute gibt. In Kosmetika zur Hautaufhellung ist der Stoff in der EU dagegen seit Anfang der 2000er-Jahre verboten.",
+          "hook": "mischen sie Hydrochinon",
+          "children": [
+            {
+              "id": "2026-12-19-0-0-0",
+              "title": "Vom Filmkorn zur Solarzelle",
+              "text": "Das schwarze Silber im Negativ war so begehrt, dass die Fotoindustrie um das Jahr 2000 rund ein Viertel der weltweiten Silbernachfrage verbrauchte. Fotolabore gewannen das Edelmetall deshalb aus verbrauchten Fixierbädern zurück, oft per Elektrolyse. Mit der Digitalkamera brach dieser Markt binnen weniger Jahre ein. Heute gehört die Photovoltaik zu den größten Abnehmern: Feine Silberpasten leiten den Strom aus den Solarzellen ab. Das Metall, das einst Licht festhielt, verwandelt es nun in Elektrizität.",
+              "hook": "schwarzes, metallisches Silber",
+              "children": [],
+              "source": {
+                "title": "Silber – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Silber"
+              }
+            },
+            {
+              "id": "2026-12-19-0-0-1",
+              "title": "Metols Bruder Paracetamol",
+              "text": "Metol, chemisch N-Methyl-p-aminophenol, kam um 1891 auf den Markt und gehört zu einer Familie von Entwicklern rund um das p-Aminophenol. Dessen Entwicklerwirkung hatte der Agfa-Chemiker Momme Andresen erkannt; daraus entstand Rodinal, das bis heute in Varianten verkauft wird. In der Dunkelkammer war Metol dagegen gefürchtet, weil es hartnäckige Hautallergien auslösen kann. Hängt man an p-Aminophenol statt einer Methyl- eine Acetylgruppe, entsteht Paracetamol. Genau so wird das Schmerzmittel bis heute industriell hergestellt.",
+              "hook": "Zusammen mit Metol",
+              "children": [],
+              "source": {
+                "title": "Aminophenole – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Aminophenole"
+              }
+            },
+            {
+              "id": "2026-12-19-0-0-2",
+              "title": "Hydrochinon im Kräutertee",
+              "text": "Wo Hydrochinon in Cremes verboten ist, greifen Hersteller oft zu Arbutin, einem Molekül, das im Kern aus Hydrochinon mit angehängtem Zuckerrest besteht. In der Natur steckt es in den Blättern der Bärentraube, eines niedrigen Heidekrautgewächses. Tee aus diesen Blättern ist ein altes Mittel gegen Blasenentzündungen: Der Körper spaltet das Arbutin, und über den Urin gelangen Hydrochinon-Verbindungen in die Blase, wo sie antibakteriell wirken sollen. Weil dabei Hydrochinon entsteht, empfehlen die Arzneibehörden, den Tee höchstens etwa eine Woche lang zu trinken.",
+              "hook": "In Kosmetika zur Hautaufhellung",
+              "children": [],
+              "source": {
+                "title": "Echte Bärentraube – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Echte_B%C3%A4rentraube"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hydrochinon – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hydrochinon"
+          }
+        },
+        {
+          "id": "2026-12-19-0-1",
+          "title": "Treibstoff mit Tarnnamen",
+          "text": "Wasserstoffperoxid zerfällt nicht nur im Käfer heftig, es trieb auch Maschinen des Zweiten Weltkriegs an. Der Kieler Ingenieur Hellmuth Walter nutzte hochkonzentriertes Peroxid, das an Katalysatoren wie Permanganat schlagartig zu heißem Dampf und Sauerstoff zerfällt. Nach diesem Prinzip liefen auch die Turbopumpen der V2. Im Raketenjäger Me 163 „Komet“ diente Peroxid unter der Bezeichnung T-Stoff als Oxidator. Weil es organisches Material entzünden kann, trugen die Piloten Schutzanzüge aus säurefestem Gewebe.",
+          "hook": "und Wasserstoffperoxid mit Enzymen",
+          "children": [
+            {
+              "id": "2026-12-19-0-1-0",
+              "title": "Das Boot namens Exploder",
+              "text": "Hellmuth Walters Peroxidturbinen sollten vor allem U-Boote antreiben, die getaucht ungewöhnlich schnell fahren konnten. Nach Kriegsende hoben die Briten ein versenktes Walter-Boot und bauten in den 1950ern die Versuchsboote HMS Explorer und Excalibur. Wegen ständiger Brände und Verpuffungen spotteten die Seeleute über „Exploder“ und „Excruciater“. Die Royal Navy setzte bald auf Atomantrieb. In sowjetischen Torpedos lebte der Treibstoff jedoch weiter: Ein Peroxidleck gilt als wahrscheinlichste Ursache für den Untergang der „Kursk“ im Jahr 2000.",
+              "hook": "Der Kieler Ingenieur Hellmuth Walter",
+              "children": [],
+              "source": {
+                "title": "Walter-Antrieb – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Walter-Antrieb"
+              }
+            },
+            {
+              "id": "2026-12-19-0-1-1",
+              "title": "Erstes Foto aus dem All",
+              "text": "Die peroxidgetriebenen Turbopumpen der V2 drückten rund 125 Kilogramm Alkohol und flüssigen Sauerstoff pro Sekunde in die Brennkammer. Am 20. Juni 1944 stieg eine senkrecht gestartete Testrakete bei Peenemünde auf rund 175 Kilometer und gilt als erstes Menschenwerk jenseits der Grenze zum Weltraum. Nach dem Krieg starteten die USA erbeutete V2 in White Sands, New Mexico. Am 24. Oktober 1946 filmte eine Kamera an Bord aus etwa 105 Kilometern Höhe die ersten Bilder der Erde aus dem All. Der Film überstand den Absturz in einer Stahlkassette.",
+              "hook": "die Turbopumpen der V2",
+              "children": [],
+              "source": {
+                "title": "Aggregat 4 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Aggregat_4"
+              }
+            },
+            {
+              "id": "2026-12-19-0-1-2",
+              "title": "1004 km/h, streng geheim",
+              "text": "Der Raketenjäger Me 163 ging auf einen Entwurf von Alexander Lippisch zurück und flog mit einem Walter-Triebwerk. Am 2. Oktober 1941 ließ sich Testpilot Heini Dittmar in einem Prototyp in die Höhe schleppen, zündete die Rakete und erreichte rund 1004 km/h. Damit war er als erster Mensch schneller als 1000 km/h. Nahe der Schallgrenze kippte die Maschine plötzlich nach unten und Dittmar musste das Triebwerk abschalten, um sie abzufangen. Der Rekord blieb Militärgeheimnis. Offiziell galten weiter die 755 km/h, die 1939 ein Messerschmitt-Propellerflugzeug erreicht hatte.",
+              "hook": "Raketenjäger Me 163",
+              "children": [],
+              "source": {
+                "title": "Messerschmitt Me 163 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Messerschmitt_Me_163"
+              }
+            }
+          ],
+          "source": {
+            "title": "T-Stoff – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/T-Stoff"
+          }
+        },
+        {
+          "id": "2026-12-19-0-2",
+          "title": "Ein Berliner in Cornell",
+          "text": "Thomas Eisner, der den Bombardierkäfer filmte, kam 1929 in Berlin zur Welt. Nachdem seine Familie vor den Nationalsozialisten geflohen war, wuchs er in Uruguay auf. An der Cornell University wurde er zu einem Begründer der chemischen Ökologie, die untersucht, wie Lebewesen mit Molekülen kommunizieren und sich verteidigen. Berühmt ist seine Arbeit über den Bärenspinner Utetheisa ornatrix: Die Raupen speichern giftige Pyrrolizidin-Alkaloide aus Crotalaria-Pflanzen. Bei der Paarung übergeben die Männchen einen Teil davon an das Weibchen, das damit seine Eier schützt.",
+          "hook": "des Insektenforschers Thomas Eisner",
+          "children": [
+            {
+              "id": "2026-12-19-0-2-0",
+              "title": "Der Blutbär und das Kraut",
+              "text": "Giftige Pyrrolizidin-Alkaloide stecken nicht nur in tropischen Crotalaria-Arten, sondern auch im heimischen Jakobs-Kreuzkraut, das Pferden und Rindern die Leber schädigen kann. Spezialisiert darauf ist die Raupe des Blutbären, ebenfalls eines Bärenspinners: Sie frisst die Pflanze, lagert das Gift ein und warnt mit gelb-schwarzen Ringeln. In Neuseeland und Nordamerika setzte man den Falter deshalb gezielt gegen das eingeschleppte Kraut ein. Allein konnte er es aber kaum eindämmen, denn die abgefressenen Pflanzen treiben oft einfach wieder aus.",
+              "hook": "giftige Pyrrolizidin-Alkaloide",
+              "children": [],
+              "source": {
+                "title": "Jakobskrautbär – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jakobskrautb%C3%A4r"
+              }
+            },
+            {
+              "id": "2026-12-19-0-2-1",
+              "title": "Die Rassel im Namen",
+              "text": "Crotalaria verdankt ihren Namen dem griechischen krotalon, einer Handklapper: Die reifen Samen rasseln in den trockenen Hülsen, auf Englisch heißt die Pflanze deshalb rattlepod. Dieselbe Wurzel steckt in Crotalus, der Gattung der Klapperschlangen, die Linné 1758 benannte. Deren Rassel besteht aus lose ineinandergreifenden Hornsegmenten, bei jeder Häutung kommt ein neues hinzu. Weil sich Klapperschlangen mehrmals im Jahr häuten und Endglieder abbrechen, verrät die Zahl der Glieder entgegen dem Volksglauben nicht ihr Alter.",
+              "hook": "aus Crotalaria-Pflanzen",
+              "children": [],
+              "source": {
+                "title": "Klapperschlangen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Klapperschlangen"
+              }
+            },
+            {
+              "id": "2026-12-19-0-2-2",
+              "title": "Eine halbe Million Motten",
+              "text": "Wie Lebewesen mit Molekülen kommunizieren, wurde erstmals 1959 chemisch greifbar: Adolf Butenandt isolierte nach rund zwei Jahrzehnten Arbeit den Lockstoff des Seidenspinners, das Bombykol. Dafür verarbeitete sein Team die Duftdrüsen von etwa einer halben Million Weibchen. Im selben Jahr prägten Peter Karlson und Martin Lüscher für solche Signalstoffe das Wort Pheromon. Den Chemie-Nobelpreis hatte Butenandt schon 1939 für seine Forschung zu Sexualhormonen erhalten, musste ihn auf Druck des NS-Regimes aber ablehnen und konnte ihn erst nach dem Krieg entgegennehmen.",
+              "hook": "wie Lebewesen mit Molekülen kommunizieren",
+              "children": [],
+              "source": {
+                "title": "Insektenpheromone – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Insektenpheromone"
+              }
+            }
+          ],
+          "source": {
+            "title": "Tom Eisner, 'father of chemical ecology' and renowned Cornell biologist, dies at 81 – Cornell Chronicle",
+            "url": "https://news.cornell.edu/stories/2011/03/tom-eisner-father-chemical-ecology-dies-81"
+          }
+        }
+      ],
+      "source": {
+        "title": "Bombardierkäfer – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Bombardierk%C3%A4fer"
+      }
+    },
+    {
+      "id": "2026-12-19-1",
+      "category": "geschichte",
+      "title": "Apollo 17",
+      "text": "Apollo 17 war die bislang letzte bemannte Mondlandung. Am 19. Dezember 1972 wasserte die Kapsel im Pazifik. An Bord war Harrison Schmitt, der einzige ausgebildete Geologe, der je den Mond betreten hat. Mit Eugene Cernan erkundete er drei Tage lang das Taurus-Littrow-Tal im Mondauto und stieß dabei auf überraschend orangefarbenen Boden. Auf dem Hinflug entstand das berühmte Foto „Blue Marble“ der voll beleuchteten Erde. Cernan verließ als letzter Mensch die Mondoberfläche.",
+      "children": [
+        {
+          "id": "2026-12-19-1-0",
+          "title": "Feuerfontänen auf dem Mond",
+          "text": "Der orangefarbene Boden, den Schmitt am Rand des kleinen Kraters Shorty entdeckte, besteht aus winzigen Glaskügelchen. Sie entstanden vor rund 3,6 Milliarden Jahren, als vulkanische Feuerfontänen geschmolzenes, titanreiches Gestein in den Himmel des Mondes schleuderten, wo es zu Glastropfen erstarrte. Die Probe mit der Nummer 74220 wurde Jahrzehnte später berühmt: 2008 wiesen Forschende darin Spuren von Wasser nach und stellten damit die Vorstellung vom völlig trockenen Mond infrage.",
+          "hook": "überraschend orangefarbenen Boden",
+          "children": [
+            {
+              "id": "2026-12-19-1-0-0",
+              "title": "Peles Haar",
+              "text": "Auch auf der Erde schleudern vulkanische Feuerfontänen Lava hoch, die zu Glastropfen erstarrt. Auf Hawaii heißen sie nach der Vulkangöttin Pele „Peles Tränen“. Zieht der Wind die flüssige Lava in die Länge, entstehen statt Tropfen goldglänzende Glasfäden, oft dünner als ein Menschenhaar: „Peles Haar“. In Island kennt man dasselbe Phänomen unter einem weniger freundlichen Namen: nornahár, Hexenhaar.",
+              "hook": "vulkanische Feuerfontänen",
+              "children": [],
+              "source": {
+                "title": "Pele-Haar – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pele-Haar"
+              }
+            },
+            {
+              "id": "2026-12-19-1-0-1",
+              "title": "Taufpate Titan",
+              "text": "Titan, das Element im Mondglas, entdeckte 1791 ein Landpfarrer: William Gregor fand es im schwarzen Sand eines Bachs in Cornwall. Einige Jahre später stieß der Berliner Chemiker Martin Heinrich Klaproth unabhängig darauf und taufte es nach den Titanen der griechischen Mythologie. Schon 1789 hatte er ein anderes Element nach dem kurz zuvor entdeckten Planeten Uranus benannt. Das passt: In der Mythologie sind die Titanen die Kinder des Uranos.",
+              "hook": "titanreiches Gestein",
+              "children": [],
+              "source": {
+                "title": "Titan (Element) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Titan_(Element)"
+              }
+            },
+            {
+              "id": "2026-12-19-1-0-2",
+              "title": "Kälter als Pluto",
+              "text": "Ein Jahr nach den Spuren von Wasser im Mondglas folgte der Nachweis mit roher Gewalt: Im Oktober 2009 ließ die NASA-Mission LCROSS eine ausgebrannte Raketenstufe in den Krater Cabeus nahe dem Mondsüdpol stürzen. In der aufgewirbelten Wolke registrierte eine nachfolgende Sonde Wassereis. Es überdauert dort, weil manche Kraterböden nie Sonnenlicht abbekommen. Die Sonde LRO maß dort rund minus 240 Grad Celsius, kälter als auf der Oberfläche von Pluto.",
+              "hook": "Spuren von Wasser nach",
+              "children": [],
+              "source": {
+                "title": "Lunar Crater Observation and Sensing Satellite – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lunar_Crater_Observation_and_Sensing_Satellite"
+              }
+            }
+          ],
+          "source": {
+            "title": "Orange Soil – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Orange_Soil"
+          }
+        },
+        {
+          "id": "2026-12-19-1-1",
+          "title": "Die Erde stand Kopf",
+          "text": "Das Foto „Blue Marble“ entstand am 7. Dezember 1972 aus rund 29.000 Kilometern Entfernung mit einer Hasselblad-Kamera und trägt die Katalognummer AS17-148-22727. Im Original lag der Südpol oben, erst für die Veröffentlichung wurde es in die gewohnte Ausrichtung gedreht. Weil kurz vor der Sonnenwende die Südhalbkugel im Licht lag, zeigt es erstmals die antarktische Eiskappe. Wer genau abdrückte, ist nicht sicher belegt, NASA schreibt das Bild der ganzen Crew zu.",
+          "hook": "das berühmte Foto „Blue Marble“",
+          "children": [
+            {
+              "id": "2026-12-19-1-1-0",
+              "title": "Kameras, die nie heimkamen",
+              "text": "Die Hasselblad-Kamera der Apollo-Crew stammte von einer Firma, deren Aufstieg im Zweiten Weltkrieg begann. 1940 legte die schwedische Luftwaffe Victor Hasselblad eine deutsche Luftbildkamera aus einem abgestürzten Flugzeug vor und bat um einen Nachbau. Daraus entstand die HK7. 1962 nahm Wally Schirra eine in Houston gekaufte Hasselblad mit ins All. Bei den späteren Mondlandungen zählte auf dem Rückflug jedes Kilo, deshalb kamen nur die Filmmagazine zurück: Rund ein Dutzend Kameragehäuse liegen bis heute auf dem Mond.",
+              "hook": "mit einer Hasselblad-Kamera",
+              "children": [],
+              "source": {
+                "title": "Hasselblad in space – Hasselblad",
+                "url": "https://www.hasselblad.com/about/history/hasselblad-in-space/"
+              }
+            },
+            {
+              "id": "2026-12-19-1-1-1",
+              "title": "Der See unter dem Eis",
+              "text": "Unter der antarktischen Eiskappe, die das Foto erstmals zeigte, verbirgt sich einer der seltsamsten Seen der Erde. Der Wostoksee liegt rund vier Kilometer unter dem Eis, ist etwa 250 Kilometer lang und vermutlich seit Millionen von Jahren von der Außenwelt abgeschnitten. 2012 erreichte ein russisches Bohrteam erstmals sein Wasser. Endgültig bestätigt wurde der See 1996 mit Hilfe des Satelliten ERS-1, also wieder aus dem All: Über dem See ist die Eisoberfläche auffällig flach.",
+              "hook": "die antarktische Eiskappe",
+              "children": [],
+              "source": {
+                "title": "Wostoksee – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wostoksee"
+              }
+            },
+            {
+              "id": "2026-12-19-1-1-2",
+              "title": "Als Süden oben war",
+              "text": "Dass der Südpol oben lag, wirkt nur deshalb falsch, weil sich Karten mit Norden oben erst in der Neuzeit durchgesetzt haben. Der arabische Geograf al-Idrisi zeichnete 1154 für König Roger II. von Sizilien eine Weltkarte, auf der Süden oben lag. Viele christliche Weltkarten des Mittelalters setzten dagegen den Osten mit dem Paradies an die Spitze. Daran erinnert bis heute ein Alltagswort: Sich „orientieren“ hieß ursprünglich, die Karte nach Osten, zum Orient, auszurichten.",
+              "hook": "lag der Südpol oben",
+              "children": [],
+              "source": {
+                "title": "Gesüdete Karte – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ges%C3%BCdete_Karte"
+              }
+            }
+          ],
+          "source": {
+            "title": "Blue Marble – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Blue_Marble"
+          }
+        },
+        {
+          "id": "2026-12-19-1-2",
+          "title": "Reparatur mit Landkarten",
+          "text": "Das Mondauto, offiziell Lunar Roving Vehicle, baute Boeing; seine Räder bestanden statt aus Gummi aus einem Geflecht verzinkter Stahldrähte. Bei Apollo 17 riss Cernan versehentlich die Verlängerung eines hinteren Kotflügels ab, und ohne sie hüllte aufgewirbelter Mondstaub Fahrer und Geräte ein. Die Lösung entwickelte die Bodenkontrolle: vier laminierte Landkarten, mit Klebeband verbunden und mit Lampenklemmen befestigt. Der Karten-Kotflügel kam zur Erde zurück und liegt heute im Smithsonian, die drei benutzten Mondautos stehen bis heute auf dem Mond.",
+          "hook": "im Mondauto",
+          "children": [
+            {
+              "id": "2026-12-19-1-2-0",
+              "title": "Reifen mit Gedächtnis",
+              "text": "Die Idee der Drahtgeflecht-Räder griff die NASA Jahrzehnte später wieder auf, diesmal für Rover-Reifen aus der Nickel-Titan-Legierung Nitinol. Der Name verrät, woher sie stammt: Nickel, Titan und Naval Ordnance Laboratory. Dort entwickelte William Buehler das Material um 1960. Nitinol hat ein Formgedächtnis und ist superelastisch: Es lässt sich stark verbiegen und springt danach ohne Delle in seine Form zurück. Diese Eigenschaft kennen viele aus dem Alltag, denn zahlreiche Zahnspangendrähte bestehen aus genau diesem Metall.",
+              "hook": "Geflecht verzinkter Stahldrähte",
+              "children": [],
+              "source": {
+                "title": "Nitinol – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nitinol"
+              }
+            },
+            {
+              "id": "2026-12-19-1-2-1",
+              "title": "Der Mond riecht nach Pulver",
+              "text": "Mondstaub ist weit tückischer als Staub auf der Erde. Ohne Wind und Wasser schleifen sich seine Körnchen nie ab, sie bleiben scharfkantig wie Glassplitter und haften durch elektrostatische Aufladung an allem. In der Mondfähre klebte er an den Anzügen, und mehrere Apollo-Crews beschrieben seinen Geruch übereinstimmend: wie abgebranntes Schießpulver. Woher der Geruch kam, ist bis heute nicht geklärt, denn die Proben auf der Erde riechen nach nichts.",
+              "hook": "aufgewirbelter Mondstaub",
+              "children": [],
+              "source": {
+                "title": "Der Duft des Mondes – wissenschaft.de",
+                "url": "https://wissenschaft.de/artikel/der-duft-des-mondes"
+              }
+            },
+            {
+              "id": "2026-12-19-1-2-2",
+              "title": "Ein Brief an Roosevelt",
+              "text": "Das Klebeband, mit dem die Karten zusammengehalten wurden, war graues Gewebeband, und seine Geschichte beginnt im Zweiten Weltkrieg. Vesta Stoudt verpackte in einer Fabrik in Illinois Munitionskisten und sah, wie mühsam sich deren Papierverschlüsse öffnen ließen. 1943 schrieb sie an Präsident Franklin D. Roosevelt und schlug ein wasserfestes Gewebeband vor. Johnson & Johnson stellte es daraufhin her. Bei Apollo 13 hatte dasselbe Band 1970 schon einmal geholfen, Astronauten zu retten: Es hielt den improvisierten Kohlendioxidfilter zusammen.",
+              "hook": "mit Klebeband verbunden",
+              "children": [],
+              "source": {
+                "title": "Vesta Stoudt – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Vesta_Stoudt"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mondauto – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Mondauto"
+          }
+        }
+      ],
+      "source": {
+        "title": "Apollo 17 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Apollo_17"
+      }
+    },
+    {
+      "id": "2026-12-19-2",
+      "category": "orte",
+      "title": "Oimjakon",
+      "text": "Das Dorf Oimjakon in Jakutien gilt als kältester dauerhaft bewohnter Ort der Erde. 1933 sollen dort minus 67,7 Grad gemessen worden sein. Das Städtchen Werchojansk beansprucht allerdings einen fast gleich tiefen Rekord. Im Winter lassen die einige Hundert Einwohner ihre Automotoren oft durchlaufen, weil sie sonst nicht wieder anspringen. Erreichbar ist der Ort über die Kolyma-Trasse, die „Straße der Knochen“. Gebaut haben sie Häftlinge des Gulag.",
+      "children": [
+        {
+          "id": "2026-12-19-2-0",
+          "title": "Werchojansks Hitzerekord",
+          "text": "Werchojansk, Oimjakons Rivale um den Kälterekord, hält auch einen Rekord für Hitze: Am 20. Juni 2020 wurden dort 38 Grad gemessen. Die Weltorganisation für Meteorologie erkannte den Wert 2021 als höchste bekannte Temperatur nördlich des Polarkreises an. Damit liegen zwischen dem tiefsten und dem höchsten Messwert des Ortes mehr als 100 Grad. In der Zarenzeit war das abgelegene Werchojansk ein Verbannungsort, unter anderem für polnische Aufständische und russische Revolutionäre.",
+          "hook": "Das Städtchen Werchojansk",
+          "children": [
+            {
+              "id": "2026-12-19-2-0-0",
+              "title": "Vom Häftling zum Gebirge",
+              "text": "Zu den polnischen Aufständischen, die das Zarenreich nach dem Januaraufstand von 1863 nach Sibirien verbannte, gehörte der junge Jan Czerski. Ohne Studium arbeitete er sich zum angesehenen Geologen und Paläontologen hoch und erforschte unter anderem die Ufer des Baikalsees. 1892 starb er krank während einer Expedition an der Kolyma. Seine Frau Mawra führte die Reise mit dem gemeinsamen Sohn zu Ende. Heute trägt eines der großen Gebirge Nordostsibiriens den Namen des einstigen Verbannten: das Tscherskigebirge.",
+              "hook": "polnische Aufständische",
+              "children": [],
+              "source": {
+                "title": "Iwan Dementjewitsch Tscherski – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iwan_Dementjewitsch_Tscherski"
+              }
+            },
+            {
+              "id": "2026-12-19-2-0-1",
+              "title": "Der Rekord, der fiel",
+              "text": "Die Weltorganisation für Meteorologie erkennt nicht nur Rekorde an, sie kann sie auch wieder streichen. Genau das geschah 2012 mit den 58 Grad, die 1922 im libyschen El Azizia gemessen worden sein sollen und 90 Jahre als Welthitzerekord galten. Eine Expertenkommission fand einen unerfahrenen Beobachter, ein ungeeignetes Instrument und vermutlich einen Ablesefehler. Seitdem führt wieder das Death Valley mit 56,7 Grad von 1913, ein Wert, den manche Fachleute ebenfalls bezweifeln.",
+              "hook": "Die Weltorganisation für Meteorologie erkannte",
+              "children": [],
+              "source": {
+                "title": "Highest temperature recorded on Earth – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+              }
+            },
+            {
+              "id": "2026-12-19-2-0-2",
+              "title": "Die wandernde Linie",
+              "text": "Wo genau „nördlich des Polarkreises“ beginnt, ändert sich ständig, denn die Neigung der Erdachse schwankt in einem Zyklus von rund 41.000 Jahren. Derzeit wandert der Polarkreis deshalb jedes Jahr etwa 14 Meter nach Norden. Auf der isländischen Insel Grímsey, die er durchquert, steht seit 2017 eine Betonkugel von rund drei Metern Durchmesser namens Orbis et Globus. Sie soll der Linie nachrücken. Um die Mitte dieses Jahrhunderts dürfte der Polarkreis die Insel allerdings ganz verlassen und aufs offene Meer hinauswandern.",
+              "hook": "nördlich des Polarkreises",
+              "children": [],
+              "source": {
+                "title": "Arctic Circle – Akureyri (Grímsey)",
+                "url": "https://www.akureyri.is/grimsey-en/arctic-circle"
+              }
+            }
+          ],
+          "source": {
+            "title": "Werchojansk – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Werchojansk"
+          }
+        },
+        {
+          "id": "2026-12-19-2-1",
+          "title": "Wenn Diesel zu Wachs wird",
+          "text": "Dass Motoren bei großer Kälte nicht anspringen, liegt beim Diesel vor allem am Paraffin: Es kristallisiert aus und verstopft den Kraftstofffilter. Gemessen wird das mit dem CFPP-Wert, dem „Cold Filter Plugging Point“. In Deutschland muss Diesel vom 16. November bis Ende Februar bis minus 20 Grad filtrierbar bleiben. Die europäische Norm EN 590 kennt zusätzlich arktische Klassen bis etwa minus 44 Grad. Für einen Winter in Jakutien reicht selbst das oft nicht.",
+          "hook": "ihre Automotoren oft durchlaufen",
+          "children": [
+            {
+              "id": "2026-12-19-2-1-0",
+              "title": "Rudolf Diesels letzte Fahrt",
+              "text": "Der Kraftstoff trägt den Namen seines Erfinders Rudolf Diesel, der seinen Motor in den 1890er-Jahren entwickelte. Auf der Weltausstellung 1900 in Paris lief ein Dieselmotor sogar mit Erdnussöl. Im September 1913 verschwand Diesel bei der Überfahrt von Antwerpen nach Harwich vom Dampfer „Dresden“. Rund zehn Tage später fanden niederländische Seeleute eine stark verweste Leiche im Meer. Diesels Sohn erkannte nur die geborgenen persönlichen Gegenstände wieder. Die meisten Historiker vermuten Suizid aus Geldnot, doch Verschwörungstheorien halten sich bis heute.",
+              "hook": "liegt beim Diesel",
+              "children": [],
+              "source": {
+                "title": "Rudolf Diesel – Lemelson-MIT",
+                "url": "https://lemelson.mit.edu/resources/rudolf-diesel"
+              }
+            },
+            {
+              "id": "2026-12-19-2-1-1",
+              "title": "Vom Paraffin zur Od-Kraft",
+              "text": "Entdeckt hat das Paraffin um 1830 der Chemiker Karl von Reichenbach, der es aus Holzteer gewann. Der Name kommt vom lateinischen „parum affinis“, „wenig verwandt“, weil der Stoff kaum mit anderen reagiert. Später widmete sich Reichenbach dem „Od“, einer angeblichen Lebenskraft. Besonders empfindsame Menschen sollten sie in völliger Dunkelheit als Leuchten an Magneten und Kristallen sehen können. Nachgewiesen wurde das Od nie, heute gilt es als Paradebeispiel für Pseudowissenschaft.",
+              "hook": "am Paraffin",
+              "children": [],
+              "source": {
+                "title": "Karl von Reichenbach – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Karl_von_Reichenbach"
+              }
+            },
+            {
+              "id": "2026-12-19-2-1-2",
+              "title": "Das Geheimnis von DIN A4",
+              "text": "In Deutschland heißt die Norm DIN EN 590, denn das Deutsche Institut für Normung übernimmt europäische Normen in sein eigenes Regelwerk. Seine bekannteste Norm ist DIN 476 von 1922, die das A4-Format festlegte. Jedes Blatt hat das Seitenverhältnis 1 zu Wurzel 2, sodass ein halbierter Bogen dieselbe Form behält, und A0 ist auf eine Fläche von einem Quadratmeter ausgelegt. Ausgearbeitet hat das System Walter Porstmann. Die Idee ist aber älter: Schon 1786 lobte der Physiker Georg Christoph Lichtenberg dieses Seitenverhältnis in einem Brief.",
+              "hook": "Die europäische Norm EN 590",
+              "children": [],
+              "source": {
+                "title": "Papierformat – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Papierformat"
+              }
+            }
+          ],
+          "source": {
+            "title": "Filtrierbarkeitsgrenze – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Filtrierbarkeitsgrenze"
+          }
+        },
+        {
+          "id": "2026-12-19-2-2",
+          "title": "Schalamows Kolyma",
+          "text": "Einer dieser Häftlinge war der Schriftsteller Warlam Schalamow, der von 1937 bis 1951 in den Lagern an der Kolyma saß, lange davon in Goldminen. Überlebt hat er unter anderem, weil er eine Ausbildung zum Feldscher machen konnte, einer Art Hilfsarzt, und danach im Lagerkrankenhaus arbeitete. Seine „Erzählungen aus Kolyma“ erschienen zuerst im Westen. In der Sowjetunion durften sie erst Ende der 1980er-Jahre gedruckt werden, Jahre nach Schalamows Tod im Jahr 1982.",
+          "hook": "Häftlinge des Gulag",
+          "children": [
+            {
+              "id": "2026-12-19-2-2-0",
+              "title": "Vom Bartscherer zum Arzt",
+              "text": "Das Wort Feldscher stammt aus dem Deutschen: Feldscherer hießen im 16. und 17. Jahrhundert die Wundärzte der Heere, die ursprünglich auch Bart und Haar schoren. Peter der Große holte sie nach Russland, wo der Beruf bis heute existiert. Auf dem Land versorgen Feldscher-Hebammen-Stationen viele Dörfer ohne eigenen Arzt. In Westeuropa verschwanden die Barbier-Chirurgen dagegen. Geblieben ist ihr Symbol: Den rot-weiß gestreiften Barbierpfahl deutet man meist als Erinnerung an ihre Aderlässe und Verbände.",
+              "hook": "Ausbildung zum Feldscher",
+              "children": [],
+              "source": {
+                "title": "Feldscher – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Feldscher"
+              }
+            },
+            {
+              "id": "2026-12-19-2-2-1",
+              "title": "Wallace im Potemkin-Lager",
+              "text": "Die Goldminen gehörten zum Trust Dalstroi, der ab 1931 praktisch die gesamte Kolyma-Region verwaltete. Seine wichtigsten Arbeitskräfte waren Häftlinge. Auch die Hauptstadt Magadan wurde in den 1930er-Jahren größtenteils von Gefangenen errichtet. 1944 besuchte US-Vizepräsident Henry Wallace die Gegend. Für ihn baute man Wachtürme ab und ließ Lagerpersonal als Bergleute auftreten. Wallace lobte die Arbeiter danach als kräftige Freiwillige.",
+              "hook": "lange davon in Goldminen",
+              "children": [],
+              "source": {
+                "title": "Dalstroi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Dalstroi"
+              }
+            },
+            {
+              "id": "2026-12-19-2-2-2",
+              "title": "Schiwago und die CIA",
+              "text": "Den Umweg über den Westen nahm auch Boris Pasternaks „Doktor Schiwago“. Schalamow hatte Pasternak nach seiner Lagerhaft noch aus Jakutien seine Gedichte geschickt. Der Roman erschien 1957 zuerst in Italien beim Verleger Giangiacomo Feltrinelli, in der Sowjetunion erst 1988. Laut Akten, die 2014 freigegeben wurden, ließ die CIA eine russischsprachige Ausgabe drucken. Exemplare davon wurden 1958 auf der Weltausstellung in Brüssel an sowjetische Besucher verteilt, kurz bevor Pasternak der Nobelpreis zugesprochen wurde, den er unter Druck ablehnte.",
+              "hook": "erschienen zuerst im Westen",
+              "children": [],
+              "source": {
+                "title": "Doktor Schiwago (Roman) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Doktor_Schiwago_(Roman)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Warlam Tichonowitsch Schalamow – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Warlam_Tichonowitsch_Schalamow"
+          }
+        }
+      ],
+      "source": {
+        "title": "Oimjakon – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Oimjakon"
+      }
+    }
+  ]
+}
