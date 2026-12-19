@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-19T00:38:17.236Z",
+  "topics": [
+    {
+      "id": "2026-12-21-0",
+      "category": "technik",
+      "title": "Der Schachtürke",
+      "text": "1770 führte Wolfgang von Kempelen am Wiener Hof von Maria Theresia einen Automaten vor: eine Puppe in türkischem Gewand, die scheinbar selbstständig Schach spielte und fast immer gewann. In Wahrheit saß im Kasten ein versteckter Spieler, der die Figuren über Magnete verfolgte. Später tourte Johann Nepomuk Mälzel, bekannt durch das Metronom, mit dem Türken durch Europa und Amerika, Edgar Allan Poe versuchte 1836, den Trick zu entlarven. 1854 verbrannte die Maschine in Philadelphia. Amazon benannte seine Plattform Mechanical Turk nach ihr.",
+      "children": [
+        {
+          "id": "2026-12-21-0-0",
+          "title": "Das geborgte Metronom",
+          "text": "Das Metronom, das Mälzel berühmt machte, stammte im Kern gar nicht von ihm: Den Doppelpendel-Mechanismus hatte um 1814 der Amsterdamer Mechaniker Dietrich Nikolaus Winkel gebaut. Mälzel ließ sich 1815 ein verbessertes Modell patentieren, eine niederländische Kommission erkannte Winkel später als eigentlichen Erfinder an. Trotzdem steht das Kürzel „M. M.“ in Partituren bis heute für „Mälzels Metronom“. Beethoven nutzte es früh, doch seine teils extrem schnellen Tempoangaben sind bis heute umstritten.",
+          "hook": "bekannt durch das Metronom",
+          "children": [
+            {
+              "id": "2026-12-21-0-0-0",
+              "title": "Die Orgel, die komponiert",
+              "text": "1821 baute Dietrich Nikolaus Winkel das Componium, eine mechanische Orgel, die Variationen über ein Thema selbst zusammensetzte. Zwei Walzen spielten abwechselnd kurze Abschnitte, ein Zufallsmechanismus entschied, welche Variante als Nächstes erklang. Gutachter des Pariser Institut de France prüften 1824, dass kein versteckter Mensch mitspielte. Das Componium steht heute im Brüsseler Musikinstrumentenmuseum: ein Zufallskomponist, gebaut rund 130 Jahre vor der ersten Computermusik.",
+              "hook": "Amsterdamer Mechaniker Dietrich Nikolaus Winkel",
+              "children": [],
+              "source": {
+                "title": "Componium – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Componium"
+              }
+            },
+            {
+              "id": "2026-12-21-0-0-1",
+              "title": "Beethovens Schlachtmaschine",
+              "text": "Beethoven kannte Mälzel schon vor dem Metronom: 1813 schrieb er für dessen Panharmonicon, ein mechanisches Orchester voller Militärinstrumente, das Schlachtstück „Wellingtons Sieg“. Die Orchesterfassung wurde im Dezember 1813 in Wien zusammen mit der Siebten Sinfonie uraufgeführt und zu einem seiner größten Publikumserfolge. Als Mälzel das Werk eigenmächtig in München aufführte, verklagte Beethoven ihn. Kurios: Derselbe Mälzel hatte dem ertaubenden Komponisten Hörrohre gebaut, die heute im Beethoven-Haus Bonn liegen.",
+              "hook": "Beethoven nutzte es früh",
+              "children": [],
+              "source": {
+                "title": "Wellingtons Sieg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wellingtons_Sieg"
+              }
+            },
+            {
+              "id": "2026-12-21-0-0-2",
+              "title": "An der falschen Kante",
+              "text": "Beethovens oft halsbrecherische Tempoangaben wurden lange mit einem defekten Metronom erklärt. 2020 schlugen die Datenwissenschaftler Almudena Martín-Castro und Iñaki Ucar in der Fachzeitschrift PLOS ONE eine schlichtere Lösung vor. Sie werteten Dutzende Aufnahmen seiner Sinfonien aus: Dirigenten spielen im Schnitt deutlich langsamer als notiert. Die Abweichung passt auffallend gut zu einem simplen Ablesefehler. Jemand könnte die Skala unter statt über dem Schiebegewicht abgelesen haben.",
+              "hook": "teils extrem schnellen Tempoangaben",
+              "children": [],
+              "source": {
+                "title": "Conductors' tempo choices shed light over Beethoven's metronome – PLOS ONE (PMC)",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743971/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Johann Nepomuk Mälzel – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Johann_Nepomuk_M%C3%A4lzel"
+          }
+        },
+        {
+          "id": "2026-12-21-0-1",
+          "title": "Poe knackt Geheimschriften",
+          "text": "Poes Versuch, den Schachtürken zu entlarven, zeigte schon seine Lust am Entschlüsseln. 1839 forderte er die Leser von „Alexander's Weekly Messenger“ auf, ihm Geheimschriften zu schicken, und behauptete, jede zu knacken. 1843 machte er in „Der Goldkäfer“ eine Buchstabenchiffre zum Kern der Handlung. Zwei Chiffren eines gewissen W. B. Tyler aus dem Jahr 1841 blieben lange ungelöst. Die zweite knackte erst im Jahr 2000 der Softwareentwickler Gil Broza.",
+          "hook": "Edgar Allan Poe versuchte 1836",
+          "children": [
+            {
+              "id": "2026-12-21-0-1-0",
+              "title": "Der unknackbare Code",
+              "text": "Poes Behauptung, er könne jede Geheimschrift knacken, ist inzwischen mathematisch widerlegt. In den 1940er-Jahren bewies Claude Shannon, dass das One-Time-Pad nicht zu brechen ist. Das gilt allerdings nur, wenn der Schlüssel zufällig ist, so lang wie die Nachricht und nur ein einziges Mal benutzt wird. Genau an der letzten Bedingung scheiterte die Sowjetunion, die im Krieg Schlüsselseiten doppelt verwendete. US-Entschlüssler nutzten das im Projekt Venona und enttarnten so unter anderem den Atomspion Klaus Fuchs.",
+              "hook": "behauptete, jede zu knacken",
+              "children": [],
+              "source": {
+                "title": "One-Time-Pad – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/One-Time-Pad"
+              }
+            },
+            {
+              "id": "2026-12-21-0-1-1",
+              "title": "Codeknacken in Bagdad",
+              "text": "Der Held im „Goldkäfer“ knackt die Buchstabenchiffre, indem er zählt, welches Zeichen am häufigsten vorkommt. Dieser Trick ist rund tausend Jahre älter als Poe. Im 9. Jahrhundert beschrieb der Gelehrte al-Kindi in Bagdad diese Häufigkeitsanalyse: Man zählt die Zeichen eines Geheimtexts und vergleicht sie mit einem gewöhnlichen Text in derselben Sprache. Seine Abhandlung galt lange als verschollen. Erst in den 1980er-Jahren tauchte die älteste bekannte Anleitung zum Codeknacken in einem Istanbuler Archiv wieder auf.",
+              "hook": "eine Buchstabenchiffre zum Kern der Handlung",
+              "children": [],
+              "source": {
+                "title": "Al-Kindī – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Al-Kind%C4%AB"
+              }
+            },
+            {
+              "id": "2026-12-21-0-1-2",
+              "title": "Friedmans Grabstein",
+              "text": "Als Junge verschlang William F. Friedman „Der Goldkäfer“, und später wurde er zum einflussreichsten Codebrecher der USA. Von ihm stammt der Begriff „Kryptoanalyse“, und 1940 knackte ein Team unter seiner Leitung die japanische Diplomatenchiffre „Purple“. Auf dem Grabstein in Arlington, den er sich mit seiner Frau Elizebeth teilt, steht „Knowledge is power“. Erst Jahrzehnte später fiel auf, dass die Buchstaben in zwei Schriftvarianten gesetzt sind. Liest man sie nach Francis Bacons Methode, ergeben sie seine Initialen.",
+              "hook": "„Der Goldkäfer“",
+              "children": [],
+              "source": {
+                "title": "William Friedman – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/William_Friedman"
+              }
+            }
+          ],
+          "source": {
+            "title": "A Cipher from Poe Solved – Scientific American",
+            "url": "https://www.scientificamerican.com/article/a-cipher-from-poe-solved/"
+          }
+        },
+        {
+          "id": "2026-12-21-0-2",
+          "title": "Menschen im Algorithmus",
+          "text": "Wie beim Türken steckte auch hinter Amazons Mechanical Turk, gestartet 2005, menschliche Arbeit, wo man eine Maschine vermutete. Bis Amazon die Plattform im September 2026 schloss, galt: Menschen erledigen dort Kleinstaufgaben, oft für wenige Cent. Jeff Bezos nannte das „artificial artificial intelligence“. Ab 2007 ließ die Informatikerin Fei-Fei Li dort Millionen Fotos beschriften, so entstand der Datensatz ImageNet mit rund 14 Millionen Bildern. Mit ihm gelang 2012 dem neuronalen Netz AlexNet ein Durchbruch, der den KI-Boom mit auslöste.",
+          "hook": "Amazon benannte seine Plattform Mechanical Turk",
+          "children": [
+            {
+              "id": "2026-12-21-0-2-0",
+              "title": "Gamer-Chips als KI-Motor",
+              "text": "Trainiert wurde AlexNet nicht auf einem Supercomputer, sondern auf zwei Nvidia-Grafikkarten vom Typ GeForce GTX 580, die eigentlich für Videospiele gebaut waren. Ihre Stärke, Tausende einfache Rechnungen gleichzeitig auszuführen, passte perfekt zu neuronalen Netzen. Nvidia, das Jensen Huang und zwei Mitgründer 1993 in einem Denny's-Diner in San Jose planten, stieg damit zu einem der wertvollsten Unternehmen der Welt auf. In genau diesem Schnellrestaurant erinnert heute eine Plakette an die Nische, in der alles begann.",
+              "hook": "dem neuronalen Netz AlexNet",
+              "children": [],
+              "source": {
+                "title": "Nvidia-GeForce-500-Serie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nvidia-GeForce-500-Serie"
+              }
+            },
+            {
+              "id": "2026-12-21-0-2-1",
+              "title": "Die magische Zahl Sieben",
+              "text": "Die Ordnung hinter ImageNet stammt aus WordNet, einer Datenbank, in der der Psychologe George A. Miller ab 1985 in Princeton englische Wörter nach ihrer Bedeutung vernetzte. Fei-Fei Li übernahm diese Begriffshierarchie und suchte zu jedem Knoten passende Fotos, am Ende für über 20.000 Kategorien. Berühmt war Miller aber schon seit 1956: Sein Aufsatz „The Magical Number Seven, Plus or Minus Two“ legte nahe, dass das Kurzzeitgedächtnis etwa sieben Einheiten fasst. Neuere Forschung setzt die Grenze sogar noch niedriger an, eher bei rund vier.",
+              "hook": "der Datensatz ImageNet",
+              "children": [],
+              "source": {
+                "title": "George A. Miller – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/George_A._Miller"
+              }
+            },
+            {
+              "id": "2026-12-21-0-2-2",
+              "title": "Captchas als Gratisarbeit",
+              "text": "Was auf Mechanical Turk bezahlt wurde, ließ der Informatiker Luis von Ahn Millionen Menschen unbemerkt gratis erledigen. Sein reCAPTCHA von 2007 zeigte neben einem Prüfwort ein Wort aus eingescannten Büchern, das Texterkennungsprogramme nicht entziffern konnten. Jede Eingabe half so beim Digitalisieren, etwa des Archivs der New York Times, und 2009 kaufte Google das System. Danach gründete von Ahn Duolingo, das anfangs nach demselben Prinzip lief: Die Lernenden übersetzten echte Webtexte, und das Unternehmen verkaufte die Übersetzungen.",
+              "hook": "Menschen erledigen dort Kleinstaufgaben",
+              "children": [],
+              "source": {
+                "title": "ReCAPTCHA – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/ReCAPTCHA"
+              }
+            }
+          ],
+          "source": {
+            "title": "Amazon Mechanical Turk – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk"
+          }
+        }
+      ],
+      "source": {
+        "title": "Schachtürke – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Schacht%C3%BCrke"
+      }
+    },
+    {
+      "id": "2026-12-21-1",
+      "category": "wissenschaft",
+      "title": "Apollo 8",
+      "text": "Am 21. Dezember 1968 starteten Frank Borman, Jim Lovell und Bill Anders auf der ersten bemannten Saturn V. Damit verließen zum ersten Mal Menschen die Erdumlaufbahn. An Heiligabend umkreisten sie den Mond zehnmal, und Anders fotografierte dabei die über dem Mondhorizont aufgehende Erde, das berühmte Bild „Earthrise“. Bei einer Fernsehübertragung, die Hunderte Millionen Menschen sahen, lasen die drei aus der Schöpfungsgeschichte vor.",
+      "children": [
+        {
+          "id": "2026-12-21-1-0",
+          "title": "Triebwerke vom Meeresgrund",
+          "text": "Die Saturn V, mit der Apollo 8 startete, hatte in ihrer ersten Stufe fünf F-1-Triebwerke. Bis heute sind sie die stärksten Raketenmotoren mit nur einer Brennkammer, die je geflogen sind. Nach rund zweieinhalb Minuten war die Stufe leer und stürzte in den Atlantik. 2013 ließ Amazon-Gründer Jeff Bezos Trümmer solcher Triebwerke aus mehr als 4000 Metern Tiefe bergen, und anhand einer verwitterten Seriennummer ließ sich ein Teil Apollo 11 zuordnen.",
+          "hook": "der ersten bemannten Saturn V",
+          "children": [
+            {
+              "id": "2026-12-21-1-0-0",
+              "title": "Moskaus Vierkammer-Motor",
+              "text": "Den Rekord hält die F-1 nur in der Klasse der Triebwerke mit einer einzigen Brennkammer, und das hat einen Grund: Sowjetische Ingenieure mieden riesige Einzelkammern, weil die Verbrennung darin leicht instabil wird. Beim RD-170 versorgte deshalb eine gemeinsame Turbopumpe vier Brennkammern, und so übertraf das Triebwerk der Energija-Rakete die F-1 an Schub. Seine halbierte Version mit zwei Kammern, das RD-180, flog ab 2000 ausgerechnet in amerikanischen Atlas-Raketen. Bis 2024 brachten so russische Motoren auch US-Militärsatelliten ins All.",
+              "hook": "mit nur einer Brennkammer",
+              "children": [],
+              "source": {
+                "title": "RD-170 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/RD-170"
+              }
+            },
+            {
+              "id": "2026-12-21-1-0-1",
+              "title": "Wally Funks langes Warten",
+              "text": "Amazon-Gründer Jeff Bezos sah als Fünfjähriger die Mondlandung im Fernsehen. Am 20. Juli 2021, genau 52 Jahre danach, flog er mit der Kapsel seiner Firma Blue Origin selbst ins All. An Bord war die 82-jährige Wally Funk. Sie hatte 1961 als eine der „Mercury 13“ ähnlich harte Tests bestanden wie die männlichen Astronauten, durfte als Frau aber damals nicht ins All. Mit dem Flug wurde sie zum ältesten Menschen im All, allerdings nur für knapp drei Monate: Im Oktober 2021 flog William Shatner mit, Captain Kirk aus „Raumschiff Enterprise“, mit 90 Jahren.",
+              "hook": "Amazon-Gründer Jeff Bezos",
+              "children": [],
+              "source": {
+                "title": "Never Say Never: Wally Funk's Space Flight Dream Comes True – National Air and Space Museum",
+                "url": "https://airandspace.si.edu/stories/editorial/remembering-aviator-and-commercial-astronaut-wally-funk"
+              }
+            },
+            {
+              "id": "2026-12-21-1-0-2",
+              "title": "Landeschiffe aus Romanen",
+              "text": "Heute stürzt nicht mehr jede Erststufe in den Atlantik: SpaceX lässt seine Falcon-9-Booster auf unbemannten Plattformschiffen landen. Auf See gelang das zum ersten Mal im April 2016. Die Schiffe heißen etwa „Of Course I Still Love You“ und „Just Read the Instructions“. Die Namen stammen von den eigenwilligen künstlichen Intelligenzen, die in den „Kultur“-Romanen des schottischen Autors Iain M. Banks als denkende Raumschiffe durchs All reisen. Banks selbst erlebte das nicht mehr. Er starb 2013, rund anderthalb Jahre bevor das erste Schiff einen seiner Namen bekam.",
+              "hook": "stürzte in den Atlantik",
+              "children": [],
+              "source": {
+                "title": "Unbemannte schwimmende Landeplattform – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Unbemannte_schwimmende_Landeplattform"
+              }
+            }
+          ],
+          "source": {
+            "title": "Rocketdyne F-1 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Rocketdyne_F-1"
+          }
+        },
+        {
+          "id": "2026-12-21-1-1",
+          "title": "Die Bibel-Klage gegen NASA",
+          "text": "Wegen der Lesung aus der Genesis wurde die NASA verklagt: Die Atheistin Madalyn Murray O'Hair, Gründerin der American Atheists, sah darin einen Verstoß gegen die Trennung von Staat und Religion. Ein Bundesgericht wies die Klage ab, und der Supreme Court lehnte es 1971 ab, sich damit zu befassen. Folgen hatte sie trotzdem. Als Buzz Aldrin im Juli 1969 in der Mondfähre still das Abendmahl nahm, beschrieb er das auf Bitte der NASA nicht über Funk. Brot und Wein hatte er aus seiner presbyterianischen Gemeinde in Webster, Texas, mitgebracht.",
+          "hook": "lasen die drei aus der Schöpfungsgeschichte vor",
+          "children": [
+            {
+              "id": "2026-12-21-1-1-0",
+              "title": "Der Junge hinter dem Urteil",
+              "text": "Berühmt war Madalyn Murray O'Hair schon Jahre vor der Apollo-Klage, durch einen Prozess in Baltimore. Ihr Sohn William hatte sich geweigert, beim morgendlichen Bibellesen an seiner Schule mitzumachen. 1963 erklärte der Supreme Court im Fall Murray v. Curlett, zusammen mit einem Fall aus Pennsylvania, verpflichtendes Bibellesen an öffentlichen Schulen für verfassungswidrig. Der Kläger von damals wurde 1980 Christ und später Baptistenprediger.",
+              "hook": "Madalyn Murray O'Hair",
+              "children": [],
+              "source": {
+                "title": "Abington School District v. Schempp – Free Speech Center, Middle Tennessee State University",
+                "url": "https://firstamendment.mtsu.edu/article/abington-school-district-v-schempp/"
+              }
+            },
+            {
+              "id": "2026-12-21-1-1-1",
+              "title": "Wein bei einem Sechstel g",
+              "text": "Aldrins Abendmahl auf dem Mond war nebenbei auch ein kleines Physikexperiment. Als er den Wein in den Kelch goss, kroch die Flüssigkeit bei einem Sechstel der Erdschwerkraft langsam an der Innenwand hoch, wie er später beschrieb. Nach seiner eigenen Darstellung waren Brot und Wein das Erste, was auf dem Mond eingeschenkt und gegessen wurde. Jahrzehnte später schrieb Aldrin, er sei nicht sicher, ob er es noch einmal so machen würde, denn er sei für die ganze Menschheit dort gewesen.",
+              "hook": "still das Abendmahl nahm",
+              "children": []
+            },
+            {
+              "id": "2026-12-21-1-1-2",
+              "title": "Die Mauer und der Riesenkäse",
+              "text": "Die Formel von der „Mauer der Trennung“ zwischen Kirche und Staat steht nicht in der US-Verfassung, sondern in einem Brief von Thomas Jefferson. Er schrieb ihn am 1. Januar 1802 an Baptisten in Danbury, Connecticut, die sich als religiöse Minderheit benachteiligt fühlten. Am selben Tag nahm er ein Geschenk anderer Baptisten aus Massachusetts entgegen: einen Käse von über 500 Kilogramm. Zwei Tage später besuchte Jefferson einen Gottesdienst im Kapitol, gehalten von John Leland, dem Prediger, der den Käse überbracht hatte.",
+              "hook": "Trennung von Staat und Religion",
+              "children": [],
+              "source": {
+                "title": "Religion and the Founding of the American Republic: Jefferson's Letter to the Danbury Baptists – Library of Congress",
+                "url": "https://loc.gov/exhibits/religion/rel06-2.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Madalyn Murray O’Hair – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Madalyn_Murray_O%E2%80%99Hair"
+          }
+        },
+        {
+          "id": "2026-12-21-1-2",
+          "title": "Schwedische Kameras im All",
+          "text": "Das Bild „Earthrise“ entstand mit einer Hasselblad, einer Mittelformatkamera aus dem schwedischen Göteborg. Victor Hasselblad hatte im Zweiten Weltkrieg Luftbildkameras für die schwedische Luftwaffe gebaut. Als Vorbild diente eine deutsche Aufklärungskamera aus einem abgestürzten Flugzeug. Ins All kam die Marke 1962: Damals kaufte der Astronaut Wally Schirra in Houston eine Hasselblad 500C und ließ sie für seinen Mercury-Flug umbauen. Später ließen die Apollo-Crews rund ein Dutzend Kameragehäuse auf dem Mond zurück, um Gewicht für Gesteinsproben zu sparen.",
+          "hook": "das berühmte Bild „Earthrise“",
+          "children": [
+            {
+              "id": "2026-12-21-1-2-0",
+              "title": "Gesunken vor dem Ziel",
+              "text": "Lange bevor in Göteborg Kameras gebaut wurden, war die Stadt der Heimathafen der Schwedischen Ostindien-Kompanie, die ab 1731 Tee und Porzellan aus Kanton holte. Im Jahr 1745 lief ihr Schiff „Götheborg“ nach rund zweieinhalb Jahren auf See in Sichtweite der Stadt auf einen Felsen und sank. Die Besatzung überlebte, und ein großer Teil der Ladung wurde geborgen. Zwischen 2005 und 2007 segelte ein originalgetreuer Nachbau bis Kanton und zurück und kam damit auch wieder heil zu Hause an.",
+              "hook": "aus dem schwedischen Göteborg",
+              "children": [],
+              "source": {
+                "title": "Götheborg (Schiff, 2005) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/G%C3%B6theborg_(Schiff,_2005)"
+              }
+            },
+            {
+              "id": "2026-12-21-1-2-1",
+              "title": "Tauben mit Kamera",
+              "text": "Luftbilder zur Aufklärung gab es schon, bevor Flugzeuge sie lieferten: 1907 meldete der Kronberger Apotheker Julius Neubronner eine Miniaturkamera für Brieftauben zum Patent an. Die Tauben trugen das Gerät an einem Brustgeschirr, und ein Zeitmechanismus löste während des Flugs automatisch aus. Auf einer Fotoausstellung in Dresden verkaufte Neubronner 1909 die Aufnahmen als Postkarten. Bald interessierte sich auch das Militär dafür, und noch in den 1970er-Jahren entwickelte die CIA eine eigene Taubenkamera.",
+              "hook": "eine deutsche Aufklärungskamera",
+              "children": [],
+              "source": {
+                "title": "Brieftaubenfotografie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Brieftaubenfotografie"
+              }
+            },
+            {
+              "id": "2026-12-21-1-2-2",
+              "title": "Jingle Bells im Orbit",
+              "text": "Wally Schirra ist als einziger Astronaut in allen drei frühen US-Programmen geflogen: Mercury, Gemini und Apollo. Im Dezember 1965 meldete sein Kollege Tom Stafford aus Gemini 6A zum Spaß, er sehe ein unbekanntes Objekt auf Polarkurs mit acht kleineren Begleitern davor. Daraufhin spielte Schirra auf einer Mundharmonika „Jingle Bells“, und Stafford läutete dazu mit Glöckchen. Die Mundharmonika war eine Hohner „Little Lady“ aus Trossingen. Sie gilt als erstes Musikinstrument im All und liegt heute im Smithsonian.",
+              "hook": "der Astronaut Wally Schirra",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Hasselblad in space – Hasselblad",
+            "url": "https://www.hasselblad.com/about/history/hasselblad-in-space/"
+          }
+        }
+      ],
+      "source": {
+        "title": "Apollo 8 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Apollo_8"
+      }
+    },
+    {
+      "id": "2026-12-21-2",
+      "category": "orte",
+      "title": "Longyearbyen",
+      "text": "Die Hauptsiedlung Spitzbergens gilt als nördlichste Stadt der Welt mit über tausend Einwohnern. Gegründet wurde sie 1906 vom US-Unternehmer John Munro Longyear als Bergbausiedlung. Von Ende Oktober bis Mitte Februar geht hier die Sonne nicht auf. Auf dem Friedhof werden seit etwa 1950 keine Särge mehr beigesetzt, weil Leichen im Permafrost kaum verwesen. 1998 exhumierten Forscher Opfer der Spanischen Grippe von 1918, um nach dem Virus zu suchen. Ein gesetzliches „Sterbeverbot“ gibt es aber nicht, das ist eine Legende.",
+      "children": [
+        {
+          "id": "2026-12-21-2-0",
+          "title": "Ein Vertrag für Niemandsland",
+          "text": "Als John Munro Longyear seine Grube eröffnete, gehörte Spitzbergen keinem Staat. Es war Niemandsland, in dem Firmen aus mehreren Ländern Kohle abbauten. Erst der Spitzbergenvertrag, 1920 in Paris unterzeichnet und 1925 in Kraft getreten, sprach die Inselgruppe Norwegen zu. Dafür gab es eine Bedingung: Bürger aller Vertragsstaaten dürfen dort gleichberechtigt leben und wirtschaften, Militärstützpunkte sind verboten. Deshalb betreibt Russland bis heute die Bergbausiedlung Barentsburg.",
+          "hook": "US-Unternehmer John Munro Longyear",
+          "children": [
+            {
+              "id": "2026-12-21-2-0-0",
+              "title": "Die Wüste, die keiner will",
+              "text": "Niemandsland gibt es bis heute: Bir Tawil, ein rund 2.000 Quadratkilometer großes Wüstenstück zwischen Ägypten und Sudan, wird von keinem der beiden Staaten beansprucht. Der Grund sind zwei britische Grenzziehungen von 1899 und 1902. Wer Bir Tawil fordert, müsste sich auf die Linie berufen, die das viel wertvollere Halaib-Dreieck am Roten Meer dem Nachbarn zuspricht. 2014 pflanzte der Amerikaner Jeremiah Heaton dort eine Flagge, damit seine Tochter Prinzessin werden konnte. Anerkannt hat das kein Staat.",
+              "hook": "Es war Niemandsland",
+              "children": [],
+              "source": {
+                "title": "Bir Tawil – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bir_Tawil"
+              }
+            },
+            {
+              "id": "2026-12-21-2-0-1",
+              "title": "Inseln ohne Soldaten",
+              "text": "Ein ähnliches Militärverbot gilt schon länger für eine andere nordische Inselgruppe: Die Åland-Inseln zwischen Schweden und Finnland sind seit dem Pariser Frieden von 1856 nach dem Krimkrieg entmilitarisiert. 1921 entschied der Völkerbund, dass sie zu Finnland gehören, obwohl die Bewohner fast ausschließlich Schwedisch sprechen. Im Gegenzug erhielten sie weitgehende Autonomie mit Schwedisch als einziger Amtssprache. Und wer auf Åland aufgewachsen ist, muss bis heute keinen finnischen Wehrdienst leisten.",
+              "hook": "Militärstützpunkte sind verboten",
+              "children": [],
+              "source": {
+                "title": "Åland – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%85land"
+              }
+            },
+            {
+              "id": "2026-12-21-2-0-2",
+              "title": "Die Sonne kam zu früh",
+              "text": "Barentsburg ist nach dem niederländischen Seefahrer Willem Barents benannt, der Spitzbergen 1596 sichtete und ihm wegen seiner spitzen Gipfel den Namen gab. Auf derselben Reise fror sein Schiff vor Nowaja Semlja im Eis fest, und die Mannschaft überwinterte in einer selbst gebauten Hütte, dem „Behouden Huys“. Barents starb 1597 auf der Rückfahrt. Sein Gefährte Gerrit de Veer berichtete, dass die Sonne im Januar rund zwei Wochen zu früh über dem Horizont erschien. Diese Luftspiegelung heißt heute Nowaja-Semlja-Effekt.",
+              "hook": "die Bergbausiedlung Barentsburg",
+              "children": [],
+              "source": {
+                "title": "Willem Barents – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Willem_Barents"
+              }
+            }
+          ],
+          "source": {
+            "title": "Spitzbergenvertrag – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Spitzbergenvertrag"
+          }
+        },
+        {
+          "id": "2026-12-21-2-1",
+          "title": "Die Arche im Permafrost",
+          "text": "Die Kälte, die auf dem Friedhof Leichen konserviert, hält wenige Kilometer weiter Pflanzen am Leben: Im 2008 eröffneten Svalbard Global Seed Vault liegt Saatgut aus aller Welt tief im Berg bei minus 18 Grad. Fällt die Kühlung aus, bleibt der Permafrost als Rückversicherung. 2015 holte das Forschungszentrum ICARDA zum ersten Mal Proben zurück, weil seine Genbank bei Aleppo im syrischen Bürgerkrieg nicht mehr erreichbar war. Platz ist für rund 4,5 Millionen Saatgutmuster.",
+          "hook": "Leichen im Permafrost kaum verwesen",
+          "children": [
+            {
+              "id": "2026-12-21-2-1-0",
+              "title": "Verhungert zwischen Reis",
+              "text": "Dass Genbanken im Krieg in Gefahr geraten, zeigte sich schon während der Blockade Leningrads ab 1941. Im Institut des Botanikers Nikolai Wawilow hüteten Mitarbeiter eine der größten Saatgutsammlungen der Welt, während draußen Hunderttausende verhungerten. Mehrere von ihnen starben selbst an Hunger, ohne die Vorräte anzurühren, darunter der Reisspezialist Dmitri Iwanow. Wawilow war da schon verhaftet: Der Mann, der die Menschheit ernähren wollte, verhungerte 1943 in einem sowjetischen Gefängnis.",
+              "hook": "Genbank bei Aleppo",
+              "children": [],
+              "source": {
+                "title": "Nikolai Iwanowitsch Wawilow – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nikolai_Iwanowitsch_Wawilow"
+              }
+            },
+            {
+              "id": "2026-12-21-2-1-1",
+              "title": "Fahrenheits Nullpunkt",
+              "text": "Minus 18 Grad sind fast genau 0 Grad Fahrenheit, und auf diesen Wert sind weltweit auch Tiefkühltruhen ausgelegt. Den Nullpunkt seiner Skala legte der in Danzig geborene Daniel Gabriel Fahrenheit Anfang des 18. Jahrhunderts mit einer Kältemischung aus Eis, Wasser und Salmiak fest. Es war die tiefste Temperatur, die er im Labor zuverlässig erzeugen konnte. So steckt ein Laborrezept aus der Barockzeit bis heute in jedem Tiefkühlfach.",
+              "hook": "bei minus 18 Grad",
+              "children": [],
+              "source": {
+                "title": "Grad Fahrenheit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Grad_Fahrenheit"
+              }
+            },
+            {
+              "id": "2026-12-21-2-1-2",
+              "title": "Blüte nach 32.000 Jahren",
+              "text": "Wie lange Permafrost Pflanzenmaterial bewahren kann, zeigte 2012 ein russisches Forscherteam am Fluss Kolyma in Nordostsibirien. Im gefrorenen Boden fand es Vorratskammern eiszeitlicher Ziesel voller Früchte des Leimkrauts Silene stenophylla, die per Radiokarbonmethode auf rund 32.000 Jahre datiert wurden. Aus Gewebe unreifer Früchte zogen die Forscher ganze Pflanzen heran. Sie blühten und bildeten keimfähige Samen: Ein Erdhörnchen hatte eine Saatgutbank angelegt, die länger hielt als jede von Menschen gebaute.",
+              "hook": "Permafrost als Rückversicherung",
+              "children": [],
+              "source": {
+                "title": "Oldest Seeds Regenerated Plants – National Geographic",
+                "url": "https://www.nationalgeographic.com/science/article/120221-oldest-seeds-regenerated-plants-science"
+              }
+            }
+          ],
+          "source": {
+            "title": "Svalbard Global Seed Vault – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+          }
+        },
+        {
+          "id": "2026-12-21-2-2",
+          "title": "Das Grippevirus aus Alaska",
+          "text": "Die Gräber auf Spitzbergen lagen flacher als erhofft, den Durchbruch brachte stattdessen Alaska. Schon 1951 hatte der Student Johan Hultin im Dorf Brevig Mission Grippetote aus dem Permafrost geborgen, doch das Virus ließ sich nicht anzüchten. 1997 kehrte er mit 72 Jahren zurück und entnahm einer Toten, die er „Lucy“ nannte, Lungengewebe. Damit entschlüsselte das Team um Jeffery Taubenberger das Erbgut des Erregers, und 2005 wurde das Virus von 1918 im Labor nachgebaut.",
+          "hook": "Opfer der Spanischen Grippe von 1918",
+          "children": [
+            {
+              "id": "2026-12-21-2-2-0",
+              "title": "Die andere Lucy",
+              "text": "Ihren Spitznamen teilt die Tote aus Brevig Mission mit dem wohl berühmtesten Fossil der Welt. 1974 fand Donald Johanson in Hadar in Äthiopien Teile eines rund 3,2 Millionen Jahre alten Skeletts von Australopithecus afarensis. Abends lief im Lager der Beatles-Song „Lucy in the Sky with Diamonds“, daher der Name. In Äthiopien heißt sie Dinkinesh, „du bist wunderbar“. Eine Studie von 2016 deutet ihre Knochenbrüche als Folge eines Sturzes von einem Baum, doch unter Fachleuten ist das umstritten.",
+              "hook": "einer Toten, die er „Lucy“ nannte",
+              "children": [],
+              "source": {
+                "title": "Lucy – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lucy"
+              }
+            },
+            {
+              "id": "2026-12-21-2-2-1",
+              "title": "Das Bein des Generals",
+              "text": "Seine ersten Virusspuren fand Taubenberger nicht im Eis, sondern in Gewebeproben von Soldaten, die 1918 gestorben waren. Sie lagerten im Archiv des Armed Forces Institute of Pathology. Die Sammlung geht auf das Army Medical Museum zurück, das 1862 im Amerikanischen Bürgerkrieg gegründet wurde. 1863 landete dort auch das rechte Bein von General Daniel Sickles, das ihm in der Schlacht von Gettysburg eine Kanonenkugel zerschmettert hatte und das noch am selben Tag amputiert wurde. Sickles soll es später mehrfach besucht haben. Ausgestellt ist es bis heute.",
+              "hook": "das Team um Jeffery Taubenberger",
+              "children": [],
+              "source": {
+                "title": "Maj. Gen. Daniel E. Sickles: His Contribution to the Army Medical Museum – National Museum of Health and Medicine",
+                "url": "https://medicalmuseum.health.mil/micrograph/index.cfm/posts/2021/maj_gen_daniel_e_sickles"
+              }
+            },
+            {
+              "id": "2026-12-21-2-2-2",
+              "title": "Impfstoff aus dem Hühnerei",
+              "text": "Hultin wollte das Virus 1951 in befruchteten Hühnereiern vermehren, damals die Standardmethode der Virologie. Entwickelt hatten sie 1931 Alice Miles Woodruff und Ernest Goodpasture an der Vanderbilt University in Nashville. Bis heute wird ein Großteil der Grippeimpfstoffe so hergestellt, grob gerechnet etwa ein Ei pro Dosis. Deshalb halten Hersteller eigene Hühnerherden an geheimen Orten und schirmen sie streng gegen die Vogelgrippe ab. Ausgerechnet ein Grippevirus ist damit eine ernste Gefahr für die Grippeimpfung.",
+              "hook": "das Virus ließ sich nicht anzüchten",
+              "children": [],
+              "source": {
+                "title": "Embryoniertes Hühnerei – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Embryoniertes_H%C3%BChnerei"
+              }
+            }
+          ],
+          "source": {
+            "title": "Johan Hultin – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Johan_Hultin"
+          }
+        }
+      ],
+      "source": {
+        "title": "Longyearbyen – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Longyearbyen"
+      }
+    }
+  ]
+}
