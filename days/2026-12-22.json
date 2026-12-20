@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-20T00:37:13.359Z",
+  "topics": [
+    {
+      "id": "2026-12-22-0",
+      "category": "natur",
+      "title": "Der Krokodileisfisch",
+      "text": "Krokodileisfische leben im Südpolarmeer bei Wassertemperaturen um minus 1,9 Grad. Sie sind die einzigen bekannten Wirbeltiere ohne Hämoglobin, deshalb ist ihr Blut fast durchsichtig. Sauerstoff tragen sie gelöst im Plasma, unterstützt von einem großen Herzen und weiten Gefäßen. Der Norweger Johan Ruud beschrieb das 1954 in „Nature“. 2021 stieß das Forschungsschiff „Polarstern“ im Weddellmeer auf eine Brutkolonie mit geschätzt rund 60 Millionen Nestern.",
+      "children": [
+        {
+          "id": "2026-12-22-0-0",
+          "title": "Frostschutz im Fischblut",
+          "text": "Bei minus 1,9 Grad gefriert Meerwasser wegen seines Salzgehalts gerade erst. Normales Fischblut würde dagegen schon bei etwa minus 0,7 Grad zu Eis werden. Antarktische Fische überleben trotzdem dank Frostschutz-Glykoproteinen, die sich an winzige Eiskristalle heften und sie am Wachsen hindern. Der US-Biologe Arthur DeVries wies sie Ende der 1960er-Jahre am McMurdo-Sund nach. 1997 zeigte Chi-Hing Christina Cheng, dass das Gen dafür aus dem Gen eines Verdauungsenzyms entstanden ist, des Trypsinogens.",
+          "hook": "Wassertemperaturen um minus 1,9 Grad",
+          "children": [
+            {
+              "id": "2026-12-22-0-0-0",
+              "title": "Der Eisfinger des Todes",
+              "text": "Weil Meerwasser Salz enthält, drängt es dieses Salz beim Gefrieren aus dem Eis, und die entstehende Lake kann tödlich sein. Unter dem Meereis sinkt die extrem kalte, schwere Sole nach unten und lässt das Wasser um sich herum zu einer hohlen Eisröhre gefrieren, einem sogenannten Brinicle. 2011 filmte ein Team für die BBC-Serie „Frozen Planet“ im Zeitraffer, wie ein solcher Eiszapfen in der Antarktis bis zum Meeresboden wächst. Dort breitet er sich als Eisnetz aus und friert Seesterne und Seeigel ein, die zu langsam fliehen.",
+              "hook": "wegen seines Salzgehalts",
+              "children": [],
+              "source": {
+                "title": "Eisstalaktit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eisstalaktit"
+              }
+            },
+            {
+              "id": "2026-12-22-0-0-1",
+              "title": "Fischprotein im Speiseeis",
+              "text": "Proteine, die Eiskristalle am Wachsen hindern, interessieren nicht nur Polarforscher, sondern auch Eishersteller. Unilever nutzt ein solches Eisstrukturprotein, dessen Bauplan von der Amerikanischen Aalmutter stammt, einem Fisch aus dem Nordatlantik. Es hält die Kristalle bei der Lagerung klein, sodass auch fettarmes Eis cremig bleibt. In den USA gilt es seit 2003 als unbedenklich, die EU ließ es 2009 zu. Aus Fischen gewinnt man es allerdings nicht, sondern mit gentechnisch veränderter Bäckerhefe.",
+              "hook": "an winzige Eiskristalle heften",
+              "children": [],
+              "source": {
+                "title": "Entscheidung der Kommission vom 22. April 2009 zur Zulassung von Eisstrukturprotein Typ III HPLC 12 – EUR-Lex",
+                "url": "https://eur-lex.europa.eu/eli/dec/2009/344/oj"
+              }
+            },
+            {
+              "id": "2026-12-22-0-0-2",
+              "title": "Atomkraft im ewigen Eis",
+              "text": "Am McMurdo-Sund liegt heute die größte Forschungsstation der Antarktis, und ab 1962 lieferte dort ein kleiner Kernreaktor Strom und Wärme. Die US-Navy nannte ihn PM-3A, unter den Stationsbewohnern hieß er „Nukey Poo“, wohl nach dem Kürzel der Betreibereinheit NNPU, und er galt als störanfällig. Nach Rissen und dem Verdacht auf Lecks wurde er 1972 abgeschaltet. Weil der Antarktisvertrag das Ablagern radioaktiver Abfälle verbietet, brachten die USA danach Tausende Tonnen belasteter Erde per Schiff nach Kalifornien.",
+              "hook": "am McMurdo-Sund",
+              "children": [],
+              "source": {
+                "title": "Atomic energy for Antarctica: the rise and fall of “Nukey Poo” – Polar Record (Cambridge Core)",
+                "url": "https://www.cambridge.org/core/journals/polar-record/article/atomic-energy-for-antarctica-the-rise-and-fall-of-nukey-poo/A35009D4403A289EF51E5F61EE54CFF4"
+              }
+            }
+          ],
+          "source": {
+            "title": "Anti-Frost-Protein – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Anti-Frost-Protein"
+          }
+        },
+        {
+          "id": "2026-12-22-0-1",
+          "title": "Nature und das Sonnengas",
+          "text": "Die Zeitschrift, in der Ruud seinen Fund veröffentlichte, erschien zum ersten Mal am 4. November 1869. Gegründet hatte sie der britische Astronom Norman Lockyer, der „Nature“ rund 50 Jahre lang herausgab. Ein Jahr vorher hatte er, ebenso wie der Franzose Jules Janssen, im Sonnenlicht eine gelbe Spektrallinie beobachtet, die zu keinem bekannten Element passte. Lockyer nannte den unbekannten Stoff nach dem griechischen Wort für Sonne, Helios: Helium. Auf der Erde wies William Ramsay das Gas erst 1895 nach, in einem Uranmineral.",
+          "hook": "Johan Ruud beschrieb das 1954",
+          "children": [
+            {
+              "id": "2026-12-22-0-1-0",
+              "title": "Im Ballon zur Finsternis",
+              "text": "Jules Janssen sah die gelbe Linie 1868 während einer totalen Sonnenfinsternis im indischen Guntur. Zwei Jahre später war Paris von preußischen Truppen belagert, doch Janssen wollte unbedingt die Finsternis vom 22. Dezember 1870 in Algerien beobachten. Anfang Dezember entkam er deshalb im Ballon „Volta“ über die feindlichen Linien, seine Instrumente an Bord. In Oran angekommen, sah er am entscheidenden Tag nichts: Wolken verdeckten die Sonne.",
+              "hook": "der Franzose Jules Janssen",
+              "children": [],
+              "source": {
+                "title": "Jules Janssen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jules_Janssen"
+              }
+            },
+            {
+              "id": "2026-12-22-0-1-1",
+              "title": "Lockyer vermisst Stonehenge",
+              "text": "Norman Lockyer interessierte sich nicht nur für die Sonne selbst, sondern auch dafür, wie frühere Kulturen sie verehrten. Er vermaß, wie ägyptische Tempel ausgerichtet sind, und 1901 auch, wie Stonehenge auf den Sonnenaufgang zur Sommersonnenwende zeigt. Weil sich die Neigung der Erdachse langsam ändert, wollte er aus der Abweichung das Baujahr berechnen. Er kam auf rund 1680 vor Christus. Damit wurde er zum Pionier der Archäoastronomie, lag aber um Jahrhunderte daneben: Die großen Steine werden heute auf etwa 2500 vor Christus datiert.",
+              "hook": "britische Astronom Norman Lockyer",
+              "children": [],
+              "source": {
+                "title": "Joseph Norman Lockyer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joseph_Norman_Lockyer"
+              }
+            },
+            {
+              "id": "2026-12-22-0-1-2",
+              "title": "Das Gas, das nicht brannte",
+              "text": "Dass Ramsay das Helium in einem Uranmineral fand, war kein Zufall: Wenn Uran und Thorium radioaktiv zerfallen, senden sie Alphateilchen aus, und das sind Heliumkerne. 1903 feierte das Städtchen Dexter in Kansas eine neue Gasquelle, doch statt zu brennen, erstickte das Gas die Flamme. Chemiker der Universität Kansas fanden darin später knapp zwei Prozent Helium. Das Gas in Partyballons stammt also nicht von der Sonne, sondern entsteht beim Zerfall von Gestein tief in der Erde.",
+              "hook": "in einem Uranmineral",
+              "children": [],
+              "source": {
+                "title": "Helium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Helium"
+              }
+            }
+          ],
+          "source": {
+            "title": "Joseph Norman Lockyer – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Joseph_Norman_Lockyer"
+          }
+        },
+        {
+          "id": "2026-12-22-0-2",
+          "title": "Das Wrack im Packeis",
+          "text": "Das Weddellmeer ist nach dem britischen Robbenjäger James Weddell benannt, der hier 1823 in einem ungewöhnlich eisarmen Sommer bis auf etwa 74 Grad Süd vordrang. Berüchtigt ist es für sein Packeis, das 1915 Ernest Shackletons Expeditionsschiff „Endurance“ zerdrückte. Erst im März 2022 fand eine Suchexpedition das Wrack in rund 3000 Metern Tiefe, erstaunlich gut erhalten. Ein Grund dafür: In antarktischen Gewässern gibt es keine Schiffsbohrwürmer, die versunkenes Holz anderswo zerfressen.",
+          "hook": "im Weddellmeer",
+          "children": [
+            {
+              "id": "2026-12-22-0-2-0",
+              "title": "Der Stern am Heck",
+              "text": "Shackletons Expeditionsschiff „Endurance“ lief 1912 im norwegischen Sandefjord unter einem anderen Namen vom Stapel: „Polaris“. Gebaut wurde es für Jagd- und Touristenfahrten ins arktische Eis. Als das Vorhaben scheiterte, kaufte Shackleton das Schiff 1914 und benannte es nach seinem Familienmotto „Fortitudine vincimus“ um, „Durch Ausdauer siegen wir“. Am Heck des Wracks ist bis heute unter dem Namen ein fünfzackiger Stern zu sehen, ein Überbleibsel der „Polaris“.",
+              "hook": "Shackletons Expeditionsschiff „Endurance“",
+              "children": [],
+              "source": {
+                "title": "„Endurance“: Legendäres Polarschiff von Antarktisforscher Shackleton – YACHT",
+                "url": "https://www.yacht.de/yachten/klassiker/endurance-legendares-polarschiff-von-antarktisforscher-shackleton/"
+              }
+            },
+            {
+              "id": "2026-12-22-0-2-1",
+              "title": "Die Muschel als Ingenieur",
+              "text": "Die Schiffsbohrwürmer, die in der Antarktis fehlen, sind gar keine Würmer, sondern Muscheln. Teredo navalis raspelt sich mit zwei winzigen Schalen am Vorderende durch Holz und kleidet den Gang dahinter mit Kalk aus. Der Ingenieur Marc Isambard Brunel nahm sich das Tier zum Vorbild und meldete 1818 ein Patent auf einen Tunnelschild an. Damit baute man ab 1825 den Thames Tunnel in London. Als er 1843 eröffnet wurde, war er der erste bekannte Tunnel unter einem schiffbaren Fluss, und das Vorbild dafür hatte eine Muschel geliefert.",
+              "hook": "keine Schiffsbohrwürmer",
+              "children": [],
+              "source": {
+                "title": "Thames Tunnel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Thames_Tunnel"
+              }
+            },
+            {
+              "id": "2026-12-22-0-2-2",
+              "title": "Robbe mit Eisfräse",
+              "text": "Der britische Robbenjäger James Weddell gab seinen Namen auch einem Tier: der Weddellrobbe, die von allen Säugetieren am weitesten im Süden lebt. Sie taucht mehrere Hundert Meter tief und kann länger als eine Stunde unter dem Eis bleiben. Im Winter hält sie ihre Atemlöcher offen, indem sie das Eis mit Eck- und Schneidezähnen abraspelt. Dabei nutzt sich ihr Gebiss über die Jahre ab, und mit verschlissenen Zähnen sinken ihre Überlebenschancen deutlich.",
+              "hook": "britischen Robbenjäger James Weddell",
+              "children": [],
+              "source": {
+                "title": "Weddellrobbe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Weddellrobbe"
+              }
+            }
+          ],
+          "source": {
+            "title": "Endurance22 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Endurance22"
+          }
+        }
+      ],
+      "source": {
+        "title": "Krokodileisfische – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Krokodileisfische"
+      }
+    },
+    {
+      "id": "2026-12-22-1",
+      "category": "geschichte",
+      "title": "Der Große Frost von 1709",
+      "text": "Im Januar 1709 begann einer der kältesten Winter der letzten 500 Jahre in Europa. In Frankreich heißt er bis heute „Grand Hiver“. Die Lagune von Venedig fror zu, ebenso Teile der Ostsee. Weinstöcke, Obstbäume und Wintergetreide erfroren, und die folgende Hungersnot kostete allein in Frankreich nach Schätzungen Hunderttausende das Leben. Die Ursache ist bis heute umstritten. Diskutiert wird eine geringe Sonnenaktivität im Maunder-Minimum zusammen mit einer ungewöhnlichen Wetterlage.",
+      "children": [
+        {
+          "id": "2026-12-22-1-0",
+          "title": "Stradivaris Kälteholz",
+          "text": "Das Maunder-Minimum fiel in die Jahrzehnte, in denen Antonio Stradivari in Cremona seine berühmtesten Geigen baute. 2003 stellten der Klimaforscher Lloyd Burckle und der Dendrochronologe Henri Grissino-Mayer eine These auf: Die Kälte habe Fichten in den Alpen besonders langsam und gleichmäßig wachsen lassen, und dieses dichte Holz, etwa aus dem Fleimstal, präge den Klang. Bewiesen ist das nicht. In Blindtests konnten Solisten Stradivaris oft nicht zuverlässig von guten modernen Geigen unterscheiden.",
+          "hook": "Sonnenaktivität im Maunder-Minimum",
+          "children": [
+            {
+              "id": "2026-12-22-1-0-0",
+              "title": "Seit 1111 in Bürgerhand",
+              "text": "Das Fleimstal im Trentino liefert nicht nur Klangholz, es hat auch eine erstaunlich alte Selbstverwaltung. Seit Verträgen mit dem Bischof von Trient um 1111 verwaltet die „Magnifica Comunità di Fiemme“ Wälder und Weiden des Tals gemeinsam. Ihre politischen Vorrechte verlor sie 1807 unter bayerischer Herrschaft, doch die Wälder gehören bis heute der Talgemeinschaft und nicht dem Staat. Damit ist sie älter als fast jede heutige Grenze in der Region.",
+              "hook": "etwa aus dem Fleimstal",
+              "children": [],
+              "source": {
+                "title": "Talgemeinde Fleims – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Talgemeinde_Fleims"
+              }
+            },
+            {
+              "id": "2026-12-22-1-0-1",
+              "title": "Der Vorhang im Orchester",
+              "text": "Blindtests verraten nicht nur etwas über Geigen, sondern auch über die Menschen, die sie spielen. Seit den 1970er-Jahren lassen viele US-Orchester Bewerber hinter einem Vorhang vorspielen, und manche legten sogar Teppich aus, damit Absatzschuhe nichts verrieten. Eine viel zitierte Studie von Claudia Goldin und Cecilia Rouse aus dem Jahr 2000 schrieb dem Vorhang mehr Frauen im Orchester zu, ihre Statistik ist inzwischen aber umstritten. Unstrittig ist dagegen: Die Wiener Philharmoniker nahmen erst 1997 eine Frau als Mitglied auf.",
+              "hook": "In Blindtests konnten Solisten Stradivaris",
+              "children": [],
+              "source": {
+                "title": "Blindvorspiel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Blindvorspiel"
+              }
+            },
+            {
+              "id": "2026-12-22-1-0-2",
+              "title": "Der Balken HH-39",
+              "text": "Die Wissenschaft des Dendrochronologen hat ein Astronom begründet: Andrew Ellicott Douglass suchte Anfang des 20. Jahrhunderts in den Baumringen Arizonas nach Spuren der Sonnenflecken. Dabei merkte er, dass sich Abfolgen aus dicken und dünnen Ringen zu einem Kalender aneinanderreihen lassen. Lange klaffte darin eine Lücke, bis sein Team 1929 im Ort Show Low ein verkohltes Balkenstück mit der Nummer HH-39 fand. Es schloss die Lücke, und mit einem Mal ließen sich Pueblo-Ruinen wie in Mesa Verde aufs Jahr genau datieren.",
+              "hook": "der Dendrochronologe Henri Grissino-Mayer",
+              "children": [],
+              "source": {
+                "title": "Andrew Ellicott Douglass – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Andrew_Ellicott_Douglass"
+              }
+            }
+          ],
+          "source": {
+            "title": "Stradivari (Musikinstrument) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Stradivari_(Musikinstrument)"
+          }
+        },
+        {
+          "id": "2026-12-22-1-1",
+          "title": "Karl XII. im Eiswinter",
+          "text": "Als im Januar 1709 der Frost kam, lag die schwedische Armee Karls XII. auf ihrem Feldzug gegen Russland mitten in der Ukraine, und Tausende Soldaten erfroren oder verloren Finger und Zehen. Geschwächt unterlag sie im Juli 1709 bei Poltawa den Truppen Peters des Großen. Der König war kurz vorher am Fuß verwundet worden und ließ sich auf einer Trage durch die Schlacht tragen. Danach floh er ins Osmanische Reich und blieb rund fünf Jahre in Bender und zuletzt in Demotika, ein Wendepunkt für die Großmacht Schweden.",
+          "hook": "Im Januar 1709 begann",
+          "children": [
+            {
+              "id": "2026-12-22-1-1-0",
+              "title": "Kalabalik in Bender",
+              "text": "In Bender lebte Karl XII. jahrelang als Gast des Sultans, bis den Osmanen der teure und streitbare Gast zu lästig wurde. Anfang 1713 stürmten Janitscharen und Tataren sein Lager, und der König verteidigte sich mit wenigen Männern in einem Haus, bis man ihn gefangen nahm. Die Schweden nannten das Getümmel „Kalabalik“, nach dem türkischen Wort für Menschenmenge. Bis heute bedeutet es im Schwedischen „Chaos“, und der Überlieferung nach brachten Karls Leute aus dieser Zeit auch die Kohlrouladen „kåldolmar“ mit.",
+              "hook": "blieb rund fünf Jahre in Bender",
+              "children": [],
+              "source": {
+                "title": "Handgemenge von Bender – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Handgemenge_von_Bender"
+              }
+            },
+            {
+              "id": "2026-12-22-1-1-1",
+              "title": "Eine Steuer auf den Bart",
+              "text": "Die Truppen Peters des Großen hatte der Zar nach westlichem Vorbild umgebaut, und dieselbe Radikalität bekamen auch die Gesichter seiner Untertanen zu spüren. Nach seiner Rückkehr aus Westeuropa 1698 schnitt er Bojaren eigenhändig die Bärte ab, später führte er eine Bartsteuer ein. Wer seinen Bart behalten wollte, zahlte je nach Stand und erhielt als Quittung eine Kupfermarke, die er bei sich tragen musste. Bauern durften ihren Bart im Dorf behalten, mussten aber bei jedem Gang in die Stadt eine Kopeke zahlen.",
+              "hook": "Truppen Peters des Großen",
+              "children": [],
+              "source": {
+                "title": "Bartsteuer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bartsteuer"
+              }
+            },
+            {
+              "id": "2026-12-22-1-1-2",
+              "title": "Der Schuss von Fredriksten",
+              "text": "Besiegelt wurde der Abstieg der Großmacht Schweden erst nach Karls Tod: Im November 1718 traf ihn bei der Belagerung der Festung Fredriksten in Norwegen eine Kugel in den Kopf, als er über eine Grabenbrüstung blickte. Ob sie aus der Festung kam oder aus den eigenen Reihen, ist bis heute umstritten. Sein Leichnam wurde deshalb mehrfach exhumiert, unter anderem 1746, 1859 und 1917, ohne eindeutiges Ergebnis. Im Frieden von Nystad 1721 trat Schweden dann Ingermanland ab, also das Land, auf dem Peter längst St. Petersburg errichtet hatte.",
+              "hook": "ein Wendepunkt für die Großmacht Schweden",
+              "children": [],
+              "source": {
+                "title": "Belagerung von Frederikshald – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Belagerung_von_Frederikshald"
+              }
+            }
+          ],
+          "source": {
+            "title": "Russlandfeldzug Karls XII. – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Russlandfeldzug_Karls_XII."
+          }
+        },
+        {
+          "id": "2026-12-22-1-2",
+          "title": "Die armen Pfälzer",
+          "text": "Auch in der Pfalz erfroren 1709 die Reben, und das kam zu Kriegsschäden und hohen Abgaben noch hinzu. Im selben Jahr zogen rund 13.000 Menschen aus der Pfalz und den Nachbargebieten nach London, angelockt von Gerüchten, Königin Anne schenke Auswanderern Land in Amerika. Die Engländer nannten sie „Poor Palatines“ und brachten viele in Zeltlagern unter, etwa in Blackheath. Ein Teil wurde nach Irland geschickt, andere ins Hudson-Tal bei New York, wo sie Teer für die Marine herstellen sollten.",
+          "hook": "Weinstöcke, Obstbäume und Wintergetreide erfroren",
+          "children": [
+            {
+              "id": "2026-12-22-1-2-0",
+              "title": "Schwarzes Gold aus Finnland",
+              "text": "Teer, wie ihn die Pfälzer am Hudson herstellen sollten, war um 1709 für jede Flotte unverzichtbar, denn ohne ihn verrotteten Rümpfe und Taue. Ein Großteil kam aus Finnland, damals Teil Schwedens. Dort ließen Bauern Kiefernholz in trichterförmigen Erdgruben langsam verschwelen. Im 19. Jahrhundert war Finnland zeitweise der größte Teerexporteur der Welt, sein wichtigster Hafen war Oulu. Heute landet der rauchige Stoff oft auch im Mund: Finnen lutschen Teerbonbons und essen Teereis.",
+              "hook": "wo sie Teer für die Marine herstellen sollten",
+              "children": [],
+              "source": {
+                "title": "Tar burning in pits – Wiki-inventory for Living Heritage (Museovirasto)",
+                "url": "https://wiki.aineetonkulttuuriperinto.fi/wiki/Tar_burning_in_pits"
+              }
+            },
+            {
+              "id": "2026-12-22-1-2-1",
+              "title": "Schienbeine von Blackheath",
+              "text": "Die Heide von Blackheath, auf der die Pfälzer zelteten, war schon lange ein Sammelplatz für große Menschenmengen. 1381 lagerten hier die aufständischen Bauern um Wat Tyler, 1497 rebellische Männer aus Cornwall. Später schrieb der Ort Sportgeschichte: Der Blackheath Football Club trat 1863 aus der eben gegründeten Football Association aus, weil deren Regeln das Treten gegen die Schienbeine verboten. 1871 gehörte er zu den Gründern der Rugby Football Union.",
+              "hook": "etwa in Blackheath",
+              "children": [],
+              "source": {
+                "title": "Blackheath F.C. – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Blackheath_F.C."
+              }
+            },
+            {
+              "id": "2026-12-22-1-2-2",
+              "title": "Methodisten aus Limerick",
+              "text": "Rund 3.000 Pfälzer kamen 1709 nach Irland. Viele zogen bald weiter, doch einige Familien blieben in der Grafschaft Limerick rund um Rathkeale. Dort predigte ihnen später John Wesley, und viele dieser „Irish Palatines“ wurden Methodisten. 1760 wanderten einige weiter nach New York aus, darunter Philip Embury und seine Cousine Barbara Heck. Sie drängte ihn 1766 dazu, zu predigen. So entstand eine der ersten Methodistengemeinden Amerikas, gegründet von Nachfahren pfälzischer Flüchtlinge.",
+              "hook": "Ein Teil wurde nach Irland geschickt",
+              "children": [],
+              "source": {
+                "title": "Barbara Heck – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Barbara_Heck"
+              }
+            }
+          ],
+          "source": {
+            "title": "Massenauswanderung der Pfälzer (1709) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Massenauswanderung_der_Pf%C3%A4lzer_(1709)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Jahrtausendwinter von 1708/1709 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Jahrtausendwinter_von_1708/1709"
+      }
+    },
+    {
+      "id": "2026-12-22-2",
+      "category": "kultur",
+      "title": "Das Lametta",
+      "text": "Der Name Lametta kommt vom italienischen „lama“ für Klinge. Im 19. Jahrhundert wurde es als Christbaumschmuck beliebt, der an glitzernde Eiszapfen erinnern sollte. Seine Wurzeln liegen in Franken: Um Nürnberg und Roth zog man seit der frühen Neuzeit feine „leonische“ Metallfäden, benannt nach Lyon. Lange enthielt Lametta Blei. Der letzte deutsche Hersteller dieser Art, Riffelmacher & Weinberger in Roth, gab die Produktion 2015 auf. 1978 machte Loriots Opa Hoppenstedt es mit dem Satz „Früher war mehr Lametta“ unsterblich.",
+      "children": [
+        {
+          "id": "2026-12-22-2-0",
+          "title": "Lochkarten aus Lyon",
+          "text": "Lyon gab nicht nur dem leonischen Draht seinen Namen. Die Stadt war über Jahrhunderte Frankreichs Zentrum der Seidenweberei. Dort stellte Joseph-Marie Jacquard um 1804 einen Webstuhl vor, der komplizierte Muster über eine Kette gelochter Karten steuerte. Die Seidenweber, die Canuts, erhoben sich 1831 und 1834 gegen ihre Hungerlöhne. Charles Babbage übernahm die Lochkarten später für seine Analytical Engine und besaß ein in Seide gewebtes Porträt Jacquards, für das rund 24.000 Karten nötig waren.",
+          "hook": "benannt nach Lyon",
+          "children": [
+            {
+              "id": "2026-12-22-2-0-0",
+              "title": "Algebra, gewebt wie Blumen",
+              "text": "Babbages Analytical Engine wurde nie gebaut, doch Ada Lovelace beschrieb sie 1843 so genau, als stünde sie schon im Raum. In ihren Anmerkungen zu einem Fachaufsatz verglich sie die Maschine mit Jacquards Webstuhl: Sie webe algebraische Muster, so wie dieser Blumen und Blätter webt. Ihre „Note G“ enthielt einen Rechenablauf für Bernoulli-Zahlen, der vielen als erstes Computerprogramm gilt. Weit über hundert Jahre später benannte das US-Verteidigungsministerium eine Programmiersprache nach ihr: Ada.",
+              "hook": "für seine Analytical Engine",
+              "children": [],
+              "source": {
+                "title": "Ada Lovelace – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+              }
+            },
+            {
+              "id": "2026-12-22-2-0-1",
+              "title": "Der Weber hinter Guignol",
+              "text": "Der berühmteste Canut ist eine Holzpuppe: Guignol, den der Lyoner Laurent Mourguet um 1808 erfand. Mourguet stammte aus einer Seidenweberfamilie und verdiente sein Geld zeitweise als Zahnzieher, der mit Puppenspielen Kundschaft anlockte. Sein Guignol sprach den Dialekt der Weber und verspottete Obrigkeit und Gendarmen. Der Name wurde so populär, dass in Paris 1897 ein Theater namens „Grand Guignol“ eröffnete, das bald für blutige Horrorstücke berüchtigt war.",
+              "hook": "die Canuts",
+              "children": [],
+              "source": {
+                "title": "Laurent Mourguet – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Laurent_Mourguet"
+              }
+            },
+            {
+              "id": "2026-12-22-2-0-2",
+              "title": "Lochkarten zählen Amerika",
+              "text": "Mit gelochten Karten ließen sich bald nicht nur Muster steuern, sondern auch Menschen zählen: Herman Hollerith, Sohn pfälzischer Einwanderer, wertete damit die US-Volkszählung von 1890 aus. Elektrische Kontakte tasteten die Löcher ab und trieben Zählwerke an. Hatte die Auszählung von 1880 noch rund acht Jahre gedauert, lag nun nach wenigen Wochen eine erste Gesamtzahl vor. Aus Holleriths Firma ging später IBM hervor, die Originalbögen von 1890 aber sind fast alle verloren: Ein Brand 1921 und die spätere Entsorgung vernichteten sie.",
+              "hook": "eine Kette gelochter Karten",
+              "children": [],
+              "source": {
+                "title": "The Hollerith Machine – U.S. Census Bureau",
+                "url": "https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jacquardwebstuhl – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Jacquardwebstuhl"
+          }
+        },
+        {
+          "id": "2026-12-22-2-1",
+          "title": "Süßes Gift Blei",
+          "text": "Blei machte Lametta schwer, so dass die Fäden gerade herabhingen. Das Metall hat aber noch eine tückischere Eigenschaft: Seine Salze schmecken süß, weshalb Bleiacetat bis heute Bleizucker heißt. Die Römer kochten Traubenmost in Bleigefäßen zu Sirup ein, und noch im 17. Jahrhundert süßten Winzer sauren Wein mit Bleiglätte. Der Ulmer Arzt Eberhard Gockel brachte rätselhafte Koliken mit solchem Wein in Verbindung, worauf Württemberg 1696 das Versetzen von Wein mit Blei streng verbot.",
+          "hook": "Lange enthielt Lametta Blei.",
+          "children": [
+            {
+              "id": "2026-12-22-2-1-0",
+              "title": "Roms Blei im Grönlandeis",
+              "text": "Die Römer verwendeten Blei nicht nur für Sirupkessel, sondern auch für Wasserleitungen. Vor allem aber fiel es an, wenn sie Silber aus bleihaltigen Erzen schmolzen. Der Rauch der Öfen trug Bleispuren bis nach Grönland, wo sie sich im Eis ablagerten. 2018 werteten Forscher um Joseph McConnell Eiskerne aus und fanden darin eine Art Wirtschaftschronik Roms. Mit der Antoninischen Pest um 165 n. Chr. brachen die Werte ein und erreichten erst Jahrhunderte später wieder das alte Niveau.",
+              "hook": "Die Römer kochten Traubenmost",
+              "children": [],
+              "source": {
+                "title": "Lead pollution in Greenland ice shows rise and fall of ancient European civilizations – Faculty of Classics, University of Oxford",
+                "url": "https://www.classics.ox.ac.uk/node/318671"
+              }
+            },
+            {
+              "id": "2026-12-22-2-1-1",
+              "title": "Bleizucker im Haar",
+              "text": "Bleiacetat diente nicht nur zum Süßen, es landete auch auf Männerköpfen: Haartönungen wie „Grecian Formula“ enthielten es, um graues Haar allmählich nachzudunkeln. Das Blei reagiert mit dem Schwefel im Haar zu dunklem Bleisulfid, deshalb wird die Farbe erst nach Tagen sichtbar. In der EU ist Blei in Kosmetik seit Langem verboten, in den USA widerrief die Behörde FDA die Zulassung erst 2018. Durchgesetzt wird das Verbot dort seit 2022, und der Hersteller färbt inzwischen mit Bismut.",
+              "hook": "Bleiacetat bis heute Bleizucker heißt",
+              "children": [],
+              "source": {
+                "title": "Lead Acetate Progressive Hair Dye Products – U.S. Food and Drug Administration",
+                "url": "https://www.fda.gov/cosmetics/cosmetic-products/lead-acetate-progressive-hair-dye-products"
+              }
+            },
+            {
+              "id": "2026-12-22-2-1-2",
+              "title": "Die Kolik aus Devon",
+              "text": "Rätselhafte Koliken plagten Europa über Jahrhunderte. Im englischen Devon traf es auffallend oft Leute, die Apfelwein tranken. 1767 wies der Arzt George Baker, selbst in Devon geboren, Blei im Cider chemisch nach. Es stammte aus Pressen und Gefäßen, die mit Blei ausgekleidet waren. Viele Landsleute nahmen ihm übel, dass er ihr Getränk in Verruf brachte. Baker machte trotzdem Karriere: Als König Georg III. 1788 in seine berühmte Geisteskrankheit stürzte, gehörte er zu dessen Leibärzten.",
+              "hook": "rätselhafte Koliken",
+              "children": [],
+              "source": {
+                "title": "Devon colic – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Devon_colic"
+              }
+            }
+          ],
+          "source": {
+            "title": "Blei(II)-acetat – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Blei(II)-acetat"
+          }
+        },
+        {
+          "id": "2026-12-22-2-2",
+          "title": "Der Vogel Bülow",
+          "text": "Hinter Loriots Opa Hoppenstedt steckte Vicco von Bülow, und schon sein Künstlername ist ein Wortspiel. Loriot ist das französische Wort für den Pirol, der als Wappenvogel der Familie gilt. Im Volksmund heißt der Pirol sogar „Vogel Bülow“, weil sein flötender Ruf danach klingen soll. Trotz des leuchtend gelben Gefieders der Männchen bekommt man ihn kaum zu sehen, denn er lebt versteckt in hohen Baumkronen. Sein Nest hängt er wie eine Hängematte in eine Astgabel, und den Winter verbringt er im tropischen Afrika.",
+          "hook": "Loriots Opa Hoppenstedt",
+          "children": [
+            {
+              "id": "2026-12-22-2-2-0",
+              "title": "Eine Matte, die keine ist",
+              "text": "Die Hängematte, mit der man das Pirolnest vergleicht, verdankt ihren Namen einem Missverständnis. Spanische Seefahrer lernten die geknüpften Schlafnetze Ende des 15. Jahrhunderts bei den Taíno in der Karibik kennen, die sie „hamaca“ nannten. Niederländische Seeleute machten daraus „hangmat“, weil das fremde Wort nach etwas Vertrautem klingen sollte, und auf diesem Umweg kam es ins Deutsche. Damit ist die Hängematte ein Lehrbuchbeispiel für Volksetymologie: Der Name passt perfekt, hat aber mit dem Ursprungswort nichts zu tun.",
+              "hook": "wie eine Hängematte",
+              "children": [],
+              "source": {
+                "title": "Hängematte – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/H%C3%A4ngematte"
+              }
+            },
+            {
+              "id": "2026-12-22-2-2-1",
+              "title": "Der Storch mit dem Speer",
+              "text": "Dass Zugvögel wie der Pirol den Winter in Afrika verbringen, galt lange als keineswegs ausgemacht. Noch im 18. Jahrhundert glaubten viele Gelehrte, Schwalben überwinterten im Schlamm von Teichen. Ein handfester Gegenbeweis kam 1822 aus der Luft: Bei Klütz in Mecklenburg wurde ein Weißstorch geschossen, in dessen Hals ein afrikanischer Holzspeer steckte. Der präparierte „Pfeilstorch“ steht bis heute in der Zoologischen Sammlung der Universität Rostock, und inzwischen kennt man rund zwei Dutzend solcher Störche.",
+              "hook": "im tropischen Afrika",
+              "children": [],
+              "source": {
+                "title": "Pfeilstorch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pfeilstorch"
+              }
+            },
+            {
+              "id": "2026-12-22-2-2-2",
+              "title": "Wie die Orange ihr N verlor",
+              "text": "Das französische Wort „loriot“ verdankt seine Form einem kleinen Grammatikunfall. Es geht auf das lateinische „aureolus“ zurück, was „golden“ bedeutet. Aus „l’oriol“ mit Artikel wurde ein Wort, bei dem das L fest am Anfang klebt. Sprachforscher nennen solche falschen Trennungen Metanalyse, und das klappt auch andersherum: Die Orange stammt vom persischen „nārang“ ab, verlor ihr N aber auf dem Weg nach Europa, vermutlich weil Sprecher es dem unbestimmten Artikel zuschlugen.",
+              "hook": "Loriot ist das französische Wort",
+              "children": [],
+              "source": {
+                "title": "Reanalyse (Sprachwissenschaft) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Reanalyse_(Sprachwissenschaft)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pirol – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pirol"
+          }
+        }
+      ],
+      "source": {
+        "title": "Lametta – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Lametta"
+      }
+    }
+  ]
+}
