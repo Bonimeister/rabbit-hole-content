@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-21T00:38:59.013Z",
+  "topics": [
+    {
+      "id": "2026-12-23-0",
+      "category": "geschichte",
+      "title": "Juliane Koepcke",
+      "text": "Am 24. Dezember 1971 wurde LANSA-Flug 508 über dem peruanischen Regenwald von einem Blitz getroffen und brach in der Luft auseinander. Die 17-jährige Juliane Koepcke stürzte, noch an ihre Sitzreihe geschnallt, rund drei Kilometer tief und überlebte als Einzige von 92 Menschen an Bord. Mit gebrochenem Schlüsselbein folgte sie etwa elf Tage lang einem Bachlauf, bis Waldarbeiter sie fanden. Heute ist sie Biologin und leitet die Forschungsstation Panguana, die ihre Eltern gegründet hatten.",
+      "children": [
+        {
+          "id": "2026-12-23-0-0",
+          "title": "Wenn Blitze Jets treffen",
+          "text": "Dass ein Blitz ein Flugzeug zerreißt, ist heute extrem selten, obwohl jedes Verkehrsflugzeug statistisch etwa einmal im Jahr getroffen wird. Die leitende Außenhaut wirkt wie ein Faradayscher Käfig: Der Strom fließt außen entlang, oft von Nase oder Flügelspitze bis zum Heck. Gefährlich wird es, wenn ein Funke Treibstoffdämpfe entzündet. So geschah es 1963 beim Pan-Am-Flug 214 über Elkton in Maryland, bei dem 81 Menschen starben. Danach verschärfte die US-Luftfahrtbehörde die Vorgaben zum Blitzschutz der Tanks.",
+          "hook": "von einem Blitz getroffen",
+          "children": [
+            {
+              "id": "2026-12-23-0-0-0",
+              "title": "Faradays Käfig im Hörsaal",
+              "text": "Der Faradaysche Käfig ist nach Michael Faraday benannt, der seine Laufbahn als Buchbinderlehrling begonnen hatte. 1836 ließ er in der Royal Institution in London einen rund dreieinhalb Meter hohen Würfel bauen, der mit Metallfolie bespannt war. Er stieg mit einem Elektroskop hinein, während außen starke Funken übersprangen. Das Messgerät zeigte keinerlei Ladung an. Nach demselben Prinzip schützt ein Auto im Gewitter seine Insassen. Das liegt an der Karosserie aus Metall, nicht an den Gummireifen, wie viele glauben.",
+              "hook": "wie ein Faradayscher Käfig",
+              "children": [],
+              "source": {
+                "title": "Faradayscher Käfig – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Faradayscher_K%C3%A4fig"
+              }
+            },
+            {
+              "id": "2026-12-23-0-0-1",
+              "title": "TWA 800 und der Stickstoff",
+              "text": "Ein Funke in Treibstoffdämpfen zerstörte auch TWA-Flug 800, diesmal ohne Gewitter: Am 17. Juli 1996 explodierte die Boeing 747 kurz nach dem Start in New York vor Long Island, alle 230 Menschen an Bord starben. Die Unfallbehörde NTSB hielt einen Kurzschluss für die wahrscheinlichste Zündquelle im fast leeren, aufgeheizten Mitteltank. Einen Raketenabschuss schloss sie aus. Heute leiten deshalb viele Verkehrsflugzeuge stickstoffreiche Luft in ihre Tanks, damit sich die Dämpfe kaum noch entzünden können.",
+              "hook": "ein Funke Treibstoffdämpfe entzündet",
+              "children": [],
+              "source": {
+                "title": "Trans-World-Airlines-Flug 800 (1996) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Trans-World-Airlines-Flug_800_(1996)"
+              }
+            },
+            {
+              "id": "2026-12-23-0-0-2",
+              "title": "Pan Ams Mondflug-Warteliste",
+              "text": "Die Airline hinter Pan-Am-Flug 214 nahm wenige Jahre später Vormerkungen für Flüge zum Mond an. Ende der 1960er-Jahre stellte sie dafür Mitgliedskarten für ihren „First Moon Flights Club“ aus. Das passte zur Zeit: In Stanley Kubricks „2001“ von 1968 fliegt ein Raumgleiter mit Pan-Am-Logo durchs All. Rund 90.000 Menschen ließen sich auf die Liste setzen. Pan Am ging 1991 pleite, ohne dass je ein Mondflug gestartet wäre. Die nummerierten Karten sind heute gesuchte Sammlerstücke.",
+              "hook": "Pan-Am-Flug 214",
+              "children": [],
+              "source": {
+                "title": "Were You a Member of the “First Moon Flights” Club? – Smithsonian National Air and Space Museum",
+                "url": "https://airandspace.si.edu/stories/editorial/were-you-member-%E2%80%9Cfirst-moon-flights%E2%80%9D-club"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pan-Am-Flug 214 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pan-Am-Flug_214"
+          }
+        },
+        {
+          "id": "2026-12-23-0-1",
+          "title": "Der tiefste Sturz",
+          "text": "Nur einen Monat nach Koepckes Absturz überlebte eine junge Frau einen noch weit tieferen Fall: Am 26. Januar 1972 explodierte über der Tschechoslowakei eine DC-9 der jugoslawischen Fluggesellschaft JAT. Die 22-jährige Stewardess Vesna Vulović stürzte, eingeklemmt in einem Rumpfteil, angeblich aus 10.160 Metern und überlebte als Einzige von 28 Menschen an Bord. Das Guinness-Buch führt dies als höchsten Sturz ohne Fallschirm. 2009 behaupteten tschechische Journalisten jedoch, die Maschine sei viel tiefer abgeschossen worden. Diese These ist bis heute umstritten.",
+          "hook": "rund drei Kilometer tief",
+          "children": [
+            {
+              "id": "2026-12-23-0-1-0",
+              "title": "Ein Streit um Vögel",
+              "text": "Dass ein Bierkonzern Stürze verzeichnet, geht auf eine Jagdgesellschaft im irischen County Wexford im Jahr 1951 zurück. Guinness-Direktor Sir Hugh Beaver stritt dort, welcher Federwildvogel Europas am schnellsten fliegt: Goldregenpfeifer oder Moorschneehuhn. Kein Nachschlagewerk wusste die Antwort, also beauftragte er die Zwillinge Norris und Ross McWhirter, die in London eine Faktenagentur betrieben. Ihr Buch erschien 1955 und ist heute selbst ein Rekordhalter: eines der meistverkauften urheberrechtlich geschützten Bücher der Welt.",
+              "hook": "Das Guinness-Buch führt dies",
+              "children": [],
+              "source": {
+                "title": "Guinness World Records – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Guinness_World_Records"
+              }
+            },
+            {
+              "id": "2026-12-23-0-1-1",
+              "title": "Krankenschwestern an Bord",
+              "text": "Den Beruf der Stewardess erfand 1930 Ellen Church, eine Krankenschwester aus Iowa. Sie überzeugte Boeing Air Transport, ausgebildete Pflegerinnen mitfliegen zu lassen, um ängstliche Passagiere zu beruhigen. Die ersten acht mussten unverheiratet, höchstens 25 Jahre alt und leichter als etwa 52 Kilogramm sein. Church selbst flog nur kurz, ein Unfall beendete ihre Karriere in der Luft. Im Zweiten Weltkrieg diente sie als Pflegerin der Army, und der Flugplatz ihrer Heimatstadt Cresco trägt heute ihren Namen.",
+              "hook": "Stewardess Vesna Vulović",
+              "children": [],
+              "source": {
+                "title": "Ellen Church – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ellen_Church"
+              }
+            },
+            {
+              "id": "2026-12-23-0-1-2",
+              "title": "Der Glückspilz von 1944",
+              "text": "Rund 5.500 Meter ohne Fallschirm überlebte im März 1944 der britische Heckschütze Nicholas Alkemade. Sein Lancaster-Bomber brannte über Deutschland, sein Fallschirm war verbrannt, also sprang er lieber, als zu verbrennen. Junge Nadelbäume und tiefer Schnee bremsten den Fall, er verstauchte sich nur ein Bein. Die Gestapo hielt ihn zunächst für einen Spion, bis Reste seines Fallschirms im Wrack seine Geschichte bestätigten. Später soll er in der Chemieindustrie noch mehrere schwere Arbeitsunfälle überstanden haben.",
+              "hook": "Sturz ohne Fallschirm",
+              "children": [],
+              "source": {
+                "title": "The Indestructible Alkemade – RAF Museum",
+                "url": "https://www.rafmuseum.org.uk/blog/the-indestructible-alkemade/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jugoslovenski-Aerotransport-Flug 367 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Jugoslovenski-Aerotransport-Flug_367"
+          }
+        },
+        {
+          "id": "2026-12-23-0-2",
+          "title": "Die Vogelfrau von Lima",
+          "text": "Eine der Gründerinnen von Panguana saß mit im Unglücksflugzeug: Julianes Mutter Maria Koepcke, eine der wichtigsten Vogelkundlerinnen Südamerikas, kam beim Absturz ums Leben. Die 1924 in Leipzig geborene Ornithologin arbeitete seit den 1950er-Jahren am Naturkundemuseum Javier Prado in Lima und schrieb das Bestimmungsbuch „Las aves del departamento de Lima“. Mehrere Arten sind nach ihr benannt, etwa ein Kolibri, der Koepcke-Eremit, und eine Eule, die Koepcke-Kreischeule. Panguana hatte sie 1968 zusammen mit ihrem Mann Hans-Wilhelm am Río Yuyapichis gegründet.",
+          "hook": "die ihre Eltern gegründet hatten",
+          "children": [
+            {
+              "id": "2026-12-23-0-2-0",
+              "title": "Das Gold der Kormorane",
+              "text": "Wer die Vögel des Departements Lima beschreibt, kommt an den Küstenkolonien nicht vorbei: Guanaykormorane, Tölpel und Pelikane brüten dort zu Hunderttausenden. Auf den fast regenlosen Inseln vor Peru türmte sich ihr Kot, der Guano, über Jahrhunderte meterhoch. Ab den 1840er-Jahren wurde er als Dünger zum wichtigsten Exportgut des Landes, und 1864 besetzte Spanien im Streit mit Peru sogar die Chincha-Inseln. Die USA erließen 1856 den Guano Islands Act, nach dem Bürger unbewohnte Guano-Inseln beanspruchen dürfen. Das Gesetz gilt noch heute.",
+              "hook": "„Las aves del departamento de Lima“",
+              "children": [],
+              "source": {
+                "title": "Guano – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Guano"
+              }
+            },
+            {
+              "id": "2026-12-23-0-2-1",
+              "title": "Die Eule im Schnellzug",
+              "text": "Wie die Koepcke-Kreischeule jagen die meisten Eulen fast lautlos: Kammartig gezähnte Vorderkanten an den Schwungfedern zerlegen die Luftwirbel, die sonst rauschen würden. Genau das interessierte den japanischen Ingenieur und Vogelbeobachter Eiji Nakatsu, als der Shinkansen der Baureihe 500 in den 1990er-Jahren leiser werden musste. Er gab dem Stromabnehmer Zacken nach dem Vorbild der Eulenfeder. Für die lange Zugnase, die den Knall bei der Ausfahrt aus Tunneln dämpfen sollte, stand ein anderer Vogel Modell: der Eisvogel, der fast ohne Spritzer ins Wasser taucht.",
+              "hook": "eine Eule, die Koepcke-Kreischeule",
+              "children": [],
+              "source": {
+                "title": "Shinkansen-Baureihe 500 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Shinkansen-Baureihe_500"
+              }
+            },
+            {
+              "id": "2026-12-23-0-2-2",
+              "title": "Wo beginnt der Amazonas?",
+              "text": "Der Río Yuyapichis, an dem Panguana liegt, fließt in den Pachitea, dieser in den Ucayali, und der Ucayali bildet zusammen mit dem Marañón den Amazonas. Wo dieses riesige Flusssystem eigentlich beginnt, ist erstaunlich umstritten. Eine Expedition um den National-Geographic-Fotografen Loren McIntyre verortete die Quelle am Nevado Mismi in den südperuanischen Anden, weit oben am Apurímac. 2014 hielt der Neurowissenschaftler James Contos dagegen, der Mantaro sei länger. Den Mismi hatte McIntyre übrigens 1971 erreicht, im selben Jahr, in dem Flug 508 abstürzte.",
+              "hook": "am Río Yuyapichis gegründet",
+              "children": [],
+              "source": {
+                "title": "Nevado Mismi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nevado_Mismi"
+              }
+            }
+          ],
+          "source": {
+            "title": "Maria Koepcke – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Maria_Koepcke"
+          }
+        }
+      ],
+      "source": {
+        "title": "Juliane Koepcke – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Juliane_Koepcke"
+      }
+    },
+    {
+      "id": "2026-12-23-1",
+      "category": "technik",
+      "title": "Der erste Transistor",
+      "text": "Am 23. Dezember 1947 führten John Bardeen und Walter Brattain in den Bell Labs in New Jersey ein unscheinbares Gebilde vor: einen Germaniumkristall, auf den ein Plastikkeil mit Goldfolie gedrückt wurde. Es verstärkte elektrische Signale ohne heiße, störanfällige Elektronenröhren. Den Namen „Transistor“ schlug ihr Kollege John R. Pierce vor. 1956 erhielten Bardeen, Brattain und ihr zerstrittener Vorgesetzter William Shockley dafür den Physik-Nobelpreis.",
+      "children": [
+        {
+          "id": "2026-12-23-1-0",
+          "title": "Das vorhergesagte Element",
+          "text": "Der Germaniumkristall des ersten Transistors bestand aus einem Element, das beschrieben wurde, bevor es überhaupt jemand gesehen hatte. Dmitri Mendelejew ließ 1871 in seinem Periodensystem eine Lücke unter dem Silizium und sagte für das fehlende „Eka-Silizium“ Atommasse und Dichte voraus. 1886 entdeckte der Chemiker Clemens Winkler in Freiberg in Sachsen das Element im Mineral Argyrodit, und seine Messwerte lagen erstaunlich nah an der Prognose. Winkler benannte es nach seinem Heimatland.",
+          "hook": "einen Germaniumkristall",
+          "children": [
+            {
+              "id": "2026-12-23-1-0-0",
+              "title": "Der Hahn im Periodensystem",
+              "text": "Dass Mendelejew Atommasse und Dichte vorhersagte, war kein Einzelfall: Auch unter dem Aluminium ließ er eine Lücke für ein „Eka-Aluminium“. 1875 fand der Franzose Paul-Émile Lecoq de Boisbaudran dieses Element und nannte es Gallium. Er maß zunächst eine Dichte von 4,7 statt der vorhergesagten rund 5,9. Mendelejew riet ihm, nachzumessen, und mit gereinigter Probe kam Lecoq tatsächlich auf etwa 5,9. Einem hartnäckigen Gerücht nach steckt sein eigener Name im Element: Lateinisch „gallus“ heißt Hahn, französisch „le coq“. Lecoq bestritt das.",
+              "hook": "Atommasse und Dichte voraus",
+              "children": [],
+              "source": {
+                "title": "Gallium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gallium"
+              }
+            },
+            {
+              "id": "2026-12-23-1-0-1",
+              "title": "Ein farbenblinder Entdecker",
+              "text": "In Freiberg in Sachsen war Winkler nicht der erste Elementjäger: Schon 1863 entdeckten dort Ferdinand Reich und Theodor Richter das Indium. Weil Reich farbenblind war, schaute sein Assistent Richter ins Spektroskop. Er sah eine leuchtend indigoblaue Linie, nach der das Metall benannt wurde. Jahrzehntelang blieb Indium eine Kuriosität. Heute steckt es als Indiumzinnoxid in fast jedem Touchscreen und bildet dort eine durchsichtige, leitende Schicht, wohl auch auf dem Display, auf dem du diesen Text gerade liest.",
+              "hook": "in Freiberg in Sachsen",
+              "children": [],
+              "source": {
+                "title": "Indium – Element information, properties and uses | Royal Society of Chemistry",
+                "url": "https://periodic-table.rsc.org/element/49/Indium"
+              }
+            },
+            {
+              "id": "2026-12-23-1-0-2",
+              "title": "17 Atome für Mendelejew",
+              "text": "Dmitri Mendelejew hat später selbst einen Platz in seinem Periodensystem bekommen: Element 101 heißt Mendelevium. 1955 beschoss ein Team um Albert Ghiorso und Glenn Seaborg in Berkeley eine winzige Menge Einsteinium mit Alphateilchen. Die Forscher wiesen das neue Element Atom für Atom nach, in den ersten Versuchen nur 17 Stück. Mitten im Kalten Krieg ein Element nach einem Russen zu benennen, war heikel, deshalb holte Seaborg nach eigener Darstellung die Zustimmung der US-Regierung ein. Gewogen hat Mendelevium bis heute niemand.",
+              "hook": "Dmitri Mendelejew",
+              "children": [],
+              "source": {
+                "title": "Mendelevium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mendelevium"
+              }
+            }
+          ],
+          "source": {
+            "title": "Germanium – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Germanium"
+          }
+        },
+        {
+          "id": "2026-12-23-1-1",
+          "title": "Vom Transistor ins All",
+          "text": "John R. Pierce gab nicht nur dem Transistor seinen Namen. Er gehörte auch zu den Vordenkern der Satellitenkommunikation. Schon 1955 entwarf er in einem Aufsatz Funkrelais im Erdorbit, später trieb er bei den Bell Labs den Satelliten Telstar voran. Der übertrug im Juli 1962 erstmals Live-Fernsehbilder über den Atlantik. Nebenbei schrieb Pierce Science-Fiction unter dem Pseudonym J. J. Coupling, einem Wortspiel mit einem Begriff aus der Atomphysik.",
+          "hook": "ihr Kollege John R. Pierce",
+          "children": [
+            {
+              "id": "2026-12-23-1-1-0",
+              "title": "Ein Astronom im Atom",
+              "text": "Hinter Pierces Pseudonym steckt die jj-Kopplung, eine Regel dafür, wie sich die Drehimpulse der Elektronen in schweren Atomen zusammensetzen. In leichten Atomen gilt dagegen meist die LS-Kopplung, auch Russell-Saunders-Kopplung genannt, beschrieben 1925. Ihr Namensgeber Henry Norris Russell war allerdings kein Atomphysiker, sondern Astronom in Princeton, der die Lichtspektren der Sterne entschlüsseln wollte. Berühmt wurde er durch das Hertzsprung-Russell-Diagramm, nach dem man bis heute ordnet, wie Sterne leben und altern.",
+              "hook": "Pseudonym J. J. Coupling",
+              "children": [],
+              "source": {
+                "title": "Henry Norris Russell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Henry_Norris_Russell"
+              }
+            },
+            {
+              "id": "2026-12-23-1-1-1",
+              "title": "Die Bombe vor dem Start",
+              "text": "Telstar startete am 10. Juli 1962, nur einen Tag nachdem die USA rund 400 Kilometer über dem Johnston-Atoll im Pazifik eine Wasserstoffbombe gezündet hatten. Der Test „Starfish Prime“ ließ auf Hawaii Straßenlaternen ausfallen und schuf einen künstlichen Strahlungsgürtel um die Erde. Dessen energiereiche Teilchen schädigten die Transistoren an Bord, im Februar 1963 verstummte Telstar endgültig. Er kreist bis heute als stummer Schrott um die Erde, zur Strecke gebracht über genau das Bauteil, das ihn erst möglich gemacht hatte.",
+              "hook": "den Satelliten Telstar voran",
+              "children": [],
+              "source": {
+                "title": "Starfish Prime – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Starfish_Prime"
+              }
+            },
+            {
+              "id": "2026-12-23-1-1-2",
+              "title": "Relais in 36.000 Kilometern",
+              "text": "Pierce war mit seiner Idee von 1955 nicht der Erste: Schon im Oktober 1945 hatte Arthur C. Clarke in der Zeitschrift „Wireless World“ den Aufsatz „Extra-Terrestrial Relays“ veröffentlicht. Darin schlug er drei Stationen in rund 36.000 Kilometern Höhe vor, die mit der Erddrehung mitlaufen und so über einem Punkt stillzustehen scheinen. Diese geostationäre Bahn heißt heute oft Clarke-Orbit. Beschrieben hatte sie aber schon Ende der 1920er-Jahre der Slowene Herman Potočnik, und zwar ebenfalls unter einem Pseudonym: Hermann Noordung.",
+              "hook": "Schon 1955 entwarf er",
+              "children": [],
+              "source": {
+                "title": "Geostationärer Satellit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Geostation%C3%A4rer_Satellit"
+              }
+            }
+          ],
+          "source": {
+            "title": "John R. Pierce – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/John_R._Pierce"
+          }
+        },
+        {
+          "id": "2026-12-23-1-2",
+          "title": "Die abtrünnigen Acht",
+          "text": "William Shockley verließ die Bell Labs und gründete 1956 in Mountain View, Kalifornien, mit Geld von Beckman Instruments ein Halbleiterlabor, das auf Silizium statt Germanium setzte. Sein misstrauischer Führungsstil, zu dem sogar Lügendetektortests für Mitarbeiter gehörten, trieb 1957 acht junge Forscher aus der Firma, die als „Traitorous Eight“ bekannt wurden. Sie gründeten Fairchild Semiconductor. Zwei von ihnen, Robert Noyce und Gordon Moore, riefen 1968 Intel ins Leben. Fairchild und seine vielen Ableger machten die Region zum Silicon Valley.",
+          "hook": "zerstrittener Vorgesetzter William Shockley",
+          "children": [
+            {
+              "id": "2026-12-23-1-2-0",
+              "title": "Das Lasso der Wahrheit",
+              "text": "Die Idee hinter Lügendetektortests geht unter anderem auf den Psychologen William Moulton Marston zurück, der um 1915 an der Harvard University untersuchte, ob der Blutdruck beim Lügen steigt. Seine Methode gilt als Vorläufer des Polygraphen, dessen Zuverlässigkeit bis heute umstritten ist. 1941 schuf Marston unter dem Pseudonym Charles Moulton eine Comicfigur: Wonder Woman. Ihre berühmteste Waffe ist ein goldenes Lasso, das jeden zwingt, die Wahrheit zu sagen.",
+              "hook": "Lügendetektortests für Mitarbeiter",
+              "children": [],
+              "source": {
+                "title": "William Moulton Marston – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/William_Moulton_Marston"
+              }
+            },
+            {
+              "id": "2026-12-23-1-2-1",
+              "title": "Der Nobelpreis, der fehlte",
+              "text": "Robert Noyce entwarf 1959 bei Fairchild einen integrierten Schaltkreis aus Silizium, kurz nachdem Jack Kilby bei Texas Instruments 1958 einen ersten Chip aus Germanium gebaut hatte. Beide Firmen stritten jahrelang um Patente und einigten sich schließlich auf gegenseitige Lizenzen. Als im Jahr 2000 der Physik-Nobelpreis auch für diese Erfindung vergeben wurde, ging die Ehrung nur an Kilby. Noyce war bereits 1990 gestorben, und Nobelpreise werden nicht postum verliehen.",
+              "hook": "Zwei von ihnen, Robert Noyce",
+              "children": [],
+              "source": {
+                "title": "Robert Noyce – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Robert_Noyce"
+              }
+            },
+            {
+              "id": "2026-12-23-1-2-2",
+              "title": "Die Fairchildren",
+              "text": "Das Geld für Fairchild Semiconductor stammte von Sherman Fairchild, einem Erfinder und Unternehmer, der Luftbildkameras und Flugzeuge baute. Von seinem Vater, einem Mitbegründer von IBM, hatte er ein großes Aktienpaket geerbt und galt als größter Einzelaktionär von IBM. Seine Firma Fairchild Camera and Instrument sicherte sich die Option, das junge Unternehmen für drei Millionen Dollar zu kaufen, und nutzte sie 1959. Viele Ingenieure verließen Fairchild später und gründeten eigene Firmen, darunter AMD. Im Valley nennt man diese Ableger bis heute „Fairchildren“.",
+              "hook": "Sie gründeten Fairchild Semiconductor",
+              "children": [],
+              "source": {
+                "title": "Sherman Mills Fairchild – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sherman_Mills_Fairchild"
+              }
+            }
+          ],
+          "source": {
+            "title": "Traitorous Eight – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Traitorous_Eight"
+          }
+        }
+      ],
+      "source": {
+        "title": "Transistor – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Transistor"
+      }
+    },
+    {
+      "id": "2026-12-23-2",
+      "category": "wissenschaft",
+      "title": "Der Asteroid Apophis",
+      "text": "Kurz nach seiner Entdeckung 2004 am Kitt-Peak-Observatorium ergaben Bahnrechnungen für den rund 340 Meter großen Asteroiden eine Einschlagwahrscheinlichkeit von fast drei Prozent für 2029, ein Rekordwert. Benannt ist er nach Apophis, der Chaosschlange der ägyptischen Mythologie. Ein Treffer ist inzwischen für mindestens 100 Jahre ausgeschlossen. Am 13. April 2029 zieht er aber in rund 32.000 Kilometern Höhe vorbei, näher als geostationäre Satelliten, und dürfte mit bloßem Auge sichtbar sein.",
+      "children": [
+        {
+          "id": "2026-12-23-2-0",
+          "title": "Die Schlange gegen die Sonne",
+          "text": "Die Chaosschlange Apophis, ägyptisch Apep, griff nach dem Mythos jede Nacht die Sonnenbarke des Re auf ihrer Fahrt durch die Unterwelt an. Der Gott Seth stand am Bug und wehrte sie mit dem Speer ab, doch endgültig besiegt wurde sie nie. Priester halfen mit Ritualen nach: Der Papyrus Bremner-Rhind im British Museum enthält ein „Buch vom Niederwerfen des Apophis“, nach dem Figuren der Schlange bespuckt, getreten und verbrannt wurden.",
+          "hook": "Chaosschlange der ägyptischen Mythologie",
+          "children": [
+            {
+              "id": "2026-12-23-2-0-0",
+              "title": "Seth und sein Rätseltier",
+              "text": "Dass ausgerechnet Seth am Bug der Sonnenbarke stand, ist bemerkenswert, denn im Osiris-Mythos gilt derselbe Gott als Brudermörder. Dargestellt wird er mit dem Kopf des sogenannten Seth-Tiers: gebogene Schnauze, oben eckige Ohren, steil aufgerichteter Schwanz. Zoologen können dieses Wesen bis heute keiner Tierart sicher zuordnen. Griechische Autoren wie Herodot und Plutarch setzten Seth mit dem Ungeheuer Typhon gleich, dessen Name womöglich im Wort Taifun mitschwingt. Die Herkunft des Wortes ist allerdings umstritten, auch chinesische und arabische Wurzeln kommen infrage.",
+              "hook": "Der Gott Seth stand am Bug",
+              "children": [],
+              "source": {
+                "title": "Seth (ägyptische Mythologie) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Seth_(%C3%A4gyptische_Mythologie)"
+              }
+            },
+            {
+              "id": "2026-12-23-2-0-1",
+              "title": "Katzen im Rechenpapyrus",
+              "text": "Der Papyrus Bremner-Rhind ist nach dem schottischen Antiquar Alexander Henry Rhind, der in den 1850er-Jahren in Theben Altertümer erwarb, und dem späteren Besitzer David Bremner benannt. Rhind gehörte auch der berühmtere Papyrus Rhind, ein Rechenbuch, das der Schreiber Ahmes um 1550 v. Chr. von einer älteren Vorlage abschrieb. Darin entspricht die Kreisberechnung einem Pi von etwa 3,16. Aufgabe 79 zählt 7 Häuser, 49 Katzen, 343 Mäuse und so weiter auf – verblüffend ähnlich dem Kinderreim „As I was going to St Ives“.",
+              "hook": "Der Papyrus Bremner-Rhind im British Museum",
+              "children": [],
+              "source": {
+                "title": "Papyrus Rhind – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Papyrus_Rhind"
+              }
+            },
+            {
+              "id": "2026-12-23-2-0-2",
+              "title": "Zerbrochene Flüche",
+              "text": "Was die Priester mit Apophis-Figuren machten, wandten die Ägypter auch auf irdische Feinde an. Für die sogenannten Ächtungstexte schrieb man die Namen fremder Herrscher und aufsässiger Völker auf Tongefäße oder kleine Gefangenenfiguren und zerschlug diese anschließend. Viele dieser Stücke stammen aus dem Mittleren Reich, etwa aus der Zeit um 1900 bis 1800 v. Chr. Unter den verfluchten Orten in Kanaan steht ein Name, den viele Forscher als Jerusalem lesen. Es wäre die wohl älteste bekannte Erwähnung der Stadt, ausgerechnet in einem Fluch.",
+              "hook": "bespuckt, getreten und verbrannt",
+              "children": [],
+              "source": {
+                "title": "Ächtungstext – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%84chtungstext"
+              }
+            }
+          ],
+          "source": {
+            "title": "Buch des Apophis – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Buch_des_Apophis"
+          }
+        },
+        {
+          "id": "2026-12-23-2-1",
+          "title": "Stillstand in 35.800 km",
+          "text": "Geostationäre Satelliten kreisen in rund 35.800 Kilometern Höhe über dem Äquator und brauchen für eine Runde genau so lange wie die Erde für eine Drehung. Deshalb scheinen sie am Himmel stillzustehen. Bekannt machte die Idee Arthur C. Clarke, der 1945 in der Zeitschrift „Wireless World“ ein weltweites Funknetz aus drei solchen Stationen vorschlug, beschrieben hatte die Bahn aber schon 1928 der Raumfahrtpionier Herman Potočnik. 1964 übertrug Syncom 3 die Olympischen Spiele von Tokio über den Pazifik.",
+          "hook": "näher als geostationäre Satelliten",
+          "children": [
+            {
+              "id": "2026-12-23-2-1-0",
+              "title": "Der Mann mit dem Wohnrad",
+              "text": "Herman Potočnik war ein k.u.k.-Offizier aus Pula und veröffentlichte seine Ideen Ende 1928 unter dem Pseudonym Hermann Noordung im Buch „Das Problem der Befahrung des Weltraums“. Darin entwarf er auch ein „Wohnrad“, eine ringförmige Raumstation, deren Drehung künstliche Schwerkraft erzeugen sollte. Die Wirkung seines Buchs erlebte er nicht mehr: Im Sommer 1929 starb er mit 36 Jahren verarmt in Wien. Fast sieben Jahrzehnte später ließ die NASA sein Werk ins Englische übersetzen.",
+              "hook": "der Raumfahrtpionier Herman Potočnik",
+              "children": [],
+              "source": {
+                "title": "Herman Potočnik – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Herman_Poto%C4%8Dnik"
+              }
+            },
+            {
+              "id": "2026-12-23-2-1-1",
+              "title": "Ein Dino namens Clarke",
+              "text": "Arthur C. Clarke ließ seine Idee nie patentieren und gab einem späteren Essay darüber den selbstironischen Titel „How I Lost a Billion Dollars in My Spare Time“. Berühmt wurde er trotzdem, vor allem mit „2001: Odyssee im Weltraum“, das er zusammen mit Stanley Kubrick entwickelte. 1956 zog er nach Sri Lanka, tauchte dort nach Wracks und lebte bis zu seinem Tod 2008 auf der Insel. Sein ungewöhnlichstes Denkmal ist ein australischer Dinosaurier: Serendipaceratops arthurcclarkei.",
+              "hook": "Bekannt machte die Idee Arthur C. Clarke",
+              "children": [],
+              "source": {
+                "title": "Arthur C. Clarke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Arthur_C._Clarke"
+              }
+            },
+            {
+              "id": "2026-12-23-2-1-2",
+              "title": "Geboren am Tag der Bombe",
+              "text": "Die Spiele von Tokio 1964 waren die ersten in Asien, und Japan inszenierte sie als Zeichen seines Wiederaufbaus. Das olympische Feuer entzündete der 19-jährige Läufer Yoshinori Sakai. Er war am 6. August 1945 in der Präfektur Hiroshima geboren worden, an dem Tag, an dem die Atombombe fiel. Für das Olympiateam hatte er sich nicht qualifiziert, ausgewählt wurde er wegen seines Geburtsdatums. So wurde ein Kind, das im Schatten der Bombe zur Welt gekommen war, zum Gesicht eines friedlichen Japans.",
+              "hook": "die Olympischen Spiele von Tokio",
+              "children": [],
+              "source": {
+                "title": "Yoshinori Sakai – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Yoshinori_Sakai"
+              }
+            }
+          ],
+          "source": {
+            "title": "Geostationärer Satellit – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Geostation%C3%A4rer_Satellit"
+          }
+        },
+        {
+          "id": "2026-12-23-2-2",
+          "title": "Teleskope auf heiligem Berg",
+          "text": "Das Kitt-Peak-Observatorium in Arizona steht auf dem Land der Tohono O’odham, die den Berg Iolkam Du’ag nennen. 1958 verpachteten sie den Gipfel für die Astronomie, und zwar so lange, wie dort Forschung betrieben wird. Von oben sieht man den Baboquivari Peak, wo nach ihrer Überlieferung der Schöpfer I’itoi wohnt. Neben dem McMath-Pierce-Sonnenteleskop, dessen schräger Schacht tief in den Berg reicht, vermisst heute das Instrument DESI mit 5.000 robotergesteuerten Glasfasern Millionen Galaxien.",
+          "hook": "am Kitt-Peak-Observatorium",
+          "children": [
+            {
+              "id": "2026-12-23-2-2-0",
+              "title": "Der Mann im Labyrinth",
+              "text": "Der Schöpfer I’itoi ist bei den Tohono O’odham mit einem Bild verbunden, dem „Man in the Maze“: Eine kleine Figur steht am Eingang eines Labyrinths. Das Motiv ziert geflochtene Körbe und das Siegel der verwandten Salt River Pima-Maricopa Indian Community. Es wird oft als Lebensweg mit vielen Umwegen gedeutet. Nach einer Überlieferung legte I’itoi die verschlungenen Pfade an, um Verfolger in die Irre zu führen. Die Form gleicht weitgehend dem klassischen Labyrinth, das um 400 v. Chr. auf Münzen aus Knossos auf Kreta geprägt wurde.",
+              "hook": "wo nach ihrer Überlieferung der Schöpfer I’itoi wohnt",
+              "children": [],
+              "source": {
+                "title": "I'itoi – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/I%27itoi"
+              }
+            },
+            {
+              "id": "2026-12-23-2-2-1",
+              "title": "Licht durch reines Glas",
+              "text": "Dass Glasfasern Licht über weite Strecken leiten können, sagten Charles Kao und George Hockham 1966 in einem Labor im englischen Harlow voraus. Sie zeigten, dass nicht das Glas selbst zu trüb ist, sondern Verunreinigungen das Licht schlucken. 1970 stellte der Glashersteller Corning die erste ausreichend reine Faser her. Heute bilden solche Fasern das Rückgrat des Internets. Als Kao 2009 den Physik-Nobelpreis erhielt, war er schon an Alzheimer erkrankt. Seine Frau Gwen begleitete ihn und sprach oft für ihn.",
+              "hook": "5.000 robotergesteuerten Glasfasern",
+              "children": [],
+              "source": {
+                "title": "Charles Kuen Kao – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Charles_Kuen_Kao"
+              }
+            },
+            {
+              "id": "2026-12-23-2-2-2",
+              "title": "Der erstarrte Urknall-Klang",
+              "text": "Wenn DESI Millionen Galaxien vermisst, sucht es nach den Spuren von Schall. Im jungen Universum liefen Schallwellen durch heißes Plasma, bis es nach rund 380.000 Jahren abkühlte und die Wellen erstarrten. Deshalb liegen Galaxien etwas häufiger etwa 500 Millionen Lichtjahre voneinander entfernt. Dieser Abstand dient als kosmisches Lineal. Mit ihm deuteten DESI-Daten 2024 und 2025 an, dass die Dunkle Energie schwächer werden könnte. Bewiesen ist das noch nicht. Der Physiker John Cramer machte den Urknall-Klang hörbar, indem er die Frequenzen weit nach oben verschob.",
+              "hook": "Millionen Galaxien",
+              "children": [],
+              "source": {
+                "title": "Baryonische akustische Oszillation – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Baryonische_akustische_Oszillation"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kitt-Peak-Nationalobservatorium – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kitt-Peak-Nationalobservatorium"
+          }
+        }
+      ],
+      "source": {
+        "title": "(99942) Apophis – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/(99942)_Apophis"
+      }
+    }
+  ]
+}
