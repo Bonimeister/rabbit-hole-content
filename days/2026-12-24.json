@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-22T00:40:10.308Z",
+  "topics": [
+    {
+      "id": "2026-12-24-0",
+      "category": "technik",
+      "title": "Die erste Lichterkette",
+      "text": "Im Dezember 1882 stellte Edward H. Johnson, ein Geschäftspartner Thomas Edisons, in seinem Haus in New York den wohl ersten elektrisch beleuchteten Weihnachtsbaum auf. Er hatte 80 rote, weiße und blaue Glühbirnen von Hand verdrahtet, und der Baum drehte sich auf einem Sockel. Die Detroit Post and Tribune berichtete begeistert darüber, doch die meisten Haushalte hatten damals noch gar keinen Stromanschluss. Es dauerte Jahrzehnte, bis Lichterketten die echten Wachskerzen verdrängten.",
+      "children": [
+        {
+          "id": "2026-12-24-0-0",
+          "title": "Die Jumbos von Pearl Street",
+          "text": "Wie neu Strom 1882 war, zeigt die Pearl Street Station in Lower Manhattan: Edisons Kraftwerk ging erst im September jenes Jahres in Betrieb und war eines der ersten, die zahlende Kunden versorgten. Dampfgetriebene Dynamos, nach dem berühmten Zirkuselefanten „Jumbos“ genannt, lieferten Gleichstrom an zunächst rund 80 Kunden, darunter die New York Times. Weil sich Gleichstrom schlecht über weite Strecken leiten ließ, reichte das Netz nur über etwa eine Quadratmeile. 1890 beschädigte ein Brand das Werk schwer.",
+          "hook": "noch gar keinen Stromanschluss",
+          "children": [
+            {
+              "id": "2026-12-24-0-0-0",
+              "title": "Jumbo im Erdnussbutterglas",
+              "text": "Der Elefant, nach dem die Dynamos benannt wurden, war 1882 in aller Munde: P. T. Barnum hatte Jumbo dem Londoner Zoo abgekauft, was in Großbritannien einen Sturm der Entrüstung auslöste. 1885 starb Jumbo im kanadischen St. Thomas, als ihn eine Lokomotive erfasste. Sein Name wurde zum Inbegriff alles Übergroßen, bis hin zum Jumbojet. Sein ausgestopftes Fell kam an die Tufts University und verbrannte dort 1975. Einen Teil der Asche bewahrt die Hochschule seither in einem Erdnussbutterglas auf.",
+              "hook": "berühmten Zirkuselefanten",
+              "children": [],
+              "source": {
+                "title": "Jumbo (Elefant) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jumbo_(Elefant)"
+              }
+            },
+            {
+              "id": "2026-12-24-0-0-1",
+              "title": "Strom auf der Waage",
+              "text": "Wer zahlende Kunden hat, muss messen, was sie verbrauchen, und Edison löste das Problem mit Chemie. In seinem Zähler floss ein kleiner Teil des Stroms durch eine Lösung zwischen zwei Zinkplatten, wobei Metall von einer Platte zur anderen wanderte. Ein Angestellter holte die Platten regelmäßig ab und wog sie, und aus der Gewichtsänderung errechnete man den Verbrauch. Die frühesten Stromrechnungen beruhten also buchstäblich auf dem Gewicht von ein wenig Zink.",
+              "hook": "zahlende Kunden versorgten",
+              "children": [],
+              "source": {
+                "title": "Electricity? I’ll Take a Pound… – The Henry Ford",
+                "url": "https://www.thehenryford.org/collections/explore/articles/electricity-ill-take-a-pound"
+              }
+            },
+            {
+              "id": "2026-12-24-0-0-2",
+              "title": "Der letzte Gleichstrom",
+              "text": "Genau diese Schwäche nutzten George Westinghouse und Nikola Tesla aus: Ihren Wechselstrom konnte man per Transformator auf hohe Spannung bringen und so über weite Strecken leiten. Edisons Lager antwortete mit einer Kampagne gegen die angeblich tödliche Konkurrenz, und der sogenannte Stromkrieg begann. Am Ende setzte sich weltweit der Wechselstrom durch. In New York hielt sich Edisons System jedoch erstaunlich lange: Erst 2007 belieferte der Versorger Con Edison seinen letzten Kunden nicht mehr mit Gleichstrom.",
+              "hook": "Gleichstrom schlecht über weite Strecken",
+              "children": [],
+              "source": {
+                "title": "Stromkrieg – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Stromkrieg"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pearl Street Station – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pearl_Street_Station"
+          }
+        },
+        {
+          "id": "2026-12-24-0-1",
+          "title": "Bambus aus Kyoto",
+          "text": "In jeder dieser handverdrahteten Birnen glühte ein Faden, und für ihn suchte Edisons Labor lange das richtige Material. Nach Versuchen mit Tausenden Stoffen setzte Edison ab etwa 1880 auf verkohlten Bambus. Als besonders haltbar erwies sich Bambus aus der Gegend von Yawata bei Kyoto, mit dem die Fäden rund tausend Stunden und mehr leuchteten. Ein Edison-Denkmal am Schrein Iwashimizu Hachimangū erinnert bis heute daran. Erst in den 1890er-Jahren lösten Fäden aus Zellulose den Bambus ab.",
+          "hook": "von Hand verdrahtet",
+          "children": [
+            {
+              "id": "2026-12-24-0-1-0",
+              "title": "Das Tausend-Stunden-Kartell",
+              "text": "Ausgerechnet die tausend Stunden wurden später zur Obergrenze. 1924 gründeten führende Glühlampenhersteller, darunter Osram, Philips und ein Ableger von General Electric, in Genf das Phoebus-Kartell. Sie legten die Lebensdauer ihrer Lampen auf 1000 Stunden fest, und wer länger haltbare Birnen verkaufte, musste Strafe zahlen. Was technisch möglich gewesen wäre, zeigt eine Feuerwache im kalifornischen Livermore: Dort brennt seit 1901 eine handgefertigte Kohlefadenlampe, inzwischen mehr als eine Million Stunden lang.",
+              "hook": "rund tausend Stunden und mehr",
+              "children": [],
+              "source": {
+                "title": "Phoebuskartell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Phoebuskartell"
+              }
+            },
+            {
+              "id": "2026-12-24-0-1-1",
+              "title": "Schwiegermutterseide",
+              "text": "Einer der Pioniere solcher Zellulosefäden war der Engländer Joseph Swan, der dafür Nitrozellulose durch feine Düsen presste. Auf einer Londoner Ausstellung zeigte er 1885 Textilien aus diesem Garn und nannte es „künstliche Seide“. Der Franzose Hilaire de Chardonnet machte daraus ein Geschäft und sorgte 1889 auf der Pariser Weltausstellung mit seiner Kunstseide für Aufsehen. Weil der Stoff leicht Feuer fing, soll er den spöttischen Namen „Schwiegermutterseide“ bekommen haben, als Geschenk für jemanden, den man loswerden wollte.",
+              "hook": "Fäden aus Zellulose",
+              "children": [],
+              "source": {
+                "title": "Kunstseide – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kunstseide"
+              }
+            },
+            {
+              "id": "2026-12-24-0-1-2",
+              "title": "Der Gott der Samurai",
+              "text": "Der Schrein mit Edisons Denkmal ist Hachiman geweiht, einem Kami, den die Krieger Japans als Schutzgott verehrten. Iwashimizu wurde um 860 gegründet und sollte die damalige Hauptstadt Heian-kyō, das heutige Kyoto, von Südwesten her schützen. Der Samurai Minamoto no Yoshiie wurde hier als Kind feierlich mündig erklärt und hieß fortan „Hachiman Tarō“, Hachimans Erstgeborener. Jahrhundertelang galt Hachiman zugleich als buddhistischer Bodhisattva, bis die Meiji-Regierung 1868 die Trennung von Shintō und Buddhismus anordnete.",
+              "hook": "Schrein Iwashimizu Hachimangū",
+              "children": [],
+              "source": {
+                "title": "Iwashimizu Hachiman-gū – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iwashimizu_Hachiman-g%C5%AB"
+              }
+            }
+          ],
+          "source": {
+            "title": "Thomas Edison Monument – Japan Tourism Agency (MLIT)",
+            "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01481.html"
+          }
+        },
+        {
+          "id": "2026-12-24-0-2",
+          "title": "Licht, gemessen in Pottwal",
+          "text": "Kerzen waren nicht nur der Lichtschmuck, den die Glühbirne verdrängte, sie waren auch ihr Maßstab: Edisons Lampen wurden mit etwa 16 „Candlepower“, also Kerzenstärken, angegeben. In Großbritannien legte der Metropolis Gas Act von 1860 fest, dass dafür eine Kerze aus Walrat gilt, einer wachsartigen Masse aus dem Kopf des Pottwals, die ein Sechstel Pfund wiegt und 120 Grains pro Stunde verbrennt. 1948 wurde international die Candela eingeführt. Heute ist sie über Strahlung mit einer Frequenz von 540 Terahertz definiert.",
+          "hook": "die echten Wachskerzen verdrängten",
+          "children": [
+            {
+              "id": "2026-12-24-0-2-0",
+              "title": "Das Sonar im Walkopf",
+              "text": "Das Walrat stammt aus dem Spermaceti-Organ, einem riesigen Behälter im Kopf des Pottwals, der bis zu rund 1.900 Liter davon fassen kann. Walfänger hielten die Masse für Samenflüssigkeit, daher der englische Name „sperm whale“. Heute gilt als wahrscheinlich, dass das Organ vor allem Schall bündelt: Pottwale jagen in der Tiefsee mit Klicklauten von rund 230 Dezibel, die zu den lautesten Tierlauten überhaupt zählen. Der alte Maßstab für Licht stammt also aus dem Organ eines Tieres, das sich in völliger Dunkelheit mit Schall orientiert.",
+              "hook": "aus dem Kopf des Pottwals",
+              "children": [],
+              "source": {
+                "title": "Spermaceti organ – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Spermaceti_organ"
+              }
+            },
+            {
+              "id": "2026-12-24-0-2-1",
+              "title": "Ein Korn als Maßeinheit",
+              "text": "Das Grain, in dem der Wachsverbrauch der Normkerze gemessen wurde, geht auf das Gewicht eines einzelnen Getreidekorns zurück. Als einzige Einheit ist es im Troy-, im Avoirdupois- und im Apothekergewichtssystem gleich groß. 7.000 Grains ergeben ein Avoirdupois-Pfund, und seit 1959 ist ein Grain auf genau 64,79891 Milligramm festgelegt. Ganz verschwunden ist es bis heute nicht: Geschosse für Patronen werden noch immer in Grains gewogen, und die in den USA übliche Aspirintablette mit 325 Milligramm entspricht ziemlich genau 5 Grains.",
+              "hook": "120 Grains pro Stunde",
+              "children": [],
+              "source": {
+                "title": "Gran (Einheit) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gran_(Einheit)"
+              }
+            },
+            {
+              "id": "2026-12-24-0-2-2",
+              "title": "Wenn rote Blumen ergrauen",
+              "text": "Eine Frequenz von 540 Terahertz entspricht grünem Licht mit einer Wellenlänge von etwa 555 Nanometern. Für diese Farbe ist das menschliche Auge bei Tageslicht am empfindlichsten. In der Dämmerung verschiebt sich das Maximum Richtung Blaugrün, weil dann die Stäbchen statt der Zapfen das Sehen übernehmen. Beschrieben hat diesen Effekt 1825 der tschechische Physiologe Jan Evangelista Purkyně. Der Überlieferung nach fiel ihm im Morgengrauen auf, dass rote Blumen grau und dunkel wirkten, während blaue noch zu leuchten schienen.",
+              "hook": "Frequenz von 540 Terahertz",
+              "children": [],
+              "source": {
+                "title": "Purkinje-Effekt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Purkinje-Effekt"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kerzenstärke – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kerzenst%C3%A4rke"
+          }
+        }
+      ],
+      "source": {
+        "title": "Lichterkette (Beleuchtung) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Lichterkette_(Beleuchtung)"
+      }
+    },
+    {
+      "id": "2026-12-24-1",
+      "category": "wissenschaft",
+      "title": "Der Stern von Bethlehem",
+      "text": "Was die Weisen aus dem Morgenland laut Matthäusevangelium zur Krippe führte, beschäftigt Astronomen seit Jahrhunderten. Johannes Kepler brachte Anfang des 17. Jahrhunderts eine dreifache Begegnung von Jupiter und Saturn im Sternbild Fische ins Spiel, die es im Jahr 7 v. Chr. tatsächlich gab. Andere denken an einen Kometen: Giotto malte um 1305 in der Scrovegni-Kapelle in Padua einen Schweifstern über den Stall, vermutlich nach dem Vorbild des Halleyschen Kometen von 1301. Ob es den Stern überhaupt gab, ist umstritten.",
+      "children": [
+        {
+          "id": "2026-12-24-1-0",
+          "title": "Eine Sonde namens Giotto",
+          "text": "Weil Giotto den Halleyschen Kometen vermutlich als Vorbild für sein Fresko nahm, taufte die Europäische Weltraumorganisation ESA ihre erste Raumsonde für das tiefe All auf seinen Namen. In der Nacht vom 13. auf den 14. März 1986 flog Giotto in rund 600 Kilometern Abstand am Kern von Halley vorbei und lieferte die ersten Nahaufnahmen eines Kometenkerns: ein dunkler, kartoffelförmiger Brocken. Staubteilchen trafen die Sonde mit fast 70 Kilometern pro Sekunde und legten die Kamera lahm. Trotzdem steuerte man Giotto 1992 noch zum Kometen Grigg-Skjellerup.",
+          "hook": "Halleyschen Kometen von 1301",
+          "children": [
+            {
+              "id": "2026-12-24-1-0-0",
+              "title": "Whipples Staubschild",
+              "text": "Dass Giotto den Staubbeschuss mit fast 70 Kilometern pro Sekunde überstand, verdankte die Sonde einer Idee des US-Astronomen Fred Whipple. Er hatte 1946 vorgeschlagen, Raumfahrzeuge mit einer dünnen Vorwand zu schützen: Staubkörner zerplatzen und verdampfen beim Aufprall, bevor sie die eigentliche Hülle erreichen. Solche Whipple-Schilde schützen heute auch die Internationale Raumstation. Derselbe Whipple hatte 1950 Kometen als „schmutzige Schneebälle“ beschrieben. Er lieferte also das Modell des Gegners und gleich auch den Schutz vor ihm.",
+              "hook": "mit fast 70 Kilometern pro Sekunde",
+              "children": [],
+              "source": {
+                "title": "Whipple-Schild – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Whipple-Schild"
+              }
+            },
+            {
+              "id": "2026-12-24-1-0-1",
+              "title": "Die Armada für Halley",
+              "text": "Giotto flog nicht allein am Kern von Halley vorbei: Fünf Sonden aus Europa, der Sowjetunion und Japan bildeten 1986 die sogenannte Halley-Armada. Die sowjetischen Sonden Vega 1 und 2 passierten den Kometen wenige Tage vor Giotto, und mit ihren Positionsdaten konnte die ESA ihre Sonde genauer ins Ziel steuern. Der Name Vega verbindet „Venera“, russisch für Venus, mit „Galley“, der russischen Schreibweise von Halley. Unterwegs hatten beide Sonden 1985 nämlich an der Venus Landekapseln und Ballons abgesetzt, die rund zwei Tage lang durch die Wolken des Planeten trieben.",
+              "hook": "am Kern von Halley vorbei",
+              "children": [],
+              "source": {
+                "title": "Vega (Raumsonde) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vega_(Raumsonde)"
+              }
+            },
+            {
+              "id": "2026-12-24-1-0-2",
+              "title": "Ein Komet, zwei Amateure",
+              "text": "Die Reise zum Kometen Grigg-Skjellerup führte Giotto zu einem Himmelskörper, den zwei Amateurastronomen entdeckt hatten. John Grigg, Musiklehrer im neuseeländischen Städtchen Thames, sichtete ihn 1902. Zwanzig Jahre später fand ihn Frank Skjellerup wieder, ein Australier, der in Südafrika als Telegrafist arbeitete. Im Juli 1992 flog Giotto in nur rund 200 Kilometern Abstand an dem kleinen Kometen vorbei, also deutlich näher als an Halley. Damit besuchte erstmals eine Sonde zwei Kometen, den zweiten allerdings praktisch blind.",
+              "hook": "zum Kometen Grigg-Skjellerup",
+              "children": [],
+              "source": {
+                "title": "26P/Grigg-Skjellerup – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/26P/Grigg-Skjellerup"
+              }
+            }
+          ],
+          "source": {
+            "title": "Giotto (Raumsonde) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Giotto_(Raumsonde)"
+          }
+        },
+        {
+          "id": "2026-12-24-1-1",
+          "title": "Die Kapelle des Wucherers",
+          "text": "Die Kapelle, in der Giottos Komet leuchtet, gilt vielen Historikern als steinerne Wiedergutmachung. Ihr Bauherr Enrico Scrovegni war der Sohn des Geldverleihers Reginaldo, den Dante im 17. Gesang des „Inferno“ unter die Wucherer in der Hölle versetzt. Einen Namen nennt Dante nicht, erkennbar ist der Mann nur am Familienwappen: einer blauen, trächtigen Sau auf weißem Geldbeutel. Im Jüngsten Gericht an der Westwand reicht Enrico der Jungfrau Maria das Modell seiner Kapelle, wohl in der Hoffnung, damit den Ruf der Familie zu retten.",
+          "hook": "Scrovegni-Kapelle in Padua",
+          "children": [
+            {
+              "id": "2026-12-24-1-1-0",
+              "title": "Geryon, das Betrugsmonster",
+              "text": "Im 17. Gesang des „Inferno“ trägt ein Ungeheuer Dante und Vergil in die Tiefe: Geryon, mit dem Gesicht eines ehrlichen Mannes, dem Leib einer Schlange und einem Skorpionstachel. Dante machte ihn zum Sinnbild des Betrugs. Die Figur stammt aus der griechischen Sage, in der Herakles dem dreileibigen Riesen die Rinder raubt und ihn tötet. Stesichoros erzählte das vor rund 2600 Jahren aus der Sicht des Monsters. Anne Carson machte daraus 1998 einen Versroman: In „Autobiography of Red“ ist Geryon ein schüchterner roter Junge mit Flügeln.",
+              "hook": "im 17. Gesang des „Inferno“",
+              "children": [],
+              "source": {
+                "title": "Geryon – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Geryon"
+              }
+            },
+            {
+              "id": "2026-12-24-1-1-1",
+              "title": "Die Sau und das Königsübel",
+              "text": "Die blaue Sau ist ein redendes Wappen, denn der Name Scrovegni erinnert an das lateinische scrofa, Mutterschwein. Vom selben Wort leitet sich die Skrofulose ab, eine Tuberkulose der Halslymphknoten. In Frankreich und England galt sie jahrhundertelang als „Königsübel“, das der Monarch durch Handauflegen heilen könne. Noch 1712 legte Königin Anne dem zweijährigen Samuel Johnson die Hand auf. Geholfen hat es nicht: Der spätere Verfasser des berühmten englischen Wörterbuchs behielt sein Leben lang Narben.",
+              "hook": "einer blauen, trächtigen Sau",
+              "children": [],
+              "source": {
+                "title": "Skrofulose – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Skrofulose"
+              }
+            },
+            {
+              "id": "2026-12-24-1-1-2",
+              "title": "Drei Kugeln für Nikolaus",
+              "text": "Italienische Geldverleiher wie Reginaldo nannte man in Europa oft einfach Lombarden. Daran erinnern bis heute die Londoner Lombard Street und der frühere Lombardsatz der Bundesbank. Über vielen Pfandleihhäusern hängen bis heute drei goldene Kugeln. Eine verbreitete Deutung bezieht sie auf eine Legende über Nikolaus von Myra: Er soll einem verarmten Vater heimlich drei Beutel Gold zugeworfen haben, damit dessen Töchter heiraten konnten. Der Schutzpatron der Pfandleiher ist damit genau der Heilige, auf den der Weihnachtsmann zurückgeht.",
+              "hook": "der Sohn des Geldverleihers Reginaldo",
+              "children": [],
+              "source": {
+                "title": "Nikolaus von Myra – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nikolaus_von_Myra"
+              }
+            }
+          ],
+          "source": {
+            "title": "Cappella degli Scrovegni – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Cappella_degli_Scrovegni"
+          }
+        },
+        {
+          "id": "2026-12-24-1-2",
+          "title": "Keplers Mutter vor Gericht",
+          "text": "Während Johannes Kepler am Himmel nach dem Stern von Bethlehem suchte, kämpfte er auf der Erde um das Leben seiner Mutter. Katharina Kepler wurde ab 1615 in Leonberg der Hexerei beschuldigt, eine Nachbarin warf ihr unter anderem vor, sie mit einem Zaubertrank krank gemacht zu haben. Der kaiserliche Hofmathematiker übernahm die Verteidigung selbst. Die über Siebzigjährige wurde 1620 verhaftet und bekam später die Folterwerkzeuge vorgeführt, gestand aber nichts. Im Oktober 1621 ließ man sie frei, wenige Monate danach starb sie.",
+          "hook": "Johannes Kepler",
+          "children": [
+            {
+              "id": "2026-12-24-1-2-0",
+              "title": "Ein Löwe für Leonberg",
+              "text": "Leonberg, wo Katharina Kepler angeklagt wurde, hat einen Löwen im Wappen. Im 19. Jahrhundert wollte der Stadtrat und Hundehändler Heinrich Essig daraus einen lebendigen Hund machen. Er kreuzte große Rassen, angeblich Neufundländer, Bernhardiner und Pyrenäenberghunde, bis ein Riese mit Mähne entstand. Der Leonberger wurde bald zum Liebling des Hochadels, auch Kaiserin Elisabeth von Österreich hielt solche Hunde. Nach den Weltkriegen war die Rasse fast ausgestorben. Die heutigen Leonberger stammen von nur einer Handvoll überlebender Tiere ab.",
+              "hook": "in Leonberg",
+              "children": [],
+              "source": {
+                "title": "Heinrich Essig – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Heinrich_Essig"
+              }
+            },
+            {
+              "id": "2026-12-24-1-2-1",
+              "title": "Die Schreckung",
+              "text": "Dass man Katharina Kepler die Folterwerkzeuge nur zeigte, war ein üblicher Verfahrensschritt namens Territio, die Schreckung. Die Peinliche Halsgerichtsordnung Karls V. von 1532 erlaubte Folter nur bei ausreichendem Verdacht. Ein unter Qualen abgelegtes Geständnis musste danach ohne Folter wiederholt werden. Der Jesuit Friedrich Spee hielt 1631 in seiner anonym veröffentlichten Schrift Cautio Criminalis dagegen, dass unter der Folter jeder alles gesteht. Preußen schaffte die Folter 1740 weitgehend ab, nur drei Tage nach der Thronbesteigung Friedrichs II.",
+              "hook": "bekam später die Folterwerkzeuge vorgeführt",
+              "children": [],
+              "source": {
+                "title": "Territion – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Territion"
+              }
+            },
+            {
+              "id": "2026-12-24-1-2-2",
+              "title": "Keplers Reise zum Mond",
+              "text": "Kepler fürchtete, dass er die Gerüchte über Zaubertränke seiner Mutter selbst angeheizt hatte. Um 1608 hatte er das Somnium geschrieben, die Geschichte des Isländers Duracotus. Dessen kräuterkundige Mutter Fiolxhilde ruft einen Dämon herbei, der ihn zum Mond trägt. Kepler vermutete später, dass Abschriften davon in Tübingen kursierten und das Gerede über Katharina nährten. Die Mondbewohner nennen die Erde darin Volva, weil sie sich ständig dreht. Das Buch erschien erst 1634 nach Keplers Tod und gilt heute als einer der ersten Science-Fiction-Texte.",
+              "hook": "mit einem Zaubertrank krank gemacht",
+              "children": [],
+              "source": {
+                "title": "Somnium (Kepler) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Somnium_(Kepler)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Katharina Kepler – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Katharina_Kepler"
+          }
+        }
+      ],
+      "source": {
+        "title": "Stern von Betlehem – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Stern_von_Betlehem"
+      }
+    },
+    {
+      "id": "2026-12-24-2",
+      "category": "kultur",
+      "title": "Der Weihnachtskarpfen",
+      "text": "In Tschechien gehört zu Heiligabend traditionell panierter Karpfen mit Kartoffelsalat. Vielerorts wird der Fisch Tage vorher lebend aus großen Bottichen auf der Straße verkauft, und manche Familien lassen ihn bis zum Fest in der Badewanne schwimmen. Wer sich eine Schuppe ins Portemonnaie steckt, soll im neuen Jahr nicht knapp bei Kasse sein. Viele Karpfen stammen aus der Gegend um Třeboň, wo Jakub Krčín im 16. Jahrhundert den Teich Rožmberk anlegte, bis heute der größte des Landes.",
+      "children": [
+        {
+          "id": "2026-12-24-2-0",
+          "title": "Karpfen ohne Schuppen",
+          "text": "Für den Glücksbringer im Portemonnaie braucht man Schuppen, doch genau die fehlen vielen Zuchtkarpfen: Spiegelkarpfen tragen nur einzelne große Schuppen, Lederkarpfen fast keine. Die wilde Stammform, etwa im Donauraum heimisch, ist dagegen ganz beschuppt. Die Schuppenarmut entstand erst durch Zucht. Ein Team um Nicolas Rohner führte sie 2009 auf eine Mutation im Gen fgfr1a1 zurück, beim Lederkarpfen kommt eine zweite Erbanlage hinzu, die reinerbig tödlich ist.",
+          "hook": "eine Schuppe ins Portemonnaie",
+          "children": [
+            {
+              "id": "2026-12-24-2-0-0",
+              "title": "Koi mit deutschem Namen",
+              "text": "Anfang des 20. Jahrhunderts kreuzten japanische Züchter ihre Koi mit schuppenarmen Karpfen aus Deutschland. Deshalb heißen Koi mit wenigen Schuppen bis heute „Doitsu“, das japanische Wort für Deutschland. Die bunten Zierkarpfen selbst entstanden im 19. Jahrhundert in den Bergen um Yamakoshi in der Präfektur Niigata: Reisbauern hielten dort Speisekarpfen und züchteten farbige Mutanten weiter. 2018 wurde ein Koi namens „S Legend“ für rund 1,8 Millionen Dollar versteigert, ein beachtlicher Aufstieg für einen Speisefisch.",
+              "hook": "Spiegelkarpfen tragen nur einzelne große Schuppen",
+              "children": [],
+              "source": {
+                "title": "Koi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Koi"
+              }
+            },
+            {
+              "id": "2026-12-24-2-0-1",
+              "title": "Zuckerkrank, aber gesund",
+              "text": "Nach den Karpfen hat sich Nicolas Rohner einem noch seltsameren Fisch zugewandt: dem Mexikanischen Höhlensalmler, der in lichtlosen Höhlen Augen und Farbe verloren hat. Sein Team zeigte 2018, dass Tiere aus der Pachón-Höhle eine Mutation im Insulinrezeptor tragen und dauerhaft erhöhten Blutzucker haben. Beim Menschen würde man von Diabetes sprechen, doch die Fische wirken gesund und leben offenbar nicht kürzer als ihre Verwandten im Fluss. Was uns krank machen würde, hilft ihnen vermutlich, in der nahrungsarmen Dunkelheit Reserven anzulegen.",
+              "hook": "Ein Team um Nicolas Rohner",
+              "children": [],
+              "source": {
+                "title": "Astyanax mexicanus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Astyanax_mexicanus"
+              }
+            },
+            {
+              "id": "2026-12-24-2-0-2",
+              "title": "Die gelbe Maus",
+              "text": "Das erste bekannte Beispiel einer reinerbig tödlichen Erbanlage fand Lucien Cuénot: Seine gelben Mäuse brachten 1905 nie reinerbig gelbe Nachkommen hervor, und die Zahlen passten nicht zu Mendels Regeln. William Castle und Clarence Little deuteten das 1910: Reinerbig gelbe Tiere sind nicht lebensfähig. Später zeigte sich, dass sie schon im Mutterleib sterben. Nach demselben Muster wird die Schwanzlosigkeit der Manx-Katze vererbt, eine rein schwanzlose Zuchtlinie ist deshalb unmöglich.",
+              "hook": "reinerbig tödlich ist",
+              "children": [],
+              "source": {
+                "title": "Letalfaktor – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Letalfaktor"
+              }
+            }
+          ],
+          "source": {
+            "title": "Spiegelkarpfen mit Reserve-Gen – bionity.com",
+            "url": "https://www.bionity.com/de/news/105874/spiegelkarpfen-mit-reserve-gen.html"
+          }
+        },
+        {
+          "id": "2026-12-24-2-1",
+          "title": "Ein Fluss vom Reißbrett",
+          "text": "Jakub Krčín verwaltete als Regent die Güter der mächtigen Rosenberger und baute die Landschaft um Třeboň regelrecht um. Damit der Damm des Rožmberk bei Hochwasser nicht bricht, ließ er die Nová řeka graben, einen rund 13 Kilometer langen Kanal zwischen den Flüssen Lužnice und Nežárka. Dieser „Neue Fluss“ leitet bis heute Hochwasser ab. Weil Krčín für seine Teiche Felder und Wiesen fluten ließ, war er bei den Bauern verhasst, und Sagen machen ihn zum Verbündeten des Teufels.",
+          "hook": "Jakub Krčín",
+          "children": [
+            {
+              "id": "2026-12-24-2-1-0",
+              "title": "Alchemisten in Třeboň",
+              "text": "Am Hof der mächtigen Rosenberger ging es nicht nur um Teiche: Wilhelm von Rosenberg förderte auch Alchemisten. Ab 1586 lebten der englische Gelehrte John Dee und sein Geisterseher Edward Kelley mehrere Jahre in Třeboň, wo sie Gold herstellen und mit Engeln in Kontakt treten wollten. Kaiser Rudolf II. ließ Kelley später einkerkern. Ob Dee dem Kaiser das rätselhafte Voynich-Manuskript verkaufte, ist umstritten. Eine Radiokarbondatierung von 2009 legt das Pergament jedenfalls ins frühe 15. Jahrhundert, lange vor die Zeit der beiden.",
+              "hook": "die Güter der mächtigen Rosenberger",
+              "children": [],
+              "source": {
+                "title": "Edward Kelley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Edward_Kelley"
+              }
+            },
+            {
+              "id": "2026-12-24-2-1-1",
+              "title": "Von Österreich zur Nordsee",
+              "text": "Die Lužnice, deren Hochwasser die Nová řeka zur Nežárka umleitet, entspringt gar nicht in Böhmen, sondern als Lainsitz im niederösterreichischen Waldviertel. Bei Gmünd bildet sie auf einem Stück die Grenze. Der Vertrag von Saint-Germain sprach 1919 einen Teil der Stadt samt Bahnhof der Tschechoslowakei zu, und daraus entstand das heutige České Velenice. Über Moldau und Elbe fließt das Wasser der Lainsitz schließlich an Hamburg vorbei. Sie gehört zu den wenigen Flüssen Österreichs, die in die Nordsee münden.",
+              "hook": "Flüssen Lužnice und Nežárka",
+              "children": [],
+              "source": {
+                "title": "Lainsitz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lainsitz"
+              }
+            },
+            {
+              "id": "2026-12-24-2-1-2",
+              "title": "Der Teufel holt Doktor Faust",
+              "text": "Geschichten über Bündnisse mit dem Teufel waren zu Krčíns Lebzeiten sehr beliebt: 1587 erschien in Frankfurt die „Historia von D. Johann Fausten“, das erste Faustbuch. Ihr Vorbild war ein echter Wanderastrologe namens Faust, der um 1540 in Staufen im Breisgau starb. Eine Inschrift am dortigen Gasthaus Löwen behauptet, der Teufel habe ihm das Genick umgedreht. Heute hat Staufen ganz irdische Sorgen: Nach Erdwärmebohrungen im Jahr 2007 hebt sich der Boden unter der Altstadt, und mehr als 200 Häuser haben Risse bekommen.",
+              "hook": "zum Verbündeten des Teufels",
+              "children": [],
+              "source": {
+                "title": "Johann Georg Faust – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johann_Georg_Faust"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jakob Krčín von Jelčany – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Jakob_Kr%C4%8D%C3%ADn_von_Jel%C4%8Dany"
+          }
+        },
+        {
+          "id": "2026-12-24-2-2",
+          "title": "Das goldene Ferkel",
+          "text": "Der tschechische Heiligabend heißt Štědrý den, wörtlich „der freigebige Tag“, und um ihn ranken sich alte Orakel. Wer bis zum Abend fastet, soll der Überlieferung nach das zlaté prasátko sehen, ein goldenes Ferkel. Zeigt ein quer aufgeschnittener Apfel im Kerngehäuse einen Stern, verheißt das Gesundheit, ein Kreuz dagegen Unheil. Unverheiratete Frauen werfen einen Schuh über die Schulter: Zeigt die Spitze zur Tür, soll im kommenden Jahr geheiratet werden.",
+          "hook": "zu Heiligabend traditionell",
+          "children": [
+            {
+              "id": "2026-12-24-2-2-0",
+              "title": "Venus zeichnet einen Stern",
+              "text": "Der Stern im quer aufgeschnittenen Apfel ist kein Zufall: Er entsteht aus den fünf Fruchtblättern, die das Kerngehäuse bilden. Diese Bauweise teilt der Apfel mit Birne und Quitte. Auch am Himmel taucht das Fünfeck auf. Fünf Umläufe der Venus relativ zur Erde dauern fast genau acht Jahre, und die Punkte, an denen sie dabei zwischen Erde und Sonne steht, bilden zusammen ein nahezu regelmäßiges Pentagramm. Die Maya kannten diesen Rhythmus: Die Venustafeln im Dresdner Codex berechnen ihn für mehr als ein Jahrhundert voraus.",
+              "hook": "quer aufgeschnittener Apfel",
+              "children": [],
+              "source": {
+                "title": "Venuspositionen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Venuspositionen"
+              }
+            },
+            {
+              "id": "2026-12-24-2-2-1",
+              "title": "Das Sparschwein aus Java",
+              "text": "Das goldene Ferkel steht für Glück und Wohlstand, und kaum ein Tier ist so eng mit Geld verbunden wie das Schwein. Zu den ältesten bekannten Sparschweinen gehören Tonfiguren mit Münzschlitz aus Trowulan auf Java, der Hauptstadt des Majapahit-Reichs im 14. und 15. Jahrhundert. Die beliebte Erklärung, das englische „piggy bank“ gehe auf eine Tonsorte namens „pygg“ zurück, gilt dagegen als unsicher. Auf Indonesisch heißt die Spardose bis heute „celengan“, abgeleitet von „celeng“, dem Wildschwein.",
+              "hook": "das zlaté prasátko sehen",
+              "children": [],
+              "source": {
+                "title": "Spardose – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Spardose"
+              }
+            },
+            {
+              "id": "2026-12-24-2-2-2",
+              "title": "Schuhe in der Wand",
+              "text": "Der Schuh, den Unverheiratete über die Schulter werfen, galt in vielen Regionen Europas als magisch aufgeladener Gegenstand. In Großbritannien finden Handwerker bei Renovierungen immer wieder alte Schuhe, versteckt in Wänden, unter Dielen oder neben dem Kamin, meist abgetragen und oft von Kindern. Das Northampton Museum sammelt seit den 1950er-Jahren Meldungen über solche Funde, inzwischen rund 3000. Niemand hat den Brauch schriftlich erklärt. Vermutet wird ein Schutz gegen böse Geister, und manche Finder mauern ihren Schuh deshalb sicherheitshalber wieder ein.",
+              "hook": "einen Schuh über die Schulter",
+              "children": [],
+              "source": {
+                "title": "Concealed shoes – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Concealed_shoes"
+              }
+            }
+          ],
+          "source": {
+            "title": "Czech Christmas traditions explained, from Ježíšek to the Golden Pig – Radio Prague International",
+            "url": "https://english.radio.cz/czech-christmas-traditions-explained-jezisek-golden-pig-8142926"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtskarpfen – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtskarpfen"
+      }
+    }
+  ]
+}
