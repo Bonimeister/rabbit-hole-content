@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-23T00:39:14.226Z",
+  "topics": [
+    {
+      "id": "2026-12-25-0",
+      "category": "natur",
+      "title": "Der Weihnachtsstern",
+      "text": "Der Weihnachtsstern, botanisch Euphorbia pulcherrima, ist ein Wolfsmilchgewächs aus Mexiko, wo er als mehrere Meter hoher Strauch wächst. Sein englischer Name Poinsettia geht auf Joel Roberts Poinsett zurück. Der erste US-Gesandte in Mexiko brachte die Pflanze in den 1820er-Jahren in die USA. Die roten „Blüten“ sind in Wahrheit Hochblätter, die eigentlichen Blüten sind die gelben Knöpfchen in der Mitte. Rot färben sie sich nur, wenn die Pflanze wochenlang jede Nacht mehr als zwölf Stunden im Dunkeln steht.",
+      "children": [
+        {
+          "id": "2026-12-25-0-0",
+          "title": "Das Gold des James Smithson",
+          "text": "Joel Roberts Poinsett wurde 1840 erster Präsident des National Institute in Washington, das auf ein ungewöhnliches Erbe hoffte. Der britische Chemiker James Smithson, der nie in Amerika war, hatte sein Vermögen den USA vermacht. 1838 kamen rund 105 Säcke mit britischen Goldmünzen in New York an, gut eine halbe Million Dollar. Poinsetts Institut ging leer aus: Der Kongress gründete 1846 stattdessen die Smithsonian Institution.",
+          "hook": "Joel Roberts Poinsett",
+          "children": [
+            {
+              "id": "2026-12-25-0-0-0",
+              "title": "Der Drache auf dem Sovereign",
+              "text": "Die britischen Goldmünzen aus Smithsons Erbe waren Sovereigns. In Philadelphia wurden sie zu amerikanischen Münzen umgeschmolzen. Das berühmteste Sovereign-Motiv, der heilige Georg im Kampf mit dem Drachen, stammt von dem italienischen Gemmenschneider Benedetto Pistrucci. Es zierte die Münze ab 1817, wich 1825 einem Wappenschild und ist seit 1871 wieder darauf zu sehen – bis heute. Sein ehrgeizigstes Werk, die Waterloo-Medaille, kam dagegen nie in Umlauf: Pistrucci arbeitete rund 30 Jahre an den Stempeln. Als er sie 1849 fertig hatte, waren sie zu groß, um damit zu prägen.",
+              "hook": "britischen Goldmünzen",
+              "children": [],
+              "source": {
+                "title": "Benedetto Pistrucci – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Benedetto_Pistrucci"
+              }
+            },
+            {
+              "id": "2026-12-25-0-0-1",
+              "title": "Smithsons letzte Reise",
+              "text": "Smithson, der nie in Amerika war, kam erst 75 Jahre nach seinem Tod dorthin. Er war 1829 in Genua gestorben und auf einem britischen Friedhof begraben worden, dem später ein Steinbruch zu nahe kam. Deshalb reiste Alexander Graham Bell, der Erfinder des Telefons und ein Regent des Smithsonian, Ende 1903 selbst nach Italien und brachte die Gebeine im Januar 1904 nach Washington. Seitdem ruht Smithson in einer Gruft im Smithsonian Castle, in dem Land, das er zu Lebzeiten nie betreten hat.",
+              "hook": "der nie in Amerika war",
+              "children": [],
+              "source": {
+                "title": "James Smithson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/James_Smithson"
+              }
+            },
+            {
+              "id": "2026-12-25-0-0-2",
+              "title": "Wilkes' Fahrt ins Eis",
+              "text": "Das National Institute in Washington verwahrte die Funde der United States Exploring Expedition von 1838 bis 1842. Poinsett hatte die Planung als Kriegsminister vorangetrieben, als sie ins Stocken geraten war. Unter Charles Wilkes kartierte die Expedition einen langen Küstenabschnitt der Antarktis, das heutige Wilkes-Land, und brachte Tausende Präparate mit, die später zum Grundstock des Smithsonian wurden. 1861 hätte Wilkes beinahe einen Krieg ausgelöst: Er ließ das britische Postschiff Trent stoppen und zwei Gesandte der Südstaaten festnehmen.",
+              "hook": "National Institute in Washington",
+              "children": [],
+              "source": {
+                "title": "United States Exploring Expedition – Smithsonian Libraries",
+                "url": "https://library.si.edu/digital-library/collection/united-states-exploring-expedition"
+              }
+            }
+          ],
+          "source": {
+            "title": "Smithsonian Institution – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Smithsonian_Institution"
+          }
+        },
+        {
+          "id": "2026-12-25-0-1",
+          "title": "Schärfer als jede Chili",
+          "text": "Wolfsmilchgewächse sind nach dem milchigen Saft benannt, der bei Verletzungen austritt und bei vielen Arten Haut und Augen reizt. Am extremsten ist Euphorbia resinifera, eine kakteenähnliche Art aus dem marokkanischen Atlasgebirge. Ihr Wirkstoff Resiniferatoxin erreicht auf der Scoville-Skala rund 16 Milliarden Einheiten, etwa tausendmal mehr als reines Capsaicin. Mediziner erforschen ihn trotzdem: In winziger Dosis kann er Schmerznerven gezielt ausschalten.",
+          "hook": "ist ein Wolfsmilchgewächs",
+          "children": [
+            {
+              "id": "2026-12-25-0-1-0",
+              "title": "Gummi aus der Wolfsmilch",
+              "text": "Auch der Kautschukbaum Hevea brasiliensis ist ein Wolfsmilchgewächs, und aus seinem Milchsaft wird Naturkautschuk gewonnen. 1876 schaffte der Brite Henry Wickham rund 70.000 Samen aus Brasilien nach Kew Gardens. Die Setzlinge kamen nach Ceylon und Malaya, und Brasiliens Kautschukboom, dem Manaus sein prunkvolles Opernhaus verdankt, brach zusammen, als die asiatischen Plantagen um 1910 den Weltmarkt eroberten. In seiner Heimat gedeiht der Baum bis heute kaum auf Plantagen, denn ein dort heimischer Pilz vernichtet dicht gepflanzte Bestände.",
+              "hook": "nach dem milchigen Saft benannt",
+              "children": [],
+              "source": {
+                "title": "Kautschukbaum – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kautschukbaum"
+              }
+            },
+            {
+              "id": "2026-12-25-0-1-1",
+              "title": "Ein König tauft eine Pflanze",
+              "text": "Den scharfen Harzsaft aus dem Atlasgebirge kannten schon antike Ärzte unter dem Namen Euphorbium. Laut Plinius dem Älteren benannte König Juba II. von Mauretanien die Pflanze nach seinem Leibarzt Euphorbos. Daher kommt der Gattungsname, den Linné später übernahm. Euphorbos' Bruder Antonius Musa war Leibarzt des Kaisers Augustus, und Juba selbst war mit Kleopatra Selene verheiratet, der Tochter von Kleopatra und Marcus Antonius.",
+              "hook": "marokkanischen Atlasgebirge",
+              "children": [],
+              "source": {
+                "title": "Wolfsmilch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wolfsmilch"
+              }
+            },
+            {
+              "id": "2026-12-25-0-1-2",
+              "title": "Warum Chili heiß ist",
+              "text": "Resiniferatoxin kann Schmerznerven ausschalten, weil es einen Sensor namens TRPV1 so stark überreizt, dass die Nervenenden ihren Dienst einstellen. Der US-Forscher David Julius entdeckte diesen Rezeptor 1997 mithilfe von Capsaicin und erhielt dafür 2021 den Medizin-Nobelpreis. TRPV1 meldet auch Hitze ab etwa 43 Grad, darum empfindet das Gehirn Chili tatsächlich als heiß. Vögel haben dagegen eine Variante, die auf Capsaicin kaum reagiert: Sie fressen Chilis ohne Schmerz und verbreiten so deren Samen.",
+              "hook": "Schmerznerven gezielt ausschalten",
+              "children": [],
+              "source": {
+                "title": "Transient Receptor Potential Vanilloid 1 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Transient_Receptor_Potential_Vanilloid_1"
+              }
+            }
+          ],
+          "source": {
+            "title": "Euphorbia resinifera – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Euphorbia_resinifera"
+          }
+        },
+        {
+          "id": "2026-12-25-0-2",
+          "title": "Der Tabak, der nicht blühte",
+          "text": "Dass Pflanzen die Länge der Nacht messen, entdeckten die US-Forscher Wightman Garner und Harry Allard um 1920 an einer seltsamen Tabaksorte. Der „Maryland Mammoth“ wuchs im Sommer riesig, blühte aber erst im winterlichen Gewächshaus, wenn die Tage kurz waren. Sie nannten das Phänomen Photoperiodismus. Später zeigte sich, dass vor allem die ununterbrochene Dunkelheit zählt: Schon ein kurzer Lichtblitz mitten in der Nacht kann die Blüte verhindern.",
+          "hook": "mehr als zwölf Stunden im Dunkeln",
+          "children": [
+            {
+              "id": "2026-12-25-0-2-0",
+              "title": "Bräute gegen Tabak",
+              "text": "Dass eine Tabaksorte ausgerechnet „Maryland Mammoth“ hieß, ist kein Zufall: In den Kolonien Maryland und Virginia war Tabak im 17. Jahrhundert so wichtig, dass er als Zahlungsmittel diente. Steuern, Pfarrergehälter und Geldstrafen wurden in Pfund Tabak berechnet. 1620 kamen rund 90 junge Frauen nach Jamestown, um Siedler zu heiraten. Wer eine von ihnen zur Frau nahm, musste ihre Überfahrt bezahlen: rund 120 Pfund Tabak.",
+              "hook": "Maryland Mammoth",
+              "children": [],
+              "source": {
+                "title": "Tobacco brides – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Tobacco_brides"
+              }
+            },
+            {
+              "id": "2026-12-25-0-2-1",
+              "title": "Felder, die nachts leuchten",
+              "text": "Den Trick mit dem nächtlichen Lichtblitz nutzen Blumenbauern im großen Stil, etwa auf der Atsumi-Halbinsel in Japan. Chrysanthemen blühen erst, wenn die Nächte lang werden. Deshalb lassen die Bauern über ihren Gewächshäusern nachts Lampen brennen und schalten sie erst ab, wenn die Blüte beginnen soll – so lässt sich der Erntetermin genau planen. Die Methode heißt Denshōgiku, „Elektrolicht-Chrysanthemen“. Die nachts glühenden Glashausreihen sind ein beliebtes Fotomotiv: Felder, die man wachhält, damit sie nicht blühen.",
+              "hook": "ein kurzer Lichtblitz mitten in der Nacht",
+              "children": [],
+              "source": {
+                "title": "Tahara – Aichi Now (Aichi Prefecture)",
+                "url": "https://www.aichinow.pref.aichi.jp/j-heartland/en/tahara/s_1.html"
+              }
+            },
+            {
+              "id": "2026-12-25-0-2-2",
+              "title": "Licht durch den Schädel",
+              "text": "Photoperiodismus gibt es nicht nur bei Pflanzen: Auch Vögel richten ihre Fortpflanzung nach der Tageslänge, weshalb Legehennen oft künstlich verlängerte Tage bekommen. Der französische Physiologe Jacques Benoit zeigte ab den 1930er-Jahren an Erpeln, dass dafür nicht einmal Augen nötig sind: Auch blinde Tiere reagierten auf Licht, das er gezielt auf ihr Gehirn richtete. Vögel besitzen Lichtsensoren tief im Hypothalamus – das Licht dringt schlicht durch Federn, Haut und Schädelknochen.",
+              "hook": "Sie nannten das Phänomen Photoperiodismus",
+              "children": [],
+              "source": {
+                "title": "Jacques Benoit (biologist) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Jacques_Benoit_(biologist)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Photoperiodismus – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Photoperiodismus"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtsstern (Pflanze) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsstern_(Pflanze)"
+      }
+    },
+    {
+      "id": "2026-12-25-1",
+      "category": "technik",
+      "title": "Das Falkirk Wheel",
+      "text": "Das Falkirk Wheel in Schottland ist ein drehbares Schiffshebewerk. Seit 2002 hebt es Boote vom Forth and Clyde Canal 24 Meter hoch in Richtung Union Canal. Zwei mit Wasser gefüllte Wannen an den Enden eines riesigen Drehrads halten sich dabei immer die Waage. Der Grund ist das archimedische Prinzip: Jedes Boot verdrängt genau so viel Wasser, wie es selbst wiegt. Deshalb braucht eine halbe Umdrehung nur wenig Strom, und die Anlage gilt als einziges rotierendes Schiffshebewerk der Welt.",
+      "children": [
+        {
+          "id": "2026-12-25-1-0",
+          "title": "Heureka in der Badewanne",
+          "text": "Das Prinzip ist nach Archimedes von Syrakus benannt, um den sich eine berühmte Legende rankt: König Hieron II. soll ihn beauftragt haben zu prüfen, ob seine Goldkrone mit Silber gestreckt war. Die Lösung sei ihm im Bad gekommen, worauf er „Heureka“ rufend nackt durch die Stadt gelaufen sei. Aufgeschrieben hat das erst rund 200 Jahre später der römische Architekt Vitruv. Galileo Galilei hielt das bloße Messen des verdrängten Wassers für zu ungenau und schlug 1586 in „La Bilancetta“ stattdessen eine hydrostatische Waage vor.",
+          "hook": "das archimedische Prinzip",
+          "children": [
+            {
+              "id": "2026-12-25-1-0-0",
+              "title": "Der Mann im Kreis",
+              "text": "Vitruvs Werk „De architectura“ ist die einzige weitgehend vollständig erhaltene Architekturschrift der Antike. Darin beschreibt er auch, wie ein Mensch mit ausgestreckten Gliedern in einen Kreis und ein Quadrat passt. Um 1490 zeichnete Leonardo da Vinci diese Idee mit der Feder: den „Vitruvianischen Menschen“. Das Blatt liegt in der Gallerie dell'Accademia in Venedig und wird wegen seiner Lichtempfindlichkeit nur selten gezeigt. Wer es trotzdem in der Hand halten will, braucht nur eine italienische Ein-Euro-Münze.",
+              "hook": "der römische Architekt Vitruv",
+              "children": [],
+              "source": {
+                "title": "Vitruvianischer Mensch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vitruvianischer_Mensch"
+              }
+            },
+            {
+              "id": "2026-12-25-1-0-1",
+              "title": "Hierons Riesenschiff",
+              "text": "Für König Hieron II. soll Archimedes auch den Bau der Syracusia überwacht haben, eines der größten Schiffe der Antike. Laut Athenaios gab es an Bord Gärten, ein Bad, eine Bibliothek und einen Aphrodite-Tempel. Weil kaum ein Hafen sie aufnehmen konnte, verschenkte Hieron sie samt Getreide nach Alexandria. Plutarch erzählt, Archimedes habe allein mit einem Flaschenzug ein voll beladenes Schiff bewegt – als Beweis für seine Behauptung, mit gegebener Kraft lasse sich jede Last bewegen.",
+              "hook": "König Hieron II.",
+              "children": [],
+              "source": {
+                "title": "Syracusia – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Syracusia"
+              }
+            },
+            {
+              "id": "2026-12-25-1-0-2",
+              "title": "Gold, Silber und Strom",
+              "text": "Gold, das mit Silber vermischt ist, kam in Kleinasien sogar natürlich vor. Die Griechen nannten diese blassgelbe Legierung Elektron. Daraus wurden in Lydien um 600 v. Chr. einige der ältesten Münzen der Welt geprägt, unter anderem aus Gold, das man im Fluss Paktolos fand. Weil der Goldanteil schwankte, war ihr Wert schwer zu bestimmen. Dasselbe griechische Wort bedeutete auch Bernstein. Als William Gilbert um 1600 die Anziehungskraft von geriebenem Bernstein untersuchte, nannte er sie „electricus“. Daher kommt unser Wort Elektrizität.",
+              "hook": "mit Silber gestreckt",
+              "children": [],
+              "source": {
+                "title": "Elektron (Legierung) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Elektron_(Legierung)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Archimedisches Prinzip – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Archimedisches_Prinzip"
+          }
+        },
+        {
+          "id": "2026-12-25-1-1",
+          "title": "Mörder vom Kanalbau",
+          "text": "Gegraben haben den Union Canal um 1820 vor allem irische Arbeiter, darunter William Burke und William Hare. Im Jahr 1828 ermordeten die beiden in Edinburgh 16 Menschen und verkauften die Leichen an den Anatomen Robert Knox, der für Körper zum Sezieren gut bezahlte. Hare entging dem Galgen als Kronzeuge. Burke wurde im Januar 1829 gehängt und öffentlich seziert, sein Skelett besitzt bis heute die Universität Edinburgh. Der Fall trug zum Anatomy Act von 1832 bei.",
+          "hook": "in Richtung Union Canal",
+          "children": [
+            {
+              "id": "2026-12-25-1-1-0",
+              "title": "Ein Mord wird zum Verb",
+              "text": "Bei ihren 16 Opfern hinterließen Burke und Hare kaum Spuren: Meist machten sie die Menschen betrunken, dann legte sich einer auf ihre Brust und hielt Mund und Nase zu. Im Englischen heißt dieses Ersticken bis heute „burking“. Bald bekam das Verb „to burke“ auch eine übertragene Bedeutung: etwas still beseitigen, eine Frage oder eine Untersuchung abwürgen. So lebt ein Mörder ausgerechnet als Wort für das Vertuschen weiter.",
+              "hook": "16 Menschen",
+              "children": [],
+              "source": {
+                "title": "William Burke (Serienmörder) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/William_Burke_(Serienm%C3%B6rder)"
+              }
+            },
+            {
+              "id": "2026-12-25-1-1-1",
+              "title": "Eine Brieftasche aus Burke",
+              "text": "Nach der Sektion blieb von Burke mehr als das Skelett: Im Surgeons' Hall Museum in Edinburgh liegt ein kleines Notizbuch, dessen Einband aus seiner Haut sein soll. Solche Einbände aus Menschenhaut heißen „anthropodermische Bibliopegie“, und im 19. Jahrhundert kamen sie unter Ärzten immer wieder vor. In Harvard bestätigte 2014 eine Proteinanalyse ein französisches Buch, das ein Arzt mit der Haut einer verstorbenen Patientin gebunden hatte. 2024 ließ die Bibliothek den Einband entfernen.",
+              "hook": "gehängt und öffentlich seziert",
+              "children": [],
+              "source": {
+                "title": "Anthropodermic bibliopegy – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Anthropodermic_bibliopegy"
+              }
+            },
+            {
+              "id": "2026-12-25-1-1-2",
+              "title": "Dylan Thomas und der Anatom",
+              "text": "Der Anatom Robert Knox ließ den walisischen Dichter Dylan Thomas nicht los: Mitte der 1940er-Jahre schrieb er das Drehbuch „The Doctor and the Devils“, in dem Knox als Dr. Rock auftritt. Das Studio drehte den düsteren Stoff nicht, erst 1953 erschien das Skript als Buch. Verfilmt wurde es 1985 von Freddie Francis, Timothy Dalton spielte den Arzt. Produziert hat den Schauerfilm ausgerechnet die Firma des Komikers Mel Brooks.",
+              "hook": "den Anatomen Robert Knox",
+              "children": [],
+              "source": {
+                "title": "The Doctor and the Devils – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/The_Doctor_and_the_Devils"
+              }
+            }
+          ],
+          "source": {
+            "title": "West-Port-Morde – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/West-Port-Morde"
+          }
+        },
+        {
+          "id": "2026-12-25-1-2",
+          "title": "Dampf auf dem Kanal",
+          "text": "Auf dem Forth and Clyde Canal fand 1803 eine Technikpremiere statt: Die „Charlotte Dundas“ von William Symington zog dort zwei beladene Lastkähne rund 30 Kilometer weit gegen kräftigen Gegenwind. Sie gilt als eines der ersten praxistauglichen Dampfschiffe und wurde von einem Schaufelrad am Heck angetrieben. Ihren Namen hatte sie von der Tochter Lord Dundas', des Gouverneurs der Kanalgesellschaft. Trotzdem legten die Betreiber das Schiff still, weil sie fürchteten, die Wellen würden die Uferböschungen auswaschen.",
+          "hook": "vom Forth and Clyde Canal",
+          "children": [
+            {
+              "id": "2026-12-25-1-2-0",
+              "title": "Tauziehen der Antriebe",
+              "text": "Schaufelräder wie das der „Charlotte Dundas“ trieben Dampfschiffe jahrzehntelang an, bis die Schiffsschraube sie verdrängte. Die britische Admiralität ließ 1845 zwei etwa gleich starke Schiffe Heck an Heck vertäuen: die HMS Rattler mit Schraube und den Raddampfer HMS Alecto. Beim Tauziehen zog die Rattler ihren Gegner mit fast drei Knoten rückwärts. Ihr Schraubenprinzip stammte von Francis Pettit Smith. Er hatte bei einem Test gemerkt, dass sein Boot schneller wurde, nachdem ein Stück seiner hölzernen Schraube abgebrochen war.",
+              "hook": "einem Schaufelrad am Heck",
+              "children": [],
+              "source": {
+                "title": "Rattler (Schiff, 1844) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Rattler_(Schiff,_1844)"
+              }
+            },
+            {
+              "id": "2026-12-25-1-2-1",
+              "title": "Die Welle, die nicht verging",
+              "text": "Wellen auf schottischen Kanälen beschäftigten bald auch die Wissenschaft. 1834 sah der Ingenieur John Scott Russell bei Edinburgh, wie ein plötzlich gestoppter Kanalkahn eine einzelne Welle lostrat. Er folgte ihr ein bis zwei Meilen weit zu Pferd, und sie behielt dabei fast unverändert ihre Form. Seine „Welle der Translation“ wurde lange belächelt. Heute gilt sie als eine der ersten beschriebenen Solitonen – und verwandte formstabile Lichtpulse, sogenannte optische Solitonen, werden für die Datenübertragung in Glasfasern erforscht und genutzt.",
+              "hook": "Wellen würden die Uferböschungen auswaschen",
+              "children": [],
+              "source": {
+                "title": "Soliton – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Soliton"
+              }
+            },
+            {
+              "id": "2026-12-25-1-2-2",
+              "title": "Ein Dichter an Bord?",
+              "text": "William Symington hatte schon 1788 einen Vorläufer gebaut: Auf dem Dalswinton Loch bei Dumfries testete der Gutsbesitzer Patrick Miller ein kleines Doppelrumpfboot mit Symingtons Dampfmaschine. An Bord sollen der Maler Alexander Nasmyth und Robert Burns gewesen sein, der damals Pächter auf einem Hof Millers war. Belegt ist Burns' Mitfahrt nicht, aber die Legende hält sich bis heute. Die kleine Maschine von damals hat dagegen nachweislich überdauert: Sie steht heute im Science Museum in London.",
+              "hook": "William Symington",
+              "children": [],
+              "source": {
+                "title": "Patrick Miller's steamboat on Dalswinton Loch c 1788 – Future Museum",
+                "url": "https://www.futuremuseum.co.uk/collections/people/key-people/burns/robert-burns/patrick-millers-steamboat-on-dalswinton-loch-c-1788"
+              }
+            }
+          ],
+          "source": {
+            "title": "Charlotte Dundas – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Charlotte_Dundas"
+          }
+        }
+      ],
+      "source": {
+        "title": "Falkirk Wheel – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Falkirk_Wheel"
+      }
+    },
+    {
+      "id": "2026-12-25-2",
+      "category": "wissenschaft",
+      "title": "Der Weihnachtsbaum-Haufen",
+      "text": "NGC 2264 im Sternbild Einhorn ist ein junger Sternhaufen mit leuchtenden Gaswolken, etwa 2500 Lichtjahre von uns entfernt. Seine hellsten Sterne bilden den Umriss einer Tanne, daher der Name Weihnachtsbaum-Haufen. Auf den üblichen Aufnahmen mit Norden oben steht der Baum allerdings auf dem Kopf. An seiner Spitze liegt der dunkle Konusnebel, am Fuß des Stamms leuchtet der heiße, massereiche Stern S Monocerotis. Entdeckt hat ihn William Herschel in den 1780er-Jahren.",
+      "children": [
+        {
+          "id": "2026-12-25-2-0",
+          "title": "Das Horn des Einhorns",
+          "text": "Das Sternbild Einhorn ist vergleichsweise jung: Der niederländische Kartograf Petrus Plancius setzte es Anfang des 17. Jahrhunderts an den Himmel, als viele Europäer noch an echte Einhörner glaubten. Die kostbaren Hörner, mit denen Fürstenhöfe handelten, stammten jedoch vom Narwal. Dessen spiralförmiger Stoßzahn kann rund drei Meter lang werden. Der dänische Arzt Ole Worm machte 1638 öffentlich, woher sie wirklich kamen. Trotzdem entstand in Dänemark um 1670 ein Krönungsthron aus Narwalzahn, der bis heute auf Schloss Rosenborg steht.",
+          "hook": "im Sternbild Einhorn",
+          "children": [
+            {
+              "id": "2026-12-25-2-0-0",
+              "title": "Überwintern im Packeis",
+              "text": "Petrus Plancius war nicht nur Kartograf, sondern auch einer der eifrigsten Fürsprecher einer nördlichen Seeroute nach Asien. Diese Idee trieb Willem Barentsz an, dessen Schiff 1596 vor Nowaja Semlja im Eis stecken blieb. Die Mannschaft überwinterte in einer Hütte aus Treibholz, dem „Behouden Huys“. Barentsz starb 1597 auf der Rückfahrt. 1871 stieß ein norwegischer Robbenfänger auf die Hütte, die fast 300 Jahre lang niemand betreten hatte. Viele Fundstücke darin, etwa Zinngeschirr und Bücher, zeigt heute das Rijksmuseum in Amsterdam.",
+              "hook": "Petrus Plancius",
+              "children": [],
+              "source": {
+                "title": "Willem Barents – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Willem_Barents"
+              }
+            },
+            {
+              "id": "2026-12-25-2-0-1",
+              "title": "Ole Worms Wunderkammer",
+              "text": "Dass Ole Worm die Narwalzähne entlarven konnte, lag auch an seiner Sammelleidenschaft: Sein Museum Wormianum in Kopenhagen war eine der berühmtesten Wunderkammern Europas. Ein Kupferstich von 1655 zeigt Fossilien, Muscheln, Waffen und ausgestopfte Tiere, die sich bis unter die Decke stapeln. Worm hielt sogar einen lebenden Riesenalk von den Färöern, eine heute ausgestorbene Vogelart. Sein Name lebt in der Anatomie weiter: Kleine Zusatzknochen in den Schädelnähten heißen bis heute Wormsche Knochen.",
+              "hook": "Ole Worm machte 1638 öffentlich",
+              "children": [],
+              "source": {
+                "title": "Olaus Wormius – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Olaus_Wormius"
+              }
+            },
+            {
+              "id": "2026-12-25-2-0-2",
+              "title": "Der König über dem Gesetz",
+              "text": "Der Narwalthron gehörte zu einem neuen Zeitalter: 1660 hatte Frederik III. Dänemark in eine erbliche Alleinherrschaft verwandelt. Christian V. wurde 1671 nicht mehr gekrönt, sondern auf dem Thron gesalbt, denn ein absoluter Monarch brauchte keine Zustimmung des Adels. Das Königsgesetz von 1665 hielt diese Macht schriftlich fest, als einziges Grundgesetz dieser Art im absolutistischen Europa. Eine Klausel wirkt fast paradox: Der König durfte nahezu alles, nur seine eigene Macht nicht beschneiden.",
+              "hook": "Krönungsthron aus Narwalzahn",
+              "children": [],
+              "source": {
+                "title": "Königsgesetz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/K%C3%B6nigsgesetz"
+              }
+            }
+          ],
+          "source": {
+            "title": "Ainkhürn – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Ainkh%C3%BCrn"
+          }
+        },
+        {
+          "id": "2026-12-25-2-1",
+          "title": "Säulen, die verglühen",
+          "text": "Der dunkle Konusnebel ist eine Säule aus dichtem Gas und Staub, die von der Strahlung heißer Nachbarsterne aus der Wolke herausgeformt wird. Die berühmtesten Gebilde dieser Art fotografierte das Hubble-Teleskop 1995 im Adlernebel M16: die „Säulen der Schöpfung“. Sie sind mehrere Lichtjahre hoch, rund 6500 Lichtjahre entfernt, und in ihren Spitzen entstehen neue Sterne. Viel zitiert, aber strittig ist die Vermutung, eine Supernova könnte sie längst zerstört haben. Das James-Webb-Teleskop hat sie 2022 erneut im Infraroten aufgenommen.",
+          "hook": "liegt der dunkle Konusnebel",
+          "children": [
+            {
+              "id": "2026-12-25-2-1-0",
+              "title": "Hubbles Treppenstufe",
+              "text": "Als das Hubble-Teleskop 1995 die Säulen der Schöpfung fotografierte, sah es erst seit gut einem Jahr scharf. Sein Hauptspiegel war am Rand um rund zwei Mikrometer zu flach geschliffen, weil ein Prüfgerät beim Hersteller Perkin-Elmer um etwa 1,3 Millimeter falsch justiert war. Astronauten bauten Ende 1993 eine Korrekturoptik und die neue Kamera WFPC2 ein. Deren vier Sensoren waren nicht gleich: Einer vergrößerte stärker, und deshalb fehlt dem berühmten Säulenbild bis heute eine Ecke, die aussieht wie eine Treppenstufe.",
+              "hook": "das Hubble-Teleskop 1995",
+              "children": [],
+              "source": {
+                "title": "Hubble-Weltraumteleskop – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hubble-Weltraumteleskop"
+              }
+            },
+            {
+              "id": "2026-12-25-2-1-1",
+              "title": "Der Stern von 1006",
+              "text": "Eine Supernova, wie sie den Säulen gedroht haben soll, war im Frühjahr 1006 auch von der Erde aus zu sehen. Es war das hellste Sternereignis der überlieferten Geschichte: Der Arzt Ali ibn Ridwan beschrieb es in Kairo, chinesische Hofastronomen hielten es fest, und Mönche in St. Gallen sahen es tief am Südhorizont. Heute leuchtet an dieser Stelle eine Hülle aus heißem Gas, rund 7000 Lichtjahre entfernt. Als die Mönche staunten, war die Explosion also schon Jahrtausende alt. Sie hatte stattgefunden, bevor irgendwo auf der Erde jemand schreiben konnte.",
+              "hook": "eine Supernova könnte sie längst zerstört",
+              "children": [],
+              "source": {
+                "title": "Supernova 1006 – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Supernova_1006"
+              }
+            },
+            {
+              "id": "2026-12-25-2-1-2",
+              "title": "Herschels Thermometer",
+              "text": "Dass Webb die Säulen im Infraroten aufnehmen kann, geht auf ein Experiment aus dem Jahr 1800 zurück. Ein Astronom zerlegte Sonnenlicht mit einem Prisma und legte Thermometer in die einzelnen Farben, eines auch knapp neben das rote Ende, wo scheinbar gar kein Licht mehr war. Ausgerechnet dort stieg die Temperatur am stärksten: Er hatte unsichtbare Wärmestrahlen entdeckt, die wir heute Infrarot nennen. Der Experimentator war William Herschel, derselbe Mann, der rund 15 Jahre zuvor den Weihnachtsbaum-Haufen gefunden hatte.",
+              "hook": "erneut im Infraroten aufgenommen",
+              "children": [],
+              "source": {
+                "title": "Infrarotstrahlung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Infrarotstrahlung"
+              }
+            }
+          ],
+          "source": {
+            "title": "Säulen der Schöpfung – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/S%C3%A4ulen_der_Sch%C3%B6pfung"
+          }
+        },
+        {
+          "id": "2026-12-25-2-2",
+          "title": "Die Frau mit den Kometen",
+          "text": "Bei vielen seiner Nebelentdeckungen war William Herschel nicht allein: Am Schreibtisch neben dem Teleskop notierte seine Schwester Caroline, was er vom Okular aus ansagte. Sie suchte den Himmel auch selbst ab, ihr werden acht Kometen zugeschrieben. 1787 setzte König Georg III. ihr ein Jahresgehalt von 50 Pfund aus. Damit gilt sie als erste Frau, die für wissenschaftliche Arbeit bezahlt wurde. 1828 erhielt sie die Goldmedaille der Royal Astronomical Society, die nächste Frau bekam sie erst 1996.",
+          "hook": "Entdeckt hat ihn William Herschel",
+          "children": [
+            {
+              "id": "2026-12-25-2-2-0",
+              "title": "Der Stern des Königs",
+              "text": "Die Gunst von König Georg III. hatte William Herschel 1781 gewonnen: Er entdeckte einen neuen Planeten und taufte ihn zu Ehren des Monarchen „Georgium Sidus“, Georgs Stern. Außerhalb Großbritanniens wollte kaum jemand einen Planeten nach einem englischen König benennen. Der Berliner Astronom Johann Elert Bode schlug deshalb Uranus vor, nach dem griechischen Himmelsgott. Früh übernahm der Chemiker Martin Heinrich Klaproth den Namen: 1789 benannte er ein neu entdecktes Element nach dem Planeten, das Uran.",
+              "hook": "König Georg III.",
+              "children": [],
+              "source": {
+                "title": "Uranus (Planet) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Uranus_(Planet)"
+              }
+            },
+            {
+              "id": "2026-12-25-2-2-1",
+              "title": "Zu schnelle Sterne",
+              "text": "Die nächste Frau, die die Goldmedaille bekam, war 1996 die US-Astronomin Vera Rubin. Zusammen mit Kent Ford maß sie in den 1970er-Jahren, wie schnell Sterne um die Zentren von Galaxien kreisen. Die äußeren Sterne waren dabei viel zu schnell für die sichtbare Masse. Das wurde zu einem der wichtigsten Belege für Dunkle Materie. Princeton hatte sie als Studentin abgewiesen, weil das Astronomie-Programm keine Frauen aufnahm. Heute trägt das Vera C. Rubin Observatory in Chile ihren Namen.",
+              "hook": "die nächste Frau bekam sie erst 1996",
+              "children": [],
+              "source": {
+                "title": "Vera Rubin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vera_Rubin"
+              }
+            },
+            {
+              "id": "2026-12-25-2-2-2",
+              "title": "Requiem im Fernrohr",
+              "text": "Das Teleskop, neben dem Caroline saß, war meist sein kleineres 20-Fuß-Instrument. Berühmter wurde sein großer Bruder, den William 1789 in Slough fertigstellte: ein rund zwölf Meter langes Rohr mit einem Metallspiegel von etwa 1,2 Metern. Damit entdeckte er den Saturnmond Enceladus, und rund 50 Jahre lang blieb es das größte Teleskop der Welt. Als Sohn John es abbauen ließ, versammelte er an Silvester 1839 die Familie im liegenden Rohr. Dort sangen sie ein Requiem, das er selbst auf das alte Teleskop gedichtet hatte.",
+              "hook": "neben dem Teleskop",
+              "children": [],
+              "source": {
+                "title": "40-foot telescope – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/40-foot_telescope"
+              }
+            }
+          ],
+          "source": {
+            "title": "Caroline Herschel – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Caroline_Herschel"
+          }
+        }
+      ],
+      "source": {
+        "title": "Weihnachtsbaum-Sternhaufen – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Weihnachtsbaum-Sternhaufen"
+      }
+    }
+  ]
+}
