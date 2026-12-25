@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-25T00:38:22.450Z",
+  "topics": [
+    {
+      "id": "2026-12-27-0",
+      "category": "technik",
+      "title": "Die Wuppertaler Schwebebahn",
+      "text": "Seit 1901 hängen die Wagen der Wuppertaler Schwebebahn an einem Stahlgerüst, das größtenteils über dem Fluss Wupper verläuft. Erfunden hat das System der Ingenieur Eugen Langen, der zuvor mit Nikolaus Otto die Gasmotorenfabrik Deutz gegründet hatte. Auf rund 13 Kilometern hält die Bahn an 20 Stationen. Berühmt wurde 1950 die junge Elefantin Tuffi: Bei einer Werbefahrt sprang sie aus dem Wagen in die Wupper und blieb fast unverletzt.",
+      "children": [
+        {
+          "id": "2026-12-27-0-0",
+          "title": "Der Motor des Quereinsteigers",
+          "text": "Eugen Langens Partner Nikolaus Otto war kein studierter Techniker. Er reiste als Handlungsreisender für Kolonialwaren und brachte sich den Motorenbau selbst bei. 1876 lief in Deutz sein Viertaktmotor, zu einer Zeit, als dort Gottlieb Daimler technischer Direktor war und Wilhelm Maybach als Konstrukteur arbeitete. Ottos Patent wurde 1886 trotzdem für ungültig erklärt: Der Franzose Alphonse Beau de Rochas hatte das Viertaktprinzip schon 1862 in einer Schrift beschrieben, aber nie einen Motor gebaut.",
+          "hook": "mit Nikolaus Otto",
+          "children": [
+            {
+              "id": "2026-12-27-0-0-0",
+              "title": "Das Erbe der Kolonialwaren",
+              "text": "Als Handlungsreisender für Kolonialwaren verkaufte Otto, was damals in jedem besseren Laden stand: Kaffee, Tee, Zucker, Gewürze, Reis und Tabak aus Übersee. 1898 schlossen sich in Berlin Händler solcher Waren zur „Einkaufsgenossenschaft der Kolonialwarenhändler im Halleschen Torbezirk“ zusammen, um gemeinsam günstiger einzukaufen. Aus der Abkürzung E. d. K. wurde das Kunstwort Edeka, 1911 als Marke eingetragen. Das Wort Kolonialwaren ist aus dem Alltag verschwunden, im Namen einer der größten deutschen Supermarktketten steckt es bis heute.",
+              "hook": "Handlungsreisender für Kolonialwaren",
+              "children": [],
+              "source": {
+                "title": "Kolonialwaren – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kolonialwaren"
+              }
+            },
+            {
+              "id": "2026-12-27-0-0-1",
+              "title": "Vom Vater, der Mercedes hieß",
+              "text": "Wilhelm Maybach verließ Deutz Anfang der 1880er-Jahre zusammen mit Daimler und entwarf später für die Daimler-Motoren-Gesellschaft einen Wagen, der als erstes modernes Automobil gilt: den Mercedes 35 PS von 1900/01. Bestellt hatte ihn der Geschäftsmann Emil Jellinek aus Nizza, der Autorennen unter dem Pseudonym „Mercedes“ fuhr, dem Vornamen seiner Tochter. Mit einer Großbestellung von 36 Wagen setzte er durch, dass die Autos diesen Namen trugen. 1903 drehte Jellinek die Sache um und hieß fortan offiziell Jellinek-Mercedes.",
+              "hook": "Wilhelm Maybach als Konstrukteur arbeitete",
+              "children": [],
+              "source": {
+                "title": "Mercedes 35 PS – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mercedes_35_PS"
+              }
+            },
+            {
+              "id": "2026-12-27-0-0-2",
+              "title": "Lenoirs Hippomobile",
+              "text": "Den Anstoß, sich den Motorenbau selbst beizubringen, gab Otto um 1860 ein Zeitungsbericht über die Gasmaschine des Belgiers Étienne Lenoir in Paris. Lenoirs Motor gilt als erster kommerziell erfolgreicher Verbrennungsmotor, verdichtete das Gemisch aber nicht und nutzte nur wenige Prozent der Energie. Um 1863 baute Lenoir ihn in ein Fahrzeug ein, das Hippomobile, und fuhr damit von Paris nach Joinville-le-Pont und zurück. Für die rund 18 Kilometer soll er etwa drei Stunden gebraucht haben. Damit war er kaum schneller als ein Fußgänger.",
+              "hook": "brachte sich den Motorenbau selbst bei",
+              "children": [],
+              "source": {
+                "title": "Étienne Lenoir (Erfinder) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%89tienne_Lenoir_(Erfinder)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Nicolaus Otto – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Nicolaus_Otto"
+          }
+        },
+        {
+          "id": "2026-12-27-0-1",
+          "title": "Ein Zirkus als Versteck",
+          "text": "Tuffi gehörte dem Circus Franz Althoff, einem Zweig der Familie Althoff, die zu den ältesten Zirkusdynastien Europas zählt. Ein anderes Familienmitglied, Adolf Althoff, versteckte in der NS-Zeit die jüdische Artistin Irene Danner und Angehörige von ihr in seinem reisenden Zirkus. Getarnt als Mitglieder der Truppe überlebten sie den Krieg. 1995 zeichnete die Gedenkstätte Yad Vashem Adolf Althoff und seine Frau Maria als Gerechte unter den Völkern aus.",
+          "hook": "die junge Elefantin Tuffi",
+          "children": [
+            {
+              "id": "2026-12-27-0-1-0",
+              "title": "Der Kreis von 13 Metern",
+              "text": "So alt die Zirkusdynastien Europas sind, der moderne Zirkus selbst ist kaum älter: 1768 ließ der frühere Kavallerist Philip Astley in London erstmals Kunstreiter im Kreis galoppieren. Die Fliehkraft half ihnen, stehend auf dem Pferderücken die Balance zu halten. Der Durchmesser seiner Manege von rund 13 Metern gilt bis heute als Standard, und zwischen den Reitnummern traten bereits Akrobaten und Clowns auf. Das Wort „Zirkus“ benutzte Astley allerdings nie. Es prägte 1782 ausgerechnet sein Rivale Charles Hughes mit dem „Royal Circus“.",
+              "hook": "ältesten Zirkusdynastien Europas",
+              "children": [],
+              "source": {
+                "title": "Philip Astley – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Philip_Astley"
+              }
+            },
+            {
+              "id": "2026-12-27-0-1-1",
+              "title": "Ein ganzes Dorf als Retter",
+              "text": "Den Titel „Gerechte unter den Völkern“ vergibt Yad Vashem normalerweise an einzelne Menschen, doch zweimal ehrte die Gedenkstätte ganze Gemeinden. Eine davon ist Le Chambon-sur-Lignon, ein protestantisches Dorf auf einem Hochplateau in Südfrankreich. Angeführt von Pfarrer André Trocmé versteckten die Bewohner und ihre Nachbarorte im Krieg nach Schätzungen einige tausend Menschen, darunter viele jüdische Kinder. Die zweite so geehrte Gemeinde ist ein kleines Dorf in den Niederlanden: Nieuwlande in der Provinz Drenthe.",
+              "hook": "Gerechte unter den Völkern",
+              "children": [],
+              "source": {
+                "title": "Le Chambon-sur-Lignon – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Le_Chambon-sur-Lignon"
+              }
+            },
+            {
+              "id": "2026-12-27-0-1-2",
+              "title": "Die Armee aus Gummi",
+              "text": "Im Zirkus bedeutete Tarnung, unauffällig in einer Truppe aufzugehen. Eine US-Einheit im Zweiten Weltkrieg machte es umgekehrt: Die „Ghost Army“ spielte dem Gegner Truppen vor, die es gar nicht gab. Rund 1100 Soldaten täuschten mit aufblasbaren Gummipanzern, Lautsprechern voller Kettengerassel und gefälschtem Funkverkehr ganze Divisionen vor, viele von ihnen Künstler wie der spätere Modedesigner Bill Blass und der Maler Ellsworth Kelly. Ihr Einsatz blieb jahrzehntelang geheim, erst 2024 erhielten sie die Goldmedaille des US-Kongresses.",
+              "hook": "Getarnt als Mitglieder der Truppe",
+              "children": [],
+              "source": {
+                "title": "23rd Special Troops (Vereinigte Staaten) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/23rd_Special_Troops_(Vereinigte_Staaten)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Adolf Althoff – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Adolf_Althoff"
+          }
+        },
+        {
+          "id": "2026-12-27-0-2",
+          "title": "Als die Wupper purpurn war",
+          "text": "Die Wupper, über der die Bahn schwebt, gehörte im 19. Jahrhundert zu den schmutzigsten Flüssen Deutschlands, denn an ihren Ufern bleichten und färbten unzählige Textilbetriebe. Der in Barmen geborene Friedrich Engels veröffentlichte 1839 unter dem Decknamen Friedrich Oswald seine „Briefe aus dem Wuppertal“ und beschrieb darin die purpurn gefärbten Wellen zwischen rauchenden Fabriken. Begonnen hatte der Aufstieg schon 1527: Mit einem Privileg erhielten Elberfeld und Barmen das Monopol auf die Garnbleiche im Tal.",
+          "hook": "über dem Fluss Wupper",
+          "children": [
+            {
+              "id": "2026-12-27-0-2-0",
+              "title": "Fuchsin aus Barmen",
+              "text": "Die Farben, mit denen die Wupper sich färbte, kamen bald nicht mehr nur aus Pflanzen: 1863 gründeten der Kaufmann Friedrich Bayer und der Färbermeister Johann Friedrich Weskott in Barmen eine Fabrik für künstliche Farbstoffe. Ihr erstes Produkt war Fuchsin, ein leuchtend magentaroter Farbstoff aus Steinkohlenteer. Die Firma zog nach Elberfeld, später nach Leverkusen, und stieg in die Pharmazie ein. 1898 brachte sie ein Hustenmittel unter dem Markennamen Heroin auf den Markt.",
+              "hook": "die purpurn gefärbten Wellen",
+              "children": [],
+              "source": {
+                "title": "Bayer AG – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bayer_AG"
+              }
+            },
+            {
+              "id": "2026-12-27-0-2-1",
+              "title": "Engels, der Fuchsjäger",
+              "text": "Den Decknamen brauchte Engels, weil er als Sohn eines frommen Barmer Fabrikanten gegen sein eigenes Milieu anschrieb. Später arbeitete er rund zwei Jahrzehnte in der Baumwollspinnerei Ermen & Engels in Manchester, an der seine Familie beteiligt war, und unterstützte mit seinem Einkommen Karl Marx. Tagsüber war er Geschäftsmann, in seiner Freizeit ritt er bei der Fuchsjagd des Cheshire Hunt mit. Nach seinem Tod 1895 wurde seine Asche, wie er es gewünscht hatte, vor den Kreidefelsen von Beachy Head ins Meer gestreut.",
+              "hook": "unter dem Decknamen Friedrich Oswald",
+              "children": [],
+              "source": {
+                "title": "Friedrich Engels in Eastbourne – University of Brighton",
+                "url": "https://blogs.brighton.ac.uk/engelsineastbourne/friedrich-engels-in-eastbourne/"
+              }
+            },
+            {
+              "id": "2026-12-27-0-2-2",
+              "title": "Vom Rasen zum Chlorkalk",
+              "text": "Garnbleiche hieß damals Rasenbleiche: Das Garn wurde in Lauge gekocht, auf Wiesen ausgelegt, immer wieder begossen und wochenlang der Sonne ausgesetzt, wofür sich das weiche Wasser der Wupper gut eignete. Das änderte sich, als der Franzose Claude-Louis Berthollet 1785 vorschlug, mit dem kurz zuvor entdeckten Chlor zu bleichen. 1799 ließ der Schotte Charles Tennant sich Chlorkalk als Bleichpulver patentieren. Sein Glasgower Werk bekam 1842 einen rund 130 Meter hohen Schornstein, der damals als höchster der Welt galt.",
+              "hook": "das Monopol auf die Garnbleiche",
+              "children": [],
+              "source": {
+                "title": "Chlorkalk – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Chlorkalk"
+              }
+            }
+          ],
+          "source": {
+            "title": "Letters from Wuppertal – Works of Frederick Engels, 1839 (Marxists Internet Archive)",
+            "url": "https://www.marxists.org/archive/marx/works/1839/03/telegraph.htm"
+          }
+        }
+      ],
+      "source": {
+        "title": "Geschichte der Wuppertaler Schwebebahn – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Geschichte_der_Wuppertaler_Schwebebahn"
+      }
+    },
+    {
+      "id": "2026-12-27-1",
+      "category": "orte",
+      "title": "Die Insel Surtsey",
+      "text": "Im November 1963 stieg vor der Südküste Islands Rauch aus dem Meer auf. Ein Unterwasservulkan baute die Insel Surtsey auf, benannt nach Surtr, dem Feuerriesen der nordischen Mythologie. Die Ausbrüche dauerten bis 1967. Seitdem dürfen nur wenige Forschende die Insel betreten, damit sich ungestört beobachten lässt, wie Pflanzen und Tiere neues Land besiedeln. Seit 2008 ist Surtsey Weltnaturerbe, doch Wind und Wellen haben die Fläche bereits etwa halbiert.",
+      "children": [
+        {
+          "id": "2026-12-27-1-0",
+          "title": "Die Höhle des Feuerriesen",
+          "text": "Der Feuerriese Surtr gab auch Surtshellir seinen Namen, einer der längsten Lavahöhlen Islands. Die über einen Kilometer lange Röhre entstand um das Jahr 900 im Lavafeld Hallmundarhraun, als flüssiges Gestein unter einer bereits erstarrten Kruste weiterfloss. Schon das mittelalterliche Landnámabók erzählt von einem Mann, der dem Riesen in der Höhle ein Gedicht vortrug. Knochen und Mauerreste darin schrieb man lange Geächteten zu. Neuere Grabungen sprechen eher für Rituale der Wikingerzeit, was umstritten ist.",
+          "hook": "Surtr, dem Feuerriesen der nordischen Mythologie",
+          "children": [
+            {
+              "id": "2026-12-27-1-0-0",
+              "title": "Zwanzig Jahre vogelfrei",
+              "text": "Geächtete hatten im mittelalterlichen Island guten Grund, sich in Höhlen zu verstecken: Wer zur vollen Acht, dem skóggangur, verurteilt war, verlor jeden Rechtsschutz und durfte von jedem getötet werden. Der berühmteste von ihnen, Grettir der Starke, soll laut seiner Saga fast zwanzig Jahre so überlebt haben, zuletzt auf der Felsinsel Drangey. Als dort sein Feuer erlosch, schwamm er der Sage nach rund sieben Kilometer an Land, um neues zu holen. Die heiße Quelle, in der er sich danach aufgewärmt haben soll, heißt bis heute Grettislaug, und man kann darin baden.",
+              "hook": "schrieb man lange Geächteten zu",
+              "children": [],
+              "source": {
+                "title": "Grettir der Starke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Grettir_der_Starke"
+              }
+            },
+            {
+              "id": "2026-12-27-1-0-1",
+              "title": "Stammbaum einer Nation",
+              "text": "Das Landnámabók verzeichnet rund 400 Siedler, die Island ab dem 9. Jahrhundert in Besitz nahmen, samt Familien, Höfen und Nachkommen. Diese Lust an der Abstammung lebt weiter: Die Datenbank Íslendingabók der Genetikfirma deCODE verknüpft die Stammbäume eines Großteils aller Isländer, die je gelebt haben. Weil in dem kleinen Land viele miteinander verwandt sind, bekam eine App zur Datenbank 2013 eine besondere Funktion. Zwei Menschen halten ihre Telefone aneinander und erfahren, ob sie zu eng verwandt sind, bevor aus dem Flirt mehr wird.",
+              "hook": "das mittelalterliche Landnámabók",
+              "children": [],
+              "source": {
+                "title": "Íslendingabók (genealogical database) – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/%C3%8Dslendingab%C3%B3k_(genealogical_database)"
+              }
+            },
+            {
+              "id": "2026-12-27-1-0-2",
+              "title": "Lavahöhlen auf dem Mond",
+              "text": "Dass Lava unter einer erstarrten Kruste weiterfließt und Röhren hinterlässt, geschah auch auf dem Mond, als vor Milliarden Jahren seine dunklen Mare entstanden. 2009 entdeckte die japanische Sonde Kaguya in den Marius-Hügeln ein tiefes Loch, offenbar eine eingestürzte Röhrendecke. 2024 wiesen Forschende mit alten Radardaten des Lunar Reconnaissance Orbiter unter einem Schacht im Mare Tranquillitatis erstmals einen Hohlraum nach. Er liegt rund 400 Kilometer von der Landestelle von Apollo 11 entfernt und gilt als möglicher Unterschlupf für künftige Mondstationen.",
+              "hook": "unter einer bereits erstarrten Kruste weiterfloss",
+              "children": [],
+              "source": {
+                "title": "Lunar lava tube – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Lunar_lava_tube"
+              }
+            }
+          ],
+          "source": {
+            "title": "Surtshellir – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Surtshellir"
+          }
+        },
+        {
+          "id": "2026-12-27-1-1",
+          "title": "Der Knall von Tonga",
+          "text": "Wenn Magma auf Meerwasser trifft, verdampft das Wasser explosionsartig. Nach Surtsey nennen Fachleute solche Ausbrüche „surtseyanisch“. Auf genau diese Weise wuchs 2014 im Südpazifik die Vulkaninsel Hunga Tonga-Hunga Haʻapai, bis der Vulkan im Januar 2022 in einer gewaltigen Explosion zerbarst. Seine Aschewolke stieg rund 57 Kilometer hoch, und die Druckwelle lief mehrmals um die Erde und erzeugte selbst im Mittelmeer messbare Wellen. Außerdem gelangte so viel Wasserdampf in die Stratosphäre, dass ihr Wassergehalt um etwa zehn Prozent stieg.",
+          "hook": "Ein Unterwasservulkan baute die Insel",
+          "children": [
+            {
+              "id": "2026-12-27-1-1-0",
+              "title": "Die Rissaga von Menorca",
+              "text": "Dass Tonga im Mittelmeer Wellen auslöste, liegt an einem Effekt, den man dort gut kennt: Schwankungen des Luftdrucks können das Meer aufschaukeln wie Wasser in einer Badewanne. Auf Menorca heißt das Phänomen Rissaga, und im schmalen, lang gestreckten Hafen von Ciutadella wird es besonders stark. Im Juni 2006 stieg und fiel das Wasser dort binnen Minuten um mehrere Meter, Dutzende Boote wurden zerstört. Fachleute sprechen von Meteotsunamis, also Tsunamis, die nicht aus dem Erdinneren kommen, sondern vom Wetter.",
+              "hook": "selbst im Mittelmeer messbare Wellen",
+              "children": [],
+              "source": {
+                "title": "Meteotsunami – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Meteotsunami"
+              }
+            },
+            {
+              "id": "2026-12-27-1-1-1",
+              "title": "Die Schicht über dem Wetter",
+              "text": "Dass es die Stratosphäre überhaupt gibt, weiß man erst seit gut 120 Jahren. Der französische Meteorologe Léon Teisserenc de Bort ließ bei Trappes nahe Paris Hunderte unbemannte Ballone mit Messgeräten aufsteigen und stellte fest, dass die Temperatur ab etwa elf Kilometern Höhe nicht mehr sinkt. Jahrelang prüfte er, ob ein Messfehler dahintersteckte. 1902 veröffentlichte er den Befund, fast zeitgleich mit Richard Aßmann in Berlin. Der Name bedeutet „geschichtete Sphäre“, denn dort oben durchmischt sich kaum etwas. Deshalb hält sich der Wasserdampf aus Tonga dort noch Jahre.",
+              "hook": "Wasserdampf in die Stratosphäre",
+              "children": [],
+              "source": {
+                "title": "Léon-Philippe Teisserenc de Bort – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/L%C3%A9on-Philippe_Teisserenc_de_Bort"
+              }
+            },
+            {
+              "id": "2026-12-27-1-1-2",
+              "title": "Wolken am Rand des Alls",
+              "text": "Mit rund 57 Kilometern drang die Wolke von Tonga bis in die Mesosphäre vor, so hoch wie keine Vulkanwolke, die je beobachtet wurde. Noch höher, in etwa 80 bis 85 Kilometern, entstehen die höchsten Wolken der Erde: Leuchtende Nachtwolken aus winzigen Eiskristallen, die an Sommerabenden silbrig-blau schimmern. Beschrieben wurden sie erstmals 1885, zwei Jahre nach dem Ausbruch des Krakatau, weshalb man sie zunächst für Vulkanstaub hielt. Heute sieht man sie öfter als früher. Mitverantwortlich ist vermutlich Methan, das in großer Höhe zu Wasserdampf zerfällt.",
+              "hook": "rund 57 Kilometer hoch",
+              "children": [],
+              "source": {
+                "title": "Leuchtende Nachtwolke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Leuchtende_Nachtwolke"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hunga Tonga-Hunga Haʻapai – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hunga_Tonga-Hunga_Ha%CA%BBapai"
+          }
+        },
+        {
+          "id": "2026-12-27-1-2",
+          "title": "Eine Spinne auf Krakatau",
+          "text": "Wie Leben neues Land erobert, ließ sich schon früher auf Krakatau beobachten. Dort begrub der Ausbruch von 1883 die Restinsel Rakata unter einer meterdicken Ascheschicht. Als der französische Reisende Edmond Cotteau die Insel im Mai 1884 betrat, fand er angeblich nur eine einzige winzige Spinne. Zwei Jahre später entdeckte der Botaniker Melchior Treub bereits Farne und einen Film aus Blaualgen, und um 1930 wuchs dort wieder junger Wald. Solche Beobachtungen flossen in die Inselbiogeografie ein, die Robert MacArthur und Edward O. Wilson 1967 veröffentlichten.",
+          "hook": "wie Pflanzen und Tiere neues Land besiedeln",
+          "children": [
+            {
+              "id": "2026-12-27-1-2-0",
+              "title": "Spinnen am Himmel",
+              "text": "Dass ausgerechnet eine Spinne als Erste auf Rakata gewesen sein soll, überrascht Biologen kaum, denn viele junge Spinnen reisen durch die Luft. Beim Fadenflug recken sie den Hinterleib hoch und lassen Seidenfäden austreten, bis sie abheben. Charles Darwin fand 1832 Hunderte kleiner Spinnen in der Takelage der Beagle, obwohl das Schiff rund 100 Kilometer vor der argentinischen Küste lag. Die glitzernden Fäden im Herbst sind eine der Erklärungen für das Wort Altweibersommer.",
+              "hook": "nur eine einzige winzige Spinne",
+              "children": [],
+              "source": {
+                "title": "Spinnenflug – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Spinnenflug"
+              }
+            },
+            {
+              "id": "2026-12-27-1-2-1",
+              "title": "Die Erfinder der Atemluft",
+              "text": "Die Blaualgen, die Treub auf der Asche fand, sind gar keine Algen, sondern Bakterien, sogenannte Cyanobakterien. Vor rund 2,4 Milliarden Jahren reicherten ihre Vorfahren durch Photosynthese erstmals im großen Stil Sauerstoff in der Atmosphäre an. Zeugen dieser Zeit sind Stromatolithen, steinerne Polster aus Bakterienmatten, die im Hamelin Pool in Westaustralien bis heute wachsen. Und jede Pflanze trägt sie in sich: Chloroplasten stammen von Cyanobakterien ab, die vor mehr als einer Milliarde Jahren von einer anderen Zelle verschluckt wurden.",
+              "hook": "einen Film aus Blaualgen",
+              "children": [],
+              "source": {
+                "title": "Cyanobakterien – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cyanobakterien"
+              }
+            },
+            {
+              "id": "2026-12-27-1-2-2",
+              "title": "Der Ameisenmann",
+              "text": "Dass Edward O. Wilson sich ausgerechnet so kleinen Lebewesen widmete, hatte auch mit einem Unfall zu tun. Als Kind verletzte ihn beim Angeln der Stachel eines Fisches am rechten Auge, das danach kaum noch sah. Mit dem gesunden Auge erkannte er Kleines aus der Nähe umso schärfer, und Ameisen wurden sein Lebensthema. Für „The Ants“, geschrieben mit dem deutschen Forscher Bert Hölldobler, erhielt er 1991 einen Pulitzerpreis, und zwar schon seinen zweiten.",
+              "hook": "Edward O. Wilson",
+              "children": [],
+              "source": {
+                "title": "Edward O. Wilson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Edward_O._Wilson"
+              }
+            }
+          ]
+        }
+      ],
+      "source": {
+        "title": "Surtsey – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Surtsey"
+      }
+    },
+    {
+      "id": "2026-12-27-2",
+      "category": "kultur",
+      "title": "Der Teppich von Bayeux",
+      "text": "Streng genommen ist der Teppich von Bayeux eine Stickerei: Wollfäden auf rund 68 Meter langen Leinenbahnen, die nur etwa einen halben Meter hoch sind. In Szenen, die an einen Comic erinnern, erzählt er die Vorgeschichte der Schlacht von Hastings 1066 und die Schlacht selbst, mit der Wilhelm der Eroberer England einnahm. Eine Szene zeigt den Halleyschen Kometen, den die Zeitgenossen als Unheilszeichen deuteten. Vermutlich entstand das Werk in den 1070er-Jahren, wahrscheinlich in England.",
+      "children": [
+        {
+          "id": "2026-12-27-2-0",
+          "title": "Halleys späte Bestätigung",
+          "text": "Seinen Namen bekam der Komet auf dem Teppich erst rund 650 Jahre später: Edmond Halley erkannte 1705, dass die Kometen von 1531, 1607 und 1682 ein und derselbe Himmelskörper sein mussten. Er sagte die Wiederkehr für 1758 voraus, starb aber schon 1742. Als Erster sah ihn in der Weihnachtsnacht 1758 Johann Georg Palitzsch, ein Bauer und Amateurastronom aus Prohlis bei Dresden. Das nächste Mal kommt der Komet der Sonne im Jahr 2061 am nächsten.",
+          "hook": "den Halleyschen Kometen",
+          "children": [
+            {
+              "id": "2026-12-27-2-0-0",
+              "title": "Bezahlt in Fischbüchern",
+              "text": "Seinen Kometen konnte Edmond Halley nur mit Isaac Newtons Gravitationstheorie berechnen, und die lag nur dank Halley selbst gedruckt vor. Er drängte Newton, die „Principia“ zu schreiben, und bezahlte den Druck 1687 aus eigener Tasche. Die Royal Society hatte ihr Geld nämlich für ein aufwendiges Buch über Fische ausgegeben, Francis Willughbys „De Historia Piscium“. Als Halley später sein Gehalt als Angestellter der Gesellschaft bekam, erhielt er es zum Teil in unverkauften Exemplaren dieses Fischbuchs.",
+              "hook": "Edmond Halley erkannte 1705",
+              "children": [],
+              "source": {
+                "title": "Philosophiae Naturalis Principia Mathematica – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Philosophiae_Naturalis_Principia_Mathematica"
+              }
+            },
+            {
+              "id": "2026-12-27-2-0-1",
+              "title": "Kometenjäger mit Nebelfrust",
+              "text": "Dass Palitzsch als Erster dran war, dürfte Charles Messier gewurmt haben: Er hatte in Paris monatelang gesucht und fand den Kometen erst im Januar 1759. Bei seiner Jagd störten ihn immer wieder verschwommene Flecken, die wie Kometen aussahen, sich aber nicht bewegten. Deshalb legte er eine Liste dieser Störenfriede an, den heutigen Messier-Katalog mit 110 Objekten. Sein erster Eintrag M1, der Krebsnebel, ist der Überrest einer Sternexplosion, die chinesische Astronomen 1054 sahen, zwölf Jahre vor Hastings.",
+              "hook": "Als Erster sah ihn",
+              "children": [],
+              "source": {
+                "title": "Messier-Katalog – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Messier-Katalog"
+              }
+            },
+            {
+              "id": "2026-12-27-2-0-2",
+              "title": "Das Blinzeln des Dämons",
+              "text": "Der Bauer Palitzsch beobachtete den Himmel so genau, dass er um 1783 auch bemerkte, wie der Stern Algol im Perseus regelmäßig dunkler wurde. Den Ruhm erntete aber der junge, gehörlose Engländer John Goodricke. Er hatte unabhängig davon die Periode von knapp drei Tagen bestimmt und vermutet, dass sich ein dunkler Begleiter vor den Stern schiebt. Goodricke starb mit 21 Jahren. Erst 1889 bewies Hermann Carl Vogel, dass er recht hatte, und zwar ausgerechnet beim Stern, dessen arabischer Name „Kopf des Dämons“ bedeutet.",
+              "hook": "ein Bauer und Amateurastronom",
+              "children": [],
+              "source": {
+                "title": "Algol (Stern) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Algol_(Stern)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Halleyscher Komet – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Halleyscher_Komet"
+          }
+        },
+        {
+          "id": "2026-12-27-2-1",
+          "title": "Das blaue Gold Thüringens",
+          "text": "Die Wollfäden des Teppichs wurden mit nur drei Pflanzenfarben gefärbt: Waid für Blau, Krapp für Rot und Färberwau für Gelb. Grüntöne entstanden durch Mischen. Im Mittelalter machte der Waid Thüringen reich. Erfurt war das Zentrum des Handels, und die Waidhändler gelten als wichtige Förderer der 1392 eröffneten Universität. Ab dem 16. Jahrhundert verdrängte importiertes Indigo den Waid, obwohl mehrere Obrigkeiten versuchten, die „Teufelsfarbe“ zu verbieten.",
+          "hook": "Wollfäden auf rund 68 Meter langen",
+          "children": [
+            {
+              "id": "2026-12-27-2-1-0",
+              "title": "Rote Hosen aus der Retorte",
+              "text": "Der rote Farbstoff der Krappwurzel heißt Alizarin. 1868 gelang es Carl Graebe und Carl Liebermann in Berlin, ihn künstlich herzustellen, und innerhalb weniger Jahre brach der Krappanbau zusammen, etwa in Südfrankreich. Ausgerechnet Frankreich hatte 1829 für seine Armee krapprote Hosen eingeführt, auch um die heimischen Bauern zu stützen. Als französische Soldaten 1914 in diesen weithin sichtbaren Hosen in den Krieg zogen, kam das Rot längst überwiegend aus deutschen Chemiefabriken.",
+              "hook": "Krapp für Rot",
+              "children": [],
+              "source": {
+                "title": "Alizarin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Alizarin"
+              }
+            },
+            {
+              "id": "2026-12-27-2-1-1",
+              "title": "Luthers erste Hochschule",
+              "text": "Die Universität Erfurt, die mit Geld aus dem Waidhandel gefördert wurde, hatte ihren berühmtesten Studenten ab 1501: Martin Luther, der hier den Magister der freien Künste erwarb. 1505 geriet er bei Stotternheim in ein Gewitter, brach daraufhin sein Jurastudium ab und trat ins Erfurter Augustinerkloster ein. Die Universität selbst wurde 1816 unter preußischer Herrschaft geschlossen. Erst nach 178 Jahren ohne Hochschule wurde sie 1994 neu gegründet.",
+              "hook": "1392 eröffneten Universität",
+              "children": [],
+              "source": {
+                "title": "Universität Erfurt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Universit%C3%A4t_Erfurt"
+              }
+            },
+            {
+              "id": "2026-12-27-2-1-2",
+              "title": "Gandhis Indigo-Kampf",
+              "text": "Ein großer Teil des Indigos, das den Waid verdrängte, kam später aus Britisch-Indien. Dort zwangen britische Pflanzer viele Bauern zum Anbau der Indigopflanze. In Champaran im heutigen Bihar mussten Pächter drei Zwanzigstel ihres Landes dafür hergeben, selbst noch, als synthetisches Indigo der BASF ab 1897 die Preise verfallen ließ. 1917 reiste Mahatma Gandhi dorthin, um die Klagen der Bauern zu untersuchen. Der Einsatz in Champaran gilt als seine erste Satyagraha-Kampagne in Indien, und damit begann sein gewaltfreier Widerstand ausgerechnet bei einem Farbstoff.",
+              "hook": "importiertes Indigo den Waid",
+              "children": [],
+              "source": {
+                "title": "Champaran Satyagraha – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Champaran_Satyagraha"
+              }
+            }
+          ],
+          "source": {
+            "title": "Färberwaid – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/F%C3%A4rberwaid"
+          }
+        },
+        {
+          "id": "2026-12-27-2-2",
+          "title": "Englands große Inventur",
+          "text": "Rund 20 Jahre nach der Eroberung wollte Wilhelm genau wissen, was ihm gehörte. Zu Weihnachten 1085 ordnete er in Gloucester eine landesweite Erhebung an, deren Ergebnis heute Domesday Book heißt. Darin sind 1086 über 13.000 Orte samt Land, Pflügen, Mühlen und Vieh verzeichnet. Den Namen bekam das Werk erst im 12. Jahrhundert: Gegen seine Einträge gab es so wenig Einspruch wie gegen das Jüngste Gericht. Das Original liegt heute im Nationalarchiv in Kew.",
+          "hook": "Wilhelm der Eroberer England einnahm",
+          "children": [
+            {
+              "id": "2026-12-27-2-2-0",
+              "title": "Sieben Minuten vor zwölf",
+              "text": "Das englische Wort »Doomsday«, das im Namen des Domesday Book steckt, gab 1947 auch einer Uhr ihren Namen. Die Künstlerin Martyl Langsdorf entwarf die Doomsday Clock für das Titelblatt des Bulletin of the Atomic Scientists, einer Zeitschrift ehemaliger Forscher des Manhattan-Projekts. Den Zeiger stellte sie auf sieben Minuten vor Mitternacht, nach eigener Aussage, weil es optisch gut aussah. Inzwischen zählt man Sekunden: Nach 89 Sekunden im Jahr 2025 rückte die Uhr im Januar 2026 auf 85 Sekunden vor – so nah an Mitternacht wie nie zuvor.",
+              "hook": "wie gegen das Jüngste Gericht",
+              "children": [],
+              "source": {
+                "title": "Weltuntergangsuhr – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Weltuntergangsuhr"
+              }
+            },
+            {
+              "id": "2026-12-27-2-2-1",
+              "title": "Der Boden aus Mühlsteinen",
+              "text": "Unter den Mühlen im Domesday Book sind rund 6.000 Wassermühlen, und für Grundherren waren sie Goldgruben: Die Bauern mussten ihr Korn gegen Gebühr dort mahlen lassen. Um 1331 ließ Abt Richard of Wallingford von St Albans die heimlichen Handmühlen der Städter beschlagnahmen und einen Klosterboden mit ihren Steinen pflastern. Beim Bauernaufstand 1381 rissen Aufständische ihn heraus. Derselbe Abt baute übrigens als Mathematiker eine der kunstvollsten astronomischen Uhren des Mittelalters.",
+              "hook": "Land, Pflügen, Mühlen und Vieh",
+              "children": [],
+              "source": {
+                "title": "Richard von Wallingford – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Richard_von_Wallingford"
+              }
+            },
+            {
+              "id": "2026-12-27-2-2-2",
+              "title": "Drachen über Kew",
+              "text": "Nicht weit vom Nationalarchiv in Kew steht in den Kew Gardens etwas, das man in London kaum erwartet: eine rund 50 Meter hohe Pagode. William Chambers entwarf sie 1762 mit zehn Stockwerken und 80 vergoldeten Holzdrachen, die wenige Jahrzehnte später verschwunden waren. Einer Legende nach wurden sie verkauft, um Spielschulden des späteren Königs Georg IV. zu bezahlen. Im Zweiten Weltkrieg schnitt man Löcher in die Böden, um das Fallverhalten von Bomben zu testen. Seit 2018 sitzen wieder 80 Drachen auf der Pagode, einige davon aus dem 3D-Drucker.",
+              "hook": "im Nationalarchiv in Kew",
+              "children": [],
+              "source": {
+                "title": "Great Pagoda, Kew Gardens – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Great_Pagoda,_Kew_Gardens"
+              }
+            }
+          ],
+          "source": {
+            "title": "How to look for records of... Domesday Book – The National Archives",
+            "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/"
+          }
+        }
+      ],
+      "source": {
+        "title": "Teppich von Bayeux – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Teppich_von_Bayeux"
+      }
+    }
+  ]
+}
