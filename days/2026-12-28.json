@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-26T00:37:15.973Z",
+  "topics": [
+    {
+      "id": "2026-12-28-0",
+      "category": "natur",
+      "title": "Der Japanmakak",
+      "text": "Außer dem Menschen lebt kein anderer Primat so weit im Norden wie der Japanmakak. Im Jigokudani-Affenpark in der Präfektur Nagano baden die Tiere im Winter in heißen Quellen. Dieses Verhalten begann erst um 1963 und breitete sich dann in der Gruppe aus. Eine Studie von 2018 zeigte, dass badende Weibchen weniger Stresshormone haben. Bekannt sind die Makaken auch von der Insel Kōjima: Dort fing ein Weibchen namens Imo in den 1950er-Jahren an, Süßkartoffeln im Wasser zu waschen.",
+      "children": [
+        {
+          "id": "2026-12-28-0-0",
+          "title": "Der Mythos vom 100. Affen",
+          "text": "Imos gewaschene Süßkartoffeln machte der Autor Lyall Watson 1979 in seinem Buch „Lifetide“ zur Legende vom „hundertsten Affen“: Sobald genug Tiere ein Verhalten beherrschten, springe es von selbst auf Affen anderer Inseln über. Ken Keyes Jr. machte daraus 1982 ein Gleichnis gegen die atomare Aufrüstung. Der Philosoph Ron Amundson zeigte 1985 im „Skeptical Inquirer“, dass die Originaldaten nichts davon belegen. Tatsächlich verbreitete sich das Waschen langsam, vor allem unter Jungtieren und ihren Müttern.",
+          "hook": "Süßkartoffeln im Wasser zu waschen",
+          "children": [
+            {
+              "id": "2026-12-28-0-0-0",
+              "title": "Der Zweifler am Zweifel",
+              "text": "Der „Skeptical Inquirer“ hieß bei seiner Gründung 1976 noch „The Zetetic“, sein erster Herausgeber war der Soziologe Marcello Truzzi. Schon 1977 verließ er das Projekt, weil ihm die Skeptiker-Vereinigung zu sehr auf Entlarvung statt auf offene Prüfung aus war. Truzzi gründete eine eigene Zeitschrift und prägte den Begriff „Pseudoskeptiker“. Ausgerechnet von ihm stammt eine frühe Fassung des Satzes, den Carl Sagan berühmt machte: Außergewöhnliche Behauptungen erfordern außergewöhnliche Belege.",
+              "hook": "1985 im „Skeptical Inquirer“",
+              "children": [],
+              "source": {
+                "title": "Marcello Truzzi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Marcello_Truzzi"
+              }
+            },
+            {
+              "id": "2026-12-28-0-0-1",
+              "title": "Eine Million im Central Park",
+              "text": "Als Ken Keyes Jr. sein Gleichnis veröffentlichte, erreichte die US-Friedensbewegung ihren Höhepunkt: Am 12. Juni 1982 kamen rund eine Million Menschen im New Yorker Central Park zusammen. Anlass war eine UN-Abrüstungskonferenz, getragen wurde der Protest von der „Nuclear Freeze“-Kampagne um die Forscherin Randall Forsberg. Ihr Ruf nach einem Stopp neuer Atomwaffen galt als naiv. Doch 1987 unterzeichneten Reagan und Gorbatschow den INF-Vertrag, der erstmals eine ganze Klasse von Atomraketen abschaffte.",
+              "hook": "Ken Keyes Jr. machte daraus 1982",
+              "children": [],
+              "source": {
+                "title": "Nuclear disarmament rally in New York's Central Park – HISTORY.com",
+                "url": "https://www.history.com/this-day-in-history/june-12/nuclear-disarmament-rally-new-york-central-park"
+              }
+            },
+            {
+              "id": "2026-12-28-0-0-2",
+              "title": "Meisen gegen Milchflaschen",
+              "text": "Wie sich Neues durch Nachahmung ausbreitet, zeigten auch englische Meisen: Ab 1921 pickten sie in Swaythling bei Southampton die Deckel von Milchflaschen auf und tranken den Rahm. James Fisher und Robert Hinde dokumentierten 1949, wie das Verhalten an immer mehr Orten auftauchte. Für eine Studie im Wytham Wood bei Oxford lernten einzelne Kohlmeisen, eine Futterbox in eine bestimmte Richtung aufzuschieben. Bald nutzte fast die ganze Gruppe genau diese Methode, obwohl die andere Richtung ebenso gut funktionierte.",
+              "hook": "verbreitete sich das Waschen langsam",
+              "children": [],
+              "source": {
+                "title": "Milk bottle-raiding birds pass on thieving ways to their flock – The Conversation",
+                "url": "https://theconversation.com/milk-bottle-raiding-birds-pass-on-thieving-ways-to-their-flock-34784"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hundertster Affe – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hundertster_Affe"
+          }
+        },
+        {
+          "id": "2026-12-28-0-1",
+          "title": "Japans Gesetz für Onsen",
+          "text": "Welche Quellen als heiß gelten, ist in Japan sogar gesetzlich festgelegt. Nach dem Onsen-Gesetz von 1948 ist Wasser ein Onsen, wenn es mit mindestens 25 Grad aus dem Boden kommt oder bestimmte Mineralstoffe enthält. Besonders dicht liegen die Quellen in Beppu auf Kyūshū, wo über 2000 Austrittsstellen dampfen. Viele Bäder lassen tätowierte Gäste bis heute nicht hinein, weil Tattoos lange mit der Yakuza in Verbindung gebracht wurden.",
+          "hook": "in heißen Quellen",
+          "children": [
+            {
+              "id": "2026-12-28-0-1-0",
+              "title": "Japans ungenutzte Erdwärme",
+              "text": "Das Onsen-Gesetz von 1948 regelt auch das Bohren: Wer in Japan nach heißem Wasser sucht, braucht eine Genehmigung der Präfektur. Das bremst bis heute die Geothermie, denn viele Onsen-Betreiber fürchten, Kraftwerke könnten ihre Quellen austrocknen. Dabei hat Japan nach den USA und Indonesien die drittgrößten Erdwärmereserven der Welt, deckt damit aber weniger als ein Prozent seines Strombedarfs. Die Turbinen bauen trotzdem vor allem Japaner: Toshiba, Mitsubishi und Fuji Electric liefern einen Großteil der Geothermie-Turbinen weltweit.",
+              "hook": "Nach dem Onsen-Gesetz von 1948",
+              "children": [],
+              "source": {
+                "title": "Geothermal power in Japan – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Geothermal_power_in_Japan"
+              }
+            },
+            {
+              "id": "2026-12-28-0-1-1",
+              "title": "Achterbahn mit Badewasser",
+              "text": "Beppu nimmt seine Quellen so ernst, dass die Stadt 2016 mit einem schrägen Werbevideo auffiel: Es zeigte einen „Spamusement Park“, in dem Gäste in dampfenden Badewannen Achterbahn fahren. Bürgermeister Yasuhiro Nagano versprach, den Park wirklich zu bauen, wenn das Video eine Million Aufrufe erreicht. Diese Marke war schon nach wenigen Tagen geknackt. Im Juli 2017 löste die Stadt ihr Versprechen ein: Drei Tage lang fuhren Besucher in Badekleidung durch einen Freizeitpark, dessen Fahrgeschäfte mit Quellwasser kombiniert waren.",
+              "hook": "Besonders dicht liegen die Quellen in Beppu",
+              "children": [],
+              "source": {
+                "title": "Japan's hot spring amusement park opens, and we check out its onsen attractions – SoraNews24",
+                "url": "https://soranews24.com/2017/07/31/japans-hot-spring-amusement-park-opens-and-we-check-out-its-onsen-attractions/"
+              }
+            },
+            {
+              "id": "2026-12-28-0-1-2",
+              "title": "Helden unter der Haut",
+              "text": "Dass Tattoos in Japan mit der Yakuza in Verbindung gebracht werden, hat eine lange Vorgeschichte: In der Edo-Zeit markierte man Straftäter zur Strafe mit tätowierten Strichen. Zugleich kamen großflächige Körpertattoos in Mode, angeregt unter anderem durch Utagawa Kuniyoshis Holzschnitte der Helden aus dem chinesischen Roman „Die Räuber vom Liang-Shan-Moor“ ab etwa 1827. Die Meiji-Regierung verbot das Tätowieren 1872, um vor dem Westen zivilisiert zu wirken. Aufgehoben wurde das Verbot erst unter amerikanischer Besatzung, im selben Jahr wie das Onsen-Gesetz: 1948.",
+              "hook": "mit der Yakuza in Verbindung gebracht",
+              "children": [],
+              "source": {
+                "title": "Irezumi – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Irezumi"
+              }
+            }
+          ],
+          "source": {
+            "title": "Onsen – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Onsen"
+          }
+        },
+        {
+          "id": "2026-12-28-0-2",
+          "title": "Wer den Stress erfand",
+          "text": "Dass Forscher heute von Stresshormonen sprechen, geht auf den in Wien geborenen Mediziner Hans Selye zurück, der in Montreal forschte. 1936 beschrieb er in „Nature“, dass Ratten auf ganz verschiedene Schäden wie Kälte oder Gifte mit demselben Muster reagierten: vergrößerte Nebennieren, geschrumpfter Thymus, Magengeschwüre. Erst später nannte er das „Stress“, ein Begriff aus der Werkstoffkunde für die Belastung eines Materials. Das Wort setzte sich so durch, dass Deutsch, Französisch und Japanisch es übernahmen.",
+          "hook": "weniger Stresshormone haben",
+          "children": [
+            {
+              "id": "2026-12-28-0-2-0",
+              "title": "Der Thymus-Irrtum",
+              "text": "Der geschrumpfte Thymus, den Selye bei gestressten Ratten fand, erklärt im Rückblick einen folgenschweren Irrtum der Medizin. Um 1900 glaubten Ärzte, ein vergrößerter Thymus könne Säuglinge plötzlich sterben lassen, und nannten das „Status thymicolymphaticus“. Ihre Normwerte stammten aber vor allem von Leichen armer Menschen, deren Thymus durch Hunger, Krankheit und Dauerbelastung geschrumpft war. Gesunde Kinder wirkten daneben krankhaft. Tausende wurden deshalb vorsorglich am Hals bestrahlt, und Jahrzehnte später traten bei ihnen gehäuft Schilddrüsentumoren auf.",
+              "hook": "geschrumpfter Thymus",
+              "children": [],
+              "source": {
+                "title": "Status Lymphaticus: Sudden Death in Children – From 'Visitation of God' to Cot Death – Medical History (1997), Cambridge",
+                "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CCCF91FD0B03AF053FB41F3EA8EA5740/S0025727300062049a.pdf/status-lymphaticus-sudden-death-in-children-from-visitation-of-god-to-cot-death.pdf"
+              }
+            },
+            {
+              "id": "2026-12-28-0-2-1",
+              "title": "Arbeit auf Japanisch",
+              "text": "Japanisch übernahm „Stress“ als „sutoresu“ aus dem Englischen. In der Medizin aber orientierte sich Japan lange vor allem am Deutschen. Ab der Meiji-Zeit nahm sich das Land das deutsche Medizinsystem zum Vorbild, holte deutsche Professoren nach Tokio, und Ärzte schrieben ihre Notizen teils auf Deutsch. Bis heute heißt die Krankenakte in Japan „karute“, nach dem deutschen Wort „Karte“. Und wer neben dem Studium jobbt, macht ein „arubaito“, abgeleitet von „Arbeit“, im Alltag oft kurz „baito“.",
+              "hook": "Deutsch, Französisch und Japanisch",
+              "children": [],
+              "source": {
+                "title": "Karute oder Chāto? – Vienna Journal of East Asian Studies (Universität Wien)",
+                "url": "https://journals.univie.ac.at/index.php/aaj/article/view/6058"
+              }
+            },
+            {
+              "id": "2026-12-28-0-2-2",
+              "title": "Ein Arzt trinkt Bakterien",
+              "text": "Magengeschwüre galten auch wegen Forschern wie Selye jahrzehntelang als typische Folge von Stress und zu viel Magensäure. Die australischen Ärzte Robin Warren und Barry Marshall vermuteten Anfang der 1980er-Jahre stattdessen ein Bakterium, Helicobacter pylori, stießen aber auf viel Skepsis. 1984 trank Marshall deshalb selbst eine Bakterienkultur, bekam innerhalb weniger Tage eine Magenschleimhautentzündung und wies den Keim bei sich nach. 2005 erhielten beide den Medizinnobelpreis. Seitdem werden die meisten Geschwüre mit Antibiotika geheilt.",
+              "hook": "Magengeschwüre",
+              "children": [],
+              "source": {
+                "title": "Helicobacter pylori – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Helicobacter_pylori"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hans Selye – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hans_Selye"
+          }
+        }
+      ],
+      "source": {
+        "title": "Japanmakak – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Japanmakak"
+      }
+    },
+    {
+      "id": "2026-12-28-1",
+      "category": "technik",
+      "title": "Die Pilatusbahn",
+      "text": "Die Pilatusbahn am Vierwaldstättersee schafft bis zu 48 Prozent Steigung und gilt als steilste Zahnradbahn der Welt. Bei so viel Gefälle könnten normale, senkrecht greifende Zahnräder aus der Zahnstange klettern. Deshalb erfand der Ingenieur Eduard Locher ein eigenes System: Zwei waagerecht liegende Zahnräder greifen von beiden Seiten in eine Zahnstange, die an beiden Seiten Zähne hat. Die Bahn wurde 1889 eröffnet, fuhr zuerst mit Dampf und ist seit 1937 elektrisch unterwegs. Das System Locher nutzt bis heute keine andere öffentliche Bahn.",
+      "children": [
+        {
+          "id": "2026-12-28-1-0",
+          "title": "Der Geist im Bergsee",
+          "text": "Die Pilatusbahn erschließt einen Berg, der im Mittelalter als verboten galt. Der Legende nach ruhte der Geist des Pontius Pilatus in einem kleinen Bergsee am Hang, und wer ihn störte, brachte Unwetter über Luzern. Die Stadt untersagte deshalb Besteigungen. Erst 1585 warf der Luzerner Pfarrer Johannes Müller demonstrativ Steine in den See, und nichts geschah. Der Name stammt möglicherweise gar nicht von Pilatus, sondern vom lateinischen „pileatus“, „mit einem Hut bedeckt“, was zur oft wolkenverhangenen Bergspitze passen würde.",
+          "hook": "Die Pilatusbahn",
+          "children": [
+            {
+              "id": "2026-12-28-1-0-0",
+              "title": "Glocken gegen Gewitter",
+              "text": "Gegen Unwetter, wie sie der Geist im Pilatussee bringen sollte, setzte man in Europa jahrhundertelang auf Kirchenglocken. Beim Wetterläuten zog der Mesner bei aufziehendem Gewitter die Glocken, manche trugen die Inschrift „fulgura frango“, „Blitze breche ich“. Das ging oft tödlich aus, denn der Kirchturm war meist das höchste Gebäude im Dorf und zog Blitze an, und wer darin am oft feuchten Seil zog, stand mitten in ihrer Bahn. Ende des 18. Jahrhunderts verboten mehrere Landesherren, etwa Kaiser Joseph II., den Brauch, doch vielerorts läutete man heimlich weiter.",
+              "hook": "brachte Unwetter über Luzern",
+              "children": [],
+              "source": {
+                "title": "Wetterläuten – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wetterl%C3%A4uten"
+              }
+            },
+            {
+              "id": "2026-12-28-1-0-1",
+              "title": "Pilatus, ein Heiliger?",
+              "text": "Hinter dem Geist im Bergsee steht ein realer Mann: Pontius Pilatus, etwa von 26 bis 36 n. Chr. römischer Statthalter in Judäa. 1961 fanden Archäologen im Theater von Caesarea Maritima einen Kalkstein mit seinem Namen, den ersten archäologischen Beleg für seine Existenz. Die Inschrift nennt ihn „praefectus“ und nicht Prokurator, wie Tacitus später schrieb. Ganz anders als in der Schweizer Sage lebt er in Äthiopien fort: Die äthiopisch-orthodoxe Kirche verehrt Pilatus als Heiligen.",
+              "hook": "der Geist des Pontius Pilatus",
+              "children": [],
+              "source": {
+                "title": "Pontius Pilatus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pontius_Pilatus"
+              }
+            },
+            {
+              "id": "2026-12-28-1-0-2",
+              "title": "Die Mütze der Freiheit",
+              "text": "Der Hut in „pileatus“ ist der Pileus, eine schlichte Filzkappe, die im alten Rom freigelassene Sklaven erhielten. Sie wurde so sehr zum Zeichen der Freiheit, dass Brutus nach dem Mord an Caesar Münzen mit einem Pileus zwischen zwei Dolchen prägen ließ. In der Französischen Revolution kehrte sie zurück, vermischt mit der phrygischen Mütze, als rote Jakobinermütze. Bei den Olympischen Spielen 2024 in Paris waren schließlich sogar die Maskottchen, die „Phryges“, solche Mützen.",
+              "hook": "mit einem Hut bedeckt",
+              "children": [],
+              "source": {
+                "title": "Pileus (Kleidung) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pileus_(Kleidung)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Pilatussee – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Pilatussee"
+          }
+        },
+        {
+          "id": "2026-12-28-1-1",
+          "title": "Vier Waldstätte, ein Mythos",
+          "text": "Der Vierwaldstättersee ist nach den vier „Waldstätten“ an seinen Ufern benannt: Uri, Schwyz, Unterwalden und Luzern. Drei davon schlossen Anfang August 1291 einen Bund, festgehalten im Bundesbrief, der heute im Bundesbriefmuseum in Schwyz liegt. Der berühmte Rütlischwur auf einer Wiese am Seeufer taucht dagegen erst rund 180 Jahre später im „Weißen Buch von Sarnen“ auf und gilt als Legende. Den 1. August feiert die Schweiz seit 1891, landesweit arbeitsfrei ist er aber erst seit 1994.",
+          "hook": "am Vierwaldstättersee",
+          "children": [
+            {
+              "id": "2026-12-28-1-1-0",
+              "title": "Der Apfelschuss",
+              "text": "Im „Weißen Buch von Sarnen“ taucht auch zum ersten Mal ein Mann namens Tell auf, der auf Befehl eines Vogts einen Apfel vom Kopf seines Sohnes schießen muss. Die Szene hat einen älteren Doppelgänger: Der dänische Chronist Saxo Grammaticus erzählte um 1200 vom Schützen Toko, der dieselbe Probe bestehen musste. Weltberühmt machte den Schweizer Helden erst Friedrich Schiller mit seinem Drama „Wilhelm Tell“, uraufgeführt 1804 in Weimar. Er beschrieb die Landschaft am See sehr anschaulich, obwohl er selbst nie in der Schweiz war.",
+              "hook": "Weißen Buch von Sarnen",
+              "children": [],
+              "source": {
+                "title": "Wilhelm Tell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Wilhelm_Tell"
+              }
+            },
+            {
+              "id": "2026-12-28-1-1-1",
+              "title": "Ein Feiertag von unten",
+              "text": "Dass der 1. August heute arbeitsfrei ist, verdankt die Schweiz einer Volksinitiative. Lanciert hatten sie die Schweizer Demokraten, und im September 1993 stimmten rund 84 Prozent mit Ja. Das ist ungewöhnlich, denn die meisten Volksinitiativen scheitern: Seit es sie gibt, wurde nur etwa jede zehnte angenommen. Eingeführt wurde dieses Instrument 1891, im Jahr der ersten Bundesfeier. Gut hundert Jahre später haben sich die Bürger damit ihren Feiertag selbst verschafft.",
+              "hook": "arbeitsfrei ist er aber erst seit 1994",
+              "children": [],
+              "source": {
+                "title": "1. August-Initiative – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/1._August-Initiative"
+              }
+            },
+            {
+              "id": "2026-12-28-1-1-2",
+              "title": "Schwyz auf hoher See",
+              "text": "Von Schwyz hat die ganze Schweiz ihren Namen und auch ihr Wahrzeichen: Die Schwyzer führten eine rote Fahne, auf der später ein kleines weißes Kreuz erschien. Daraus wurde die Schweizer Flagge, eine von nur zwei quadratischen Nationalflaggen der Welt. Die andere gehört dem Vatikan. Auf dem Meer gilt allerdings eine Ausnahme, denn dort führen Schweizer Schiffe eine rechteckige Version. Das Binnenland hat nämlich seit 1941 eine eigene Hochseeflotte, und ihr offizieller Heimathafen ist Basel.",
+              "hook": "Uri, Schwyz, Unterwalden und Luzern",
+              "children": [],
+              "source": {
+                "title": "Fahne und Wappen der Schweiz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Fahne_und_Wappen_der_Schweiz"
+              }
+            }
+          ],
+          "source": {
+            "title": "Bundesbrief von 1291 – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Bundesbrief_von_1291"
+          }
+        },
+        {
+          "id": "2026-12-28-1-2",
+          "title": "Die Ur-Zahnradbahn",
+          "text": "Die steilste Zahnradbahn der Welt steht in der Schweiz, die erste Bergbahn dieser Art aber in den USA: 1869 eröffnete Sylvester Marsh die Mount Washington Cog Railway in New Hampshire. Ihr steilster Abschnitt, eine hölzerne Brücke namens „Jacob's Ladder“, erreicht gut 37 Prozent Steigung. Fast zeitgleich entwickelte der Schweizer Niklaus Riggenbach ein ähnliches System. Damit baute er 1871 die Vitznau-Rigi-Bahn, die als erste Bergbahn Europas gilt und am gegenüberliegenden Ufer des Vierwaldstättersees liegt.",
+          "hook": "steilste Zahnradbahn der Welt",
+          "children": [
+            {
+              "id": "2026-12-28-1-2-0",
+              "title": "Die kletternde Funkenleiter",
+              "text": "Der Name „Jacob's Ladder“ stammt aus der Bibel: Jakob träumt von einer Leiter, die bis in den Himmel reicht. Physiker haben ihn sich für ein Experiment ausgeliehen. Zwischen zwei V-förmig auseinanderlaufenden Drähten zündet unter Hochspannung ein Lichtbogen, den die erhitzte Luft nach oben treibt, bis er abreißt und unten neu entsteht. Berühmt wurde diese Funkenleiter 1931 in „Frankenstein“, gebaut vom Effektkünstler Kenneth Strickfaden. Seine Apparate überdauerten Jahrzehnte und flackerten 1974 noch einmal in Mel Brooks' Parodie „Frankenstein Junior“.",
+              "hook": "eine hölzerne Brücke namens „Jacob's Ladder“",
+              "children": [],
+              "source": {
+                "title": "Jakobsleiter (Elektrizität) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jakobsleiter_(Elektrizit%C3%A4t)"
+              }
+            },
+            {
+              "id": "2026-12-28-1-2-1",
+              "title": "Die Böe von 1934",
+              "text": "Der Mount Washington ist nicht nur für seine Bahn bekannt, sondern auch für sein berüchtigtes Wetter: Auf dem nur gut 1900 Meter hohen Gipfel treffen mehrere Zugbahnen von Stürmen aufeinander. Am 12. April 1934 maßen Beobachter der Gipfelstation eine Böe von rund 372 Kilometern pro Stunde. Jahrzehntelang galt sie als stärkster je gemessener Wind der Erde. Erst 2010 erkannte die Weltorganisation für Meteorologie einen höheren Wert an, gemessen 1996 beim Zyklon Olivia in Australien. Für Messungen ohne Wirbelsturm hält der Berg den Rekord bis heute.",
+              "hook": "die Mount Washington Cog Railway",
+              "children": []
+            },
+            {
+              "id": "2026-12-28-1-2-2",
+              "title": "Mark Twains Sonnenaufgang",
+              "text": "Mit der Vitznau-Rigi-Bahn fuhren die Touristen im 19. Jahrhundert vor allem zu einem Ereignis: dem Sonnenaufgang auf Rigi Kulm. Im Hotel weckte man die Gäste dafür mit dem Alphorn. Mark Twain stieg 1878 hinauf und machte daraus eine Glanznummer seines Reisebuchs „Bummel durch Europa“. Darin verschlafen er und sein Begleiter den Morgen, wachen am Abend auf und bestaunen ergriffen den vermeintlichen Sonnenaufgang. Ganz zuletzt dämmert ihnen, dass die Sonne gerade untergeht.",
+              "hook": "1871 die Vitznau-Rigi-Bahn",
+              "children": [],
+              "source": {
+                "title": "Bummel durch Europa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bummel_durch_Europa"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mount Washington Cog Railway – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Mount_Washington_Cog_Railway"
+          }
+        }
+      ],
+      "source": {
+        "title": "Pilatusbahn – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Pilatusbahn"
+      }
+    },
+    {
+      "id": "2026-12-28-2",
+      "category": "orte",
+      "title": "Der Baikalsee",
+      "text": "Der Baikalsee in Sibirien ist rund 1.640 Meter tief und damit der tiefste See der Erde. Mit geschätzt etwa 25 Millionen Jahren ist er wohl auch der älteste. Er enthält ungefähr ein Fünftel des flüssigen Süßwassers an der Erdoberfläche. In ihm lebt die Baikalrobbe, eine der wenigen Robben, die nur im Süßwasser vorkommen, und die einzige eigenständige Art darunter. Wie sie in den See gelangt ist, ist bis heute nicht geklärt. Im Winter wird das Eis so dick, dass offizielle Straßen darüber führen.",
+      "children": [
+        {
+          "id": "2026-12-28-2-0",
+          "title": "Robben im Schneehaufen",
+          "text": "Auch die Saimaa-Ringelrobbe lebt nur im Süßwasser. Sie bewohnt das gleichnamige Seengebiet in Finnland, das seit dem Ende der letzten Eiszeit vom Meer abgeschnitten ist. In den 1980er-Jahren gab es nur noch rund 100 bis 200 Tiere, heute sind es wieder gut 500. Die Weibchen bringen ihre Jungen in Schneehöhlen auf dem Eis zur Welt. Weil milde Winter oft zu wenig Schnee bringen, schaufeln Freiwillige seit etwa 2014 von Hand künstliche Schneewehen am Ufer auf.",
+          "hook": "nur im Süßwasser vorkommen",
+          "children": [
+            {
+              "id": "2026-12-28-2-0-0",
+              "title": "Das Land, das auftaucht",
+              "text": "Dass die Saimaa seit dem Ende der letzten Eiszeit vom Meer getrennt ist, hängt mit einem Vorgang zusammen, der bis heute anhält: Befreit vom kilometerdicken Eis hebt sich Skandinavien langsam wie ein entlastetes Polster. Am Bottnischen Meerbusen steigt das Land noch immer um knapp einen Zentimeter pro Jahr, Finnland wird dadurch jedes Jahr um einige Quadratkilometer größer. An der schwedischen Höga Kusten liegt die damalige Uferlinie heute rund 286 Meter hoch in den Bergen. Sie gilt als die höchste bekannte Küstenlinie der Welt.",
+              "hook": "seit dem Ende der letzten Eiszeit",
+              "children": [],
+              "source": {
+                "title": "Postglaziale Landhebung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Postglaziale_Landhebung"
+              }
+            },
+            {
+              "id": "2026-12-28-2-0-1",
+              "title": "Schnee auf Kaninchenhaar",
+              "text": "Für künstliche Schneewehen am Ufer reichen Schaufeln, für künstliche Schneekristalle brauchte es einen Physiker. Der Japaner Ukichiro Nakaya züchtete 1936 an der Universität Hokkaido in einer Kältekammer als Erster Schneekristalle im Labor. Daraus entstand das Nakaya-Diagramm, das zeigt, wie Temperatur und Luftfeuchte bestimmen, ob Plättchen, Säulen, Nadeln oder Sterne wachsen. Als Keim, an dem die Kristalle wuchsen, diente ihm ausgerechnet ein einzelnes Kaninchenhaar.",
+              "hook": "künstliche Schneewehen am Ufer",
+              "children": [],
+              "source": {
+                "title": "Nakaya Ukichirō – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nakaya_Ukichir%C5%8D"
+              }
+            },
+            {
+              "id": "2026-12-28-2-0-2",
+              "title": "Die Kinderstube im Schnee",
+              "text": "Ringelrobben ziehen ihre Jungen in Schneehöhlen auf dem Eis groß, und auch ihr gefährlichster Feind in der Arktis bekommt seinen Nachwuchs im Schnee. Trächtige Eisbärinnen graben sich im Herbst in Schneewehen ein und bringen dort mitten im Winter meist zwei Junge zur Welt. Die Neugeborenen sind blind und wiegen nur etwa 600 Gramm, weniger als ein Meerschweinchen. Wenn die Familie im Frühjahr die Höhle verlässt, hat die Mutter oft bis zu acht Monate lang nichts gefressen.",
+              "hook": "Schneehöhlen auf dem Eis",
+              "children": [],
+              "source": {
+                "title": "Eisbär – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eisb%C3%A4r"
+              }
+            }
+          ],
+          "source": {
+            "title": "Saimaa-Ringelrobbe – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Saimaa-Ringelrobbe"
+          }
+        },
+        {
+          "id": "2026-12-28-2-1",
+          "title": "Die Straße des Lebens",
+          "text": "Die berühmteste Eisstraße der Geschichte führte über den Ladogasee, den größten See Europas, während der deutschen Belagerung Leningrads. Ab November 1941 fuhren Lastwagen über das gefrorene Wasser in die eingeschlossene Stadt, vor allem der kleine GAZ-AA, den man „Polutorka“ nannte. Auf dem Rückweg brachten sie Hunderttausende Menschen heraus, viele Fahrzeuge brachen dabei durchs Eis. In der Sowjetunion hieß die Route „Straße des Lebens“.",
+          "hook": "offizielle Straßen darüber führen",
+          "children": [
+            {
+              "id": "2026-12-28-2-1-0",
+              "title": "Fords Fabrik an der Wolga",
+              "text": "Der Name „Polutorka“ bedeutet etwa „die Anderthalbe“, nach der Nutzlast von anderthalb Tonnen. Im Kern war der Lastwagen ein Ford Model AA in Lizenz: Henry Ford hatte 1929 einen Vertrag mit der Sowjetunion geschlossen und half beim Aufbau des Autowerks in Gorki, dem heutigen Nischni Nowgorod. Noch weiter ging der Detroiter Architekt Albert Kahn, dessen Büro um 1930 Hunderte sowjetische Fabriken plante. Darunter war das Traktorenwerk von Stalingrad, das im Krieg Panzer baute und in der Schlacht selbst zur Front wurde.",
+              "hook": "den man „Polutorka“ nannte",
+              "children": [],
+              "source": {
+                "title": "Gorkowski Awtomobilny Sawod – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gorkowski_Awtomobilny_Sawod"
+              }
+            },
+            {
+              "id": "2026-12-28-2-1-1",
+              "title": "Die Mönche von Valaam",
+              "text": "Im Norden des Ladogasees, des größten Sees Europas, liegt der Valaam-Archipel mit einem der berühmtesten Klöster Russlands. Der Überlieferung nach stammt es aus dem Mittelalter, eine Legende führt es sogar auf den Apostel Andreas zurück. Nach 1917 gehörten die Inseln zu Finnland, so entging das Kloster der sowjetischen Kirchenverfolgung. Im Winterkrieg mussten die Mönche 1940 fliehen, die Inseln fielen an die Sowjetunion. In Heinävesi gründeten sie Neu-Valamo, das es bis heute gibt.",
+              "hook": "den größten See Europas",
+              "children": [],
+              "source": {
+                "title": "Kloster Walaam – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kloster_Walaam"
+              }
+            },
+            {
+              "id": "2026-12-28-2-1-2",
+              "title": "Hungern neben den Samen",
+              "text": "In der eingeschlossenen Stadt lag auch eine der größten Saatgutsammlungen der Welt, aufgebaut vom Botaniker Nikolai Wawilow. Während der Belagerung bewachten Mitarbeiter seines Instituts Hunderttausende Samenproben und Kartoffeln vor Ratten und Hungernden. Mehrere von ihnen verhungerten, ohne etwas anzurühren, darunter der Reisspezialist Dmitri Iwanow. Wawilow selbst erlebte die Rettung seines Lebenswerks nicht: Er war 1940 verhaftet worden und starb 1943 in einem Gefängnis in Saratow, ausgerechnet an Unterernährung.",
+              "hook": "in die eingeschlossene Stadt",
+              "children": [],
+              "source": {
+                "title": "Nikolai Iwanowitsch Wawilow – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nikolai_Iwanowitsch_Wawilow"
+              }
+            }
+          ],
+          "source": {
+            "title": "Straße des Lebens – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_des_Lebens"
+          }
+        },
+        {
+          "id": "2026-12-28-2-2",
+          "title": "Der See unter dem Eis",
+          "text": "Der Zusatz „an der Erdoberfläche“ ist wichtig, denn unter dem Eis der Antarktis liegen Hunderte Seen. Der größte davon ist der Wostoksee. Er liegt unter fast vier Kilometern Eis und ist vermutlich seit Millionen Jahren von der Außenwelt abgeschnitten. Über ihm steht die russische Station Wostok, an der 1983 mit minus 89,2 Grad Celsius die tiefste je an einer Wetterstation gemessene Lufttemperatur verzeichnet wurde. Erst 2012 erreichte ein Bohrer das Wasser des Sees.",
+          "hook": "flüssigen Süßwassers an der Erdoberfläche",
+          "children": [
+            {
+              "id": "2026-12-28-2-2-0",
+              "title": "Ein Schiff namens Osten",
+              "text": "Die Station Wostok trägt den Namen eines Schiffs: Die „Wostok“, russisch für „Osten“, führte Fabian Gottlieb von Bellingshausen auf seiner Expedition von 1819 bis 1821. Am 28. Januar 1820 sichtete seine Mannschaft wohl als erste das antarktische Festland, zwei Tage vor dem Briten Edward Bransfield. Ob sie dabei Land oder Schelfeis sah, wird bis heute diskutiert. Bellingshausen selbst war Deutschbalte und stammte von der Insel Ösel, dem heutigen Saaremaa in Estland.",
+              "hook": "die russische Station Wostok",
+              "children": [],
+              "source": {
+                "title": "Fabian Gottlieb von Bellingshausen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen"
+              }
+            },
+            {
+              "id": "2026-12-28-2-2-1",
+              "title": "Kälter als jeder Rekord",
+              "text": "Die minus 89,2 Grad Celsius von Wostok sind nur der Rekord für Wetterstationen. Satellitendaten zeigten 2018, dass es auf dem ostantarktischen Hochplateau noch kälter wird: In flachen Senken zwischen Dome Argus und Dome Fuji kühlt die Schneeoberfläche in klaren Winternächten auf etwa minus 98 Grad ab. Viel kälter wird es auf der Erde nach Einschätzung der Forscher natürlicherweise nicht, weil selbst die trockenste Luft noch etwas Wärme zum Boden zurückstrahlt.",
+              "hook": "minus 89,2 Grad Celsius",
+              "children": [],
+              "source": {
+                "title": "The Coldest Place on Earth Is Even Colder Than Scientists Thought – Live Science",
+                "url": "https://www.livescience.com/62918-coldest-place-on-earth.html"
+              }
+            },
+            {
+              "id": "2026-12-28-2-2-2",
+              "title": "Ein Ozean auf Europa",
+              "text": "Ein See, der seit Millionen Jahren unter Eis von der Außenwelt abgeschnitten ist, interessiert auch Astrobiologen, denn er gilt als Modell für den Jupitermond Europa. Unter dessen Eispanzer vermuten Forscher einen Ozean, der etwa doppelt so viel Wasser enthalten könnte wie alle Meere der Erde zusammen. Die NASA-Sonde Europa Clipper startete im Oktober 2024 und soll 2030 bei Jupiter ankommen. Landen wird sie nicht, aber Europa rund 50-mal passieren, teils in nur etwa 25 Kilometern Höhe.",
+              "hook": "seit Millionen Jahren von der Außenwelt abgeschnitten",
+              "children": [],
+              "source": {
+                "title": "Europa Clipper – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Europa_Clipper"
+              }
+            }
+          ],
+          "source": {
+            "title": "Wostoksee – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Wostoksee"
+          }
+        }
+      ],
+      "source": {
+        "title": "Baikalsee – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Baikalsee"
+      }
+    }
+  ]
+}
