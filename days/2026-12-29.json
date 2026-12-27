@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-27T00:39:04.232Z",
+  "topics": [
+    {
+      "id": "2026-12-29-0",
+      "category": "geschichte",
+      "title": "Der Mord an Thomas Becket",
+      "text": "Am 29. Dezember 1170 erschlugen vier Ritter Thomas Becket, den Erzbischof von Canterbury, in seiner eigenen Kathedrale. Früher war er Kanzler und Vertrauter König Heinrichs II. gewesen, als Kirchenmann stellte er sich dann aber gegen dessen Macht. Den Ausruf des Königs, ob ihn denn niemand von diesem lästigen Priester befreie, kennt man nur aus späteren Berichten, und der genaue Wortlaut ist nicht gesichert. Schon 1173 wurde Becket heiliggesprochen, und 1174 ließ sich Heinrich an seinem Grab öffentlich von Mönchen geißeln.",
+      "children": [
+        {
+          "id": "2026-12-29-0-0",
+          "title": "Mord im Dom auf der Bühne",
+          "text": "Ganz in der Nähe der Stelle, an der Becket starb, kam seine Ermordung 1935 auf die Bühne: T. S. Eliot schrieb „Mord im Dom“ für das Canterbury Festival, die Uraufführung fand im Kapitelsaal der Kathedrale statt. Bevor Becket stirbt, muss er vier Versuchern widerstehen. Der letzte will ihn dazu bringen, das Martyrium aus Ruhmsucht zu suchen. Nach dem Mord wenden sich die vier Ritter direkt an das Publikum und rechtfertigen ihre Tat in nüchterner Prosa wie Politiker. 1948 erhielt Eliot den Literaturnobelpreis.",
+          "hook": "in seiner eigenen Kathedrale",
+          "children": [
+            {
+              "id": "2026-12-29-0-0-0",
+              "title": "Vom Nobelpreis zu Cats",
+              "text": "Das größte Publikum erreichte der Nobelpreisträger nicht mit Versdramen, sondern mit Katzen. 1939 erschien sein Gedichtband „Old Possum's Book of Practical Cats“, den er ursprünglich für seine Patenkinder geschrieben hatte. Andrew Lloyd Webber machte daraus „Cats“, das 1981 in London Premiere hatte und dort 21 Jahre lief. Ausgerechnet der berühmteste Song, „Memory“, stammt aber nicht von Eliot: Regisseur Trevor Nunn schrieb den Text und lehnte sich dabei an Eliots Gedicht „Rhapsody on a Windy Night“ an.",
+              "hook": "1948 erhielt Eliot den Literaturnobelpreis",
+              "children": [],
+              "source": {
+                "title": "Old Possum's Book of Practical Cats – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Old_Possum%27s_Book_of_Practical_Cats"
+              }
+            },
+            {
+              "id": "2026-12-29-0-0-1",
+              "title": "Warum Kapitel kapitulieren",
+              "text": "Seinen Namen verdankt der Kapitelsaal einem täglichen Ritual: In Benediktinerklöstern wie Canterbury versammelten sich die Mönche dort, um sich ein Kapitel aus der Ordensregel vorlesen zu lassen. Der Saal in Canterbury erhielt seine heutige Gestalt um 1400 und gehört zu den größten Englands. Vom lateinischen „capitulum“, dem „Köpfchen“ oder Abschnitt, kommt auch das Domkapitel. Und sogar das Wort „kapitulieren“: Ursprünglich bedeutete es, Bedingungen Punkt für Punkt auszuhandeln. Erst später wurde daraus das Aufgeben.",
+              "hook": "im Kapitelsaal der Kathedrale",
+              "children": [],
+              "source": {
+                "title": "Kapitelsaal – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kapitelsaal"
+              }
+            },
+            {
+              "id": "2026-12-29-0-0-2",
+              "title": "Bischof gegen Bomben",
+              "text": "Dass Eliot für das Canterbury Festival schrieb, geht auf George Bell zurück. Als Dekan von Canterbury hatte er die Festspiele mitbegründet, und später brachte er den Dichter als Autor ins Spiel. Als Bischof von Chichester freundete sich Bell eng mit Dietrich Bonhoeffer an, traf ihn 1942 heimlich in Schweden und gab dessen Nachrichten über den deutschen Widerstand an London weiter, wo man sie abwies. 1944 verurteilte Bell im Oberhaus die Flächenbombardements deutscher Städte. Viele sehen darin einen Grund, warum er nie Erzbischof von Canterbury wurde.",
+              "hook": "für das Canterbury Festival",
+              "children": [],
+              "source": {
+                "title": "George Kennedy Allen Bell – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/George_Kennedy_Allen_Bell"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mord im Dom – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Mord_im_Dom"
+          }
+        },
+        {
+          "id": "2026-12-29-0-1",
+          "title": "Das Kissen des Kanzlers",
+          "text": "Becket war Kanzler Englands – ein Amt, das als Lord Chancellor bis heute fortbesteht. Im Oberhaus saß der Lord Chancellor jahrhundertelang, bis 2006, auf dem Woolsack, einem großen roten Kissen, das mit Wolle gestopft ist. Der Überlieferung nach geht es auf Eduard III. im 14. Jahrhundert zurück und stand für den Wollhandel, Englands wichtigste Einnahmequelle. Als man das Kissen 1938 neu polsterte, kam heraus, dass es mit Rosshaar gefüllt war. Seither steckt Wolle aus Ländern des Commonwealth darin.",
+          "hook": "Kanzler und Vertrauter König Heinrichs II.",
+          "children": [
+            {
+              "id": "2026-12-29-0-1-0",
+              "title": "Perücken aus Pferdeschweif",
+              "text": "Rosshaar steckte nicht nur im Woolsack. Auch die Perücken der englischen Richter und Barristers werden traditionell aus dem Schweifhaar von Pferden gefertigt. Den Durchbruch brachte 1822 der Londoner Humphrey Ravenscroft: Er ließ eine Perücke mit fest eingearbeiteten Locken patentieren, die man weder kräuseln noch pudern musste. Die Firma, heute Ede & Ravenscroft, stellt sie noch immer her. Seit 2008 tragen Richter in englischen Zivilverfahren allerdings keine Perücke mehr, nur im Strafprozess hat sie überlebt.",
+              "hook": "dass es mit Rosshaar gefüllt war",
+              "children": [],
+              "source": {
+                "title": "Court dress – Courts and Tribunals Judiciary",
+                "url": "https://www.judiciary.uk/about-the-judiciary/history-of-the-judiciary-in-england-and-wales/court-dress/"
+              }
+            },
+            {
+              "id": "2026-12-29-0-1-1",
+              "title": "Pflicht zum Wolltotenhemd",
+              "text": "Wie viel der Wollhandel England bedeutete, zeigt ein seltsames Gesetz aus dem 17. Jahrhundert: Ab 1666 mussten Verstorbene in ein Leichentuch aus reiner englischer Wolle gehüllt begraben werden. Ausgenommen waren Pestopfer. Innerhalb von acht Tagen nach der Beerdigung musste jemand eidlich bestätigen, dass das Gesetz eingehalten worden war, sonst drohten fünf Pfund Strafe. Manche wohlhabende Familien zahlten lieber die Buße und bestatteten ihre Toten trotzdem in Leinen. Aufgehoben wurden die Gesetze erst 1814.",
+              "hook": "stand für den Wollhandel",
+              "children": [],
+              "source": {
+                "title": "Burying in Woollen Acts – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Burying_in_Woollen_Acts"
+              }
+            },
+            {
+              "id": "2026-12-29-0-1-2",
+              "title": "Ein Strumpfband als Orden",
+              "text": "Eduard III., auf den der Woolsack zurückgehen soll, gründete um 1348 auch den Hosenbandorden, Englands ranghöchsten Ritterorden. Der Legende nach verlor eine Hofdame beim Tanz ihr Strumpfband. Der König soll es aufgehoben und die Spötter mit „Honi soit qui mal y pense“ zurechtgewiesen haben – belegt ist das nicht. Neben Monarch und Prince of Wales hat der Orden höchstens 24 reguläre Mitglieder, Royals und ausländische Monarchen zählen extra. Das Motto steht bis heute im britischen Staatswappen.",
+              "hook": "geht es auf Eduard III.",
+              "children": [],
+              "source": {
+                "title": "Hosenbandorden – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hosenbandorden"
+              }
+            }
+          ],
+          "source": {
+            "title": "Woolsack – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Woolsack"
+          }
+        },
+        {
+          "id": "2026-12-29-0-2",
+          "title": "Pilger mit Geschichten",
+          "text": "Durch Beckets Grab wurde Canterbury einer der wichtigsten Wallfahrtsorte Europas. Dorthin reisen auch die Pilger, über die Geoffrey Chaucer ab etwa 1387 seine „Canterbury Tales“ schrieb. Rund dreißig Reisende brechen vom Gasthaus Tabard in Southwark auf und vertreiben sich die Zeit mit einem Wettbewerb im Geschichtenerzählen, vom Ritter bis zur fünfmal verheirateten Frau aus Bath. Geplant waren mehrere Erzählungen pro Person, fertig wurden nur etwa zwei Dutzend. Den Schrein selbst ließ Heinrich VIII. im Jahr 1538 zerstören.",
+          "hook": "an seinem Grab öffentlich",
+          "children": [
+            {
+              "id": "2026-12-29-0-2-0",
+              "title": "Die Gänse des Bischofs",
+              "text": "Das Gasthaus Tabard lag in Southwark, am Südufer der Themse und außerhalb der Kontrolle der Londoner Stadtverwaltung. Große Teile des Viertels unterstanden den Bischöfen von Winchester, die dort Bordelle nach eigenen Regeln duldeten und an ihnen mitverdienten. Die Frauen nannte man spöttisch „Winchester Geese“. Der Überlieferung nach wurden viele von ihnen auf dem ungeweihten Friedhof Cross Bones begraben. Dessen Tor ist heute ein Gedenkort, an dem Besucher Bänder und Blumen für die Vergessenen anbringen.",
+              "hook": "Gasthaus Tabard in Southwark",
+              "children": [],
+              "source": {
+                "title": "Cross Bones (Friedhof) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cross_Bones_(Friedhof)"
+              }
+            },
+            {
+              "id": "2026-12-29-0-2-1",
+              "title": "Flüche gegen Badediebe",
+              "text": "Die Frau aus Bath stammt aus einer Stadt, deren heiße Quellen schon die Römer als Aquae Sulis verehrten. In der heiligen Quelle der Göttin Sulis Minerva fanden Archäologen um 1980 rund 130 Fluchtafeln aus Blei. Meist beklagen Badegäste darauf gestohlene Umhänge oder Handschuhe und wünschen dem Dieb Schlaflosigkeit, Krankheit oder Schlimmeres. Manche Flüche sind sogar rückwärts geschrieben. Seit 2014 stehen diese Beschwerden über Kleiderdiebe im britischen Register des UNESCO-Programms „Memory of the World“.",
+              "hook": "fünfmal verheirateten Frau aus Bath",
+              "children": [],
+              "source": {
+                "title": "The Roman Curse Tablets from Bath – UNESCO UK",
+                "url": "https://unesco.org.uk/our-network/memory-of-the-world/the-roman-curse-tablets-from-bath"
+              }
+            },
+            {
+              "id": "2026-12-29-0-2-2",
+              "title": "Zehn Tage, hundert Novellen",
+              "text": "Ein Erzählwettstreit als Rahmen war nicht neu: Giovanni Boccaccio hatte schon einige Jahrzehnte zuvor sein „Decameron“ geschrieben. Darin fliehen zehn junge Leute vor der Pest von 1348 aus Florenz aufs Land und erzählen sich an zehn Tagen hundert Novellen. Andere Werke Boccaccios nutzte Chaucer nachweislich als Vorlage. Ob er auch das Decameron kannte, ist dagegen umstritten. Eine Abschrift von Boccaccios eigener Hand liegt heute übrigens nicht in Florenz, sondern in der Staatsbibliothek zu Berlin.",
+              "hook": "Wettbewerb im Geschichtenerzählen",
+              "children": [],
+              "source": {
+                "title": "Decamerone – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Decamerone"
+              }
+            }
+          ],
+          "source": {
+            "title": "Canterbury Tales – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Canterbury_Tales"
+          }
+        }
+      ],
+      "source": {
+        "title": "Thomas Becket – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Thomas_Becket"
+      }
+    },
+    {
+      "id": "2026-12-29-1",
+      "category": "technik",
+      "title": "Vaucansons Ente",
+      "text": "1739 führte der Erfinder Jacques de Vaucanson in Paris eine mechanische Ente vor, die mit den Flügeln schlug, Körner pickte und sie scheinbar verdaute. Der Kot war allerdings schon vorher eingefüllt worden. So beschrieb es später der Zauberkünstler Jean-Eugène Robert-Houdin. Vaucanson baute außerdem einen Flötenspieler, der echte Melodien blies, und 1745 einen Webstuhl, der mit gelochten Karten gesteuert wurde und als Vorbild für Jacquards Webstuhl gilt. Die Ente selbst ist heute verschollen.",
+      "children": [
+        {
+          "id": "2026-12-29-1-0",
+          "title": "Der Schachtürke",
+          "text": "Bei der Ente war der vorher eingefüllte Kot der Trick. Beim Schachtürken von Wolfgang von Kempelen steckte ein ganzer Mensch dahinter: Im Kasten des 1770 vorgestellten Automaten saß ein versteckter Schachspieler. Der „Türke“ reiste jahrzehntelang durch Europa und Amerika und spielte 1809 in Schönbrunn gegen Napoleon. Edgar Allan Poe versuchte 1836 in einem Essay, den Trick zu entlarven, und 1854 verbrannte die Maschine in einem Museum in Philadelphia.",
+          "hook": "Der Kot war allerdings schon vorher eingefüllt",
+          "children": [
+            {
+              "id": "2026-12-29-1-0-0",
+              "title": "Der Türke bei Amazon",
+              "text": "Ein Mensch, der sich als Maschine ausgibt: Nach diesem Prinzip benannte Amazon 2005 seinen Dienst „Mechanical Turk“. Dort erledigten Menschen für kleine Beträge Aufgaben, an denen Computer scheiterten, bis Amazon den Dienst 2026 schloss. Jeff Bezos nannte das „künstliche künstliche Intelligenz“. Über die Plattform ließ das Team um Fei-Fei Li ab 2008 Millionen Fotos für die Datenbank ImageNet beschriften, die 2012 den Durchbruch der lernenden Bilderkennung ermöglichte. So lehrte der versteckte Mensch Maschinen das Sehen.",
+              "hook": "steckte ein ganzer Mensch dahinter",
+              "children": [],
+              "source": {
+                "title": "Amazon Mechanical Turk – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk"
+              }
+            },
+            {
+              "id": "2026-12-29-1-0-1",
+              "title": "Poe knackt jeden Code",
+              "text": "Poes Essay über den Schachtürken zeigt seine Lust am Entschlüsseln, und wenige Jahre später machte er daraus ein öffentliches Spiel: 1839 forderte er Zeitungsleser auf, ihm Geheimschriften zu schicken, und behauptete, fast alle gelöst zu haben. 1841 druckte er in „Graham’s Magazine“ zwei Chiffren ab, die ein gewisser W. B. Tyler eingesandt haben soll. Die zweite blieb über 150 Jahre ungelöst, bis der Softwareentwickler Gil Broza sie im Jahr 2000 knackte. Manche Forscher vermuten, hinter dem rätselhaften Tyler habe Poe selbst gesteckt.",
+              "hook": "Edgar Allan Poe versuchte 1836",
+              "children": [],
+              "source": {
+                "title": "A Cipher from Poe Solved – Scientific American",
+                "url": "https://www.scientificamerican.com/article/a-cipher-from-poe-solved/"
+              }
+            },
+            {
+              "id": "2026-12-29-1-0-2",
+              "title": "Giraffenfieber in Wien",
+              "text": "In Schönbrunn, wo Napoleon gegen den Türken gespielt haben soll, gab es da schon eine Menagerie: Franz Stephan, der Ehemann Maria Theresias, ließ sie 1752 anlegen. Sie gilt als ältester noch bestehender Zoo der Welt. 1828 traf dort die erste lebende Giraffe Wiens ein, ein Geschenk des ägyptischen Herrschers Muhammad Ali, und die Stadt verfiel in eine regelrechte Giraffenmode mit Frisuren, Handschuhen und Gebäck „à la Giraffe“. Das Tier selbst überlebte den Rummel nicht lange, und die Mode verschwand bald darauf ebenfalls.",
+              "hook": "spielte 1809 in Schönbrunn",
+              "children": [],
+              "source": {
+                "title": "Giraffomanie anno 1828 – derStandard.at",
+                "url": "https://www.derstandard.at/story/2000085118816/giraffomanie-anno"
+              }
+            }
+          ],
+          "source": {
+            "title": "Schachtürke – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Schacht%C3%BCrke"
+          }
+        },
+        {
+          "id": "2026-12-29-1-1",
+          "title": "Ein Zauberer für Algerien",
+          "text": "Robert-Houdin, der den Trick mit der Ente beschrieb, war gelernter Uhrmacher und gilt als Vater der modernen Zauberkunst. Er trat im eleganten Abendanzug auf statt im Zauberermantel. 1856 schickte ihn die französische Regierung nach Algerien, wo er mit seinen Kunststücken den Einfluss religiöser Führer, der Marabouts, schwächen sollte. Dort machte er einen Kasten berühmt, den kräftige Männer plötzlich nicht mehr heben konnten, denn ein versteckter Elektromagnet hielt ihn am Boden. Der junge Erik Weisz nannte sich später ihm zu Ehren Houdini.",
+          "hook": "der Zauberkünstler Jean-Eugène Robert-Houdin",
+          "children": [
+            {
+              "id": "2026-12-29-1-1-0",
+              "title": "Der Magnet, der Tonnen hob",
+              "text": "Der versteckte Elektromagnet im Kasten beruhte auf einer noch jungen Erfindung: 1825 hatte der Engländer William Sturgeon ein Eisenhufeisen mit Draht umwickelt und so einen Magneten gebaut, den man mit Strom ein- und ausschalten konnte. Der Amerikaner Joseph Henry verbesserte das Prinzip mit isoliertem Draht in vielen Windungen. Einer seiner Magneten hob um 1831 fast eine Tonne. Henrys Versuche mit Strom über lange Leitungen halfen beim Weg zum Telegrafen, und heute trägt eine physikalische Einheit seinen Namen: das Henry.",
+              "hook": "ein versteckter Elektromagnet",
+              "children": [],
+              "source": {
+                "title": "Joseph Henry – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joseph_Henry"
+              }
+            },
+            {
+              "id": "2026-12-29-1-1-1",
+              "title": "Houdini gegen sein Idol",
+              "text": "Erik Weisz, 1874 in Budapest geboren, verehrte Robert-Houdin so sehr, dass er sich nach ihm benannte. 1908 veröffentlichte er dann aber das Buch „The Unmasking of Robert-Houdin“, in dem er seinem Idol vorwarf, fremde Erfindungen als eigene ausgegeben zu haben. Später entlarvte er spiritistische Medien, und darüber zerbrach seine Freundschaft mit Arthur Conan Doyle. Der Erfinder von Sherlock Holmes blieb überzeugt, dass Houdini selbst übernatürliche Kräfte besaß und sie nur verleugnete.",
+              "hook": "Der junge Erik Weisz nannte sich",
+              "children": [],
+              "source": {
+                "title": "Harry Houdini – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Harry_Houdini"
+              }
+            },
+            {
+              "id": "2026-12-29-1-1-2",
+              "title": "Heilige, Krieger, Störche",
+              "text": "Das Wort Marabout geht auf das arabische murābiṭ zurück. So hieß ursprünglich ein Frommer oder Kämpfer in einem Ribat, einer befestigten Grenzstation. Von derselben Wurzel stammt der Name der Almoraviden, einer Berberdynastie, die im 11. Jahrhundert ein Reich bis nach Spanien eroberte und um 1070 Marrakesch gründete. Ihre Goldmünzen leben im Namen der spanischen Münze Maravedí fort. Auch der Marabu trägt den Namen: Der Storch wurde wohl wegen seiner würdevoll gebeugten Haltung nach den Gelehrten benannt.",
+              "hook": "religiöser Führer, der Marabouts",
+              "children": [],
+              "source": {
+                "title": "Marabout – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Marabout"
+              }
+            }
+          ],
+          "source": {
+            "title": "Jean Eugène Robert-Houdin – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Jean_Eug%C3%A8ne_Robert-Houdin"
+          }
+        },
+        {
+          "id": "2026-12-29-1-2",
+          "title": "Lochkarten zählen Amerika",
+          "text": "Gelochte Karten steuerten nicht nur Webstühle. Herman Hollerith wertete damit auch die US-Volkszählung von 1890 aus. Jedes Loch stand für ein Merkmal wie Geschlecht oder Alter, und elektrische Kontakte zählten die Karten automatisch. Die Auswertung der Volkszählung von 1880 hatte noch rund acht Jahre gedauert, mit Holleriths Maschinen ging es deutlich schneller. Seine Firma ging in einem Zusammenschluss auf, der 1924 den Namen IBM erhielt.",
+          "hook": "mit gelochten Karten gesteuert",
+          "children": [
+            {
+              "id": "2026-12-29-1-2-0",
+              "title": "Das verbrannte Amerika",
+              "text": "Von der US-Volkszählung von 1890, die so schnell ausgewertet worden war, sind die Originalbögen heute fast vollständig verloren. Im Januar 1921 brach im Keller des Handelsministeriums in Washington ein Feuer aus. Flammen und Löschwasser beschädigten die dort gelagerten Akten schwer. 1933 wurden die Reste zur Vernichtung freigegeben, erhalten blieben nur Fragmente mit etwas mehr als 6.000 Namen. Ahnenforschern fehlen dadurch 20 Jahre. Zugleich gab der Brand einen wichtigen Anstoß dafür, dass die USA endlich ein Nationalarchiv bauten.",
+              "hook": "US-Volkszählung von 1890",
+              "children": [],
+              "source": {
+                "title": "Prologue Magazine: First in the Path of the Firemen – The Fate of the 1890 Population Census – National Archives",
+                "url": "https://www.archives.gov/publications/prologue/1996/spring/1890-census"
+              }
+            },
+            {
+              "id": "2026-12-29-1-2-1",
+              "title": "Speicher aus Quecksilber",
+              "text": "Holleriths elektrische Kontakte funktionierten mit Quecksilber: Federnde Stifte fielen durch die Löcher in kleine Näpfe mit dem flüssigen Metall und schlossen so den Stromkreis. Etwa ein halbes Jahrhundert später kehrte Quecksilber in die Rechentechnik zurück, diesmal als Speicher. Frühe Computer wie der EDSAC in Cambridge (1949) schickten Bits als Schallimpulse durch Röhren voller Quecksilber und speisten sie am Ende sofort wieder ein. Die Daten existierten also nur, solange ihr Echo unterwegs war.",
+              "hook": "elektrische Kontakte zählten die Karten",
+              "children": [],
+              "source": {
+                "title": "Verzögerungsleitung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Verz%C3%B6gerungsleitung"
+              }
+            },
+            {
+              "id": "2026-12-29-1-2-2",
+              "title": "Fünf Buchstaben: THINK",
+              "text": "Den Namen IBM, den die Firma 1924 erhielt, setzte Thomas J. Watson durch, der sie seit 1914 leitete. Schon bei der Registrierkassenfirma NCR hatte er das Motto „THINK“ eingeführt und nahm es mit. Bald hing es in IBM-Büros, und Mitarbeiter trugen kleine Notizblöcke mit dem Schriftzug bei sich. An diese Blöcke dachte IBM, als es seine Laptops 1992 „ThinkPad“ nannte. Seit 2005 gehört die Reihe dem chinesischen Konzern Lenovo. Das Motto eines amerikanischen Verkäufers aus den 1910er-Jahren steht also heute auf Notebooks aus China.",
+              "hook": "1924 den Namen IBM erhielt",
+              "children": [],
+              "source": {
+                "title": "The origins of THINK – IBM",
+                "url": "https://www.ibm.com/history/think"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Hollerith Machine – U.S. Census Bureau",
+            "url": "https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html"
+          }
+        }
+      ],
+      "source": {
+        "title": "Digesting Duck – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Digesting_Duck"
+      }
+    },
+    {
+      "id": "2026-12-29-2",
+      "category": "kultur",
+      "title": "Die zwölf Trauben",
+      "text": "In Spanien isst man in der Silvesternacht zu jedem der zwölf Glockenschläge um Mitternacht eine Weintraube. Wer mithält, soll ein glückliches Jahr vor sich haben. Millionen schauen dabei im Fernsehen auf die Uhr der Real Casa de Correos an der Madrider Puerta del Sol. Oft heißt es, Winzer aus Alicante hätten den Brauch 1909 erfunden, um eine Rekordernte loszuwerden. Zeitungen erwähnen ihn aber schon in den 1880er-Jahren in Madrid. Klassisch sind Trauben aus dem Vinalopó-Tal, die am Rebstock in Papiertüten reifen.",
+      "children": [
+        {
+          "id": "2026-12-29-2-0",
+          "title": "Die fallende Zeitkugel",
+          "text": "Kurz vor den Glockenschlägen senkt sich auf dem Uhrturm der Real Casa de Correos eine Kugel. Das Prinzip stammt aus der Seefahrt. Ab 1833 fiel am Royal Observatory in Greenwich jeden Tag um 13 Uhr eine rote Kugel, damit Kapitäne auf der Themse ihre Schiffschronometer stellen konnten. Mittag war dafür ungünstig, weil die Astronomen dann den Sonnenstand maßen. Der berühmteste Nachfahre fällt seit dem Jahreswechsel 1907/08 am New Yorker Times Square.",
+          "hook": "Uhr der Real Casa de Correos",
+          "children": [
+            {
+              "id": "2026-12-29-2-0-0",
+              "title": "Die Uhr, die Länge maß",
+              "text": "Ein genaues Chronometer konnte auf See Leben retten: Wer die Heimatzeit an Bord mitführte, berechnete aus dem Unterschied zum Mittag vor Ort seine geografische Länge. Deshalb setzte das britische Parlament 1714 bis zu 20.000 Pfund für eine brauchbare Methode aus. Der Tischler John Harrison baute jahrzehntelang an Uhren, bis seine taschenuhrähnliche H4 auf einer Fahrt nach Jamaika 1761/62 nur wenige Sekunden abwich. Den offiziellen Preis bekam er trotzdem nie. Erst nachdem sich König Georg III. für ihn eingesetzt hatte, bewilligte ihm das Parlament 1773 rund 8.750 Pfund.",
+              "hook": "ihre Schiffschronometer stellen konnten",
+              "children": [],
+              "source": {
+                "title": "John Harrison (Uhrmacher) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/John_Harrison_(Uhrmacher)"
+              }
+            },
+            {
+              "id": "2026-12-29-2-0-1",
+              "title": "Der verrutschte Nullmeridian",
+              "text": "Dass das Royal Observatory in Greenwich zum Nullpunkt der Weltkarte wurde, beschloss 1884 eine internationale Konferenz in Washington. Frankreich enthielt sich und blieb beim Pariser Meridian. Noch 1911 legte es seine gesetzliche Zeit als Pariser Ortszeit minus 9 Minuten und 21 Sekunden fest und vermied so, Greenwich beim Namen zu nennen. Die eigentliche Pointe liegt aber in Greenwich selbst: Der Messingstreifen, über dem Touristen breitbeinig posieren, ist gar nicht mehr der Nullmeridian. Die Referenzlinie, die GPS heute nutzt, verläuft rund 100 Meter weiter östlich.",
+              "hook": "Royal Observatory in Greenwich",
+              "children": [],
+              "source": {
+                "title": "Nullmeridian – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nullmeridian"
+              }
+            },
+            {
+              "id": "2026-12-29-2-0-2",
+              "title": "Der leere Turm",
+              "text": "Der Platz am New Yorker Times Square hieß bis 1904 Longacre Square. Umbenannt wurde er nach der New York Times, die dort ein neues Hochhaus bezog. Verleger Adolph Ochs feierte den Einzug mit Silvesterfeuerwerk; als die Stadt das verbot, ersetzte er es durch die Kugel. Doch schon 1913 zog die Redaktion in die nahe 43. Straße. Zuletzt stand der Turm jahrzehntelang fast leer und lebte von seinen Werbetafeln, seit einem Umbau 2026 lockt eine Aussichtsplattform Besucher hinein.",
+              "hook": "am New Yorker Times Square",
+              "children": [],
+              "source": {
+                "title": "One Times Square – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/One_Times_Square"
+              }
+            }
+          ],
+          "source": {
+            "title": "Zeitball – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Zeitball"
+          }
+        },
+        {
+          "id": "2026-12-29-2-1",
+          "title": "Äpfel mit Sonnentattoo",
+          "text": "Früchte in Tüten reifen zu lassen, ist in Japan fast eine Kunst: Dort stecken Bauern Äpfel, Birnen und Pfirsiche einzeln in Papierbeutel, die Schädlinge abhalten und die Schale makellos halten. Nimmt man die Tüte vor der Ernte ab und klebt Schablonen auf, färbt die Sonne die Haut rot, nur darunter bleibt sie hell. So entstehen Schriftzeichen oder Glückssymbole. Ungetütete Fuji-Äpfel heißen „Sun-Fuji“. Sie gelten als süßer, aber weniger hübsch. Die Sorte stammt aus Fujisaki in der Präfektur Aomori und kam 1962 auf den Markt.",
+          "hook": "am Rebstock in Papiertüten reifen",
+          "children": [
+            {
+              "id": "2026-12-29-2-1-0",
+              "title": "Äpfel, die nicht fallen",
+              "text": "Fujisaki liegt in Aomori, der Präfektur, aus der mehr als die Hälfte aller japanischen Äpfel stammt. Im September 1991 fegte dort Taifun Nr. 19, international Mireille genannt, kurz vor der Ernte einen Großteil der Früchte von den Bäumen. Einige Bauern verkauften die wenigen Äpfel, die hängen geblieben waren, als „Ochinai Ringo“, als Äpfel, die nicht fallen. Sie fanden ihre Käufer unter Schülern vor den Aufnahmeprüfungen, denn „ochiru“, fallen, heißt auf Japanisch auch durchfallen. Die Schüler zahlten ein Vielfaches des üblichen Preises.",
+              "hook": "Fujisaki in der Präfektur Aomori",
+              "children": []
+            },
+            {
+              "id": "2026-12-29-2-1-1",
+              "title": "Momotarō zieht in den Krieg",
+              "text": "Unter den Früchten, die Japans Bauern eintüten, hat der Pfirsich die größte Sagenwelt: Im Märchen von Momotarō treibt ein riesiger Pfirsich einen Fluss hinab, und eine alte Frau findet darin einen Jungen. Mit Hund, Affe und Fasan zieht er später gegen die Dämonen der Insel Onigashima. In älteren Fassungen essen die Alten den Pfirsich, werden wieder jung und bekommen das Kind auf natürlichem Weg. Im Zweiten Weltkrieg spannte die Marine den Pfirsichjungen ein: 1945 lief „Momotarō – Die göttlichen Seekrieger“ an, Japans erster abendfüllender Animationsfilm.",
+              "hook": "Äpfel, Birnen und Pfirsiche",
+              "children": [],
+              "source": {
+                "title": "Momotarō: Umi no Shimpei – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Momotar%C5%8D:_Umi_no_Shimpei"
+              }
+            },
+            {
+              "id": "2026-12-29-2-1-2",
+              "title": "Rotkohl oder Blaukraut",
+              "text": "Das Rot, das die Sonne auf die Apfelschale malt, stammt von Anthocyanen. Diese Farbstoffe bildet die Frucht im Licht, wahrscheinlich als Schutz vor zu starker Strahlung, also als eine Art eigene Sonnencreme. Dieselbe Stoffgruppe färbt Kirschen, Brombeeren und Rotkohl, und sie ändert ihre Farbe mit dem Säuregrad: Im Sauren ist sie rot, im Basischen bläulich bis grün. Eine gängige Erklärung, warum Rotkohl im Süden Blaukraut heißt, lautet deshalb, dass er dort weniger sauer zubereitet wurde. Wer ihn mit Essig und Äpfeln schmort, macht ihn wieder rot.",
+              "hook": "färbt die Sonne die Haut rot",
+              "children": [],
+              "source": {
+                "title": "Anthocyane – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Anthocyane"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-2-2",
+          "title": "Das Mandelstädtchen Xixona",
+          "text": "Die Provinz Alicante liefert nicht nur Silvestertrauben, sondern auch die spanische Weihnachtssüßigkeit schlechthin: Turrón aus Mandeln, Honig und Zucker. Zwei Klassiker sind geschützt: der harte Turrón de Alicante mit ganzen Mandeln und der weiche Turrón de Jijona aus fein gemahlenen. Das Städtchen Jijona, valencianisch Xixona, lebt bis heute davon und hat ein eigenes Turrón-Museum. Im Sommer, wenn kaum jemand Turrón wollte, zogen viele Familien von dort als Eismacher durch Spanien.",
+          "hook": "Winzer aus Alicante",
+          "children": [
+            {
+              "id": "2026-12-29-2-2-0",
+              "title": "Eismacher aus den Dolomiten",
+              "text": "Nicht nur Familien aus Xixona zogen als Eismacher durchs Land. Aus den Dolomitentälern Zoldo und Cadore brachen ab dem 19. Jahrhundert ganze Familien mit Eiskarren auf, erst nach Österreich, später nach Deutschland. Auf sie gehen viele italienische Eiscafés hierzulande zurück, die im Winter schließen, weil die Betreiber in die Heimat fahren. Ihre traditionsreiche Fachmesse findet ausgerechnet in Longarone statt, einem Ort, den 1963 eine Flutwelle aus dem Vajont-Stausee fast vollständig zerstört hatte.",
+              "hook": "als Eismacher durch Spanien",
+              "children": [],
+              "source": {
+                "title": "Gelatiere – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gelatiere"
+              }
+            },
+            {
+              "id": "2026-12-29-2-2-1",
+              "title": "Ein Bakterium aus Anaheim",
+              "text": "Die Mandeln für den Turrón wachsen auch in Alicante selbst, doch dort breitet sich seit 2017 das Bakterium Xylella fastidiosa aus. Es verstopft die Leitungsbahnen der Bäume und wird von winzigen Schaumzikaden übertragen, ganze Plantagen mussten gerodet werden. Eine Unterart desselben Erregers vernichtete schon in den 1880er-Jahren die Weinberge von Anaheim in Kalifornien, einer von deutschen Siedlern gegründeten Winzerkolonie. Damals war die Ursache rätselhaft. Später wuchsen dort Orangen, und 1955 eröffnete in Anaheim Disneyland.",
+              "hook": "aus Mandeln, Honig und Zucker",
+              "children": [],
+              "source": {
+                "title": "Xylella fastidiosa – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Xylella_fastidiosa"
+              }
+            },
+            {
+              "id": "2026-12-29-2-2-2",
+              "title": "Als Don Quijote ein x hatte",
+              "text": "Das valencianische Xixona spricht man etwa „Schischona“ aus. Ungefähr so klang früher auch das spanische Jijona, denn das Altspanische kannte den Sch-Laut und schrieb ihn mit x. Deshalb erschien Cervantes’ Held 1605 als „Don Quixote“. Im 16. und 17. Jahrhundert wurde aus dem Sch-Laut ein rauer Kehllaut wie in „Bach“, und die Schreibung mit j setzte sich erst im 19. Jahrhundert durch. Mexiko blieb beim x, spricht es aber wie ein j. Das Französische mit „Quichotte“ und das Italienische mit „Chisciotte“ haben dagegen den alten Klang bewahrt.",
+              "hook": "valencianisch Xixona",
+              "children": [],
+              "source": {
+                "title": "Kastilische Desonorisierung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kastilische_Desonorisierung"
+              }
+            }
+          ],
+          "source": {
+            "title": "Xixona – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Xixona"
+          }
+        }
+      ],
+      "source": {
+        "title": "Zwölf Weintrauben – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Zw%C3%B6lf_Weintrauben"
+      }
+    }
+  ]
+}
