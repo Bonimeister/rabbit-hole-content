@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-28T00:40:14.915Z",
+  "topics": [
+    {
+      "id": "2026-12-30-0",
+      "category": "wissenschaft",
+      "title": "Shoemaker-Levy 9",
+      "text": "Im März 1993 entdeckten Carolyn und Eugene Shoemaker zusammen mit David Levy einen Kometen, der wie eine Perlenkette aussah. Bei einem nahen Vorbeiflug im Jahr 1992 hatte Jupiters Schwerkraft ihn in rund zwei Dutzend Bruchstücke zerrissen. Im Juli 1994 schlugen die Fragmente nacheinander in Jupiters Atmosphäre ein. Zum ersten Mal sahen Menschen eine Kollision im Sonnensystem live, und die dunklen Einschlagsflecken waren teils größer als die Erde.",
+      "children": [
+        {
+          "id": "2026-12-30-0-0",
+          "title": "Ein Grab auf dem Mond",
+          "text": "Eugene Shoemaker, einer der Entdecker des Kometen, wollte selbst zum Mond fliegen, doch die Addison-Krankheit schloss ihn als Astronaut aus. Stattdessen brachte er den Apollo-Crews Geologie bei. 1997 starb er bei einem Autounfall in Australien, als er dort mit Carolyn Einschlagskrater untersuchte. Die Sonde Lunar Prospector nahm 1998 eine kleine Kapsel mit seiner Asche mit und schlug im Juli 1999 gezielt nahe dem Mondsüdpol auf. Damit war er der erste Mensch, der auf dem Mond bestattet wurde.",
+          "hook": "Carolyn und Eugene Shoemaker",
+          "children": [
+            {
+              "id": "2026-12-30-0-0-0",
+              "title": "Kennedys Geheimdiagnose",
+              "text": "Auch John F. Kennedy litt an der Addison-Krankheit, bei der die Nebennieren zu wenig lebenswichtige Hormone bilden. Ein Londoner Arzt stellte die Diagnose 1947, und Kennedy überlebte nur dank Hormonersatz, später mit dem damals neuen Cortison. Im Wahlkampf 1960 ließ sein Team die Krankheit öffentlich abstreiten. Erst 2002 durfte der Historiker Robert Dallek die Krankenakten einsehen. Sie zeigten, dass der Präsident jeden Tag eine ganze Reihe von Medikamenten nahm.",
+              "hook": "die Addison-Krankheit",
+              "children": [],
+              "source": {
+                "title": "President Kennedy's Health Secrets – PBS NewsHour",
+                "url": "https://www.pbs.org/newshour/show/president-kennedys-health-secrets"
+              }
+            },
+            {
+              "id": "2026-12-30-0-0-1",
+              "title": "Asche auf dem Weg zu Pluto",
+              "text": "Shoemaker ist nicht der einzige Astronom, dessen Asche ins All flog. Clyde Tombaugh, der 1930 am Lowell-Observatorium in Arizona den Pluto entdeckt hatte, starb 1997. Ein Teil seiner Asche reiste an Bord der Sonde New Horizons mit, die im Januar 2006 startete und im Juli 2015 an Pluto vorbeiflog. So erreichte der Entdecker am Ende doch noch seinen Planeten. Der war allerdings nur sieben Monate nach dem Start offiziell zum Zwergplaneten herabgestuft worden.",
+              "hook": "auf dem Mond bestattet wurde",
+              "children": [],
+              "source": {
+                "title": "Clyde Tombaugh – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Clyde_Tombaugh"
+              }
+            },
+            {
+              "id": "2026-12-30-0-0-2",
+              "title": "Eis im ewigen Schatten",
+              "text": "Der Absturz nahe dem Mondsüdpol war zugleich ein Experiment: Man hoffte, der Aufprall würde Wasserdampf aus dauerhaft schattigen Kratern schleudern, doch die Teleskope sahen nichts. Im Oktober 2009 versuchte es die NASA mit mehr Wucht und ließ eine ausgebrannte Raketenstufe in den Krater Cabeus stürzen. Die Begleitsonde LCROSS flog durch die Staubwolke und fand darin eindeutig Wasser. Es lagert in Kratern, die mit unter minus 230 Grad zu den kältesten gemessenen Orten im Sonnensystem gehören.",
+              "hook": "nahe dem Mondsüdpol",
+              "children": [],
+              "source": {
+                "title": "Lunar Crater Observation and Sensing Satellite – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lunar_Crater_Observation_and_Sensing_Satellite"
+              }
+            }
+          ],
+          "source": {
+            "title": "Shoemaker (Mondkrater) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Shoemaker_(Mondkrater)"
+          }
+        },
+        {
+          "id": "2026-12-30-0-1",
+          "title": "Die Grenze des Zerreißens",
+          "text": "Dass Jupiters Schwerkraft einen Kometen zerreißen kann, hatte der französische Astronom Édouard Roche schon 1848 berechnet. Kommt ein Körper, der nur durch seine eigene Schwerkraft zusammengehalten wird, einem Planeten zu nahe, zerren die Gezeitenkräfte an seiner Vorderseite stärker als an der Rückseite. Innerhalb dieser Roche-Grenze kann sich kein großer Mond bilden, und genau dort liegen die Ringe des Saturn. Der Marsmond Phobos rückt seinem Planeten langsam näher und dürfte in einigen zehn Millionen Jahren zerbrechen.",
+          "hook": "Jupiters Schwerkraft ihn in rund",
+          "children": [
+            {
+              "id": "2026-12-30-0-1-0",
+              "title": "Swifts erfundene Monde",
+              "text": "Phobos und sein kleiner Bruder Deimos wurden erst im August 1877 entdeckt, von Asaph Hall am Marineobservatorium in Washington. Der Überlieferung nach wollte Hall schon aufgeben, doch seine Frau Angeline Stickney drängte ihn weiterzusuchen. Der größte Krater auf Phobos heißt heute Stickney. Jonathan Swift hatte schon 1726 in „Gullivers Reisen“ zwei Marsmonde erfunden, und so tragen zwei Krater auf Deimos die Namen Swift und Voltaire, der die Monde ebenfalls vorweggenommen hatte.",
+              "hook": "Der Marsmond Phobos",
+              "children": [],
+              "source": {
+                "title": "Die fünf Entdeckungen der Marsmonde – ESA",
+                "url": "https://www.esa.int/de/articles/about-us/who-we-are/member-states/germany/die-fuenf-entdeckungen-der-marsmonde"
+              }
+            },
+            {
+              "id": "2026-12-30-0-1-1",
+              "title": "Der Planet mit den Ohren",
+              "text": "Die Ringe des Saturn gaben schon ihrem Entdecker Rätsel auf: Galileo Galilei sah 1610 in seinem schwachen Fernrohr nur zwei seltsame Anhängsel und hielt Saturn für einen dreifachen Planeten. Um sich die Entdeckung zu sichern, ohne sie zu verraten, verschickte er sie als lateinisches Buchstabenrätsel. Zwei Jahre später waren die Anhängsel verschwunden, weil die Erde genau auf die hauchdünne Ringkante blickte. Erst Christiaan Huygens erkannte den Ring, und im März 2025 wurde er wieder für kurze Zeit nahezu unsichtbar.",
+              "hook": "die Ringe des Saturn",
+              "children": [],
+              "source": {
+                "title": "Ringe des Saturn – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ringe_des_Saturn"
+              }
+            },
+            {
+              "id": "2026-12-30-0-1-2",
+              "title": "Als das Jahr 400 Tage hatte",
+              "text": "Dieselben Gezeitenkräfte, die Kometen zerreißen, bremsen auch die Erde: Die Flutberge, die der Mond auftürmt, reiben am Planeten und verlängern den Tag um rund zwei Millisekunden pro Jahrhundert. Der Mond gewinnt dabei Schwung und entfernt sich jedes Jahr um etwa 3,8 Zentimeter. Das zeigen Laserstrahlen, die von den Apollo-Reflektoren zurückkehren. 1963 las der Paläontologe John Wells die Folgen an fossilen Korallen ab: Ihre täglichen Wachstumsrillen verraten, dass ein Jahr im Devon rund 400 Tage hatte.",
+              "hook": "zerren die Gezeitenkräfte",
+              "children": [],
+              "source": {
+                "title": "Tidal acceleration – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Tidal_acceleration"
+              }
+            }
+          ],
+          "source": {
+            "title": "Roche-Grenze – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Roche-Grenze"
+          }
+        },
+        {
+          "id": "2026-12-30-0-2",
+          "title": "Ein Amateur entdeckt Narben",
+          "text": "Dunkle Einschlagsflecken auf Jupiter gab es später wieder, und den nächsten großen entdeckte ein Amateur. Am 19. Juli 2009, fast auf den Tag 15 Jahre nach Shoemaker-Levy 9, fiel dem Australier Anthony Wesley an seinem Teleskop bei Canberra eine neue schwarze Narbe nahe Jupiters Südpol auf. Profisternwarten und das Hubble-Teleskop bestätigten den Einschlag, vermutlich eines kleinen Asteroiden. Seit 2010 filmen Hobbyastronomen sogar kurze Lichtblitze, wenn Brocken von wenigen Metern Größe in die Gashülle stürzen.",
+          "hook": "die dunklen Einschlagsflecken",
+          "children": [
+            {
+              "id": "2026-12-30-0-2-0",
+              "title": "Hubbles Brille",
+              "text": "Dass Hubble Jupiters Narben so scharf zeigen konnte, war nicht selbstverständlich. Nach dem Start 1990 stellte sich heraus, dass sein Hauptspiegel am Rand um rund zwei Mikrometer falsch geschliffen war. Schuld war ein Prüfgerät, in dem eine Linse um etwa 1,3 Millimeter verrutscht saß, weil an einer Messkappe Farbe abgeplatzt war. Ende 1993 setzten Astronauten Hubble eine Korrekturoptik namens COSTAR ein, eine Art Brille. Im Mai 2009 bauten sie COSTAR wieder aus, zwei Monate vor Wesleys Entdeckung.",
+              "hook": "das Hubble-Teleskop bestätigten den Einschlag",
+              "children": [],
+              "source": {
+                "title": "Corrective Optics Space Telescope Axial Replacement – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement"
+              }
+            },
+            {
+              "id": "2026-12-30-0-2-1",
+              "title": "Die Antenne für Voyager 2",
+              "text": "In derselben Gegend bei Canberra steht eine Antenne, die weltweit eine einzigartige Aufgabe hat. Die 70-Meter-Schüssel DSS-43 im Tal von Tidbinbilla ist die einzige, die der Sonde Voyager 2 Befehle senden kann. Seit Neptuns Schwerkraft die Sonde 1989 nach Süden abgelenkt hat, ist sie von den Antennen in Kalifornien und Spanien aus nicht mehr zu sehen. Als DSS-43 ab März 2020 rund elf Monate lang umgebaut wurde, konnte man Voyager 2 zwar weiter hören, ihr aber monatelang nichts sagen. Erst Ende Oktober 2020 ging ein Testbefehl hinaus.",
+              "hook": "an seinem Teleskop bei Canberra",
+              "children": [],
+              "source": {
+                "title": "NASA Contacts Voyager 2 Using Upgraded Deep Space Network Dish – NASA",
+                "url": "https://www.nasa.gov/missions/voyager-program/nasa-contacts-voyager-2-using-upgraded-deep-space-network-dish/"
+              }
+            },
+            {
+              "id": "2026-12-30-0-2-2",
+              "title": "Der Blitz über Tscheljabinsk",
+              "text": "Was auf Jupiter als Lichtblitz endet, passiert auch über der Erde. Meist ist das harmlos, aber ab etwa 20 Metern Größe wird es ernst. Am 15. Februar 2013 explodierte ein solcher Asteroid über der russischen Stadt Tscheljabinsk und strahlte für Sekunden heller als die Sonne. Die Druckwelle ließ Fenster bersten, rund 1500 Menschen wurden verletzt, die meisten durch Glassplitter. Ausgerechnet an diesem Tag flog der angekündigte Asteroid 2012 DA14 an der Erde vorbei. Mit dem Brocken von Tscheljabinsk hatte er nichts zu tun, denn der kam aus Richtung Sonne und völlig unbemerkt.",
+              "hook": "Brocken von wenigen Metern Größe",
+              "children": [],
+              "source": {
+                "title": "Meteor von Tscheljabinsk – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Meteor_von_Tscheljabinsk"
+              }
+            }
+          ],
+          "source": {
+            "title": "Anthony Wesley – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Anthony_Wesley"
+          }
+        }
+      ],
+      "source": {
+        "title": "Shoemaker-Levy 9 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Shoemaker-Levy_9"
+      }
+    },
+    {
+      "id": "2026-12-30-1",
+      "category": "orte",
+      "title": "Der Salar de Uyuni",
+      "text": "Auf rund 3.650 Metern Höhe im Südwesten Boliviens liegt die größte Salzpfanne der Erde. Sie ist gut 10.000 Quadratkilometer groß und so flach, dass mit ihr Höhenmesser von Satelliten kalibriert werden. Nach Regen macht eine dünne Wasserschicht die Ebene zum riesigen Spiegel, aus dem die kakteenbewachsene Isla Incahuasi ragt. Unter der Salzkruste liegt Sole mit einem der größten Lithiumvorkommen der Welt.",
+      "children": [
+        {
+          "id": "2026-12-30-1-0",
+          "title": "Laserblick aufs Polareis",
+          "text": "Was Satelliten-Höhenmesser über flachen Ebenen eichen, brauchen sie vor allem an den Polen: Der NASA-Satellit ICESat-2, gestartet 2018, verfolgt, wie die Eisschilde Grönlands und der Antarktis schrumpfen. Sein Laserinstrument ATLAS feuert 10.000 Pulse pro Sekunde, aufgeteilt in sechs Strahlen. Von den unzähligen Photonen eines Pulses kehrt nur eine Handvoll zurück. Aus ihrer Laufzeit lassen sich trotzdem Höhenänderungen des Eises im Bereich weniger Zentimeter berechnen.",
+          "hook": "Höhenmesser von Satelliten kalibriert werden",
+          "children": [
+            {
+              "id": "2026-12-30-1-0-0",
+              "title": "Die Stadt unter dem Eis",
+              "text": "Ins Eis Grönlands, das ICESat-2 heute vermisst, baute die US-Armee 1959 eine ganze Stadt: Camp Century, ein Tunnelnetz unter der Oberfläche, eine Zeit lang von einem kleinen Atomreaktor versorgt. Insgeheim testete man dort auch das „Project Iceworm“, das Hunderte Atomraketen unter dem Eis verstecken sollte. 1967 wurde die Basis aufgegeben, ihre Abfälle blieben im Eis. Ihr bleibendes Erbe ist trotzdem wissenschaftlich: 1966 erreichte dort der erste Eisbohrkern Grönlands den Felsgrund, in rund 1.390 Metern Tiefe.",
+              "hook": "Grönlands und der Antarktis",
+              "children": [],
+              "source": {
+                "title": "Camp Century – eine subglaziale Stadt und ihr giftiges Erbe – wissen.de",
+                "url": "https://wissen.de/artikel/camp-century-eine-subglaziale-stadt-und-ihr-giftiges-erbe"
+              }
+            },
+            {
+              "id": "2026-12-30-1-0-1",
+              "title": "Spiegel auf dem Mond",
+              "text": "Dass von einem Laserpuls kaum Photonen zurückkehren, kennen Astronomen in noch extremerer Form: Seit 1969 zielen Observatorien auf Reflektoren, die Apollo-Astronauten auf dem Mond aufgestellt haben. Auf dem Weg zum Mond und zurück fächert der Strahl so weit auf, dass pro Puls oft nicht einmal ein einziges Photon im Teleskop ankommt. Trotzdem zeigen die Messungen, dass sich der Mond jedes Jahr um etwa 3,8 Zentimeter von der Erde entfernt. Das ist ungefähr so schnell, wie Fingernägel wachsen.",
+              "hook": "kehrt nur eine Handvoll zurück",
+              "children": [],
+              "source": {
+                "title": "Lunar Laser Ranging – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lunar_Laser_Ranging"
+              }
+            },
+            {
+              "id": "2026-12-30-1-0-2",
+              "title": "Ein Jupitermond als Stoppuhr",
+              "text": "Wer aus der Laufzeit von Licht Entfernungen berechnet, muss wissen, wie schnell es ist. Dass Licht überhaupt Zeit braucht, zeigte 1676 als Erster der Däne Ole Rømer: Die Verfinsterungen des Jupitermonds Io traten verspätet ein, wenn sich die Erde von Jupiter entfernte. Heute misst man die Lichtgeschwindigkeit nicht mehr, denn seit 1983 ist sie per Definition auf exakt 299.792.458 Meter pro Sekunde festgelegt. Umgekehrt ist damit der Meter definiert, nämlich als die Strecke, die Licht in diesem Bruchteil einer Sekunde zurücklegt.",
+              "hook": "Aus ihrer Laufzeit",
+              "children": [],
+              "source": {
+                "title": "Lichtgeschwindigkeit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lichtgeschwindigkeit"
+              }
+            }
+          ],
+          "source": {
+            "title": "ICESat-2 Mission – NASA Goddard",
+            "url": "https://icesat-2.gsfc.nasa.gov/mission"
+          }
+        },
+        {
+          "id": "2026-12-30-1-1",
+          "title": "Steine, die leben",
+          "text": "Die Felsen der Isla Incahuasi tragen Kalkkrusten, die Mikroben abgelagert haben, als die Insel noch aus einem prähistorischen See ragte. Strukturen, die Mikrobenmatten Schicht für Schicht aufbauen, gehören zu den ältesten Lebensspuren der Erde. Solche Stromatolithe aus der Pilbara-Region in Westaustralien sind rund 3,4 Milliarden Jahre alt. Lebende Exemplare wachsen noch heute im Hamelin Pool der Shark Bay, wo extrem salziges Wasser die meisten Fressfeinde fernhält.",
+          "hook": "die kakteenbewachsene Isla Incahuasi",
+          "children": [
+            {
+              "id": "2026-12-30-1-1-0",
+              "title": "Felsbilder im Erzrevier",
+              "text": "In derselben Pilbara-Region haben auch Menschen Spuren hinterlassen, die die Zeit überdauern: Auf der Halbinsel Murujuga bei Dampier sind Schätzungen zufolge rund eine Million Gravuren oder mehr in dunkles Gestein geritzt. Sie zeigen Kängurus, menschliche Figuren und sogar den Beutelwolf, der auf dem Festland seit Jahrtausenden ausgestorben ist. Die ältesten Bilder werden auf Zehntausende Jahre geschätzt. 2025 wurde Murujuga zum Welterbe erklärt, obwohl es mitten in einem Industriegebiet mit Gasanlagen und Erzhäfen liegt, deren Abgase die Gravuren womöglich angreifen.",
+              "hook": "Pilbara-Region in Westaustralien",
+              "children": [],
+              "source": {
+                "title": "Murujuga – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Murujuga"
+              }
+            },
+            {
+              "id": "2026-12-30-1-1-1",
+              "title": "Eine Pflanze, 180 km lang",
+              "text": "In der Shark Bay wachsen nicht nur lebende Stromatolithe, sondern auch die größte bekannte Pflanze der Erde. 2022 wiesen Forschende per Erbgutanalyse nach, dass sich eine Wiese des Seegrases Posidonia australis über rund 180 Kilometer erstreckt und aus einem einzigen Klon besteht. Die Pflanze ist polyploid, trägt also doppelt so viele Chromosomensätze wie ihre Verwandten, und hat sich über Ausläufer ausgebreitet. Ihr Alter schätzt man auf etwa 4.500 Jahre, damit ist sie ungefähr so alt wie die Pyramiden von Gizeh.",
+              "hook": "Shark Bay",
+              "children": [],
+              "source": {
+                "title": "Largest known plant on earth discovered at Shark Bay and it's 4,500 years old – University of Western Australia",
+                "url": "https://www.uwa.edu.au/news/article/2022/june/largest-known-plant-on-earth-discovered-at-shark-bay-and-its-4500-years-old"
+              }
+            },
+            {
+              "id": "2026-12-30-1-1-2",
+              "title": "Die Probe von Cheyava Falls",
+              "text": "Weil Mikrobenstrukturen zu den ältesten Lebensspuren der Erde gehören, sucht die NASA auf dem Mars nach Ähnlichem. Seit 2021 erkundet der Rover Perseverance den Krater Jezero, ein einstiges Seebecken. 2024 bohrte er eine Probe aus dem Felsen Cheyava Falls, dessen „Leopardenflecken“ auf der Erde oft bei mikrobiellen Reaktionen entstehen. Die NASA nennt sie den bislang deutlichsten möglichen Hinweis auf Leben. Doch die Probe steckt versiegelt im Rover, und die geplante Rückholmission wurde aus Kostengründen gestoppt.",
+              "hook": "ältesten Lebensspuren der Erde",
+              "children": [],
+              "source": {
+                "title": "Cheyava Falls – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Cheyava_Falls"
+              }
+            }
+          ],
+          "source": {
+            "title": "Microbialites and other early life – Geological Survey of Western Australia",
+            "url": "https://www.wa.gov.au/organisation/department-of-mines-petroleum-and-exploration/geological-survey-of-western-australia/microbialites-and-other-early-life"
+          }
+        },
+        {
+          "id": "2026-12-30-1-2",
+          "title": "Lithium für die Seele",
+          "text": "Lithium steckt nicht nur in Akkus, sondern auch in einem der ältesten Psychopharmaka. 1949 beschrieb der australische Psychiater John Cade, dass Lithiumsalze manische Patienten beruhigten, nachdem er bei Meerschweinchen eine dämpfende Wirkung beobachtet hatte. Lithium ist bis heute ein Standardmittel gegen bipolare Störungen, obwohl man noch nicht ganz versteht, wie es wirkt. Die Limonade 7 Up enthielt übrigens von 1929 bis 1948 Lithiumcitrat. Ob sie anfangs wirklich „Bib-Label Lithiated Lemon-Lime Soda“ hieß, ist umstritten.",
+          "hook": "einem der größten Lithiumvorkommen der Welt",
+          "children": [
+            {
+              "id": "2026-12-30-1-2-0",
+              "title": "Ein Cuy zum Abendmahl",
+              "text": "Cades Versuchstiere stammen ursprünglich aus derselben Weltgegend wie der Salar de Uyuni: Meerschweinchen wurden vor mehreren tausend Jahren in den Anden domestiziert. Gehalten wurden sie dort nicht zum Kuscheln, sondern als Fleisch. In Peru isst man den „Cuy“ bis heute an Festtagen. Nach Europa brachten ihn erst Händler im 16. Jahrhundert. In der Kathedrale von Cusco hängt ein Abendmahl aus dem 18. Jahrhundert, das Marcos Zapata zugeschrieben wird. Auf dem Teller vor Jesus liegt ein gebratenes Meerschweinchen.",
+              "hook": "bei Meerschweinchen",
+              "children": [],
+              "source": {
+                "title": "Hausmeerschweinchen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hausmeerschweinchen"
+              }
+            },
+            {
+              "id": "2026-12-30-1-2-1",
+              "title": "Das Rätsel der Sieben",
+              "text": "Wer 7 Up erfunden hat, ist bekannt: Charles Leiper Grigg aus St. Louis brachte die Limonade im Oktober 1929 auf den Markt, kurz vor dem Börsencrash an der Wall Street. Was die Zahl im Namen bedeutet, ist dagegen bis heute ungeklärt. Eine beliebte Theorie verweist auf Lithium, dessen Atommasse knapp 7 beträgt. Andere tippen auf sieben Zutaten oder die damals üblichen 7-Unzen-Flaschen. Eine verbindliche Erklärung von Grigg ist nicht überliefert, und so bleibt die berühmteste Ziffer der Limonadengeschichte ein Rätsel.",
+              "hook": "Die Limonade 7 Up",
+              "children": [],
+              "source": {
+                "title": "7 Up – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/7_Up"
+              }
+            },
+            {
+              "id": "2026-12-30-1-2-2",
+              "title": "Tödlicher Salzersatz",
+              "text": "Im selben Jahr, in dem Cade seinen Bericht veröffentlichte, geriet Lithium in den USA in Verruf. Dort wurde Lithiumchlorid unter Namen wie „Westsal“ als Kochsalzersatz für Herzpatienten mit salzarmer Diät verkauft. Weil diese Menschen wenig Natrium aufnahmen, reicherte sich das Lithium im Körper an. Es kam zu schweren Vergiftungen und mehreren Todesfällen, und die Produkte verschwanden schnell vom Markt. Der Schrecken wirkte lange nach: Als Mittel gegen Manie wurde Lithium in den USA erst 1970 zugelassen, gut zwei Jahrzehnte nach Cades Entdeckung.",
+              "hook": "1949 beschrieb der australische Psychiater",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Lithiumtherapie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Lithiumtherapie"
+          }
+        }
+      ],
+      "source": {
+        "title": "Salar de Uyuni – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Salar_de_Uyuni"
+      }
+    },
+    {
+      "id": "2026-12-30-2",
+      "category": "kultur",
+      "title": "Dinner for One",
+      "text": "In dem Sketch feiert Miss Sophie ihren 90. Geburtstag, und Butler James spielt ihre vier verstorbenen Gäste, bis er betrunken ist. In Deutschland läuft er seit Jahrzehnten an jedem Silvesterabend. Die bekannte Fassung zeichnete der NDR 1963 in Hamburg mit Freddie Frinton und May Warden auf. Vorher hatte Peter Frankenfeld das Stück in Blackpool gesehen. Geschrieben hat es der Brite Lauri Wylie schon in der Zwischenkriegszeit, doch in Großbritannien ist es kaum bekannt.",
+      "children": [
+        {
+          "id": "2026-12-30-2-0",
+          "title": "Der Papst hinter Silvester",
+          "text": "Der Silvesterabend ist nach Papst Silvester I. benannt, der am 31. Dezember 335 in Rom starb. Einer Legende nach heilte er Kaiser Konstantin vom Aussatz und taufte ihn. Auf diese Geschichte stützt sich die „Konstantinische Schenkung“, eine Urkunde, in der Konstantin dem Papst die Herrschaft über den Westen des Reiches überlässt. Tatsächlich ist sie eine Fälschung, vermutlich aus dem 8. Jahrhundert. Der Humanist Lorenzo Valla wies das um 1440 anhand ihrer Sprache nach.",
+          "hook": "an jedem Silvesterabend",
+          "children": [
+            {
+              "id": "2026-12-30-2-0-0",
+              "title": "Luthers Lektüre von 1520",
+              "text": "Lorenzo Vallas Schrift über die gefälschte Schenkung kursierte jahrzehntelang nur als Manuskript, bis der Reichsritter Ulrich von Hutten sie um 1518 drucken ließ, mit einer ironischen Widmung an Papst Leo X. Anfang 1520 las Martin Luther diese Ausgabe und schrieb erschüttert an seinen Freund Spalatin, er zweifle kaum noch, dass der Papst der Antichrist sei. Valla selbst hatte nie mit Rom brechen wollen: Er trat später sogar in päpstliche Dienste.",
+              "hook": "Der Humanist Lorenzo Valla",
+              "children": []
+            },
+            {
+              "id": "2026-12-30-2-0-1",
+              "title": "Lepra im Gürteltier",
+              "text": "Der Aussatz aus der Silvester-Legende ist Lepra. Ihren Erreger entdeckte der Norweger Gerhard Armauer Hansen 1873 in Bergen, und damit gehörte er zu den ersten Bakterien, die als Ursache einer Krankheit erkannt wurden. Bis heute lässt sich Mycobacterium leprae nicht auf künstlichen Nährböden züchten. Deshalb vermehrt man ihn in Mäusepfoten und in Neunbinden-Gürteltieren, deren niedrige Körpertemperatur ihm liegt. In den Südstaaten der USA tragen auch wilde Gürteltiere den Erreger und können Menschen anstecken.",
+              "hook": "Kaiser Konstantin vom Aussatz",
+              "children": [],
+              "source": {
+                "title": "Lepra – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Lepra"
+              }
+            },
+            {
+              "id": "2026-12-30-2-0-2",
+              "title": "Taufe auf dem Sterbebett",
+              "text": "Tatsächlich taufte nicht Silvester Konstantin, sondern Bischof Eusebius von Nikomedien, und zwar erst 337 auf dem Sterbebett. So späte Taufen waren damals üblich, weil die Taufe als einmalige Reinigung von allen Sünden galt. Ein Kaiser, der 326 seinen eigenen Sohn Crispus hatte hinrichten lassen, wartete damit lieber. Dabei ist die Wahl des Täufers pikant: Eusebius unterstützte Arius, dessen Lehre das Konzil von Nicäa 325 verurteilt hatte. Einberufen hatte dieses Konzil Konstantin selbst.",
+              "hook": "und taufte ihn",
+              "children": [],
+              "source": {
+                "title": "Eusebios von Nikomedia – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Eusebios_von_Nikomedia"
+              }
+            }
+          ],
+          "source": {
+            "title": "Silvester I. – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Silvester_I."
+          }
+        },
+        {
+          "id": "2026-12-30-2-1",
+          "title": "Blackpools Eiffelturm",
+          "text": "Dass Peter Frankenfeld den Sketch ausgerechnet in Blackpool sah, ist kein Zufall: Das Seebad an der Irischen See war das Vergnügungszentrum der englischen Arbeiterklasse. Seit 1894 steht dort der Blackpool Tower, rund 158 Meter hoch und nach dem Vorbild des Pariser Eiffelturms gebaut. Schon 1879 beleuchteten acht Bogenlampen die Promenade, beworben als „künstlicher Sonnenschein“. Daraus wurden die Blackpool Illuminations, die heute jeden Herbst kilometerweit an der Küste leuchten.",
+          "hook": "in Blackpool gesehen",
+          "children": [
+            {
+              "id": "2026-12-30-2-1-0",
+              "title": "Londons gescheiterter Turm",
+              "text": "Auch London wollte Paris übertrumpfen: Der Eisenbahnunternehmer Edward Watkin plante einen Turm, der sogar höher werden sollte als der Eiffelturm. Gebaut wurde ab 1892 in Wembley, das Watkin mit seiner Metropolitan Railway als Ausflugsziel erschließen wollte. Doch es fehlten Geld und Besucher, und der Boden unter den Fundamenten gab nach. Über die erste Plattform in rund 47 Metern Höhe kam „Watkin's Folly“ nie hinaus. 1907 wurden die Reste gesprengt, und auf dem Gelände entstand später das Wembley-Stadion.",
+              "hook": "nach dem Vorbild des Pariser Eiffelturms",
+              "children": [],
+              "source": {
+                "title": "Watkin’s Tower – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Watkin%E2%80%99s_Tower"
+              }
+            },
+            {
+              "id": "2026-12-30-2-1-1",
+              "title": "Wenn ganze Städte urlauben",
+              "text": "Die Arbeiter kamen nicht einzeln nach Blackpool, sondern gleich mit ihrer ganzen Stadt: In den Baumwollstädten Lancashires standen die Fabriken jeden Sommer eine Woche lang still, in der sogenannten Wakes Week. Der Name geht auf alte Kirchweihfeste zurück. Weil jede Stadt ihre eigene Woche hatte, kamen den ganzen Sommer über immer neue Gäste. Bezahlt wurde die Reise über „Going-off Clubs“, in die Familien das ganze Jahr über Groschen einzahlten. Während der Wakes Week wirkten manche Fabrikstädte wie ausgestorben.",
+              "hook": "Vergnügungszentrum der englischen Arbeiterklasse",
+              "children": [],
+              "source": {
+                "title": "Wakes week – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Wakes_week"
+              }
+            },
+            {
+              "id": "2026-12-30-2-1-2",
+              "title": "Die Kerze aus Kohle",
+              "text": "Bogenlampen waren 1879 die neueste Technik für Straßenlicht, und in Paris leuchteten sie damals schon als „russisches Licht“ auf der Avenue de l’Opéra. Diese Variante, die „elektrische Kerze“, hatte der russische Telegrafeningenieur Pawel Jablotschkow erfunden: Zwei parallele Kohlestäbe, getrennt durch eine isolierende Schicht, brannten wie eine Kerze ab. Nach etwa anderthalb Stunden musste man sie austauschen. Bessere Bogenlampen und Edisons Glühbirne verdrängten die Erfindung nach wenigen Jahren. Jablotschkow kehrte nach Russland zurück und starb 1894 verarmt in Saratow.",
+              "hook": "acht Bogenlampen die Promenade",
+              "children": [],
+              "source": {
+                "title": "Jablotschkowsche Kerze – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jablotschkowsche_Kerze"
+              }
+            }
+          ],
+          "source": {
+            "title": "Blackpool Tower – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Blackpool_Tower"
+          }
+        },
+        {
+          "id": "2026-12-30-2-2",
+          "title": "Showmaster mit Postleitzahl",
+          "text": "Peter Frankenfeld, der Dinner for One ins deutsche Fernsehen brachte, wurde 1913 in Berlin geboren und war an seinem großkarierten Jackett sofort zu erkennen. Er gehörte zu den ersten großen Showmastern des westdeutschen Fernsehens. Seine ZDF-Show „Vergißmeinnicht“ hatte ab 1964 einen ungewöhnlichen Partner: die Deutsche Bundespost. Sie wollte damit die 1962 eingeführten vierstelligen Postleitzahlen bekannt machen, und die Zuschauer machten per Postkarte mit.",
+          "hook": "Peter Frankenfeld",
+          "children": [
+            {
+              "id": "2026-12-30-2-2-0",
+              "title": "Das gefälschte Schottenkaro",
+              "text": "Frankenfelds großkariertes Jackett erinnert an Schottenkaro, und dessen Geschichte ist verworrener, als man denkt. Nach der Niederlage der Jakobiten bei Culloden 1746 verbot London den Highlandern Tartan und Kilt, erst 1782 fiel das Verbot. Dass jeder Clan sein festes Muster hat, setzte sich vor allem im 19. Jahrhundert durch. Großen Anteil daran hatte das Prachtbuch „Vestiarium Scoticum“ von 1842. Herausgegeben hatten es zwei Brüder, die sich als Enkel von Bonnie Prince Charlie ausgaben, und es gilt heute als Fälschung.",
+              "hook": "großkarierten Jackett",
+              "children": [],
+              "source": {
+                "title": "Tartan (Muster) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Tartan_(Muster)"
+              }
+            },
+            {
+              "id": "2026-12-30-2-2-1",
+              "title": "Das Mäuseohr von Alaska",
+              "text": "Der Name von Frankenfelds Show passte, denn die kleine blaue Blume steht in vielen Sprachen für Erinnerung: forget-me-not, ne-m'oubliez-pas, russisch nesabudka. Einer Legende nach stürzte ein Ritter beim Pflücken für seine Dame in einen Fluss. Im Ertrinken soll er ihr den Strauß mit den Worten „Vergiss mein nicht“ zugeworfen haben. Botanisch heißt die Gattung Myosotis, griechisch für „Mäuseohr“, nach den behaarten Blättchen. Und ausgerechnet das Alpen-Vergissmeinnicht ist seit 1917 die offizielle Blume Alaskas.",
+              "hook": "ZDF-Show „Vergißmeinnicht“",
+              "children": [],
+              "source": {
+                "title": "Vergissmeinnicht – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vergissmeinnicht"
+              }
+            },
+            {
+              "id": "2026-12-30-2-2-2",
+              "title": "Skandal ohne Umschlag",
+              "text": "Dass Zuschauer einfach per Postkarte mitmachen konnten, war lange nicht selbstverständlich: Im 19. Jahrhundert sahen viele in der offenen Karte einen Angriff auf das Briefgeheimnis. Der preußische Postbeamte Heinrich von Stephan schlug 1865 ein „Postblatt“ vor und scheiterte damit. Durchgesetzt hat sich die Idee zuerst in Österreich-Ungarn, wo im Oktober 1869 die „Correspondenz-Karte“ erschien, und 1870 zog der Norddeutsche Bund nach. Stephan kam trotzdem groß heraus: 1874 brachte er in Bern den Weltpostverein auf den Weg, den es bis heute gibt.",
+              "hook": "die Zuschauer machten per Postkarte mit",
+              "children": [],
+              "source": {
+                "title": "Postkarte – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Postkarte"
+              }
+            }
+          ],
+          "source": {
+            "title": "Vergißmeinnicht (Fernsehsendung) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Vergi%C3%9Fmeinnicht_(Fernsehsendung)"
+          }
+        }
+      ],
+      "source": {
+        "title": "Dinner for One – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Dinner_for_One"
+      }
+    }
+  ]
+}
