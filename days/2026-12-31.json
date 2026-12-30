@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T00:38:20.485Z",
+  "topics": [
+    {
+      "id": "2026-12-31-0",
+      "category": "natur",
+      "title": "Der Nacktmull",
+      "text": "Der Nacktmull lebt fast blind in unterirdischen Gangsystemen in den Trockengebieten Ostafrikas. Er ist organisiert wie ein Insektenstaat: Nur eine Königin und wenige Männchen pflanzen sich fort, die übrigen Tiere graben, verteidigen die Kolonie oder wärmen den Nachwuchs. Für ein Nagetier seiner Größe wird er erstaunlich alt, in Gefangenschaft wurden manche Tiere mehr als 30 Jahre alt. Im Labor überlebten Nacktmulle rund 18 Minuten ganz ohne Sauerstoff, indem sie ihren Stoffwechsel auf Fruchtzucker umstellten.",
+      "children": [
+        {
+          "id": "2026-12-31-0-0",
+          "title": "Der Staat im Schwamm",
+          "text": "Wie ein Insektenstaat leben nicht nur Nacktmulle: 1996 beschrieb der Meeresbiologe J. Emmett Duffy mit Synalpheus regalis das erste bekannte eusoziale Meerestier. Die winzigen Knallkrebse bewohnen Schwämme in den Korallenriffen vor Belize. Eine Kolonie kann mehrere Hundert Tiere umfassen, doch meist legt nur ein einziges Weibchen Eier. Größere Artgenossen verteidigen den Schwamm mit ihrer Knallschere. Sie schnappt so schnell zu, dass eine Kavitationsblase entsteht, die mit lautem Knall in sich zusammenfällt.",
+          "hook": "organisiert wie ein Insektenstaat",
+          "children": [
+            {
+              "id": "2026-12-31-0-0-0",
+              "title": "Der leuchtende Knall",
+              "text": "Wenn die Kavitationsblase des Knallkrebses in sich zusammenfällt, gibt sie einen winzigen Lichtblitz ab. Das wies das Team um Detlef Lohse 2001 nach, im Fachjargon heißt das scherzhaft „Shrimpolumineszenz“. Das Grundphänomen, die Sonolumineszenz, entdeckten H. Frenzel und H. Schultes 1934 in Köln. Eigentlich wollten sie mit Ultraschall das Entwickeln von Fotoplatten beschleunigen und fanden stattdessen rätselhafte Lichtpunkte darauf. Wie genau das Licht in der Blase entsteht, ist bis heute nicht vollständig geklärt.",
+              "hook": "eine Kavitationsblase entsteht",
+              "children": [],
+              "source": {
+                "title": "Sonolumineszenz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sonolumineszenz"
+              }
+            },
+            {
+              "id": "2026-12-31-0-0-1",
+              "title": "Das Blaue Loch von Belize",
+              "text": "In den Korallenriffen vor Belize liegt eines der bekanntesten Tauchziele der Welt: das Great Blue Hole, ein fast kreisrundes Loch von rund 300 Metern Durchmesser und über 120 Metern Tiefe. Jacques Cousteau machte es 1971 mit seinem Schiff Calypso berühmt. In der Tiefe hängen Tropfsteine, die nur an der Luft wachsen konnten, denn in der Eiszeit war das Loch eine trockene Höhle. Bohrkerne aus seinem Grund dienen heute als Klimaarchiv und enthalten Hinweise auf Dürren zur Zeit des Niedergangs der klassischen Maya-Kultur.",
+              "hook": "Korallenriffen vor Belize",
+              "children": [],
+              "source": {
+                "title": "Great Blue Hole – Wikipedia (englisch)",
+                "url": "https://en.wikipedia.org/wiki/Great_Blue_Hole"
+              }
+            },
+            {
+              "id": "2026-12-31-0-0-2",
+              "title": "Gefangen im Glaskorb",
+              "text": "Nicht nur Knallkrebse bewohnen Schwämme: Im Gießkannenschwamm Euplectella aspergillum, einem Glasschwamm der Tiefsee, lebt oft ein Garnelenpaar der Gattung Spongicola. Die Garnelen schlüpfen als Larven durch das Gitter aus Kieselglas, wachsen heran und kommen dann nie mehr heraus. Materialforscher schätzen die Nadeln des Schwamms, weil sie Licht leiten wie technische Glasfasern und dabei viel weniger leicht brechen. In Japan wurden getrocknete Schwämme mit dem Paar darin als Hochzeitsgeschenk überreicht, als Sinnbild für eine Ehe bis zum Tod.",
+              "hook": "bewohnen Schwämme",
+              "children": [],
+              "source": {
+                "title": "Gießkannenschwamm – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fkannenschwamm"
+              }
+            }
+          ],
+          "source": {
+            "title": "Synalpheus regalis – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Synalpheus_regalis"
+          }
+        },
+        {
+          "id": "2026-12-31-0-1",
+          "title": "Der Fisch, der Alkohol macht",
+          "text": "Die 18 Minuten ohne Sauerstoff wirken bescheiden neben der Karausche: Dieser Karpfenfisch übersteht in zugefrorenen Teichen Nordeuropas mitunter monatelang fast ohne Sauerstoff. Statt Milchsäure anzuhäufen, wandelt er sie in Ethanol um und gibt den Alkohol über die Kiemen ins Wasser ab. Möglich macht das eine abgewandelte Enzymausstattung in den Muskelmitochondrien, die Forschende der Universitäten Oslo und Liverpool 2017 entschlüsselten. Auch der verwandte Goldfisch beherrscht diesen Trick.",
+          "hook": "rund 18 Minuten ganz ohne Sauerstoff",
+          "children": [
+            {
+              "id": "2026-12-31-0-1-0",
+              "title": "Das trinkfeste Spitzhörnchen",
+              "text": "Die Karausche wird ihren Alkohol los, das Federschwanz-Spitzhörnchen aus Malaysias Regenwäldern nimmt ihn freiwillig auf. Nachts leckt es den Nektar der Bertam-Palme, den Hefen in den Blüten zu einem schäumenden Gebräu mit bis zu 3,8 Prozent Alkohol vergären. Ein Team um Frank Wiens berichtete 2008, dass die Tiere regelmäßig beachtliche Mengen davon trinken. Anzeichen von Trunkenheit zeigten sie dabei keine. Ihr Körper baut den Alkohol offenbar ungewöhnlich effizient ab.",
+              "hook": "gibt den Alkohol über die Kiemen",
+              "children": [],
+              "source": {
+                "title": "Federschwanz-Spitzhörnchen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Federschwanz-Spitzh%C3%B6rnchen"
+              }
+            },
+            {
+              "id": "2026-12-31-0-1-1",
+              "title": "Die Zelle in der Zelle",
+              "text": "Dass gerade die Mitochondrien umgebaut wurden, passt zu ihrer Herkunft: Sie stammen von Bakterien ab, die vor weit über einer Milliarde Jahren in eine andere Zelle gerieten und blieben. Lynn Margulis verfocht diese Theorie ab 1967 gegen heftigen Widerspruch, heute gilt sie als gesichert. Bis heute tragen Mitochondrien eigenes Erbgut, das fast nur über die Eizelle vererbt wird. So lässt sich die Mitochondrien-DNA aller heutigen Menschen auf eine Frau in Afrika zurückführen, die „mitochondriale Eva“.",
+              "hook": "in den Muskelmitochondrien",
+              "children": [],
+              "source": {
+                "title": "Endosymbiontentheorie – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Endosymbiontentheorie"
+              }
+            },
+            {
+              "id": "2026-12-31-0-1-2",
+              "title": "Unschuldige Milchsäure",
+              "text": "Die Milchsäure, die die Karausche loswird, galt beim Menschen lange als Ursache des Muskelkaters, doch diese Erklärung ist widerlegt. Das Laktat ist schon etwa eine Stunde nach der Belastung weitgehend abgebaut, der Schmerz kommt aber erst ein bis zwei Tage später. Heute führt man ihn auf winzige Schäden in den Muskelfasern und die folgende Entzündung zurück, besonders nach bremsenden Bewegungen wie dem Bergablaufen. Laktat selbst ist sogar ein begehrter Brennstoff, den Herz und Gehirn gezielt verwerten.",
+              "hook": "Statt Milchsäure anzuhäufen",
+              "children": [],
+              "source": {
+                "title": "Muskelkater – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Muskelkater"
+              }
+            }
+          ],
+          "source": {
+            "title": "Karausche – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Karausche"
+          }
+        },
+        {
+          "id": "2026-12-31-0-2",
+          "title": "Sieben Gramm, 41 Jahre",
+          "text": "Wie alt ein Tier für seine Größe wird, misst der Langlebigkeitsquotient: tatsächliche geteilt durch erwartete Lebensdauer bei gleichem Gewicht. Unter den Säugetieren gilt die Brandtfledermaus, die nur wenige Gramm wiegt, als Spitzenreiter. Ein in Sibirien beringtes Männchen wurde 41 Jahre später wiedergefunden, fast zehnmal so alt wie erwartet. Heute ordnen Fachleute es meist der Sibirischen Bartfledermaus zu. Das 2013 entschlüsselte Erbgut der Brandtfledermaus deutet auf Veränderungen am Rezeptor für das Wachstumshormon hin.",
+          "hook": "Für ein Nagetier seiner Größe",
+          "children": [
+            {
+              "id": "2026-12-31-0-2-0",
+              "title": "Der Storch mit dem Speer",
+              "text": "Ringe wie der des sibirischen Fledermausmännchens verraten, wohin Tiere wandern. Den ersten handfesten Beweis für den Vogelzug nach Afrika lieferte aber 1822 ein Speer: In Klütz in Mecklenburg wurde ein Weißstorch geschossen, in dessen Hals eine rund 80 Zentimeter lange Waffe aus Zentralafrika steckte. Bis dahin hielten selbst Gelehrte es für möglich, dass Störche und Schwalben im Schlamm überwintern. Der präparierte „Pfeilstorch“ steht bis heute in der Zoologischen Sammlung der Universität Rostock.",
+              "hook": "in Sibirien beringtes Männchen",
+              "children": [],
+              "source": {
+                "title": "Pfeilstorch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pfeilstorch"
+              }
+            },
+            {
+              "id": "2026-12-31-0-2-1",
+              "title": "Kleinwuchs gegen Krebs",
+              "text": "Auch beim Menschen hat der Rezeptor für das Wachstumshormon mit Altern und Krankheit zu tun: Ist er durch eine Mutation defekt, entsteht das Laron-Syndrom, benannt nach dem israelischen Arzt Zvi Laron. In abgelegenen Dörfern im Süden Ecuadors leben rund hundert Betroffene, die meist deutlich kleiner als 1,30 Meter bleiben. Forscher beobachteten sie über Jahrzehnte, und Krebs oder Diabetes traten bei ihnen fast nie auf. Länger leben sie trotzdem nicht unbedingt, denn viele sterben durch Unfälle oder Alkohol.",
+              "hook": "Rezeptor für das Wachstumshormon",
+              "children": [],
+              "source": {
+                "title": "Laron-Syndrom – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Laron-Syndrom"
+              }
+            },
+            {
+              "id": "2026-12-31-0-2-2",
+              "title": "1500 Herzschläge pro Minute",
+              "text": "Noch weniger als die Brandtfledermaus wiegt die Etruskerspitzmaus: Mit knapp zwei Gramm zählt sie zu den kleinsten Säugetieren der Welt. Ihr Herz schlägt bis zu rund 1500-mal pro Minute, und sie muss fast pausenlos Insekten jagen, um nicht zu verhungern. Älter als etwa zwei Jahre wird sie kaum. Lange erklärte man solche Unterschiede damit, dass jedem Säugetier ungefähr eine Milliarde Herzschläge zustünden. An Fledermäusen wie der Brandtfledermaus scheitert diese Regel allerdings.",
+              "hook": "nur wenige Gramm wiegt",
+              "children": [],
+              "source": {
+                "title": "Etruskerspitzmaus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Etruskerspitzmaus"
+              }
+            }
+          ],
+          "source": {
+            "title": "Große Bartfledermaus – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Bartfledermaus"
+          }
+        }
+      ],
+      "source": {
+        "title": "Nacktmull – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Nacktmull"
+      }
+    },
+    {
+      "id": "2026-12-31-1",
+      "category": "technik",
+      "title": "Der Times-Square-Ball",
+      "text": "In der Silvesternacht 1907 senkte sich am Times Square in New York zum ersten Mal eine leuchtende Kugel an einem Mast herab. Die Stadt hatte das bisherige Feuerwerk verboten, und die New York Times wollte ein neues Spektakel bieten. Die erste Kugel aus Eisen und Holz wog rund 320 Kilo und trug 100 Glühbirnen. Vorbild waren die Zeitbälle in Häfen, nach denen Seeleute ihre Chronometer stellten. Nur 1942 und 1943 fiel die Kugel wegen der Verdunkelung im Krieg aus.",
+      "children": [
+        {
+          "id": "2026-12-31-1-0",
+          "title": "Warum Greenwich um 13 Uhr fällt",
+          "text": "Die Zeitbälle, nach denen Seeleute ihre Uhren stellten, gehen auf den britischen Marineoffizier Robert Wauchope zurück. Ein erster Ball fiel 1829 in Portsmouth, der berühmteste hängt seit 1833 auf dem Royal Observatory in Greenwich und fällt bis heute jeden Tag. Er fällt allerdings nicht um zwölf, sondern um 13 Uhr, denn mittags maßen die Astronomen den Durchgang der Sonne. Um 12.55 Uhr steigt der rote Ball halb nach oben, als Vorwarnung für die Schiffe auf der Themse.",
+          "hook": "Zeitbälle in Häfen",
+          "children": [
+            {
+              "id": "2026-12-31-1-0-0",
+              "title": "Neun Minuten Trotz",
+              "text": "Die Linie, auf der die Astronomen in Greenwich den Durchgang der Sonne maßen, wurde 1884 auf einer Konferenz in Washington zum Nullmeridian der Welt gewählt. Ein Hauptgrund war, dass die meisten Seekarten ohnehin von Greenwich ausgingen. Frankreich enthielt sich und blieb beim Meridian von Paris. Erst 1911 übernahm es per Gesetz die neue Weltzeit, ohne Greenwich beim Namen zu nennen: Offiziell galt nun die mittlere Pariser Zeit, „verzögert um 9 Minuten und 21 Sekunden“. Das war genau die Greenwich-Zeit.",
+              "hook": "Durchgang der Sonne",
+              "children": [],
+              "source": {
+                "title": "Nullmeridian – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nullmeridian"
+              }
+            },
+            {
+              "id": "2026-12-31-1-0-1",
+              "title": "Die Frau, die Zeit verkaufte",
+              "text": "Wer in London die genaue Zeit brauchte, den Ball aber nicht sehen konnte, kaufte sie bei Ruth Belville. Jeden Montag stellte sie ihre Taschenuhr am Royal Observatory in Greenwich und trug die Uhrzeit dann zu zahlenden Kunden, vor allem zu Uhrmachern. Ihr Vater hatte das Geschäft 1836 gegründet, nach seinem Tod führte es die Mutter weiter. Ruth hörte erst 1940 auf, mit 86 Jahren. Da verschickte die BBC ihr Zeitzeichen schon seit 16 Jahren gratis über das Radio.",
+              "hook": "Royal Observatory in Greenwich",
+              "children": [],
+              "source": {
+                "title": "Greenwich Time Lady: Ruth Belville – Royal Museums Greenwich",
+                "url": "https://www.rmg.co.uk/stories/time/greenwich-time-lady-ruth-belville"
+              }
+            },
+            {
+              "id": "2026-12-31-1-0-2",
+              "title": "Ein Kanonenschuss um eins",
+              "text": "Auch in Edinburgh kommt das Zeitsignal nicht um zwölf, sondern um 13 Uhr, allerdings mit einem Knall. Seit 1861 feuert die One O'Clock Gun von der Burg. Sie ergänzt den Zeitball auf dem Calton Hill, den Schiffe im Firth of Forth bei Nebel oft nicht sehen konnten. Weil der Schall unterwegs Zeit braucht, kamen Karten mit Ringen in Umlauf. Sie zeigten, wie viele Sekunden zu spät der Schuss in den einzelnen Stadtteilen ankommt. Sonntags, an Karfreitag und an Weihnachten bleibt die Kanone bis heute still.",
+              "hook": "nicht um zwölf, sondern um 13 Uhr",
+              "children": [],
+              "source": {
+                "title": "One O’Clock Gun – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/One_O%E2%80%99Clock_Gun"
+              }
+            }
+          ],
+          "source": {
+            "title": "Zeitball – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Zeitball"
+          }
+        },
+        {
+          "id": "2026-12-31-1-1",
+          "title": "Das Kartell der Glühbirnen",
+          "text": "Die 100 Glühbirnen der ersten Kugel stammten aus einer Zeit, bevor die großen Hersteller die Lebensdauer von Lampen per Absprache festlegten. Das änderte sich 1924, als Hersteller wie Osram und Philips unter Beteiligung von General Electric in Genf das Phoebus-Kartell gründeten. Sie begrenzten die Lebensdauer von Glühlampen auf 1000 Stunden, und wer Birnen baute, die zu lange hielten, musste Strafe zahlen. Dass es auch anders geht, zeigt eine Feuerwache in Livermore in Kalifornien: Dort brennt das sogenannte Centennial Light seit 1901 fast ohne Unterbrechung.",
+          "hook": "trug 100 Glühbirnen",
+          "children": [
+            {
+              "id": "2026-12-31-1-1-0",
+              "title": "Was in Osram steckt",
+              "text": "Der Markenname Osram wurde 1906 eingetragen und verbindet Osmium und Wolfram, zwei Metalle für Glühfäden. Hinter der Osmiumlampe stand der österreichische Chemiker Carl Auer von Welsbach, der auch den Gasglühstrumpf und den Zündstein für Feuerzeuge erfand. 1885 zerlegte er das vermeintliche Element Didym in zwei neue Elemente: Praseodym und Neodym. Rund ein Jahrhundert später wurde ausgerechnet Neodym zum Grundstoff der stärksten Dauermagnete. Heute steckt es in fast jedem Smartphone und in vielen Windrädern.",
+              "hook": "Hersteller wie Osram und Philips",
+              "children": [],
+              "source": {
+                "title": "Carl Auer von Welsbach – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Carl_Auer_von_Welsbach"
+              }
+            },
+            {
+              "id": "2026-12-31-1-1-1",
+              "title": "Die Stadt im Periodensystem",
+              "text": "Livermore beherbergt nicht nur die langlebigste Glühbirne, sondern auch ein berühmtes Forschungslabor: Das Lawrence Livermore National Laboratory wurde 1952 gegründet, um Atomwaffen zu entwickeln. Gemeinsam mit Kollegen aus dem russischen Dubna erzeugten Forscher aus Livermore im Jahr 2000 erstmals Atome des Elements 116. Seit 2012 heißt es Livermorium. Damit beherbergt dieselbe Stadt eine Lampe, die seit über 120 Jahren brennt, und ist Namenspatin eines Elements, dessen Atome nach Sekundenbruchteilen wieder zerfallen.",
+              "hook": "eine Feuerwache in Livermore in Kalifornien",
+              "children": [],
+              "source": {
+                "title": "Livermorium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Livermorium"
+              }
+            },
+            {
+              "id": "2026-12-31-1-1-2",
+              "title": "Ablaufdatum per Gesetz",
+              "text": "Das Kartell hielt seine Grenze von 1000 Stunden geheim, doch 1932 forderte jemand dasselbe Prinzip ganz offen: Der New Yorker Immobilienmakler Bernard London veröffentlichte die Schrift „Ending the Depression Through Planned Obsolescence“. Darin schlug er vor, dass der Staat für Schuhe, Autos und Häuser ein Ablaufdatum festlegt, nach dem sie abgegeben und vernichtet werden müssen. So wollte er die Wirtschaft ankurbeln. Der Begriff blieb, aber seine Bewertung kehrte sich um: Frankreich stellte geplante Obsoleszenz 2015 unter Strafe, mit bis zu zwei Jahren Haft.",
+              "hook": "Lebensdauer von Glühlampen auf 1000 Stunden",
+              "children": [],
+              "source": {
+                "title": "Geplante Obsoleszenz – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Geplante_Obsoleszenz"
+              }
+            }
+          ],
+          "source": {
+            "title": "Phoebuskartell – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Phoebuskartell"
+          }
+        },
+        {
+          "id": "2026-12-31-1-2",
+          "title": "U-Boote vor Manhattan",
+          "text": "Die Verdunkelung von 1942 hatte einen handfesten Grund: Vor der Ostküste der USA jagten deutsche U-Boote. Bei der „Operation Paukenschlag“ ab Januar 1942 hoben sich Frachter und Tanker nachts vor den hell erleuchteten Küstenstädten ab. Einer der ersten Kommandanten war Reinhard Hardegen auf U 123, der bis in Sichtweite der Lichter von New York kam. Badeorte wie Miami wollten ihre Lichter anfangs nicht abschalten, die Verdunkelung setzte sich erst im Frühjahr durch. Die U-Boot-Besatzungen nannten diese Monate die „zweite glückliche Zeit“.",
+          "hook": "wegen der Verdunkelung im Krieg",
+          "children": [
+            {
+              "id": "2026-12-31-1-2-0",
+              "title": "Vom U-Boot zum Ölhändler",
+              "text": "Reinhard Hardegen versenkte vor der amerikanischen Küste unter anderem Tanker. Ausgerechnet mit Öl machte er nach dem Krieg Geschäfte: In seiner Heimatstadt Bremen gründete er eine Mineralölhandelsfirma und saß rund zwei Jahrzehnte für die CDU in der Bremischen Bürgerschaft. Auch sein Boot überstand den Krieg. Frankreich übernahm U 123 im Jahr 1945 in Lorient und setzte es noch bis in die 1950er-Jahre als „Blaison“ ein. Hardegen selbst starb 2018 im Alter von 105 Jahren.",
+              "hook": "Reinhard Hardegen auf U 123",
+              "children": [],
+              "source": {
+                "title": "Reinhard Hardegen, Who Led U-boats to U.S. Shore, Dies at 105 :: WRAL.com",
+                "url": "https://www.wral.com/archive/17634043/"
+              }
+            },
+            {
+              "id": "2026-12-31-1-2-1",
+              "title": "Pipeline statt Tanker",
+              "text": "Weil die U-Boote so viele Tanker versenkten, verlegten die USA den Öltransport kurzerhand an Land. Ab 1942 entstand in Rekordzeit die „Big Inch“, eine Pipeline, die Rohöl über mehr als 2000 Kilometer von Osttexas bis in den Nordosten pumpte. Bald folgte die „Little Big Inch“ für Benzin. Nach dem Krieg wurden beide Leitungen verkauft und auf Erdgas umgestellt. So brachte ausgerechnet die U-Boot-Gefahr texanisches Erdgas in die Küchen von Philadelphia und New York.",
+              "hook": "Frachter und Tanker",
+              "children": [],
+              "source": {
+                "title": "Big Inch – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Big_Inch"
+              }
+            },
+            {
+              "id": "2026-12-31-1-2-2",
+              "title": "Kasernen unter Palmen",
+              "text": "Noch während Miami über die Verdunkelung stritt, wurde das benachbarte Miami Beach zum Militärlager. Die Army Air Forces mieteten ab Februar 1942 zahlreiche Hotels als Unterkünfte, Strände und Golfplätze dienten als Exerzierplätze. Hunderttausende Rekruten durchliefen hier ihre Grundausbildung. Unter den Offiziersanwärtern war auch Clark Gable, der Star aus „Vom Winde verweht“. Er schloss 1942 in Miami Beach die Offiziersschule ab, wo früher Urlauber in der Sonne gelegen hatten.",
+              "hook": "Badeorte wie Miami",
+              "children": [],
+              "source": {
+                "title": "Miami Beach Hotels – Museum of Florida History",
+                "url": "https://www.museumoffloridahistory.com/explore/exhibits/permanent-exhibits/world-war-ii/historical-sites/southeast-listing/miami-beach-hotels/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Unternehmen Paukenschlag – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Unternehmen_Paukenschlag"
+          }
+        }
+      ],
+      "source": {
+        "title": "History of New Year's Eve & the Times Square Ball – Times Square NYC",
+        "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+      }
+    },
+    {
+      "id": "2026-12-31-2",
+      "category": "kultur",
+      "title": "Auld Lang Syne",
+      "text": "„Auld Lang Syne“ heißt auf Schottisch etwa „längst vergangene Zeiten“. Robert Burns schickte die Verse 1788 an eine Liedsammlung und behauptete, er habe sie einem alten Mann abgelauscht. Heute singt man das Lied weltweit um Mitternacht an Silvester, beim letzten Vers traditionell mit über Kreuz gefassten Händen. In Japan wurde die Melodie als „Hotaru no Hikari“ zum Abschiedslied, und in Korea sang man die Nationalhymne bis in die 1940er-Jahre auf diese Melodie.",
+      "children": [
+        {
+          "id": "2026-12-31-2-0",
+          "title": "Lesen im Glühwürmchenlicht",
+          "text": "Der japanische Titel „Hotaru no Hikari“ bedeutet „Licht der Glühwürmchen“ und spielt auf eine chinesische Legende an. Der Gelehrte Che Yin soll im 4. Jahrhundert so arm gewesen sein, dass er nachts im Schein von Glühwürmchen las, die er in einem Gazebeutel sammelte. Sein Zeitgenosse Sun Kang las der Legende nach im Mondlicht, das der Schnee zurückwarf. Daraus wurde das Sprichwort „Keisetsu no kō“, der Lohn von Glühwürmchen und Schnee. 1881 kam das Lied in ein japanisches Schulliederbuch.",
+          "hook": "Hotaru no Hikari",
+          "children": [
+            {
+              "id": "2026-12-31-2-0-0",
+              "title": "Das Enzym der Glühwürmchen",
+              "text": "Das Licht, in dem Che Yin las, entsteht durch eine chemische Reaktion: Das Enzym Luciferase lässt den Stoff Luciferin mit Sauerstoff reagieren. Die Energie dafür liefert ATP, der Energieträger aller Zellen. Dabei entsteht kaum Wärme, man spricht deshalb von kaltem Licht. 1986 schleusten Forscher das Luciferase-Gen in eine Tabakpflanze, die nach Zugabe von Luciferin schwach glomm. Heute stecken Glühwürmchen-Enzyme in Hygienetests für Großküchen und Kliniken: Leuchtet der Abstrich auf, ist dort ATP und damit organischer Schmutz.",
+              "hook": "im Schein von Glühwürmchen las",
+              "children": [],
+              "source": {
+                "title": "Luciferasen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Luciferasen"
+              }
+            },
+            {
+              "id": "2026-12-31-2-0-1",
+              "title": "Der Mond, dunkel wie Asphalt",
+              "text": "Sun Kangs Leselicht wurde gleich zweimal zurückgeworfen: Sonnenlicht prallte erst vom Mond ab und dann vom Schnee. Wie viel Licht eine Fläche reflektiert, nennt man Albedo, und frischer Schnee wirft bis zu rund 90 Prozent zurück. Deshalb verstärkt schmelzendes Eis die Erderwärmung, denn das Wasser oder Gestein darunter schluckt viel mehr Energie. Der Mond dagegen reflektiert nur etwa 12 Prozent, ähnlich wie abgefahrener Asphalt. Hell wirkt er vor allem, weil ihn die Sonne mit voller Kraft anstrahlt und er vor einem schwarzen Himmel steht.",
+              "hook": "das der Schnee zurückwarf",
+              "children": [],
+              "source": {
+                "title": "Albedo – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Albedo"
+              }
+            },
+            {
+              "id": "2026-12-31-2-0-2",
+              "title": "Bells japanischer Schüler",
+              "text": "Hinter dem Schulliederbuch von 1881 standen der Pädagoge Isawa Shūji, der in den USA studiert hatte, und der Bostoner Musiklehrer Luther Whiting Mason. Sie füllten es mit westlichen Melodien, oft schottischen und irischen Volksliedern, und gaben ihnen neue japanische Texte. In Boston hatte Isawa Sprechunterricht bei Alexander Graham Bell genommen, um seine englische Aussprache zu verbessern. Der Überlieferung nach sprach er 1876 bei Bells Telefonversuchen ins Gerät. Japanisch wäre damit eine der ersten Sprachen, die je durch eine Telefonleitung gingen.",
+              "hook": "in ein japanisches Schulliederbuch",
+              "children": [],
+              "source": {
+                "title": "Izawa Shūji – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Izawa_Sh%C5%ABji"
+              }
+            }
+          ],
+          "source": {
+            "title": "Hotaru no Hikari – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Hotaru_no_Hikari"
+          }
+        },
+        {
+          "id": "2026-12-31-2-1",
+          "title": "Der Mann hinter Koreas Hymne",
+          "text": "Dass Südkorea seine Hymne heute nicht mehr auf die schottische Melodie singt, liegt an Ahn Eak-tai. Der 1906 in Pjöngjang geborene Komponist schrieb 1935 im Ausland eine neue Melodie zum Text des „Aegukga“. Mit der Staatsgründung 1948 wurde sie zur offiziellen Hymne. Ahn heiratete eine Spanierin und starb 1965 in Palma de Mallorca. Inzwischen ist er umstritten: Forscher fanden Belege, dass er 1942 in Berlin ein Werk zu Ehren des japanischen Marionettenstaats Mandschukuo dirigierte.",
+          "hook": "die Nationalhymne bis in die 1940er-Jahre",
+          "children": [
+            {
+              "id": "2026-12-31-2-1-0",
+              "title": "Eine Acht aus Licht",
+              "text": "In Palma de Mallorca, wo Ahn seine letzten Jahre verbrachte, steht die gotische Kathedrale La Seu. Anfang des 20. Jahrhunderts gestaltete Antoni Gaudí ihren Innenraum um. Sein Baldachin über dem Altar gilt bis heute als Provisorium. Ihr großes Rosenfenster zählt zu den größten der Gotik. Am 2. Februar und am 11. November wirft die Morgensonne sein farbiges Abbild genau unter die gegenüberliegende Rosette, sodass beide zusammen eine leuchtende Acht bilden.",
+              "hook": "starb 1965 in Palma de Mallorca",
+              "children": [],
+              "source": {
+                "title": "Kathedrale von Palma – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Palma"
+              }
+            },
+            {
+              "id": "2026-12-31-2-1-1",
+              "title": "Der Kaiser als Gärtner",
+              "text": "Staatsoberhaupt von Mandschukuo war Puyi, der 1908 als Zweijähriger Kaiser von China geworden war und 1912 abdanken musste. Japan setzte ihn 1932 an die Spitze des Marionettenstaats, ab 1934 wieder als Kaiser, doch echte Macht hatte er kaum. Nach Jahren in sowjetischer und chinesischer Haft wurde er 1959 begnadigt und arbeitete danach als Gärtner im Botanischen Garten von Peking. Bertoluccis Film „Der letzte Kaiser“ von 1987 durfte als erste westliche Produktion in der Verbotenen Stadt drehen und gewann neun Oscars.",
+              "hook": "japanischen Marionettenstaats Mandschukuo",
+              "children": [],
+              "source": {
+                "title": "Puyi – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Puyi"
+              }
+            },
+            {
+              "id": "2026-12-31-2-1-2",
+              "title": "Ein Tagebuch auf Englisch",
+              "text": "Wer den Text des „Aegukga“ schrieb, ist bis heute ungeklärt. Als wahrscheinlichster Kandidat gilt der Reformer Yun Chi-ho, daneben wird oft der Unabhängigkeitskämpfer An Chang-ho genannt. Yun studierte in Shanghai und den USA und führte rund sechs Jahrzehnte lang Tagebuch, ab 1889 überwiegend auf Englisch. Auch er gilt in Südkorea als belastet, weil er später mit der japanischen Kolonialmacht zusammenarbeitete. Damit stehen womöglich hinter Melodie und Worten der Hymne Männer, denen Kollaboration vorgeworfen wird.",
+              "hook": "zum Text des „Aegukga“",
+              "children": [],
+              "source": {
+                "title": "Yun Chi-ho – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Yun_Chi-ho"
+              }
+            }
+          ],
+          "source": {
+            "title": "Ahn Eak-tai – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ahn_Eak-tai"
+          }
+        },
+        {
+          "id": "2026-12-31-2-2",
+          "title": "Haggis für den Dichter",
+          "text": "Robert Burns wird in Schottland bis heute mit einem eigenen Ritual geehrt, dem Burns Supper rund um seinen Geburtstag am 25. Januar. Das erste feierten Freunde im Juli 1801, fünf Jahre nach seinem Tod, in seinem Geburtshaus in Alloway. Höhepunkt ist der Haggis, ein Schafsmagen gefüllt mit Innereien, Hafer und Zwiebeln. Man begrüßt ihn mit Burns’ Gedicht „Address to a Haggis“ und sticht ihn dann feierlich an. In den USA ist der traditionelle Haggis seit 1971 verboten, weil dort Schafslunge nicht als Lebensmittel zugelassen ist.",
+          "hook": "Robert Burns schickte die Verse 1788",
+          "children": [
+            {
+              "id": "2026-12-31-2-2-0",
+              "title": "Pferdefutter für Schotten",
+              "text": "Der Hafer im Haggis hätte Samuel Johnson nicht überrascht. In seinem „Dictionary of the English Language“ von 1755 definierte er Hafer als Getreide, das in England meist an Pferde verfüttert werde, in Schottland aber die Menschen ernähre. Rund neun Jahre arbeitete er mit wenigen Gehilfen an dem Werk mit über 40.000 Stichwörtern und nannte den Lexikographen darin spöttisch einen „harmlosen Plackerer“. Eine Antwort aus Schottland ist als Anekdote überliefert: Lord Elibank soll gesagt haben, deshalb habe England so gute Pferde und Schottland so gute Männer.",
+              "hook": "Innereien, Hafer und Zwiebeln",
+              "children": [],
+              "source": {
+                "title": "Samuel Johnson – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Samuel_Johnson"
+              }
+            },
+            {
+              "id": "2026-12-31-2-2-1",
+              "title": "Häuptling der Puddings",
+              "text": "In seiner „Address to a Haggis“ preist Burns den Haggis als „großen Häuptling des Pudding-Geschlechts“, und das meint er wörtlich. Mit „Pudding“ bezeichnete man im Englischen ursprünglich gekochte Füllungen in Tierdärmen oder -mägen, also eher Wurst als Nachtisch. Erst als im 17. Jahrhundert das Puddingtuch aufkam, brauchte man keinen Darm mehr, und die Puddings wurden immer öfter süß. Den Vorläufer unseres Puddingpulvers erfand 1837 der Apotheker Alfred Bird in Birmingham, angeblich weil seine Frau keine Eier vertrug: Vanillecreme aus Maisstärke, ganz ohne Ei.",
+              "hook": "Address to a Haggis",
+              "children": [],
+              "source": {
+                "title": "Pudding – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pudding"
+              }
+            },
+            {
+              "id": "2026-12-31-2-2-2",
+              "title": "Verbotene Schokoeier",
+              "text": "Der Haggis ist nicht das einzige europäische Lebensmittel, das an US-Vorschriften scheitert: Auch das Überraschungsei ist dort nicht erlaubt. Ein Gesetz von 1938 verbietet Süßwaren, in denen nicht essbare Gegenstände stecken, und genau das ist die Spielzeugkapsel im Schokoladenei. Der Zoll beschlagnahmt deshalb immer wieder Eier aus dem Gepäck von Reisenden. Ferrero fand schließlich einen Ausweg: Beim Kinder Joy liegt das Spielzeug in einer eigenen Hälfte des Plastikeis, getrennt von der Süßigkeit, und so steht es seit 2018 ganz legal in amerikanischen Supermärkten.",
+              "hook": "seit 1971 verboten",
+              "children": [],
+              "source": {
+                "title": "Kinder Überraschung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kinder_%C3%9Cberraschung"
+              }
+            }
+          ],
+          "source": {
+            "title": "Burns Supper – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Burns_Supper"
+          }
+        }
+      ],
+      "source": {
+        "title": "Auld Lang Syne – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Auld_Lang_Syne"
+      }
+    }
+  ]
+}

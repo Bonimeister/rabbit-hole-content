@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-30T00:45:32.252Z",
+  "topics": [
+    {
+      "id": "2027-01-01-0",
+      "category": "geschichte",
+      "title": "Annie Moore",
+      "text": "Am 1. Januar 1892 wurde die junge Irin Annie Moore als erste Einwanderin auf der neu eröffneten Station Ellis Island registriert. Mit ihren beiden jüngeren Brüdern war sie auf dem Dampfer „Nevada“ aus Queenstown gekommen. Zur Begrüßung bekam sie eine Zehn-Dollar-Goldmünze. Jahrzehntelang hielt man eine in Texas gestorbene Frau für sie. Erst 2006 wies die Genealogin Megan Smolenyak nach, dass Annie in der New Yorker Lower East Side blieb und dort 1924 starb.",
+      "children": [
+        {
+          "id": "2027-01-01-0-0",
+          "title": "Der letzte Hafen Irlands",
+          "text": "Queenstown, wo Annies Reise begann, heißt heute wieder Cobh. Den englischen Namen erhielt der Hafen im County Cork 1849 nach einem Besuch von Königin Victoria, in den 1920er-Jahren kehrte man zur irischen Form zurück. Am 11. April 1912 ankerte hier die Titanic zum letzten Mal, bevor sie auf den Atlantik hinausfuhr. Drei Jahre später brachte man viele Tote der vor der Küste versenkten Lusitania nach Cobh, wo sie auf dem Old Church Cemetery begraben liegen.",
+          "hook": "aus Queenstown gekommen",
+          "children": [
+            {
+              "id": "2027-01-01-0-0-0",
+              "title": "Die Spende des Sultans",
+              "text": "Als Königin Victoria 1849 in Cove an Land ging, steckte Irland noch mitten in der Großen Hungersnot. Für die Opfer hatte sie 2.000 Pfund gespendet. Der osmanische Sultan Abdülmecid schickte 1.000 Pfund, und irische Adlige dankten ihm dafür in einem Brief, der in osmanischen Archiven erhalten ist. Nach einer beliebten Legende wollte er sogar 10.000 Pfund geben, sollte die Königin aber nicht übertrumpfen. Auch dass Drogheda deshalb Stern und Halbmond im Wappen trägt, ist eine Legende: Das Zeichen ist dort Jahrhunderte älter.",
+              "hook": "nach einem Besuch von Königin Victoria",
+              "children": [],
+              "source": {
+                "title": "An Irish Tale of Hunger and the Sultan – AramcoWorld",
+                "url": "https://archive.aramcoworld.com/issue/201501/an.irish.tale.of.hunger.and.the.sultan.htm"
+              }
+            },
+            {
+              "id": "2027-01-01-0-0-1",
+              "title": "Der Jesuit, der ausstieg",
+              "text": "Als die Titanic vor Queenstown ankerte, ging der junge Jesuit Francis Browne von Bord, denn seine Fahrkarte reichte nur bis hierher. Ein amerikanisches Paar bot ihm an, ihm die Weiterfahrt nach New York zu bezahlen, doch sein Ordensoberer verbot es per Telegramm. An Bord hatte Browne Kapitän Smith, den Funkraum und einen Jungen mit Kreisel fotografiert. Seine Bilder gehören zu den letzten Aufnahmen der Titanic. Die Negative galten lange als verschollen, bis man sie 1985 in einer Kiste in Dublin wiederfand. Im selben Jahr wurde auch das Wrack entdeckt.",
+              "hook": "ankerte hier die Titanic zum letzten Mal",
+              "children": [],
+              "source": {
+                "title": "Francis Browne – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Francis_Browne"
+              }
+            },
+            {
+              "id": "2027-01-01-0-0-2",
+              "title": "Das Testament ohne Zeugen",
+              "text": "Mit der Lusitania starb auch der Kunstsammler Hugh Lane, damals Direktor der National Gallery of Ireland. In einem Nachtrag zu seinem Testament hatte er 39 Gemälde Dublin vermacht, darunter Renoirs „Les Parapluies“. Doch kein Zeuge hatte das Papier unterschrieben. Darauf berief sich die National Gallery in London und behielt die Bilder, und es folgten Jahrzehnte des Streits. Erst 1959 einigte man sich darauf, die Sammlung zu teilen. Seitdem wandern Meisterwerke eines Toten der Lusitania zwischen London und Dublin hin und her.",
+              "hook": "der vor der Küste versenkten Lusitania",
+              "children": [],
+              "source": {
+                "title": "Lane Bequest – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Lane_Bequest"
+              }
+            }
+          ],
+          "source": {
+            "title": "Cobh – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Cobh"
+          }
+        },
+        {
+          "id": "2027-01-01-0-1",
+          "title": "Ein Adler aus Gold",
+          "text": "Eine Zehn-Dollar-Goldmünze hieß in den USA „Eagle“, so legte es das Münzgesetz von 1792 fest. 1907 ließ Theodore Roosevelt die Münze vom Bildhauer Augustus Saint-Gaudens neu gestalten, und zwar ohne „In God We Trust“. Die Empörung darüber war so groß, dass der Kongress das Motto 1908 wieder vorschrieb. 1933 verpflichtete Franklin D. Roosevelt die Bürger mit der Executive Order 6102, ihr Gold beim Staat abzuliefern.",
+          "hook": "eine Zehn-Dollar-Goldmünze",
+          "children": [
+            {
+              "id": "2027-01-01-0-1-0",
+              "title": "Die verbotene Münze",
+              "text": "Augustus Saint-Gaudens entwarf auch den „Double Eagle“ zu 20 Dollar, der bis heute als schönste Münze der USA gilt. Vom Jahrgang 1933 wurden rund 445.000 Stück geprägt, wegen des Goldverbots aber nie ausgegeben und fast alle eingeschmolzen. Ein Exemplar gelangte zu König Faruk von Ägypten und tauchte 1996 bei einer verdeckten Ermittlung in New York wieder auf. 2021 wurde es für rund 18,9 Millionen Dollar versteigert. Mehr hat noch nie jemand für eine Münze bezahlt.",
+              "hook": "Augustus Saint-Gaudens",
+              "children": [],
+              "source": {
+                "title": "St. Gaudens Double Eagle – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/St._Gaudens_Double_Eagle"
+              }
+            },
+            {
+              "id": "2027-01-01-0-1-1",
+              "title": "Gott auf dem Kleingeld",
+              "text": "Das Motto „In God We Trust“ war damals noch recht jung: Zum ersten Mal stand es 1864 auf einem Zwei-Cent-Stück, mitten im Bürgerkrieg. Angestoßen hatte das der Pfarrer Mark R. Watkinson aus Pennsylvania, der Finanzminister Salmon P. Chase 1861 brieflich bat, Gott auf den Münzen zu ehren. Zum offiziellen Nationalmotto wurde der Satz aber erst 1956. Das berühmte „E pluribus unum“ war dagegen nie gesetzliches Motto der USA, auch wenn viele das bis heute glauben.",
+              "hook": "ohne „In God We Trust“",
+              "children": [],
+              "source": {
+                "title": "In God we trust – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/In_God_we_trust"
+              }
+            },
+            {
+              "id": "2027-01-01-0-1-2",
+              "title": "Hinter den Mauern von Fort Knox",
+              "text": "Für das abgelieferte Gold brauchte der Staat ein sicheres Lager: 1936 wurde in Fort Knox, Kentucky, der Bullion Depository fertig, 1937 trafen die ersten Barren per Zug ein. Der Tresor ist so abgeschottet, dass erst 1974 Journalisten und Abgeordnete hineindurften, um Gerüchte über leere Kammern zu entkräften. Im Zweiten Weltkrieg lagerten dort ganz andere Schätze: die Unabhängigkeitserklärung, die Verfassung und eine Magna Carta aus Lincoln. Die war 1939 zur Weltausstellung angereist und konnte wegen des Krieges nicht mehr nach Hause.",
+              "hook": "Executive Order 6102",
+              "children": [],
+              "source": {
+                "title": "United States Bullion Depository – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/United_States_Bullion_Depository"
+              }
+            }
+          ],
+          "source": {
+            "title": "Eagle (Münze) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Eagle_(M%C3%BCnze)"
+          }
+        },
+        {
+          "id": "2027-01-01-0-2",
+          "title": "Leben im Tenement",
+          "text": "Die Lower East Side, in der Annie blieb, gehörte um 1900 zu den am dichtesten besiedelten Vierteln der Welt. Heute zeigt das Tenement Museum in der Orchard Street 97, wie es dort aussah: In dem 1863 gebauten Mietshaus lebten Tausende Menschen aus mehr als 20 Ländern. Der Reporter Jacob Riis machte das Elend 1890 mit „How the Other Half Lives“ bekannt und fotografierte dafür mit dem damals neuen Magnesium-Blitzpulver. 1935 setzte der Besitzer die Mieter auf die Straße, weil er die Wohnungen nicht an neue Bauvorschriften anpassen wollte.",
+          "hook": "in der New Yorker Lower East Side",
+          "children": [
+            {
+              "id": "2027-01-01-0-2-0",
+              "title": "Ein Blitz aus Berlin",
+              "text": "Das Blitzpulver, mit dem Riis arbeitete, hatten 1887 die Berliner Adolf Miethe und Johannes Gaedicke vorgestellt: Magnesiumpulver mit Kaliumchlorat, das in einem grellen Lichtblitz verpuffte. Riis las davon in einer Zeitungsnotiz und zog bald nachts mit Pulver und Kamera durch die Elendsquartiere. Ungefährlich war das nicht: Mindestens einmal setzte er dabei ein Zimmer in Brand. Miethe wurde später Professor für Photochemie, und zu seinen Schülern zählte der Russe Sergei Prokudin-Gorski, der das Zarenreich in frühen Farbfotos festhielt.",
+              "hook": "dem damals neuen Magnesium-Blitzpulver",
+              "children": [],
+              "source": {
+                "title": "Adolf Miethe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Adolf_Miethe"
+              }
+            },
+            {
+              "id": "2027-01-01-0-2-1",
+              "title": "Häuser in Hantelform",
+              "text": "Hinter den neuen Bauvorschriften stand vor allem ein Haustyp: das Dumbbell-Tenement. Es ging auf einen Architekturwettbewerb von 1878 zurück, den James E. Ware gewann; schmale Lichtschächte zwischen den Häusern gaben dem Grundriss die Form einer Hantel. In der Praxis brachten die Schächte kaum Licht, dienten als Müllschlucker und ließen Feuer von Haus zu Haus springen. Der Tenement House Act von 1901 verbot den Typ für Neubauten, doch Tausende stehen noch und werden etwa im East Village bis heute bewohnt.",
+              "hook": "nicht an neue Bauvorschriften anpassen",
+              "children": [],
+              "source": {
+                "title": "Old Law Tenement – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Old_Law_Tenement"
+              }
+            },
+            {
+              "id": "2027-01-01-0-2-2",
+              "title": "Dichter als Manhattan",
+              "text": "Den Dichte-Rekord der Lower East Side übertraf später ein Ort in Hongkong: die Kowloon Walled City. Weil Großbritannien und China jahrzehntelang über die Zuständigkeit stritten, wucherten dort rund 300 verschachtelte Hochhäuser, meist ohne Architekten und Baugenehmigung. 1987 zählte man auf etwa 2,6 Hektar rund 33.000 Bewohner. Beim Abriss ab 1993 verschonte man vor allem ein Gebäude: das alte Amtshaus aus der Qing-Zeit, das heute mitten in einem Park steht.",
+              "hook": "am dichtesten besiedelten Vierteln der Welt",
+              "children": [],
+              "source": {
+                "title": "Kowloon Walled City – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kowloon_Walled_City"
+              }
+            }
+          ],
+          "source": {
+            "title": "Lower East Side Tenement Museum – National Park Service",
+            "url": "https://www.nps.gov/places/lower-east-side-tenement-museum.htm"
+          }
+        }
+      ],
+      "source": {
+        "title": "Annie Moore – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Annie_Moore"
+      }
+    },
+    {
+      "id": "2027-01-01-1",
+      "category": "wissenschaft",
+      "title": "Der Zwergplanet Ceres",
+      "text": "Am Abend des 1. Januar 1801 entdeckte Giuseppe Piazzi in Palermo einen wandernden Lichtpunkt: Ceres, das größte Objekt im Asteroidengürtel. Bald verschwand sie im Glanz der Sonne. Erst ein neues Rechenverfahren des 24-jährigen Carl Friedrich Gauß machte es möglich, sie Ende 1801 wiederzufinden. Seit 2006 gilt Ceres als Zwergplanet. Die NASA-Sonde Dawn entdeckte im Krater Occator helle Flecken, die vor allem aus Natriumkarbonat bestehen.",
+      "children": [
+        {
+          "id": "2027-01-01-1-0",
+          "title": "Sterne über dem Königspalast",
+          "text": "Piazzis Sternwarte in Palermo stand auf der Torre Pisana, einem Turm des Palazzo dei Normanni. Der Kern dieses Palastes reicht bis in die Zeit der arabischen Herrschaft über Sizilien zurück. Die normannischen Könige bauten ihn im 12. Jahrhundert aus, Roger II. ließ dort die Cappella Palatina errichten, die 1140 geweiht wurde. Darin treffen byzantinische Goldmosaiken auf eine hölzerne Muqarnas-Decke mit arabischen Malereien. Heute tagt im Palast das sizilianische Regionalparlament.",
+          "hook": "Giuseppe Piazzi in Palermo",
+          "children": [
+            {
+              "id": "2027-01-01-1-0-0",
+              "title": "Waben aus Holz und Stuck",
+              "text": "Die Decke der Cappella Palatina zählt zu den frühesten erhaltenen Meisterwerken der Muqarnas-Kunst. Muqarnas sind kleine Nischenzellen, die in Reihen übereinander gestaffelt werden und den Übergang von Wand zu Gewölbe wie Tropfstein wirken lassen. Entstanden ist die Technik in der islamischen Welt um das 10. und 11. Jahrhundert. Ihren Gipfel erreichte sie in der Alhambra von Granada: Die Kuppel im Saal der zwei Schwestern setzt sich aus mehreren Tausend einzelnen Stuckzellen zusammen.",
+              "hook": "hölzerne Muqarnas-Decke",
+              "children": [],
+              "source": {
+                "title": "Muqarnas – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Muqarnas"
+              }
+            },
+            {
+              "id": "2027-01-01-1-0-1",
+              "title": "Gold hinter Glas",
+              "text": "Die byzantinischen Goldmosaiken der Cappella Palatina bestehen nicht aus massivem Gold, sondern aus Glas. Für jedes Goldsteinchen legten die Handwerker hauchdünnes Blattgold auf eine Glasplatte und verschmolzen darüber eine zweite, sehr dünne Glasschicht. Die Steinchen wurden oft leicht schräg ins Mörtelbett gesetzt, damit sie das Licht unterschiedlich zurückwerfen. So flackert der Goldgrund im Kerzenschein, als wäre die Wand selbst eine Lichtquelle.",
+              "hook": "byzantinische Goldmosaiken",
+              "children": []
+            },
+            {
+              "id": "2027-01-01-1-0-2",
+              "title": "Die Weltkarte des Königs",
+              "text": "Roger II. holte um 1138 den arabischen Gelehrten al-Idrisi an seinen Hof in Palermo. Rund 15 Jahre lang sammelte dieser Berichte von Reisenden und Seeleuten, 1154 vollendete er sein geographisches Werk, die später sogenannte Tabula Rogeriana. Seine Karten sind, wie in der arabischen Kartographie üblich, gesüdet: Süden liegt oben. Überliefert ist auch eine große Planisphäre aus Silber, die bei einem Aufstand wenige Jahre nach Rogers Tod verloren ging, wohl eingeschmolzen.",
+              "hook": "Roger II. ließ dort",
+              "children": [],
+              "source": {
+                "title": "Tabula Rogeriana – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Tabula_Rogeriana"
+              }
+            }
+          ],
+          "source": {
+            "title": "Palazzo dei Normanni – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Palazzo_dei_Normanni"
+          }
+        },
+        {
+          "id": "2027-01-01-1-1",
+          "title": "Der Streit um die Quadrate",
+          "text": "Zu den Werkzeugen, mit denen Gauß die Bahn berechnete, gehörte die Methode der kleinsten Quadrate. Sie filtert aus fehlerbehafteten Messungen die wahrscheinlichste Lösung heraus. Veröffentlicht hat sie allerdings zuerst Adrien-Marie Legendre, und zwar 1805 im Anhang einer Schrift über Kometenbahnen. Als Gauß 1809 in seiner „Theoria motus“ schrieb, er nutze das Verfahren schon seit 1795, reagierte Legendre verärgert. Heute steckt die Methode zwar nicht in jeder Regressionsanalyse, aber in der klassischen linearen Regression und auch in der GPS-Ortung.",
+          "hook": "ein neues Rechenverfahren",
+          "children": [
+            {
+              "id": "2027-01-01-1-1-0",
+              "title": "Legendres falsches Gesicht",
+              "text": "Wer ein Bild von Adrien-Marie Legendre suchte, fand fast zwei Jahrhunderte lang das falsche Gesicht. Das weit verbreitete Porträt zeigte in Wahrheit den Revolutionspolitiker Louis Legendre, einen Namensvetter. Bemerkt wurde die Verwechslung erst 2005. Das einzige bekannte echte Bildnis des Mathematikers ist eine aquarellierte Karikatur von Julien-Léopold Boilly aus dem Jahr 1820. Sein Name dagegen steht seit 1889 gut sichtbar am Eiffelturm, als einer von 72 Gelehrten.",
+              "hook": "zuerst Adrien-Marie Legendre",
+              "children": [],
+              "source": {
+                "title": "Adrien-Marie Legendre – Pictures (MacTutor History of Mathematics, University of St Andrews)",
+                "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/pictdisplay/"
+              }
+            },
+            {
+              "id": "2027-01-01-1-1-1",
+              "title": "Galton und der Ochse",
+              "text": "Der Name der Regressionsanalyse geht auf Francis Galton zurück, einen Cousin von Charles Darwin. Er beobachtete, dass Kinder sehr großer Eltern im Schnitt kleiner sind als diese und Kinder sehr kleiner Eltern größer. 1886 nannte er das „Regression zur Mittelmäßigkeit“. Derselbe Galton wertete Schätzungen von einer Viehschau in Plymouth im Jahr 1906 aus: rund 800 Tipps zum Gewicht eines Ochsen. 1907 veröffentlichte er das Ergebnis. Der Median lag um weniger als ein Prozent daneben. Bis heute ist das das klassische Beispiel für die „Weisheit der Vielen“.",
+              "hook": "in jeder Regressionsanalyse",
+              "children": [],
+              "source": {
+                "title": "Francis Galton – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Francis_Galton"
+              }
+            },
+            {
+              "id": "2027-01-01-1-1-2",
+              "title": "Einstein im Navi",
+              "text": "Bei der GPS-Ortung verrechnet der Empfänger die Signale meist mehrerer Satelliten per Ausgleichsrechnung zu einer Position, doch Mathematik allein reicht nicht. Weil die Schwerkraft dort oben schwächer ist, gehen die Uhren an Bord schneller. Ihr Tempo bremst sie etwas. Unterm Strich gewinnen sie nach Einsteins Relativitätstheorie rund 38 Mikrosekunden pro Tag. Ohne Korrektur käme so ein Fehler von etwa zehn Kilometern täglich zusammen. Deshalb werden die Satellitenuhren schon vor dem Start absichtlich etwas zu langsam eingestellt.",
+              "hook": "auch in der GPS-Ortung",
+              "children": [],
+              "source": {
+                "title": "Global Positioning System – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Global_Positioning_System"
+              }
+            }
+          ],
+          "source": {
+            "title": "Methode der kleinsten Quadrate – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Methode_der_kleinsten_Quadrate"
+          }
+        },
+        {
+          "id": "2027-01-01-1-2",
+          "title": "Das Salz der Mumien",
+          "text": "Natriumkarbonat ist ein Hauptbestandteil von Natron, einem Salzgemisch, das die alten Ägypter unter anderem im Wadi El Natrun westlich des Nildeltas abbauten. Bei der Mumifizierung trockneten sie die Toten damit aus, meist rund 40 Tage lang. Auch römische Glasmacher schmolzen ihr Glas mit ägyptischem Natron als Flussmittel. Im Periodensystem lebt das Wort bis heute weiter: Jöns Jacob Berzelius leitete das Symbol Na vom lateinischen „Natrium“ ab.",
+          "hook": "vor allem aus Natriumkarbonat",
+          "children": [
+            {
+              "id": "2027-01-01-1-2-0",
+              "title": "Ein Element für Ceres",
+              "text": "Jöns Jacob Berzelius benannte nicht nur Elemente. 1803 entdeckte er mit Wilhelm Hisinger auch selbst eines, im Erz des schwedischen Bergwerks Bastnäs. Sie nannten es Cerium, nach der zwei Jahre zuvor entdeckten Ceres. Fast zur selben Zeit fand Martin Heinrich Klaproth in Berlin denselben Stoff. Heute steckt Cer im Zündstein klassischer Feuerzeuge: Carl Auer von Welsbach ließ 1903 das funkensprühende Cereisen patentieren.",
+              "hook": "Jöns Jacob Berzelius",
+              "children": [],
+              "source": {
+                "title": "Cer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Cer"
+              }
+            },
+            {
+              "id": "2027-01-01-1-2-1",
+              "title": "Mönche im Salztal",
+              "text": "Ins Wadi El Natrun kamen nicht nur Salzsammler: Ab dem 4. Jahrhundert zogen sich hier christliche Einsiedler um Makarios den Großen zurück, und das Tal wurde zu einer Wiege des Mönchtums. Vier koptische Klöster sind bis heute bewohnt. Aus dem Syrerkloster gelangten in den 1840er-Jahren Hunderte Handschriften ins British Museum. Darunter ist ein syrischer Codex, geschrieben im Jahr 411 in Edessa, eines der ältesten datierten Bücher der Welt.",
+              "hook": "im Wadi El Natrun",
+              "children": [],
+              "source": {
+                "title": "Sketische Wüste – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sketische_W%C3%BCste"
+              }
+            },
+            {
+              "id": "2027-01-01-1-2-2",
+              "title": "Glas aus dem Lagerfeuer?",
+              "text": "Wie die Menschen das Glas entdeckten, das auch römische Glasmacher schmolzen, erklärte Plinius der Ältere mit einer Legende: Phönizische Händler hätten am Fluss Belus ihre Kochtöpfe auf Natronblöcke aus der Schiffsladung gestellt, und im Feuer seien Sand und Salz zu Glas verschmolzen. Sand von der Belus-Mündung bei Akko wurde in der Antike tatsächlich für Glas genutzt. Die Geschichte gilt trotzdem als unwahrscheinlich, denn ein offenes Lagerfeuer erreicht kaum die rund 1000 Grad, die zum Glasschmelzen nötig sind.",
+              "hook": "Auch römische Glasmacher schmolzen ihr Glas",
+              "children": [],
+              "source": {
+                "title": "Geschichte des Glases – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Geschichte_des_Glases"
+              }
+            }
+          ],
+          "source": {
+            "title": "Natron – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Natron"
+          }
+        }
+      ],
+      "source": {
+        "title": "(1) Ceres – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/(1)_Ceres"
+      }
+    },
+    {
+      "id": "2027-01-01-2",
+      "category": "orte",
+      "title": "Kiritimati",
+      "text": "Kiritimati im Pazifik ist das Atoll mit der größten Landfläche der Erde, sie misst rund 390 Quadratkilometer. James Cook erreichte die Insel an Heiligabend 1777, und „Kiritimati“ ist die gilbertesische Schreibweise von „Christmas“. Seit Kiribati 1995 die Datumsgrenze verschoben hat, gilt hier die Zeitzone UTC+14. Damit gehört die Insel zu den ersten bewohnten Orten, an denen das neue Jahr beginnt. In den 1950er- und 1960er-Jahren zündeten Großbritannien und die USA hier Wasserstoffbomben.",
+      "children": [
+        {
+          "id": "2027-01-01-2-0",
+          "title": "Cooks letzte Bucht",
+          "text": "Gut ein Jahr nach seinem Weihnachtsfund auf Kiritimati ankerte James Cook in der Kealakekua-Bucht auf Hawaiʻi. Es sollte seine letzte Station werden. Am 14. Februar 1779 eskalierte ein Streit um ein gestohlenes Beiboot, und Cook wurde am Ufer getötet. Seine Ankunft fiel mit dem Makahiki-Fest zusammen. Ob die Hawaiianer ihn deshalb als Gott Lono verehrten, ist unter Fachleuten heftig umstritten: Gananath Obeyesekere hielt diese Deutung für eine europäische Projektion, Marshall Sahlins verteidigte sie.",
+          "hook": "James Cook erreichte die Insel",
+          "children": [
+            {
+              "id": "2027-01-01-2-0-0",
+              "title": "Reich durch wenig Arbeit",
+              "text": "Bevor Marshall Sahlins über Cook stritt, hatte er 1966 mit dem Vortrag „The Original Affluent Society“ Furore gemacht. Darin deutete er Jäger und Sammler als ursprüngliche Wohlstandsgesellschaft: Studien zu den !Kung in der Kalahari und zu Gruppen in Arnhemland legten nahe, dass sie nur wenige Stunden täglich für Nahrung aufwandten. Kritiker hielten dagegen, Verarbeitung und Hausarbeit seien kaum mitgezählt. Seine Pointe hält sich trotzdem: Reich ist auch, wer wenig begehrt.",
+              "hook": "Marshall Sahlins verteidigte sie",
+              "children": [],
+              "source": {
+                "title": "Original affluent society – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Original_affluent_society"
+              }
+            },
+            {
+              "id": "2027-01-01-2-0-1",
+              "title": "Rodeln auf Lava",
+              "text": "Das Makahiki-Fest war eine monatelange Zeit zu Ehren Lonos, in der Kriege ruhten und Abgaben eingesammelt wurden. Dazu gehörten Wettkämpfe wie Hōlua: Adlige rasten bäuchlings auf schmalen Holzschlitten über Bahnen aus Lavagestein, die mit Erde und Gras belegt waren. Die längsten Bahnen auf Hawaiʻi maßen mehr als einen Kilometer. Wiederbelebt hat den fast vergessenen Sport der Hawaiianer Tom Pōhaku Stone, und sein zweiter Vorname bedeutet passenderweise „Stein“.",
+              "hook": "dem Makahiki-Fest",
+              "children": [],
+              "source": {
+                "title": "Holua sledding, the death-defying sport of Hawaiian chiefs – Hawaii Magazine",
+                "url": "https://www.hawaiimagazine.com/holua-sledding-the-death-defying-sport-of-hawaiian-chiefs/"
+              }
+            },
+            {
+              "id": "2027-01-01-2-0-2",
+              "title": "Die Knochen des Kapitäns",
+              "text": "Nach Cooks Tod behandelten die Hawaiianer seinen Leichnam so, wie es bei hochrangigen Häuptlingen üblich war: Das Fleisch wurde von den Knochen gelöst, denn die Gebeine galten als Träger von Mana, also spiritueller Macht. Auf Drängen der Briten gaben sie einen Teil der Überreste zurück. Am 21. Februar 1779 übergab die Mannschaft sie in der Kealakekua-Bucht dem Meer. Cooks Grab liegt also im Wasser der Bucht, in der er starb, sofern dort wirklich alles von ihm ruht.",
+              "hook": "am Ufer getötet",
+              "children": [],
+              "source": {
+                "title": "Death of James Cook – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Death_of_James_Cook"
+              }
+            }
+          ],
+          "source": {
+            "title": "James Cook – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/James_Cook"
+          }
+        },
+        {
+          "id": "2027-01-01-2-1",
+          "title": "Der verschwundene Tag",
+          "text": "Wer die Erde umrundet, verliert oder gewinnt einen Kalendertag. Dieses Problem regelt heute die Datumsgrenze, und als Erste stießen die Überlebenden der Magellan-Expedition darauf. Als die „Victoria“ im Juli 1522 die Kapverden erreichte, war dort Donnerstag, während Antonio Pigafettas sorgfältig geführtes Tagebuch erst Mittwoch zeigte. Die Mannschaft war westwärts der Sonne hinterhergesegelt und hatte dabei einen Tag eingebüßt. Von rund 240 Männern kehrten nur 18 mit Juan Sebastián Elcano nach Spanien zurück.",
+          "hook": "die Datumsgrenze verschoben",
+          "children": [
+            {
+              "id": "2027-01-01-2-1-0",
+              "title": "Die Riesen von Patagonien",
+              "text": "Pigafettas Tagebuch hielt nicht nur Wochentage fest. 1520 beschrieb er darin an der Küste Südamerikas einen Einheimischen, dem die Europäer nur bis zur Hüfte gereicht hätten. Magellan nannte diese Menschen „Patagones“. Woher der Name stammt, ist umstritten, oft wird auf einen Riesen namens Patagón aus einem spanischen Ritterroman verwiesen. Der Mythos hielt sich mehr als 200 Jahre: Noch 1764 traf die Expedition von Kommodore John Byron auf Patagonier, die nach ihrer Rückkehr als Riesen beschrieben wurden. Sein Enkel wurde als Dichter berühmt, es war Lord Byron.",
+              "hook": "Antonio Pigafettas sorgfältig geführtes Tagebuch",
+              "children": [],
+              "source": {
+                "title": "Patagons – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Patagons"
+              }
+            },
+            {
+              "id": "2027-01-01-2-1-1",
+              "title": "Die Rückroute des Mönchs",
+              "text": "Karl V. verlieh Elcano ein Wappen mit einer Weltkugel und dem Motto „Primus circumdedisti me“, auf Deutsch „Du hast mich als Erster umrundet“. Doch schon 1526 starb Elcano auf einer neuen Pazifikfahrt, der Loaísa-Expedition. An Bord war auch der junge Andrés de Urdaneta. Er wurde später Augustinermönch und fand 1565 die Route, nach der Spanien lange vergeblich gesucht hatte: Sie führte von den Philippinen zurück nach Mexiko, und zwar weit nach Norden in die Westwinde. Auf diesem „tornaviaje“ fuhren die Manila-Galeonen rund 250 Jahre lang über den Pazifik.",
+              "hook": "mit Juan Sebastián Elcano",
+              "children": [],
+              "source": {
+                "title": "Andrés de Urdaneta – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Andr%C3%A9s_de_Urdaneta"
+              }
+            },
+            {
+              "id": "2027-01-01-2-1-2",
+              "title": "Phileas Foggs Rettungstag",
+              "text": "Den verlorenen Tag der Magellan-Expedition machte Jules Verne 1872 umgekehrt zur Pointe eines Romans. Phileas Fogg glaubt, er habe seine Wette knapp verloren, die Welt in 80 Tagen zu umrunden. Weil er ostwärts der Sonne entgegengereist ist, hat er aber einen Tag gewonnen und erreicht den Londoner Reform Club gerade noch rechtzeitig. 1889 wollte die US-Reporterin Nellie Bly die Romanfigur übertrumpfen und besuchte unterwegs Verne in Amiens. Sie war nach 72 Tagen zurück.",
+              "hook": "einen Tag eingebüßt",
+              "children": [],
+              "source": {
+                "title": "Reise um die Erde in 80 Tagen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Reise_um_die_Erde_in_80_Tagen"
+              }
+            }
+          ],
+          "source": {
+            "title": "Magellan expedition – Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+          }
+        },
+        {
+          "id": "2027-01-01-2-2",
+          "title": "Licht aus über Hawaii",
+          "text": "Zur selben US-Testserie „Dominic“, bei der 1962 Bomben über Kiritimati explodierten, gehörte auch „Starfish Prime“. Am 9. Juli 1962 detonierte über dem Johnston-Atoll eine Wasserstoffbombe von rund 1,4 Megatonnen in etwa 400 Kilometern Höhe. Ihr elektromagnetischer Puls ließ im rund 1.400 Kilometer entfernten Hawaii Straßenlaternen ausfallen. Der künstliche Strahlungsgürtel beschädigte mehrere Satelliten, darunter Telstar 1, der einen Tag nach dem Test gestartet war.",
+          "hook": "zündeten Großbritannien und die USA hier Wasserstoffbomben",
+          "children": [
+            {
+              "id": "2027-01-01-2-2-0",
+              "title": "Ein Satellit in den Charts",
+              "text": "Telstar 1 übertrug im Juli 1962 die ersten Live-Fernsehbilder zwischen Amerika und Europa, und der britische Produzent Joe Meek machte daraus prompt einen Song. Sein Instrumental „Telstar“, gespielt von den Tornados, erreichte Ende 1962 als erste Single einer britischen Band Platz eins der US-Charts, über ein Jahr vor den Beatles. Der Satellit fiel Anfang 1963 aus, auch wegen der Strahlungsschäden. Er kreist bis heute als stummer Schrott um die Erde.",
+              "hook": "darunter Telstar 1",
+              "children": [],
+              "source": {
+                "title": "Telstar (Lied) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Telstar_(Lied)"
+              }
+            },
+            {
+              "id": "2027-01-01-2-2-1",
+              "title": "Ameisenjagd im Sperrgebiet",
+              "text": "Das Johnston-Atoll blieb nach den Atomtests militärisches Sperrgebiet und wurde zum Lager für Chemiewaffen, unter anderem aus Okinawa. Von 1990 bis 2000 verbrannte die Anlage JACADS dort die gelagerten Kampfstoffe, darunter Sarin und VX. Heute ist das Atoll ein Naturschutzgebiet, und um 2010 tauchte dort die eingeschleppte Gelbe Spinnerameise auf. Am Ende lebten auf dem einstigen Atomtestgelände also Ameisenjäger: Freiwillige, die monatelang Ameisen bekämpften, bis die Art dort als ausgerottet galt.",
+              "hook": "über dem Johnston-Atoll",
+              "children": [],
+              "source": {
+                "title": "Johnston-Atoll – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Johnston-Atoll"
+              }
+            },
+            {
+              "id": "2027-01-01-2-2-2",
+              "title": "Der Zähler, der schwieg",
+              "text": "Natürliche Strahlungsgürtel umgeben die Erde ohnehin. Entdeckt hat sie 1958 der Physiker James Van Allen mit Daten des ersten US-Satelliten Explorer 1. Kurioserweise meldete dessen Geigerzähler in großer Höhe zunächst fast nichts, weil ihn die Strahlung schlicht überlastete. Noch im selben Jahr erzeugten die USA bei den geheimen Argus-Tests eigene, künstliche Gürtel. 2012 registrierten die nach Van Allen benannten Sonden sogar einen dritten Gürtel, der nach etwa vier Wochen wieder verschwand.",
+              "hook": "Der künstliche Strahlungsgürtel",
+              "children": [],
+              "source": {
+                "title": "Van-Allen-Gürtel – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Van-Allen-G%C3%BCrtel"
+              }
+            }
+          ],
+          "source": {
+            "title": "Starfish Prime – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Starfish_Prime"
+          }
+        }
+      ],
+      "source": {
+        "title": "Kiritimati – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Kiritimati"
+      }
+    }
+  ]
+}
