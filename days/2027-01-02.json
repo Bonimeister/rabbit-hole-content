@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "generatedAt": "2026-12-31T00:35:55.311Z",
+  "topics": [
+    {
+      "id": "2027-01-02-0",
+      "category": "natur",
+      "title": "Der Quastenflosser",
+      "text": "Kurz vor Weihnachten 1938 entdeckte die Museumsleiterin Marjorie Courtenay-Latimer im südafrikanischen East London im Beifang eines Trawlers einen stahlblauen, rund 1,5 Meter langen Fisch. Er gehörte zu einer Gruppe, die man seit etwa 66 Millionen Jahren für ausgestorben hielt. Erst 1987 filmte der deutsche Forscher Hans Fricke die Tiere vor den Komoren vom Tauchboot „Geo“ aus in ihrem Lebensraum. Schuppenanalysen deuten darauf hin, dass sie rund 100 Jahre alt werden und etwa fünf Jahre trächtig sind.",
+      "children": [
+        {
+          "id": "2027-01-02-0-0",
+          "title": "Der Ton von Gubbio",
+          "text": "Die Zeitmarke von 66 Millionen Jahren lässt sich anfassen: Bei Gubbio in Umbrien steckt sie als fingerdicke Tonschicht im Kalkstein. Der Geologe Walter Alvarez ließ sie mit seinem Vater Luis, einem Physik-Nobelpreisträger, untersuchen und stieß auf rund 30-mal mehr Iridium als im Gestein ringsum. 1980 folgerte das Team daraus einen Asteroideneinschlag. Den passenden Krater, etwa 180 Kilometer groß, hatten Geophysiker bei der Ölsuche unter Yucatán bereits aufgespürt: Chicxulub.",
+          "hook": "seit etwa 66 Millionen Jahren",
+          "children": [
+            {
+              "id": "2027-01-02-0-0-0",
+              "title": "Die durchleuchtete Pyramide",
+              "text": "Luis Alvarez hatte sich schon vor dem Asteroiden an einem Rätsel der Vergangenheit versucht: Ende der 1960er-Jahre durchleuchtete er die Chephren-Pyramide in Gizeh. Als Strahlenquelle dienten ihm Myonen, Teilchen aus der kosmischen Strahlung, die Hohlräume leichter durchdringen als massiven Stein. Verborgene Kammern fand er im untersuchten Teil nicht. 2017 meldete ein Forschungsteam mit derselben Grundidee doch noch einen Treffer, nur eine Pyramide weiter: einen mindestens 30 Meter langen Hohlraum im Bau des Cheops.",
+              "hook": "seinem Vater Luis, einem Physik-Nobelpreisträger",
+              "children": [],
+              "source": {
+                "title": "This Month in Physics History – APS News (Alvarez, kosmische Strahlung und die Pyramiden)",
+                "url": "https://www.aps.org/apsnews/2019/02/alvarez-paper-cosmic-rays-pyramids"
+              }
+            },
+            {
+              "id": "2027-01-02-0-0-1",
+              "title": "77 Satelliten, minus elf",
+              "text": "Iridium, das verräterische Metall in der Tonschicht, trägt die Ordnungszahl 77 und wurde deshalb zum Namensgeber eines Satellitennetzes. Motorola plante 77 Satelliten, die die Erde umkreisen sollten wie Elektronen einen Atomkern. Später genügten 66, doch der Name blieb, und 1999, nicht einmal ein Jahr nach dem Start des Telefondienstes, war die Betreiberfirma insolvent. Element 66 wäre ohnehin ein heikler Pate gewesen: Dysprosium, nach dem griechischen Wort für „schwer zugänglich“.",
+              "hook": "30-mal mehr Iridium",
+              "children": [],
+              "source": {
+                "title": "Iridium (Kommunikationssystem) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iridium_(Kommunikationssystem)"
+              }
+            },
+            {
+              "id": "2027-01-02-0-0-2",
+              "title": "Die Bronzetafeln von Gubbio",
+              "text": "Gubbio bewahrt neben der Tonschicht noch ein zweites Archiv: sieben Bronzetafeln, im 15. Jahrhundert entdeckt und heute im Palazzo dei Consoli ausgestellt. Die Iguvinischen Tafeln sind der mit Abstand längste Text in umbrischer Sprache, einer ausgestorbenen Verwandten des Lateinischen. Sie beschreiben, wie Priester Vögel beobachten, Opfer darbringen und die Stadt rituell reinigen sollten. Selbst für Pannen ist vorgesorgt: Wird das Opfer gestört, geht es zurück zum ersten Stadttor, und alles beginnt von vorn.",
+              "hook": "Bei Gubbio in Umbrien",
+              "children": [],
+              "source": {
+                "title": "Iguvinische Tafeln – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Iguvinische_Tafeln"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kreide-Paläogen-Grenze – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kreide-Pal%C3%A4ogen-Grenze"
+          }
+        },
+        {
+          "id": "2027-01-02-0-1",
+          "title": "Der Söldner und die Inseln",
+          "text": "Die Komoren, vor deren Küste der Quastenflosser lebt, waren jahrelang das Revier des französischen Söldners Bob Denard. 1978 landete er nachts mit rund 50 Mann von einem umgebauten Trawler aus und stürzte Präsident Ali Soilih, dem er 1975 selbst an die Macht geholfen hatte. Danach prägte er über die Präsidentengarde gut ein Jahrzehnt lang die Politik des Landes und trat zum Islam über. Seinen letzten Putsch beendete 1995 das französische Militär mit der „Opération Azalée“.",
+          "hook": "vor den Komoren",
+          "children": [
+            {
+              "id": "2027-01-02-0-1-0",
+              "title": "Seeschlacht gegen Fischer",
+              "text": "Denards Trawler war tatsächlich ein getarnter Angreifer, die Trawler aus dem englischen Hull waren 1904 keine. Trotzdem hielt die russische Ostseeflotte sie in einer Oktobernacht auf der Doggerbank für japanische Torpedoboote und eröffnete das Feuer, Tausende Kilometer von Japan entfernt. Mehrere Fischer starben, und im Durcheinander trafen die Russen auch ihren eigenen Kreuzer „Aurora“. Das Schiff überstand die Nacht und gab 1917 in Petrograd jenen Blindschuss ab, der zum Symbol der Oktoberrevolution wurde.",
+              "hook": "von einem umgebauten Trawler aus",
+              "children": [],
+              "source": {
+                "title": "Doggerbank-Zwischenfall – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Doggerbank-Zwischenfall"
+              }
+            },
+            {
+              "id": "2027-01-02-0-1-1",
+              "title": "Honig als Waffe",
+              "text": "Die Militäroperation trug den Namen einer Blume, die schon Armeen außer Gefecht setzte: Azaleen sind Rhododendren, und aus dem Nektar mancher Arten entsteht giftiger Honig. Xenophon beschreibt, wie griechische Söldner um 400 v. Chr. nahe Trapezunt davon aßen und reihenweise umfielen. Laut Strabon stellten Einheimische später Truppen des Pompeius solchen Honig an den Weg und erschlugen die Berauschten. In der Türkei wird er bis heute als „deli bal“ verkauft; 2022 torkelte dort eine Jungbärin, die wohl zu viel genascht hatte.",
+              "hook": "Opération Azalée",
+              "children": [],
+              "source": {
+                "title": "Pontischer Honig – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pontischer_Honig"
+              }
+            },
+            {
+              "id": "2027-01-02-0-1-2",
+              "title": "Die freien Lanzen",
+              "text": "Ein Söldner wie Denard steckt sprachlich in jedem Freelancer: Die „free lance“ war ein Lanzenträger, der keinem Herrn fest verpflichtet war. Der Begriff stammt allerdings nicht aus dem Mittelalter, sondern ist erst aus dem 19. Jahrhundert belegt. Bekannt machte ihn Walter Scotts Ritterroman „Ivanhoe“ von 1819, in dem der Söldnerführer De Bracy dem König seine „Free Lances“ anbietet. Dasselbe Buch brachte auch den Vornamen Cedric in Umlauf, vermutlich durch einen Buchstabendreher: Der sagenhafte erste König von Wessex hieß Cerdic.",
+              "hook": "des französischen Söldners Bob Denard",
+              "children": []
+            }
+          ],
+          "source": {
+            "title": "Bob Denard – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Bob_Denard"
+          }
+        },
+        {
+          "id": "2027-01-02-0-2",
+          "title": "Die Uhr im Haiauge",
+          "text": "Gegen den Grönlandhai wirkt ein hundertjähriger Quastenflosser jung, doch sein Alter verrät keine Schuppe, sondern das Auge. Der Kern der Linse entsteht vor der Geburt und wird danach kaum erneuert, weshalb sich sein Kohlenstoff-14 messen lässt. Der Däne Julius Nielsen untersuchte so 28 Weibchen und schätzte 2016 das größte, gut fünf Meter lang, auf 392 Jahre, plus/minus 120. Als Eichmarke für junge Tiere diente der radioaktive Kohlenstoff aus den Atombombentests der 1950er- und 1960er-Jahre.",
+          "hook": "rund 100 Jahre alt werden",
+          "children": [
+            {
+              "id": "2027-01-02-0-2-0",
+              "title": "Das Tiefenlimit der Fische",
+              "text": "Das Fleisch des Grönlandhais ist frisch giftig, weil sein TMAO bei der Verdauung zu Trimethylamin wird. Das Molekül stabilisiert Eiweiße gegen den Wasserdruck. Je tiefer Fische leben, desto mehr tragen sie davon in sich, doch irgendwann würde ihr Salzgleichgewicht kippen. Das Team um den Biologen Paul Yancey sagte 2014 deshalb eine Grenze bei etwa 8.200 Metern voraus. 2022 filmte eine Kamera im Izu-Ogasawara-Graben vor Japan den bis dahin tiefsten Fisch, einen Scheibenbauch: in 8.336 Metern, nahe am errechneten Limit.",
+              "hook": "Gegen den Grönlandhai",
+              "children": [],
+              "source": {
+                "title": "Deepest ever fish filmed at depth of 8,336 metres – Natural History Museum",
+                "url": "https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"
+              }
+            },
+            {
+              "id": "2027-01-02-0-2-1",
+              "title": "Plexiglas im Pilotenauge",
+              "text": "Weil sich das Material der Augenlinse kaum erneuert, trübt sie sich auch beim Menschen im Alter: Grauer Star. Die Idee für eine Ersatzlinse verdankt der Londoner Augenarzt Harold Ridley verletzten Piloten des Zweiten Weltkriegs, deren Augen Splitter der Cockpithauben aus Acrylglas erstaunlich gut vertrugen. 1949 setzte er erstmals einem Menschen eine Kunstlinse aus diesem Material ein. Einer jener Piloten, Gordon Cleaver, 1940 abgeschossen, bekam Jahrzehnte später selbst Grauen Star und erhielt eine Kunstlinse.",
+              "hook": "wird danach kaum erneuert",
+              "children": [],
+              "source": {
+                "title": "Intraokularlinse – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Intraokularlinse"
+              }
+            },
+            {
+              "id": "2027-01-02-0-2-2",
+              "title": "Das Geburtsjahr der Herzzelle",
+              "text": "Der Kohlenstoff aus den Atombombentests gelangte über die Nahrung auch in Menschen und wurde in die DNA neu gebildeter Zellen eingebaut. Am Karolinska-Institut in Stockholm nutzte das Team um Jonas Frisén ihn als Geburtsstempel. 2009 zeigte es so, dass sich Herzmuskelzellen entgegen alter Lehrmeinung erneuern: mit 25 Jahren etwa ein Prozent pro Jahr, mit 75 nur noch knapp ein halbes. Mehr als die Hälfte dieser Zellen wird demnach nie ersetzt und schlägt vom Anfang des Lebens bis zum letzten Tag.",
+              "hook": "radioaktive Kohlenstoff aus den Atombombentests",
+              "children": [],
+              "source": {
+                "title": "Heart cells replaced throughout life – Karolinska Institutet",
+                "url": "https://news.ki.se/heart-cells-replaced-throughout-life"
+              }
+            }
+          ],
+          "source": {
+            "title": "Grönlandhai – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Gr%C3%B6nlandhai"
+          }
+        }
+      ],
+      "source": {
+        "title": "Komoren-Quastenflosser – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Komoren-Quastenflosser"
+      }
+    },
+    {
+      "id": "2027-01-02-1",
+      "category": "geschichte",
+      "title": "Der Fall von Granada",
+      "text": "Am 2. Januar 1492 übergab Muhammad XII., in Spanien Boabdil genannt, die Alhambra an Isabella von Kastilien und Ferdinand von Aragón. Damit endete das letzte muslimische Reich auf der Iberischen Halbinsel. Der Vertrag sicherte den Muslimen freie Religionsausübung zu, doch schon um 1500 kam es zu Zwangstaufen. Kolumbus erlebte den Einzug nach eigenen Worten mit, und der Legende nach blickte Boabdil an einem Pass, der heute „Seufzer des Mauren“ heißt, weinend zurück.",
+      "children": [
+        {
+          "id": "2027-01-02-1-0",
+          "title": "Eschers Kachelfieber",
+          "text": "Die Alhambra, die 1492 den Besitzer wechselte, prägte Jahrhunderte später einen niederländischen Grafiker: M. C. Escher sah sie 1922 und kehrte 1936 mit seiner Frau Jetta zurück, um tagelang Fliesenmuster abzuzeichnen. Daraus entwickelte er seine lückenlos ineinandergreifenden Vögel, Fische und Echsen. Dass es für solche Flächenmuster genau 17 Symmetrietypen gibt, bewies 1891 der russische Kristallograf Jewgraf Fjodorow. Ob alle 17 in der Alhambra vorkommen, ist bis heute strittig.",
+          "hook": "die Alhambra an Isabella von Kastilien",
+          "children": [
+            {
+              "id": "2027-01-02-1-0-0",
+              "title": "Der verbotene Kristall",
+              "text": "In keinem der 17 Symmetrietypen kommt eine fünfzählige Drehung vor, und auch in Kristallen galt sie als unmöglich. 1982 sah Dan Shechtman in einer Aluminium-Mangan-Legierung dennoch ein solches Beugungsmuster: Die Atome waren geordnet, wiederholten sich aber nie periodisch. Für diese Quasikristalle erhielt er 2011 den Chemie-Nobelpreis. Der älteste bekannte von Menschen erzeugte entstand allerdings schon 1945, unbemerkt im geschmolzenen Wüstensand des ersten Atombombentests in New Mexico.",
+              "hook": "genau 17 Symmetrietypen",
+              "children": [],
+              "source": {
+                "title": "Quasikristall – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Quasikristall"
+              }
+            },
+            {
+              "id": "2027-01-02-1-0-1",
+              "title": "Die verschwundene Arznei",
+              "text": "Fjodorow leitete auch die 230 Raumgruppen her, nach denen sich Bausteine in Kristallen anordnen können, und dasselbe Molekül beherrscht oft mehrere Packungen. Das wurde 1998 dem HIV-Mittel Ritonavir zum Verhängnis: In der Produktion tauchte plötzlich eine zweite, viel schlechter lösliche Kristallform auf. Der Hersteller Abbott musste die Kapseln vom Markt nehmen und das Präparat neu formulieren. Wo die neue Form einmal aufgetreten war, ließ sich die alte kaum noch herstellen: Winzige Kristallkeime genügten als Vorlage.",
+              "hook": "der russische Kristallograf Jewgraf Fjodorow",
+              "children": [],
+              "source": {
+                "title": "Ritonavir – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ritonavir"
+              }
+            },
+            {
+              "id": "2027-01-02-1-0-2",
+              "title": "Schere, Stein, Echse",
+              "text": "Eschers Echsen greifen auf dem Papier ineinander, bei kalifornischen Seitenfleckleguanen tun es die Paarungsstrategien. Männchen mit orangefarbener Kehle erobern große Reviere und verdrängen die blauen, die ihre Weibchen bewachen. Gelbkehlige ähneln Weibchen und schleichen sich bei den orangefarbenen ein, scheitern aber an den blauen. 1996 beschrieben Barry Sinervo und Curtis Lively dieses Schere-Stein-Papier-Spiel, in dem die häufigste Farbe alle paar Jahre wechselt. Mancherorts endete es jedoch: Die gelben verschwanden.",
+              "hook": "Vögel, Fische und Echsen",
+              "children": [],
+              "source": {
+                "title": "Gemeiner Seitenfleckleguan – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gemeiner_Seitenfleckleguan"
+              }
+            }
+          ],
+          "source": {
+            "title": "M. C. Escher – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/M._C._Escher"
+          }
+        },
+        {
+          "id": "2027-01-02-1-1",
+          "title": "Bücher im Zwischenboden",
+          "text": "Viele der zwangsgetauften Muslime, Morisken genannt, hielten heimlich an ihrem Glauben fest und schrieben dafür Spanisch in arabischen Buchstaben, das sogenannte Aljamiado. 1884 kam beim Abriss eines Hauses im aragonesischen Almonacid de la Sierra ein ganzes Versteck solcher Handschriften unter einem doppelten Boden zum Vorschein. Rückendeckung gab die „Fatwa von Oran“ von 1504, wohl in Fès verfasst, die Verstellung in der Not erlaubte. Ab 1609 ließ Philipp III. rund 300.000 Morisken vertreiben.",
+          "hook": "schon um 1500 kam es zu Zwangstaufen",
+          "children": [
+            {
+              "id": "2027-01-02-1-1-0",
+              "title": "Afrikaans auf Arabisch",
+              "text": "Was die Morisken mit dem Spanischen taten, wiederholte sich im 19. Jahrhundert in Kapstadt: Muslime, oft Nachfahren von Versklavten aus Südostasien, schrieben dort Afrikaans in arabischer Schrift. Der osmanische Sultan schickte ihnen in den 1860er-Jahren den kurdischen Gelehrten Abu Bakr Effendi, der ihre Sprache lernte und darin ein religiöses Lehrbuch verfasste. Gedruckt wurde es 1877 in Istanbul. So zählt zu den frühesten Büchern auf Afrikaans, der späteren Sprache der Apartheid, ein islamisches Werk.",
+              "hook": "Spanisch in arabischen Buchstaben",
+              "children": [],
+              "source": {
+                "title": "Abu Bakr Effendi – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Abu_Bakr_Effendi"
+              }
+            },
+            {
+              "id": "2027-01-02-1-1-1",
+              "title": "Die eingemauerte Bibliothek",
+              "text": "Nicht nur Morisken versteckten Bücher im Haus: 1992 stießen Bauarbeiter im Ort Barcarrota in der Extremadura hinter einer Wand auf zehn Drucke und eine Handschrift aus dem 16. Jahrhundert. Darunter waren ein Werk über Handlesekunst, ein Exorzismus-Handbuch und ein derb erotischer Dialog aus Italien. Wem die Sammlung gehörte, ist umstritten. Der größte Schatz war eine völlig unbekannte Ausgabe des Schelmenromans „Lazarillo de Tormes“ von 1554, dessen Verfasser sich so gut verbarg, dass man ihn bis heute nicht sicher kennt.",
+              "hook": "unter einem doppelten Boden",
+              "children": [],
+              "source": {
+                "title": "Biblioteca de Barcarrota – Wikipedia",
+                "url": "https://es.wikipedia.org/wiki/Biblioteca_de_Barcarrota"
+              }
+            },
+            {
+              "id": "2027-01-02-1-1-2",
+              "title": "Die Piratenrepublik von Salé",
+              "text": "Einige der Vertriebenen fanden an der marokkanischen Atlantikküste ein neues Gewerbe: Im heutigen Rabat, damals Neu-Salé, stiegen Morisken in die Korsarenfahrt ein und gründeten um 1627 eine eigene Republik. Zu ihren Kapitänen gehörte der Niederländer Jan Janszoon, der als Murad Reis zum Islam übergetreten war. 1627 überfielen Schiffe aus Salé sogar das isländische Grindavík. Ihr berühmtester Gefangener aber ist erfunden: Bevor Robinson Crusoe auf seiner Insel strandet, lässt Defoe ihn als Sklaven in Salé schuften.",
+              "hook": "rund 300.000 Morisken vertreiben",
+              "children": [],
+              "source": {
+                "title": "Republic of Salé – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Republic_of_Sal%C3%A9"
+              }
+            }
+          ],
+          "source": {
+            "title": "Morisken – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Morisken"
+          }
+        },
+        {
+          "id": "2027-01-02-1-2",
+          "title": "Der Dolmetscher auf Kuba",
+          "text": "Noch im selben Jahr, in dem Kolumbus den Einzug in Granada sah, suchte er auf Kuba den Großkhan und schickte dafür seinen Dolmetscher Luis de Torres los. Der getaufte Jude beherrschte Hebräisch, Aramäisch und etwas Arabisch, was bei den Taíno wenig half. Statt einer asiatischen Residenz fanden er und Rodrigo de Jerez im November 1492 ein Dorf mit etwa 50 Häusern. Unterwegs sahen sie Menschen, die den Rauch glimmender Kräuterrollen einsogen: einer der frühesten europäischen Berichte über das Tabakrauchen.",
+          "hook": "Kolumbus erlebte den Einzug nach eigenen Worten mit",
+          "children": [
+            {
+              "id": "2027-01-02-1-2-0",
+              "title": "Post vom Großkhan",
+              "text": "Der Großkhan, den Kolumbus auf Kuba suchte, hatte Europa lange zuvor schon einmal geschrieben, und zwar wenig freundlich. 1246 überbrachte der Franziskaner Giovanni da Pian del Carpine dem Mongolenherrscher Güyük einen Brief von Papst Innozenz IV. Die Antwort auf Persisch verlangte, der Papst solle mit allen Königen persönlich erscheinen und sich unterwerfen; 1920 tauchte das Original in den vatikanischen Archiven wieder auf. Kolumbus kam ohnehin zu spät: Die Mongolen hatten die Herrschaft über China bereits 1368 verloren.",
+              "hook": "suchte er auf Kuba den Großkhan",
+              "children": [],
+              "source": {
+                "title": "Güyük Khan – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/G%C3%BCy%C3%BCk_Khan"
+              }
+            },
+            {
+              "id": "2027-01-02-1-2-1",
+              "title": "Die falsche Matte",
+              "text": "Die Sprache der Taíno, an der der Dolmetscher scheiterte, steckt heute in vielen europäischen Wörterbüchern. Kanu und Hurrikan gehen sehr wahrscheinlich auf sie zurück, ebenso „barbacoa“, ein Holzgestell, von dem sich das Barbecue ableitet. Auch die „hamaca“, das geknüpfte Schlafnetz der Karibik, reiste über das Spanische nach Europa. Niederländer formten das fremde Wort zu „hangmat“ um, weil es so einen Sinn ergab. Die deutsche Hängematte verdankt ihren Namen also ursprünglich weder dem Hängen noch der Matte.",
+              "hook": "was bei den Taíno wenig half",
+              "children": [],
+              "source": {
+                "title": "Hängematte – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/H%C3%A4ngematte"
+              }
+            },
+            {
+              "id": "2027-01-02-1-2-2",
+              "title": "Rauch für Ertrunkene",
+              "text": "Der Rauch, den die Menschen auf Kuba einsogen, galt in Europa bald als Arznei und wurde im 18. Jahrhundert sogar Ertrunkenen verabreicht, und zwar rektal. Tabakrauch sollte den Körper wärmen und die Lebensgeister wecken. In London warb ab 1774 die spätere Royal Humane Society für die Rettung scheinbar Ertrunkener, und an der Themse lagen Blasebälge für solche Rauchklistiere bereit. Um 1811 zeigte der Physiologe Benjamin Brodie in Tierversuchen, was Tabak tatsächlich bewirken kann: Er bringt das Herz zum Stillstand.",
+              "hook": "den Rauch glimmender Kräuterrollen einsogen",
+              "children": [],
+              "source": {
+                "title": "Tobacco smoke enema – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Tobacco_smoke_enema"
+              }
+            }
+          ],
+          "source": {
+            "title": "Luis de Torres – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Luis_de_Torres"
+          }
+        }
+      ],
+      "source": {
+        "title": "Eroberung des Königreiches Granada – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Eroberung_des_K%C3%B6nigreiches_Granada"
+      }
+    },
+    {
+      "id": "2027-01-02-2",
+      "category": "technik",
+      "title": "Luna 1",
+      "text": "Die sowjetische Sonde startete am 2. Januar 1959 und sollte auf dem Mond aufschlagen. Weil die Oberstufe der Rakete zu spät abgeschaltet wurde, flog sie in rund 6.000 Kilometern Abstand vorbei und wurde zum ersten menschengemachten Objekt auf einer Bahn um die Sonne. Unterwegs setzte sie eine orange leuchtende Wolke aus Natriumgas frei, damit Astronomen ihren Weg verfolgen konnten. Ihre Messgeräte lieferten zudem frühe direkte Hinweise auf den Sonnenwind. Bis heute kreist sie stumm zwischen Erde und Mars.",
+      "children": [
+        {
+          "id": "2027-01-02-2-0",
+          "title": "Mary Poppins im Natriumlicht",
+          "text": "Dasselbe gelborange Leuchten von Natrium, das die Sonde am Himmel sichtbar machte, half Disney 1964 bei „Mary Poppins“. Die Schauspieler standen vor einer Leinwand, die Natriumdampflampen in Licht von rund 589 Nanometern tauchten. Ein Spezialprisma in der Kamera lenkte genau diese Wellenlänge auf einen zweiten Filmstreifen, so entstand eine saubere Maske selbst für Schleier und feines Haar. Petro Vlahos, Ub Iwerks und Wadsworth Pohl erhielten dafür 1965 einen Oscar.",
+          "hook": "orange leuchtende Wolke aus Natriumgas",
+          "children": [
+            {
+              "id": "2027-01-02-2-0-0",
+              "title": "Das Element aus der Sonne",
+              "text": "Ganz in der Nähe dieser 589 Nanometer, bei etwa 587,5, liegt eine zweite gelbe Linie, die Astronomen 1868 im Licht der Sonne bemerkten. Zu Natrium passte sie nicht, und der Brite Norman Lockyer schrieb sie einem unbekannten Element zu, benannt nach dem Sonnengott Helios. Viele Fachkollegen blieben jahrzehntelang skeptisch. Erst 1895 fand William Ramsay in London dieselbe Linie in Gas aus einem Uranmineral: Helium war auf der Sonne entdeckt worden, lange bevor man es auf der Erde in Händen hielt.",
+              "hook": "Licht von rund 589 Nanometern",
+              "children": [],
+              "source": {
+                "title": "Helium – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Helium"
+              }
+            },
+            {
+              "id": "2027-01-02-2-0-1",
+              "title": "Ein Haar misst das Wetter",
+              "text": "Feines Haar ist nicht nur für Filmtricks heikel, es reagiert auch auf Luftfeuchtigkeit: Vom trockenen zum feuchten Zustand wird es um gut zwei Prozent länger. Der Genfer Naturforscher Horace-Bénédict de Saussure baute daraus um 1783 ein Messgerät, bei dem ein entfettetes Menschenhaar einen Zeiger bewegt. Solche Haarhygrometer dienten noch im 20. Jahrhundert in Wetterstationen. Auch sein Urenkel Ferdinand machte Unscheinbares messbar bedeutsam: Er wurde zu einem Begründer der modernen Sprachwissenschaft.",
+              "hook": "selbst für Schleier und feines Haar",
+              "children": [],
+              "source": {
+                "title": "Haarhygrometer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Haarhygrometer"
+              }
+            },
+            {
+              "id": "2027-01-02-2-0-2",
+              "title": "Der Mann hinter der Maus",
+              "text": "Der hier genannte Ub Iwerks hatte Jahrzehnte vor diesem Oscar eine weit berühmtere Figur mitgeschaffen: Micky Maus. Den ersten Micky-Film „Plane Crazy“ zeichnete er 1928 fast allein, angeblich mit bis zu 700 Bildern am Tag. 1930 trennte er sich von Walt Disney, gründete ein eigenes Studio und erfand Flip the Frog, der nie an die Maus heranreichte. 1940 kehrte er zurück und wurde Tricktechniker. So half der Vater der Micky Maus 1962 auch Alfred Hitchcock, Schwärme angreifender Tiere auf die Leinwand zu bringen: in „Die Vögel“, der 1963 ins Kino kam.",
+              "hook": "Ub Iwerks und Wadsworth Pohl",
+              "children": [],
+              "source": {
+                "title": "Ub Iwerks: Master of Animation and Technology – The Walt Disney Family Museum",
+                "url": "https://www.waltdisney.org/blog/ub-iwerks-master-animation-and-technology"
+              }
+            }
+          ],
+          "source": {
+            "title": "Natriumdampf-Verfahren – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Natriumdampf-Verfahren"
+          }
+        },
+        {
+          "id": "2027-01-02-2-1",
+          "title": "Der abgelehnte Sonnenwind",
+          "text": "Den Sonnenwind, den die Sonde zu spüren bekam, hatte der Physiker Eugene Parker erst 1958 theoretisch vorhergesagt. Zwei Gutachter lehnten seinen Aufsatz ab, doch Subrahmanyan Chandrasekhar, Herausgeber des „Astrophysical Journal“, druckte ihn trotzdem. Eine wichtige Spur waren Kometenschweife: Ludwig Biermann hatte aus ihrer Richtung auf einen Teilchenstrom der Sonne geschlossen. 2018 sah Parker mit 91 Jahren zu, wie die nach ihm benannte Parker Solar Probe startete.",
+          "hook": "frühe direkte Hinweise auf den Sonnenwind",
+          "children": [
+            {
+              "id": "2027-01-02-2-1-0",
+              "title": "Einsteins gekränkter Stolz",
+              "text": "Nicht nur Parker hatte Ärger mit Gutachtern: 1936 bekam Albert Einstein vom „Physical Review“ einen kritischen Bericht zu einem Aufsatz, der die Existenz von Gravitationswellen bestritt. Empört zog er das Manuskript zurück. Der anonyme Gutachter, der Kosmologe Howard P. Robertson, hatte jedoch recht, und Einstein korrigierte die Arbeit, bevor sie anderswo erschien. 2016 wurde der erste direkte Nachweis der Wellen veröffentlicht: in den „Physical Review Letters“, dem Schwesterblatt der verschmähten Zeitschrift.",
+              "hook": "Zwei Gutachter lehnten seinen Aufsatz ab",
+              "children": [],
+              "source": {
+                "title": "Einstein versus the Physical Review – Physics Today",
+                "url": "https://physicstoday.aip.org/features/einstein-versus-the-physical-review"
+              }
+            },
+            {
+              "id": "2027-01-02-2-1-1",
+              "title": "Sternentod auf hoher See",
+              "text": "Chandrasekhar wusste selbst, wie sich Ablehnung anfühlt: 1930 berechnete er mit 19 Jahren auf der Schiffsreise von Indien nach England, dass Weiße Zwerge nur bis zu einer Höchstmasse stabil sind. Heute liegt sie bei rund 1,4 Sonnenmassen. Der berühmte Astronom Arthur Eddington verspottete die Idee 1935 öffentlich, weil schwerere Sterne dann immer weiter in sich zusammenstürzen müssten. 1983 erhielt Chandrasekhar den Nobelpreis, und seit 1999 untersucht ein nach ihm benanntes Weltraumteleskop genau solche Abgründe: Schwarze Löcher.",
+              "hook": "Subrahmanyan Chandrasekhar, Herausgeber",
+              "children": [],
+              "source": {
+                "title": "Chandrasekhar-Grenze – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Chandrasekhar-Grenze"
+              }
+            },
+            {
+              "id": "2027-01-02-2-1-2",
+              "title": "Pillen gegen den Kometen",
+              "text": "Lange bevor Kometenschweife den Sonnenwind verrieten, lösten sie Angst aus: 1910 wiesen Astronomen im Schweif des Halleyschen Kometen das giftige Gas Dicyan nach, und die Erde sollte ihn im Mai durchqueren. Geschäftemacher verkauften „Kometenpillen“, manche Menschen dichteten ihre Fenster ab. Der Schweif war viel zu dünn, um zu schaden. Ein Berühmter ging dennoch mit dem Kometen: Mark Twain, geboren im Halley-Jahr 1835, hatte vorhergesagt, mit ihm zu sterben, und starb am 21. April 1910, einen Tag nach dessen sonnennächstem Punkt.",
+              "hook": "Eine wichtige Spur waren Kometenschweife",
+              "children": [],
+              "source": {
+                "title": "Halleyscher Komet – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Halleyscher_Komet"
+              }
+            }
+          ],
+          "source": {
+            "title": "Eugene N. Parker – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Eugene_N._Parker"
+          }
+        },
+        {
+          "id": "2027-01-02-2-2",
+          "title": "Der falsche Asteroid",
+          "text": "Auch andere Raumfahrtrelikte ziehen um die Sonne, und manchmal kehrt eines unerkannt zurück. Im September 2020 entdeckte das Teleskop Pan-STARRS auf Hawaii den vermeintlichen Asteroiden 2020 SO, doch seine Bahn ähnelte der der Erde verdächtig stark. Der NASA-Experte Paul Chodas rechnete zurück und stieß auf die Centaur-Oberstufe der Mondsonde Surveyor 2 von 1966. Den Beleg lieferte das Lichtspektrum: Es passte zum Edelstahl einer anderen Centaur-Stufe, die seit 1971 die Erde umkreist.",
+          "hook": "Objekt auf einer Bahn um die Sonne",
+          "children": [
+            {
+              "id": "2027-01-02-2-2-0",
+              "title": "Die Pflanze, die einmal blüht",
+              "text": "Pan-STARRS steht auf dem Vulkan Haleakalā auf Maui, und nur dort wächst eine silbrig behaarte Rosette: das Haleakalā-Silberschwert. Es kann Jahrzehnte alt werden, treibt dann ein einziges Mal einen oft mannshohen Blütenstand mit Hunderten Köpfchen und stirbt. Um 1930 war es fast ausgerottet, auch weil Ausflügler die Pflanzen als Andenken ausrissen. Genanalysen führen seine Ahnen zu unscheinbaren Korbblütlern in Kalifornien. Sie erreichten Hawaii vor rund fünf Millionen Jahren, als es Maui noch gar nicht gab.",
+              "hook": "Teleskop Pan-STARRS auf Hawaii",
+              "children": [],
+              "source": {
+                "title": "Silberschwert – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Silberschwert"
+              }
+            },
+            {
+              "id": "2027-01-02-2-2-1",
+              "title": "Essens Glanz in Manhattan",
+              "text": "Der Edelstahl, der die Raketenstufe verriet, gehört zu einer Werkstofffamilie, die 1912 bei Krupp in Essen zum Patent angemeldet wurde. Benno Strauß und Eduard Maurer hatten dort Stähle mit Chrom und Nickel untersucht, die selbst Säuren trotzten. Vermarktet wurden sie als „Nirosta“, kurz für „nichtrostender Stahl“. Um 1930 verkleidete der Architekt William Van Alen damit die Spitze eines New Yorker Wolkenkratzers. So trägt das Chrysler Building, Ikone des amerikanischen Art déco, eine Krone nach Essener Rezept.",
+              "hook": "Edelstahl einer anderen Centaur-Stufe",
+              "children": [],
+              "source": {
+                "title": "Nichtrostender Stahl – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nichtrostender_Stahl"
+              }
+            },
+            {
+              "id": "2027-01-02-2-2-2",
+              "title": "Der Junge aus den Trümmern",
+              "text": "Dass Licht verrät, woraus etwas besteht, geht auch auf einen Lehrling zurück, der 1801 in München unter einem eingestürzten Haus verschüttet wurde. Kurfürst Max Joseph kam zur Unglücksstelle und beschenkte den geretteten Joseph Fraunhofer, der sich davon Bücher und Werkzeug leistete. Um 1814 zählte dieser im Sonnenspektrum über 500 dunkle Linien. Erst Jahrzehnte später erkannten Kirchhoff und Bunsen darin die Fingerabdrücke chemischer Elemente. Fraunhofer selbst nutzte sie als Messmarken, um bessere Linsen zu bauen.",
+              "hook": "Den Beleg lieferte das Lichtspektrum",
+              "children": [],
+              "source": {
+                "title": "Joseph von Fraunhofer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Joseph_von_Fraunhofer"
+              }
+            }
+          ]
+        }
+      ],
+      "source": {
+        "title": "Luna 1 – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Luna_1"
+      }
+    }
+  ]
+}
