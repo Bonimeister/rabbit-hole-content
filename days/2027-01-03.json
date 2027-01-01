@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-01T00:34:54.691Z",
+  "topics": [
+    {
+      "id": "2027-01-03-0",
+      "category": "natur",
+      "title": "Die Welwitschia",
+      "text": "In der Namib wächst eine Pflanze, die nach den Keimblättern ihr Leben lang nur zwei Laubblätter bildet. Diese wachsen an der Basis ständig nach, während Wind und Sand die Enden zu einem wirren Haufen zerfransen. Der Kärntner Botaniker Friedrich Welwitsch stieß 1859 im Süden Angolas auf sie, große Exemplare werden auf weit über 1.000 Jahre geschätzt. Verwandt ist sie nicht mit Kakteen, sondern eher mit Nadelbäumen, und sie ziert das Wappen Namibias.",
+      "children": [
+        {
+          "id": "2027-01-03-0-0",
+          "title": "Diamanten im Wüstensand",
+          "text": "In derselben Wüste hob der Bahnarbeiter Zacharias Lewala 1908 nahe Lüderitz einen glitzernden Stein auf und gab ihn seinem Vorgesetzten August Stauch: Es war ein Diamant. Die deutsche Kolonialmacht erklärte einen riesigen Landstrich zum Sperrgebiet, und in Kolmannskuppe entstanden Kegelbahn, Eisfabrik und Krankenhaus. Stauch wurde reich und starb 1947 dennoch verarmt, Lewala ging wohl leer aus. Die letzten Bewohner zogen vermutlich in den 1950er-Jahren fort, seither wandern Dünen durch die Zimmer.",
+          "hook": "In der Namib",
+          "children": [
+            {
+              "id": "2027-01-03-0-0-0",
+              "title": "Das Goldschiff im Sperrgebiet",
+              "text": "Im Diamanten-Sperrgebiet, das für Fremde tabu war, lag fast 500 Jahre lang unbemerkt ein Wrack an der Küste, bis Minenarbeiter 2008 bei Oranjemund darauf stießen. Vermutlich ist es die portugiesische „Bom Jesus“, die 1533 auf dem Weg nach Indien verschwand. An Bord lagen mehr als 2.000 Münzen, die meisten aus Gold, über 100 Elefantenstoßzähne und tonnenweise Kupferbarren. Viele Barren tragen einen eingeprägten Dreizack: das Zeichen der Fugger, der Kaufmannsfamilie aus Augsburg.",
+              "hook": "einen riesigen Landstrich zum Sperrgebiet",
+              "children": [],
+              "source": {
+                "title": "Bom Jesus (Schiff) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bom_Jesus_(Schiff)"
+              }
+            },
+            {
+              "id": "2027-01-03-0-0-1",
+              "title": "Eis gegen das Fieber",
+              "text": "Dass Eisfabrik und Krankenhaus zusammengehören, fand schon der Arzt John Gorrie, der in den 1840er-Jahren in Apalachicola, Florida, die Zimmer seiner Fieberkranken kühlte. Natureis kam per Schiff aus dem Norden und war oft knapp, also baute er eine Maschine, die selbst Eis erzeugte, und erhielt 1851 ein Patent darauf. Geldgeber fand er kaum, 1855 starb er verarmt. Seine Theorie war obendrein falsch: Nicht schlechte Luft, sondern Mücken übertrugen das Fieber. Geblieben ist ein Grundprinzip der Klimaanlage.",
+              "hook": "Kegelbahn, Eisfabrik und Krankenhaus",
+              "children": [],
+              "source": {
+                "title": "John Gorrie (Mediziner) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/John_Gorrie_(Mediziner)"
+              }
+            },
+            {
+              "id": "2027-01-03-0-0-2",
+              "title": "Der Mann, der Sand verstand",
+              "text": "Warum Dünen überhaupt wandern, wollte der britische Offizier Ralph Bagnold genau wissen, der ab den 1920er-Jahren mit Ford-Autos durch die Libysche Wüste fuhr. Zurück in England baute er einen Windkanal und beobachtete, wie Sandkörner in flachen Sprüngen vorankommen und beim Aufprall neue losschlagen. Sein Buch dazu erschien 1941 und wurde zum Klassiker. 2015 erreichte der Rover Curiosity ein dunkles Feld wandernder Dünen, das seinen Namen trägt: die Bagnold-Dünen auf dem Mars.",
+              "hook": "wandern Dünen durch die Zimmer",
+              "children": [],
+              "source": {
+                "title": "Ralph Alger Bagnold – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ralph_Alger_Bagnold"
+              }
+            }
+          ],
+          "source": {
+            "title": "Kolmannskuppe – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Kolmannskuppe"
+          }
+        },
+        {
+          "id": "2027-01-03-0-1",
+          "title": "Der König klagt um Pflanzen",
+          "text": "Als Friedrich Welwitsch 1872 in London starb, löste sein Testament einen Rechtsstreit zwischen Portugal und seinen Nachlassverwaltern aus. Er hatte seine angolanische Sammlung dem British Museum zugedacht, doch bezahlt hatte die Expedition die Regierung in Lissabon. Also klagte König Luís I. vor einem englischen Gericht, unter anderem gegen den Botaniker William Carruthers. 1875 einigte man sich: Der beste Satz getrockneter Pflanzen ging nach Lissabon, der zweitbeste blieb in London.",
+          "hook": "Der Kärntner Botaniker Friedrich Welwitsch",
+          "children": [
+            {
+              "id": "2027-01-03-0-1-0",
+              "title": "Shakespeare vom König",
+              "text": "König Luís I., der hier als Kläger auftrat, war nebenbei Übersetzer: 1877 erschien in Lissabon sein portugiesischer „Hamlet“, später folgten unter anderem „Der Kaufmann von Venedig“ und „Richard III.“ In seine Regierungszeit fiel 1867 auch die Abschaffung der Todesstrafe für zivile Verbrechen, zu der Victor Hugo Portugal gratulierte. So übertrug ausgerechnet der Monarch, der in London um Pflanzen prozessiert hatte, Shakespeares berühmtestes Gerichtsdrama: das um einen Gläubiger, der ein Pfund Fleisch einklagt.",
+              "hook": "klagte König Luís I.",
+              "children": [],
+              "source": {
+                "title": "Ludwig I. (Portugal) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ludwig_I._(Portugal)"
+              }
+            },
+            {
+              "id": "2027-01-03-0-1-1",
+              "title": "Das Museum aus dem Lostopf",
+              "text": "Schon das British Museum selbst entstand aus einem Testament: Der Arzt Hans Sloane bot seine rund 71.000 Objekte dem Staat an, sofern seine Erbinnen 20.000 Pfund bekämen. Weil das Geld fehlte, beschloss das Parlament 1753 eine Lotterie. Der Beamte Peter Leheup umging dabei die Regeln, und Spekulanten verkauften Lose mit Aufschlag weiter. Er wurde zu 1.000 Pfund Strafe verurteilt, soll aber ein Vielfaches davon verdient haben. Das Museum öffnete 1759 trotzdem, bei freiem Eintritt und finanziert vom Glücksspiel.",
+              "hook": "dem British Museum zugedacht",
+              "children": [],
+              "source": {
+                "title": "British Museum – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/British_Museum"
+              }
+            },
+            {
+              "id": "2027-01-03-0-1-2",
+              "title": "Der Baum, der keiner war",
+              "text": "William Carruthers stritt 1872 noch über ein ganz anderes Gewächs: Prototaxites, ein Fossil mit meterlangen, stammartigen Säulen. Der Kanadier John William Dawson hielt es für einen Verwandten der Nadelbäume, Carruthers für eine riesige Alge. Vor rund 400 Millionen Jahren ragte es bis zu acht Meter auf, während die meisten Landpflanzen winzig blieben. Später galt es vielen als Riesenpilz, doch Analysen schottischer Funde wecken daran Zweifel. Womöglich gehörte der erste Gigant an Land zu einem Zweig des Lebens, der spurlos erloschen ist.",
+              "hook": "den Botaniker William Carruthers",
+              "children": [],
+              "source": {
+                "title": "Prototaxites – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Prototaxites"
+              }
+            }
+          ],
+          "source": {
+            "title": "Welwitsch, Friedrich Martin Josef – Dictionary of National Biography (Wikisource, englisch)",
+            "url": "https://en.wikisource.org/wiki/Welwitsch,_Friedrich_Martin_Josef_(DNB00)"
+          }
+        },
+        {
+          "id": "2027-01-03-0-2",
+          "title": "Oryx: Rettung aus dem Zoo",
+          "text": "Über der Welwitschia stehen auf Namibias Wappen zwei Oryxantilopen, deren arabische Verwandte nur dank Zoos und Privatgehegen überlebte. 1962 fing man für die „Operation Oryx“ einige der letzten wilden Tiere ein und baute mit ihnen im Zoo von Phoenix, Arizona, eine Zuchtherde auf. Zehn Jahre später galt die Art in freier Wildbahn als ausgerottet, 1982 kehrte sie in den Oman zurück. Dessen Schutzgebiet verlor 2007 als erste Stätte überhaupt den Welterbetitel, nachdem es um 90 Prozent verkleinert worden war.",
+          "hook": "sie ziert das Wappen Namibias",
+          "children": [
+            {
+              "id": "2027-01-03-0-2-0",
+              "title": "Der Einhorn-Thron",
+              "text": "Von der Seite betrachtet verschmelzen die Hörner einer Oryxantilope zu einem einzigen, und schon Aristoteles zählte sie zu den einhörnigen Tieren. Die angeblichen Einhornhörner in Europas Schatzkammern stammten dagegen meist aus dem Nordmeer: Es waren die gedrehten Stoßzähne des Narwals. Der dänische Gelehrte Ole Worm legte das 1638 öffentlich dar. Trotzdem ließ sich Dänemarks Königshaus wenige Jahrzehnte später einen Thron aus „Einhorn“ bauen, der bis heute in Schloss Rosenborg steht und aus Narwalzahn ist.",
+              "hook": "auf Namibias Wappen zwei Oryxantilopen",
+              "children": [],
+              "source": {
+                "title": "Ainkhürn – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Ainkh%C3%BCrn"
+              }
+            },
+            {
+              "id": "2027-01-03-0-2-1",
+              "title": "Stadt aus der Asche",
+              "text": "Phoenix trägt den Namen des Feuervogels, weil die Stadt buchstäblich auf den Resten einer älteren Kultur entstand. Die Hohokam durchzogen das Wüstental des Salt River mit Hunderten Kilometern Bewässerungskanälen, gegraben ohne Metallwerkzeug und ohne Zugtiere. Um 1450 waren ihre großen Siedlungen verlassen, über die Gründe wird bis heute gestritten. Als Siedler um Jack Swilling ab 1867 wieder Wasser ins Tal leiteten, nutzten sie auch die alten Gräben, und noch heute folgen manche Kanäle der Millionenstadt den Linien der Hohokam.",
+              "hook": "Zoo von Phoenix, Arizona",
+              "children": [],
+              "source": {
+                "title": "Hohokam-Kultur – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Hohokam-Kultur"
+              }
+            },
+            {
+              "id": "2027-01-03-0-2-2",
+              "title": "Die Brücke und die Fledermaus",
+              "text": "Die zweite Stätte, die nach dem Schutzgebiet im Oman ihren Welterbetitel verlor, lag mitten in Deutschland: das Dresdner Elbtal. 2009 strich die UNESCO es von der Liste, weil die Stadt dort die vierspurige Waldschlößchenbrücke baute, für die 2005 eine Mehrheit in einem Bürgerentscheid gestimmt hatte. Die Sorge um den Titel verzögerte den Bau nur, und 2007 stoppte ihn für einige Monate auch die Kleine Hufeisennase, eine nur wenige Gramm schwere Fledermaus. Seit der Eröffnung 2013 gilt ihretwegen in den Nächten von April bis Oktober auf der Brücke Tempo 30.",
+              "hook": "als erste Stätte überhaupt den Welterbetitel",
+              "children": [],
+              "source": {
+                "title": "Waldschlößchenbrücke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Waldschl%C3%B6%C3%9Fchenbr%C3%BCcke"
+              }
+            }
+          ],
+          "source": {
+            "title": "Arabische Oryx – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Arabische_Oryx"
+          }
+        }
+      ],
+      "source": {
+        "title": "Welwitschie – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Welwitschie"
+      }
+    },
+    {
+      "id": "2027-01-03-1",
+      "category": "wissenschaft",
+      "title": "Die Quadrantiden",
+      "text": "Jedes Jahr um den 3. Januar erreicht ein Sternschnuppenstrom seinen Höhepunkt, der nach einem abgeschafften Sternbild heißt. Den „Mauerquadranten“, ein Messinstrument am Himmel, führte der Franzose Jérôme Lalande 1795 ein, in der heutigen Liste der 88 Sternbilder fehlt er. Das Maximum dauert nur wenige Stunden, dann sind unter idealen Bedingungen rund 100 Meteore pro Stunde möglich. Als Quelle gilt das Objekt 2003 EH1, vermutlich der Rest eines erloschenen Kometen.",
+      "children": [
+        {
+          "id": "2027-01-03-1-0",
+          "title": "Der übersehene Planet",
+          "text": "Im selben Jahr 1795 entging Lalandes Pariser Sternwarte eine Sensation: Sein Verwandter und Mitarbeiter Michel Lefrançois de Lalande notierte am 8. und 10. Mai einen „Stern“, dessen Position sich verschoben hatte. Er hielt das für einen Messfehler, doch es war Neptun. Erst am 23. September 1846 fand Johann Gottfried Galle den Planeten in Berlin, weniger als ein Grad neben dem Ort, den Urbain Le Verrier berechnet hatte. Schon Galileo Galilei hatte Neptun im Winter 1612/13 als vermeintlichen Fixstern gezeichnet.",
+          "hook": "führte der Franzose Jérôme Lalande 1795 ein",
+          "children": [
+            {
+              "id": "2027-01-03-1-0-0",
+              "title": "Entlassen für 0,8 Sekunden",
+              "text": "Ein vermeintlicher Messfehler kostete zur selben Zeit in Greenwich einen Mann die Stelle: Hofastronom Nevil Maskelyne entließ 1796 seinen Assistenten David Kinnebrook, weil dieser Sterndurchgänge rund 0,8 Sekunden später notierte als er selbst. Gut zwei Jahrzehnte danach stieß Friedrich Wilhelm Bessel in Königsberg auf den Fall und verglich sich mit Kollegen. Das Ergebnis: Jeder Beobachter weicht auf eigene Weise ab. Aus dieser „persönlichen Gleichung“ der Astronomen erwuchs ein Kernthema der frühen Experimentalpsychologie, die Messung der Reaktionszeit.",
+              "hook": "Er hielt das für einen Messfehler",
+              "children": [],
+              "source": {
+                "title": "Persönliche Gleichung – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pers%C3%B6nliche_Gleichung"
+              }
+            },
+            {
+              "id": "2027-01-03-1-0-1",
+              "title": "Der Planet, den es nie gab",
+              "text": "Was bei Neptun gelang, versuchte Urbain Le Verrier ein zweites Mal: Weil Merkurs Bahn sich etwas anders drehte als berechnet, vermutete er 1859 einen weiteren Planeten nahe der Sonne. Der Landarzt Edmond Lescarbault wollte ihn sogar gesehen haben und erhielt dafür die Ehrenlegion, der Planet bekam den Namen Vulkan. Le Verrier starb am 23. September 1877, auf den Tag genau 31 Jahre nach Neptuns Entdeckung, ohne Vulkan aufzugeben. Erst 1915 erklärte Albert Einstein die Abweichung: Nicht ein Planet fehlte, sondern die Allgemeine Relativitätstheorie.",
+              "hook": "den Urbain Le Verrier berechnet hatte",
+              "children": [],
+              "source": {
+                "title": "Vulkan (Planet) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Vulkan_(Planet)"
+              }
+            },
+            {
+              "id": "2027-01-03-1-0-2",
+              "title": "Galileis Mittelfinger",
+              "text": "Die Hand, mit der Galileo Galilei seine Beobachtungen festhielt, ist heute nicht mehr vollständig: Als man seinen Leichnam 1737 in Florenz in ein Prunkgrab in Santa Croce umbettete, trennten Verehrer drei Finger ab und nahmen auch einen Zahn und einen Wirbel mit. Zwei der Finger und der Zahn verschwanden im 20. Jahrhundert und tauchten erst 2009 nach einer Auktion wieder auf. Im Museo Galileo steht der Mittelfinger aufrecht unter Glas. So wurde ausgerechnet der von der Inquisition Verurteilte verehrt wie ein Heiliger: in Reliquien.",
+              "hook": "Schon Galileo Galilei",
+              "children": [],
+              "source": {
+                "title": "Middle finger of Galileo's right hand – Museo Galileo",
+                "url": "https://catalogue.museogalileo.it/object/MiddleFingerGalileosRightHand.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Neptun (Planet) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Neptun_(Planet)"
+          }
+        },
+        {
+          "id": "2027-01-03-1-1",
+          "title": "Die Wand, die Sterne maß",
+          "text": "Das Vorbild solcher Himmelsinstrumente stand auf der Erde: Mauerquadranten waren große Viertelkreise, fest an einer Wand montiert, um Sternhöhen zu messen. Einen berühmten ließ Tycho Brahe um 1582 in seinem Schloss Uraniborg auf der Öresundinsel Hven anbringen, mit rund zwei Metern Radius und seinem eigenen Porträt als Wandbild. Fernrohre gab es noch nicht. Trotzdem waren Brahes Marsdaten so genau, dass Johannes Kepler wegen acht Bogenminuten Abweichung die Kreisbahn verwarf und zur Ellipse fand.",
+          "hook": "ein Messinstrument am Himmel",
+          "children": [
+            {
+              "id": "2027-01-03-1-1-0",
+              "title": "Der ehrlichste Zoll Europas",
+              "text": "An Brahes Insel Hven glitten Schiffe vorbei, die kurz zuvor oder bald darauf bei Helsingør anhalten mussten: Dort kassierte Dänemarks Krone seit den 1420er-Jahren den Sundzoll. Später richtete er sich nach dem Wert der Ladung, den die Kapitäne selbst angaben. Gegen Schummler half ein eleganter Trick: Der König durfte die Ware zum genannten Preis kaufen. Erst 1857 fiel der Zoll, doch seine Register verzeichnen rund 1,8 Millionen Passagen. Aus der Geldquelle wurde ein Schatz für Historiker.",
+              "hook": "auf der Öresundinsel Hven",
+              "children": [],
+              "source": {
+                "title": "Sundzoll – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Sundzoll"
+              }
+            },
+            {
+              "id": "2027-01-03-1-1-1",
+              "title": "Die Nase aus Metall",
+              "text": "Wer Porträts von Tycho Brahe genau betrachtet, entdeckt auf manchen eine feine Linie quer über der Nase. Im Dezember 1566 hatte ihm sein Verwandter Manderup Parsberg in Rostock bei einem Duell ein Stück davon abgeschlagen, fortan trug er eine Prothese. Sie galt lange als Werk aus Silber und Gold. 2010 öffneten Forscher sein Grab in der Prager Teynkirche und untersuchten grünliche Spuren am Schädel. Sie fanden Kupfer und Zink: Die angebliche Edelnase war, zumindest zuletzt, aus Messing.",
+              "hook": "seinem eigenen Porträt als Wandbild",
+              "children": [],
+              "source": {
+                "title": "The astronomer’s nose: Tycho Brahe’s controversial prosthesis – ENT & Audiology News",
+                "url": "https://www.entandaudiologynews.com/features/ent-features/post/the-astronomer-s-nose-tycho-brahe-s-controversial-prosthesis"
+              }
+            },
+            {
+              "id": "2027-01-03-1-1-2",
+              "title": "Keplers Mutter vor Gericht",
+              "text": "Während Johannes Kepler die Planetenbahnen berechnete, geriet seine Mutter Katharina in Württemberg in Lebensgefahr: Ab 1615 galt sie in Leonberg als Hexe. 1620 wurde die über Siebzigjährige verhaftet, und der Sohn reiste an, um ihre Verteidigung zu organisieren. Selbst im Angesicht der Folterwerkzeuge gestand sie nichts und kam 1621 frei. Kepler gab sich eine Mitschuld: In seiner Mondreise-Erzählung „Somnium“ ruft die kräuterkundige Mutter des Helden einen Dämon herbei, und das Manuskript hatte früh kursiert.",
+              "hook": "Johannes Kepler",
+              "children": [],
+              "source": {
+                "title": "Katharina Kepler – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Katharina_Kepler"
+              }
+            }
+          ],
+          "source": {
+            "title": "Mauerquadrant – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Mauerquadrant"
+          }
+        },
+        {
+          "id": "2027-01-03-1-2",
+          "title": "Funkpost per Sternschnuppe",
+          "text": "Jedes Meteor hinterlässt eine Spur aus ionisiertem Gas, und daran lassen sich Funkwellen spiegeln. In etwa 80 bis 120 Kilometern Höhe hält sie oft nur Sekundenbruchteile, reicht aber für Datenpakete über bis zu rund 2000 Kilometer. Kanada erprobte das in den 1950er-Jahren mit dem System JANET, benannt nach dem doppelgesichtigen Gott Janus. Später schickte das US-Messnetz SNOTEL auf diesem Weg Schneedaten aus abgelegenen Bergregionen, ganz ohne Satelliten. Winzige, ständig einfallende Staubkörner genügen dafür.",
+          "hook": "rund 100 Meteore pro Stunde",
+          "children": [
+            {
+              "id": "2027-01-03-1-2-0",
+              "title": "Monde im Platztausch",
+              "text": "Nach dem Gott Janus heißt auch ein kleiner Saturnmond, und der führt tatsächlich eine Art Doppelleben. Seine Bahn liegt nur rund 50 Kilometer neben der des Mondes Epimetheus, obwohl beide Körper selbst mehr als 100 Kilometer groß sind. Etwa alle vier Jahre holt der innere den äußeren ein, doch statt zu kollidieren, tauschen sie durch ihre Schwerkraft die Bahnen. Astronomen rätselten nach 1966 jahrelang über widersprüchliche Beobachtungen, bis klar wurde: Der eine Mond waren zwei.",
+              "hook": "doppelgesichtigen Gott Janus",
+              "children": [],
+              "source": {
+                "title": "Koorbitale Monde – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Koorbitale_Monde"
+              }
+            },
+            {
+              "id": "2027-01-03-1-2-1",
+              "title": "Der Lateiner im Schnee",
+              "text": "Dass man Schneedaten aus den Bergen überhaupt systematisch sammelt, geht wesentlich auf James Edward Church zurück. Anfang des 20. Jahrhunderts stieg er im Winter auf den Mount Rose in Nevada und stach mit einem Metallrohr Schneekerne aus. Entscheidend war nicht die Tiefe, sondern das Gewicht: Es verrät, wie viel Wasser im Frühjahr ins Tal fließt, etwa in den umstrittenen Lake Tahoe. Das Prinzip wird bis heute genutzt. Churches eigentlicher Beruf: Professor für klassische Sprachen.",
+              "hook": "Schneedaten aus abgelegenen Bergregionen",
+              "children": [],
+              "source": {
+                "title": "University professor's invention from over a century ago continues to be impactful today – University of Nevada, Reno",
+                "url": "https://www.unr.edu/nevada-today/news/2021/james-church-snow-sampling"
+              }
+            },
+            {
+              "id": "2027-01-03-1-2-2",
+              "title": "Sternenstaub in der Regenrinne",
+              "text": "Manche der einfallenden Staubkörner überstehen den Sturz und landen als Mikrometeoriten auf ganz normalen Hausdächern. Lange hielten Fachleute es für aussichtslos, sie dort zwischen Ruß und Industriestaub zu finden, und suchten lieber in der Antarktis oder in der Tiefsee. Dann durchkämmte der Norweger Jon Larsen rund 300 Kilogramm Dachschmutz, unter anderem aus Oslo, und 2017 beschrieb ein Fachartikel etwa 500 kosmische Kügelchen daraus. Bekannt war Larsen bis dahin vor allem als Jazzgitarrist.",
+              "hook": "ständig einfallende Staubkörner",
+              "children": [],
+              "source": {
+                "title": "Imperial researcher and amateur science sleuth find cosmic dust in cities – Imperial College London",
+                "url": "https://www.imperial.ac.uk/news/176236/imperial-researcher-amateur-science-sleuth-find/"
+              }
+            }
+          ],
+          "source": {
+            "title": "Meteorscatter – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Meteorscatter"
+          }
+        }
+      ],
+      "source": {
+        "title": "Quadrantiden – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Quadrantiden"
+      }
+    },
+    {
+      "id": "2027-01-03-2",
+      "category": "orte",
+      "title": "Coober Pedy",
+      "text": "In dieser Opalstadt im Outback Südaustraliens lebt ein großer Teil der Einwohner unter der Erde. In den „Dugouts“, in den Fels gegrabenen Wohnungen, bleibt es angenehm kühl, während draußen im Sommer über 40 Grad herrschen können. Den ersten Opal fand hier 1915 der Jugendliche Willie Hutchison, dessen Vater eigentlich nach Gold suchte. Es gibt unterirdische Kirchen und einen Golfplatz fast ohne Gras, auf dem Spieler ein Stück Kunstrasen für den Abschlag mit sich tragen.",
+      "children": [
+        {
+          "id": "2027-01-03-2-0",
+          "title": "Die Stadt unter der Stadt",
+          "text": "Was in Coober Pedy vor Hitze schützt, schützte in Kappadokien vor Angreifern: Im Tuffstein unter Derinkuyu liegt eine ganze Stadt, wohl bis zu 85 Meter tief. Rolltüren aus Stein ließen sich von innen schließen, lange Schächte brachten Luft in die Tiefe. In solche Anlagen flohen Menschen noch 1909 nach den Massakern von Adana, wie der britische Sprachforscher Richard Dawkins aus dem Ort Axo berichtete. Nach dem Bevölkerungsaustausch von 1923 geriet Derinkuyu in Vergessenheit, bis man die Stadt 1963 wiederentdeckte.",
+          "hook": "in den Fels gegrabenen Wohnungen",
+          "children": [
+            {
+              "id": "2027-01-03-2-0-0",
+              "title": "Die totgesagte Sprache",
+              "text": "Richard Dawkins war nach Kappadokien gereist, um dort ein Griechisch zu erforschen, das sich über Jahrhunderte tief mit dem Türkischen vermischt hatte. Manche Dialekte hängten Endungen nach türkischem Muster aneinander und passten sogar ihre Vokale an. Sein Buch „Modern Greek in Asia Minor“ von 1916 wurde zum Denkmal dieser Sprache, die später als ausgestorben galt. Doch 2005 stießen die Linguisten Mark Janse und Dimitris Papazachariou in Griechenland auf Menschen, die sie noch immer fließend sprachen.",
+              "hook": "der britische Sprachforscher Richard Dawkins",
+              "children": [],
+              "source": {
+                "title": "Kappadokische Sprache – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kappadokische_Sprache"
+              }
+            },
+            {
+              "id": "2027-01-03-2-0-1",
+              "title": "Das K im Vereinswappen",
+              "text": "Die Vertreibungen und der Bevölkerungsaustausch zwischen Griechenland und der Türkei prägen bis heute die griechische Fußballliga. Flüchtlinge aus Konstantinopel, dem heutigen Istanbul, gründeten 1924 in Athen den Klub AEK, 1926 folgte in Thessaloniki PAOK. Beide tragen den byzantinischen Doppeladler im Wappen, und das K steht jeweils für die verlorene Heimatstadt. AEK spielt seit 2022 in einem neuen Stadion im einstigen Flüchtlingsviertel Nea Filadelfia, und es trägt den Namen der berühmtesten Kirche Konstantinopels: Agia Sophia.",
+              "hook": "Nach dem Bevölkerungsaustausch von 1923",
+              "children": [],
+              "source": {
+                "title": "AEK Athen – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/AEK_Athen"
+              }
+            },
+            {
+              "id": "2027-01-03-2-0-2",
+              "title": "Durchzug unter der Prärie",
+              "text": "Auch Präriehunde müssen Luft in die Tiefe bringen, und sie nutzen dafür den Wind. An den Enden ihrer Gänge bauen sie unterschiedlich geformte Erdhügel: Über den höheren strömt die Luft schneller, dort entsteht ein Sog, der den ganzen Bau durchlüftet. Forscher um Steven Vogel zeigten 1973, dass dafür schon eine schwache Brise genügt. Im Englischen heißen die Kolonien „towns“, und die größte bekannte übertraf jede Menschenstadt: Um 1900 sollen in Texas schätzungsweise 400 Millionen Tiere auf einer Fläche fast so groß wie Bayern gelebt haben.",
+              "hook": "lange Schächte brachten Luft in die Tiefe",
+              "children": [],
+              "source": {
+                "title": "Präriehunde – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Pr%C3%A4riehunde"
+              }
+            }
+          ],
+          "source": {
+            "title": "Derinkuyu (unterirdische Stadt) – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Derinkuyu_(unterirdische_Stadt)"
+          }
+        },
+        {
+          "id": "2027-01-03-2-1",
+          "title": "Eric, der Opal-Saurier",
+          "text": "Seit dem ersten Opalfund von 1915 kamen bei Coober Pedy nicht nur Schmucksteine ans Licht, sondern auch Meerestiere, deren Knochen zu Opal geworden sind. In der Kreidezeit bedeckte hier das Eromanga-Meer das heutige Outback. 1987 stieß ein Bergmann auf das opalisierte Skelett eines kleinen Pliosauriers, der nach einem Monty-Python-Lied den Namen Eric bekam. Als der Verkauf drohte, sammelten Australier Spenden, darunter viele Schulkinder, und retteten ihn für das Australian Museum in Sydney.",
+          "hook": "Den ersten Opal fand hier 1915",
+          "children": [
+            {
+              "id": "2027-01-03-2-1-0",
+              "title": "Wikinger im Posteingang",
+              "text": "Die Komikertruppe, deren Lied dem Saurier seinen Namen gab, lieferte auch das Wort für unerwünschte E-Mails. In einem Sketch von 1970 steckt in fast jedem Gericht eines Cafés das Dosenfleisch Spam, bis singende Wikinger mit dem Wort jedes Gespräch ersticken. Die wohl erste Massenwerbung per Computernetz verschickte Gary Thuerk 1978 an mehrere Hundert Arpanet-Nutzer, der Spitzname kam erst später. Der Hersteller Hormel bewies Humor: Zum Python-Musical „Spamalot“ brachte er 2005 eine Sonderedition der Dose heraus.",
+              "hook": "nach einem Monty-Python-Lied",
+              "children": [],
+              "source": {
+                "title": "Spam-Sketch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Spam-Sketch"
+              }
+            },
+            {
+              "id": "2027-01-03-2-1-1",
+              "title": "Der Kopf am falschen Ende",
+              "text": "Pliosaurier wie Eric gehören zu den Plesiosauriern, und an einem ihrer Verwandten blamierte sich ein berühmter Fossilienjäger. Edward Drinker Cope setzte um 1868 dem langhalsigen Elasmosaurus den Kopf auf die Schwanzspitze und versuchte später, die gedruckten Abbildungen zurückzukaufen. Sein Rivale Othniel Charles Marsh hielt ihm den Fehler noch Jahre danach vor; ihre Fehde ging als „Bone Wars“ in die Geschichte ein. Cope vermachte seinen Körper der Wissenschaft, und so wurde der Knochensammler selbst zum Sammlungsstück: Sein Schädel kam an die Universität in Philadelphia.",
+              "hook": "Skelett eines kleinen Pliosauriers",
+              "children": [],
+              "source": {
+                "title": "Bone Wars – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bone_Wars"
+              }
+            },
+            {
+              "id": "2027-01-03-2-1-2",
+              "title": "Uralter Regen",
+              "text": "Das Eromanga-Meer hinterließ mächtige Tonschichten, die heute wie ein Deckel auf einem der größten Grundwasserspeicher der Erde liegen: dem Großen Artesischen Becken. Es erstreckt sich unter mehr als einem Fünftel Australiens, und wo man es anbohrt, steigt das Wasser vielerorts von selbst auf. Im Outback-Ort Birdsville kommt es fast kochend heiß ans Licht und trieb jahrelang ein kleines Kraftwerk an. Manches davon ist Datierungen zufolge über eine Million Jahre alt: Es fiel als Regen, lange bevor es den Homo sapiens gab.",
+              "hook": "bedeckte hier das Eromanga-Meer",
+              "children": [],
+              "source": {
+                "title": "Großes Artesisches Becken – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fes_Artesisches_Becken"
+              }
+            }
+          ],
+          "source": {
+            "title": "Umoonasaurus demoscyllus – Australian Museum",
+            "url": "https://australian.museum/learn/australia-over-time/extinct-animals/omoonasaurus-demoscyllus/"
+          }
+        },
+        {
+          "id": "2027-01-03-2-2",
+          "title": "Als der Rasen im Dom starb",
+          "text": "Der Kunstrasen, den Golfer in Coober Pedy mit sich tragen, verdankt seinen Durchbruch einem Baufehler in Texas. Im Houston Astrodome, 1965 als überdachtes Baseballstadion eröffnet, blendete das Licht durch die Dachscheiben die Spieler so stark, dass man die Scheiben übermalte. Daraufhin ging das echte Gras ein, und die Mannschaft spielte zeitweise auf grün gefärbtem Boden. 1966 kam die Rettung vom Chemiekonzern Monsanto: Dessen Nylonteppich „ChemGrass“ wurde bald als AstroTurf weltbekannt.",
+          "hook": "ein Stück Kunstrasen für den Abschlag",
+          "children": [
+            {
+              "id": "2027-01-03-2-2-0",
+              "title": "Das unkaputtbare Haus",
+              "text": "Bevor Monsanto Stadien mit Kunstrasen auslegte, warb der Konzern in Disneyland für ein ganzes Leben aus Plastik. Dort eröffnete 1957 das „House of the Future“: vier geschwungene Flügel aus glasfaserverstärktem Kunststoff, innen ausgestattet mit einer Mikrowelle, damals eine Sensation. Millionen Besucher liefen hindurch, bis es 1967 abgerissen werden sollte. Der Legende nach prallte die Abrissbirne einfach ab, und Arbeiter mussten das Haus in rund zwei Wochen mühsam zerlegen. Sein Betonfundament blieb gleich im Park stehen.",
+              "hook": "vom Chemiekonzern Monsanto",
+              "children": [],
+              "source": {
+                "title": "Monsanto House of the Future – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Monsanto_House_of_the_Future"
+              }
+            },
+            {
+              "id": "2027-01-03-2-2-1",
+              "title": "Krawall um Strümpfe",
+              "text": "Das Nylon, aus dem der erste Kunstrasen bestand, hatte zuvor schon Tumulte ausgelöst. Ab 1940 waren Nylonstrümpfe in den USA ein Massenerfolg, doch im Krieg ging die Faser vor allem in Fallschirme und Seile. Als die Strümpfe danach zurückkehrten, kam es zu den „Nylon Riots“: In Pittsburgh sollen rund 40.000 Menschen für etwa 13.000 Paar angestanden haben. Einen besonders weiten Weg legte das Material 1969 zurück: Die Flagge, die Apollo 11 auf dem Mond aufstellte, war aus Nylon und kostete nur wenige Dollar.",
+              "hook": "Dessen Nylonteppich",
+              "children": [],
+              "source": {
+                "title": "Nylonstrumpf – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Nylonstrumpf"
+              }
+            },
+            {
+              "id": "2027-01-03-2-2-2",
+              "title": "Tapeten voller Arsen",
+              "text": "Grüne Farbe war nicht immer so harmlos wie auf einem Baseballfeld: Im 19. Jahrhundert steckte in leuchtendem Grün oft Arsen. Das Pigment „Scheeles Grün“, in den 1770er-Jahren vom Chemiker Carl Wilhelm Scheele entwickelt, und seine Nachfolger färbten Tapeten, Kleider und Kunstblumen. Auch frühe Tapeten des Designers William Morris enthielten Arsen, doch die Sorge vor Vergiftungen tat er als Hysterie ab. Sein Vermögen stammte zum Teil aus Devon Great Consols, einer Kupfermine, die zu einem der größten Arsenproduzenten der Welt wurde.",
+              "hook": "auf grün gefärbtem Boden",
+              "children": [],
+              "source": {
+                "title": "Kupfer(II)-arsenit – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kupfer(II)-arsenit"
+              }
+            }
+          ],
+          "source": {
+            "title": "NRG Astrodome – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/NRG_Astrodome"
+          }
+        }
+      ],
+      "source": {
+        "title": "Coober Pedy – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Coober_Pedy"
+      }
+    }
+  ]
+}
