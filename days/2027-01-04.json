@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "date": "2027-01-04",
+  "generatedAt": "2027-01-02T00:35:54.784Z",
+  "topics": [
+    {
+      "id": "2027-01-04-0",
+      "category": "geschichte",
+      "title": "Louis Braille",
+      "text": "Am 4. Januar 1809 kam in Coupvray bei Paris der Sohn eines Sattlers zur Welt, der sich als Dreijähriger in der Werkstatt am Auge verletzte und bald völlig erblindete. Als Jugendlicher vereinfachte Louis Braille die tastbare „Nachtschrift“ von Charles Barbier zu einem Raster aus sechs Punkten, das unter eine Fingerkuppe passt. 1829 veröffentlichte er sein System, das auch Noten abbilden kann. Seit 1952 ruht er im Pariser Panthéon, seine Hände aber blieben in Coupvray.",
+      "children": [
+        {
+          "id": "2027-01-04-0-0",
+          "title": "Das Auge und die Abwehr",
+          "text": "Dass nach der Verletzung eines Auges auch das zweite erblindet, wie bei Braille, kann an der sympathischen Ophthalmie liegen: Das Immunsystem greift dann das gesunde Auge an. Normalerweise hält sich die Abwehr dort zurück, Fachleute sprechen vom „Immunprivileg“. Davon profitierte 1905 in Olmütz der Tagelöhner Alois Glogar, dessen Augen durch Kalk verätzt waren. Der Arzt Eduard Zirm setzte ihm Hornhaut aus dem entfernten Auge eines Jungen ein, und ein Transplantat blieb dauerhaft klar.",
+          "hook": "am Auge verletzte und bald völlig erblindete",
+          "children": [
+            {
+              "id": "2027-01-04-0-0-0",
+              "title": "Mozarts dunkle Tage",
+              "text": "Olmütz spielte schon 1767 eine Rolle in einer Augengeschichte: Dorthin floh Familie Mozart vor den Pocken, die in Wien grassierten. Der elfjährige Wolfgang erkrankte trotzdem und konnte nach der Erinnerung seiner Schwester Nannerl neun Tage lang nichts sehen. Der Domdechant Graf Podstatsky nahm die Familie ungeachtet der Ansteckungsgefahr bei sich auf. Weil der Junge seine Augen danach noch wochenlang schonen musste, vertrieb ihm ein Geistlicher die Zeit, und Mozart verließ Olmütz mit Narben und einem Repertoire an Kartentricks.",
+              "hook": "1905 in Olmütz",
+              "children": []
+            },
+            {
+              "id": "2027-01-04-0-0-1",
+              "title": "Das Licht aus Kalk",
+              "text": "Kalk kann Augen nicht nur verätzen, sondern auch blenden: In einer Knallgasflamme erhitzt, strahlt gebrannter Kalk grellweiß. Der Vermessungsingenieur Thomas Drummond nutzte das 1825 in Irland, wo sein Signal von einem Berggipfel aus über rund 100 Kilometer hinweg zu sehen war. Wenig später eroberte das Kalklicht die Theater und hob einzelne Darsteller aus dem Halbdunkel hervor. Elektrische Lampen verdrängten es, doch im Englischen steht bis heute jeder Star „in the limelight“, also wörtlich im Kalklicht.",
+              "hook": "dessen Augen durch Kalk verätzt waren",
+              "children": [],
+              "source": {
+                "title": "Drummondsches Licht – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Drummondsches_Licht"
+              }
+            },
+            {
+              "id": "2027-01-04-0-0-2",
+              "title": "Das Virus in der Plazenta",
+              "text": "Zurückhalten muss sich die Abwehr auch in der Schwangerschaft, denn das Kind trägt zur Hälfte fremde Gene, ein Rätsel, das der Immunologe Peter Medawar 1953 formulierte. Eine wichtige Grenzschicht bildet die Plazenta, deren äußere Zellen zu einer nahezu lückenlosen Hülle verschmelzen. Im Jahr 2000 beschrieben Forscher ein Protein, das dabei hilft: Syncytin. Sein Gen stammt von einem Retrovirus, das vor Jahrmillionen unsere Vorfahren infizierte. Was einst Viren in Zellen schleuste, hilft heute, Mutter und Kind zu verbinden.",
+              "hook": "hält sich die Abwehr dort zurück",
+              "children": [],
+              "source": {
+                "title": "Syncytin – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Syncytin"
+              }
+            }
+          ],
+          "source": {
+            "title": "Sympathische Ophthalmie – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Sympathische_Ophthalmie"
+          }
+        },
+        {
+          "id": "2027-01-04-0-1",
+          "title": "Das Pendel im Panthéon",
+          "text": "Im Panthéon, in dem Braille heute ruht, ließ Léon Foucault 1851 eine 28 Kilogramm schwere Kugel an einem 67 Meter langen Draht schwingen. Ihre Schwingungsebene drehte sich um gut 11 Grad pro Stunde und machte so die Erdrotation in einem geschlossenen Raum sichtbar. Am Nordpol bräuchte ein solches Pendel für eine volle Runde knapp 24 Stunden, in Paris sind es rund 32, am Äquator dreht es sich gar nicht. 1852 führte Foucault denselben Nachweis mit einem Kreiselgerät, das er Gyroskop nannte.",
+          "hook": "ruht er im Pariser Panthéon",
+          "children": [
+            {
+              "id": "2027-01-04-0-1-0",
+              "title": "Die Uhr, die falsch ging",
+              "text": "Am Äquator dreht sich ein Pendel nicht nur nicht, es schwingt dort auch langsamer als in Paris. Das bemerkte der Astronom Jean Richer 1672 in Cayenne, als seine Pendeluhr täglich rund zweieinhalb Minuten verlor. Isaac Newton sah darin einen Beleg, dass die Erde am Äquator ausgebeult und die Schwerkraft dort schwächer ist. Wegen dieser Beule liegt der Punkt der Erdoberfläche, der am weitesten vom Erdmittelpunkt entfernt ist, nicht auf dem Mount Everest, sondern auf dem Chimborazo in Ecuador.",
+              "hook": "am Äquator dreht es sich gar nicht",
+              "children": [],
+              "source": {
+                "title": "Jean Richer – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jean_Richer"
+              }
+            },
+            {
+              "id": "2027-01-04-0-1-1",
+              "title": "Als das Jahr 400 Tage hatte",
+              "text": "Die knapp 24 Stunden, die das Pendel am Pol bräuchte, sind nur eine Momentaufnahme, denn die Erde dreht sich immer langsamer. Der Paläontologe John Wells zählte 1963 feine Wachstumslinien an Korallen aus dem Devon und kam auf rund 400 pro Jahr: Vor knapp 400 Millionen Jahren dauerte ein Tag demnach nur etwa 22 Stunden. Gebremst wird die Erde vor allem durch die Gezeiten, die der Mond auslöst. Er selbst gewinnt dabei Bahnenergie und entfernt sich jedes Jahr um knapp vier Zentimeter von uns.",
+              "hook": "für eine volle Runde knapp 24 Stunden",
+              "children": [],
+              "source": {
+                "title": "Als die Tage kürzer waren – wissenschaft.de | Bild der Wissenschaft",
+                "url": "https://wissenschaft.de/artikel/als-die-tage-kuerzer-waren"
+              }
+            },
+            {
+              "id": "2027-01-04-0-1-2",
+              "title": "Einsteins Kreisel",
+              "text": "Aus Foucaults Gyroskop wurde ein halbes Jahrhundert später ein Kompass, der ganz ohne Magnetismus nach Norden zeigt. Entwickelt hat ihn in Kiel der promovierte Kunsthistoriker Hermann Anschütz-Kaempfe, der mit einem U-Boot unter dem Eis zum Nordpol fahren wollte, wo Magnetkompasse versagen. Im Patentstreit mit dem Amerikaner Elmer Sperry wurde ein ehemaliger Patentprüfer als Gutachter bestellt: Albert Einstein. Später half er, den Kieler Kompass zu verbessern, und verdiente an Lizenzgebühren mit.",
+              "hook": "das er Gyroskop nannte",
+              "children": [],
+              "source": {
+                "title": "Anschütz-Kaempfe, Hermann – Deutsche Biographie",
+                "url": "https://www.deutsche-biographie.de/119261782.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Foucaultsches Pendel – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Foucaultsches_Pendel"
+          }
+        },
+        {
+          "id": "2027-01-04-0-2",
+          "title": "Herzen auf Reisen",
+          "text": "Brailles getrennt bestattete Hände erinnern an einen alten europäischen Brauch: Berühmte Tote wurden auf mehrere Orte verteilt. Von Richard Löwenherz kamen 1199 die Eingeweide nach Châlus, der Körper nach Fontevraud und das Herz nach Rouen, wo Forscher in den Überresten Spuren von Myrte, Minze und Weihrauch nachwiesen. Chopins Herz brachte seine Schwester Ludwika heimlich nach Warschau. Dort ruht es in einem Pfeiler der Heilig-Kreuz-Kirche, eingelegt in einem Glas, vermutlich in Cognac.",
+          "hook": "seine Hände aber blieben in Coupvray",
+          "children": [
+            {
+              "id": "2027-01-04-0-2-0",
+              "title": "Harz unter Bewachung",
+              "text": "Der Weihrauch am Herzen von Löwenherz ist das getrocknete Harz von Boswellia-Bäumen, die in Südarabien und am Horn von Afrika wachsen. Schon Pharaonin Hatschepsut ließ im 15. Jahrhundert v. Chr. duftende Harzbäume aus dem Land Punt holen; Reliefs in Deir el-Bahari zeigen sie samt Wurzeln in Körben. Wie kostbar die Ware in Rom war, schildert Plinius der Ältere: In den Werkstätten Alexandrias trugen die Arbeiter Masken oder engmaschige Netze über dem Kopf. Nach Hause durften sie erst, nachdem sie sich nackt ausgezogen hatten.",
+              "hook": "Spuren von Myrte, Minze und Weihrauch",
+              "children": [],
+              "source": {
+                "title": "Weihrauch – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Weihrauch"
+              }
+            },
+            {
+              "id": "2027-01-04-0-2-1",
+              "title": "Baupläne im Kloster",
+              "text": "Die Kirche mit Chopins Herz wurde 1944 schwer beschädigt, wie fast ganz Warschau, das die deutschen Besatzer planmäßig zerstörten. Beim Wiederaufbau halfen Stadtansichten des Malers Bernardo Bellotto aus dem 18. Jahrhundert, und 1980 wurde die rekonstruierte Altstadt UNESCO-Welterbe. Ebenso wichtig waren Bauaufnahmen der Technischen Hochschule, die Architekten nach dem Aufstand aus der Stadt schmuggelten. Ihr Versteck war ein Kloster in Piotrków: Warschaus Zukunft überdauerte den Krieg zwischen Gräbern.",
+              "hook": "in einem Pfeiler der Heilig-Kreuz-Kirche",
+              "children": [],
+              "source": {
+                "title": "Warschauer Altstadt – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Warschauer_Altstadt"
+              }
+            },
+            {
+              "id": "2027-01-04-0-2-2",
+              "title": "Cognac mit Texas-Wurzeln",
+              "text": "Der Weinbrand, in dem Chopins Herz vermutlich schwimmt, wäre wenige Jahrzehnte später fast verschwunden: Ab den 1870er-Jahren zerstörte die Reblaus die Weinberge der Charente. Amerikanische Reben widerstanden dem Insekt, vertrugen aber meist den Kalkboden von Cognac nicht. 1887 reiste der Forscher Pierre Viala deshalb in die USA und fand mit Hilfe des Züchters T. V. Munson in Texas geeignete Wildreben als Unterlage. Munson erhielt dafür einen französischen Orden, und seine Wahlheimat Denison ist heute Partnerstadt von Cognac.",
+              "hook": "eingelegt in einem Glas, vermutlich in Cognac",
+              "children": [],
+              "source": {
+                "title": "Thomas Volney Munson – Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Thomas_Volney_Munson"
+              }
+            }
+          ],
+          "source": {
+            "title": "Getrennte Bestattung – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Getrennte_Bestattung"
+          }
+        }
+      ],
+      "source": {
+        "title": "Louis Braille – Erfinder der Blindenschrift – Planet Wissen",
+        "url": "https://www.planet-wissen.de/gesellschaft/behinderungen/blinde/louis-braille-100.html"
+      }
+    },
+    {
+      "id": "2027-01-04-1",
+      "category": "wissenschaft",
+      "title": "Der Marsrover Spirit",
+      "text": "Am 4. Januar 2004 (Weltzeit) landete der NASA-Rover Spirit, von Airbags geschützt, hüpfend im Marskrater Gusev. Geplant waren 90 Marstage, doch er funkte bis März 2010, auch weil Windböen immer wieder Staub von seinen Solarzellen fegten. Ein blockiertes Vorderrad zog er wie einen Pflug hinter sich her und legte so 2007 fast reine Kieselsäure frei, ein Hinweis auf frühere heiße Quellen oder Dampfschlote. 2009 blieb er an einer Stelle namens „Troy“ im weichen Sand stecken.",
+      "children": [
+        {
+          "id": "2027-01-04-1-0",
+          "title": "Der vergessene Stier",
+          "text": "Der Krater Gusev trägt den Namen des Astronomen Matwei Gussew, der im 19. Jahrhundert an der Sternwarte von Vilnius arbeitete. Gegründet wurde sie 1753 mit dem Geld der Adligen Elżbieta Ogińska-Puzynina. Ihr späterer Leiter, der Jesuit Marcin Poczobutt, setzte 1777 dem polnischen König ein Denkmal am Himmel: das Sternbild „Poniatowskis Stier“. Es setzte sich nicht durch, seine Sterne gehören heute überwiegend zum Schlangenträger. In dieser Gegend steht auch Barnards Stern, nur rund sechs Lichtjahre entfernt.",
+          "hook": "im Marskrater Gusev",
+          "children": [
+            {
+              "id": "2027-01-04-1-0-0",
+              "title": "Fahrplan zu den Sternen",
+              "text": "Weil Barnards Stern so nah ist, wählte ihn die British Interplanetary Society in den 1970er-Jahren als Ziel für „Daedalus“, den Entwurf einer unbemannten Sternensonde. Ihr Fusionsantrieb sollte sie auf rund zwölf Prozent der Lichtgeschwindigkeit bringen, mit Helium-3 aus der Atmosphäre des Jupiter. Gelockt hatten auch Planeten, die der Astronom Peter van de Kamp dort zu sehen glaubte; sie gelten heute als Messfehler seines Teleskops. 2024 wurde bei Barnards Stern dann doch ein Planet gemeldet, nur ein ganz anderer.",
+              "hook": "Barnards Stern, nur rund sechs Lichtjahre entfernt",
+              "children": [],
+              "source": {
+                "title": "Projekt Daedalus – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Projekt_Daedalus"
+              }
+            },
+            {
+              "id": "2027-01-04-1-0-1",
+              "title": "Museum ohne König",
+              "text": "Derselbe polnische König, Stanisław August Poniatowski, beauftragte 1790 zwei Londoner Kunsthändler, ihm eine Nationalsammlung zusammenzukaufen. 1795 verschwand Polen von der Landkarte, der König dankte ab, und die Händler blieben auf den Gemälden sitzen. So entstand die Dulwich Picture Gallery in London, in deren Mausoleum die beiden bis heute ruhen. Weniger Ruhe fand ein kleines Rembrandt-Porträt der Sammlung: Es wurde seit 1966 viermal gestohlen und tauchte zuletzt 1986 am Bahnhof von Münster wieder auf.",
+              "hook": "setzte 1777 dem polnischen König ein Denkmal",
+              "children": [],
+              "source": {
+                "title": "Dulwich Picture Gallery – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Dulwich_Picture_Gallery"
+              }
+            },
+            {
+              "id": "2027-01-04-1-0-2",
+              "title": "Die Natter des Heilgotts",
+              "text": "Im Schlangenträger sah die Antike den Heilgott Asklepios, nach dem auch ein echtes Tier heißt: die ungiftige, bis zu zwei Meter lange Äskulapnatter. In Deutschland lebt sie nur an wenigen Orten, etwa in Schlangenbad im Taunus. Dass Römer sie dort aussetzten, gilt als Legende; eher ist sie ein Relikt wärmerer Zeiten. Im walisischen Colwyn Bay gründeten entwischte Zootiere eine eigene Kolonie. Fremde sind sie dort nur bedingt: Fossilien zeigen, dass die Art in früheren Warmzeiten schon in Britannien heimisch war.",
+              "hook": "gehören heute überwiegend zum Schlangenträger",
+              "children": [],
+              "source": {
+                "title": "Äskulapnatter – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/%C3%84skulapnatter"
+              }
+            }
+          ],
+          "source": {
+            "title": "Königlicher Stier von Poniatowski – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/K%C3%B6niglicher_Stier_von_Poniatowski"
+          }
+        },
+        {
+          "id": "2027-01-04-1-1",
+          "title": "Dynamit aus der Heide",
+          "text": "Kieselsäure entsteht nicht nur an heißen Quellen: Auch Kieselalgen bauen daraus ihre Schalen, die sich am Grund urzeitlicher Seen in der Lüneburger Heide zu Kieselgur ablagerten. Das poröse Pulver saugt Flüssigkeiten auf, und genau das nutzte Alfred Nobel in Krümmel bei Geesthacht. Er band damit das stoßempfindliche Nitroglyzerin und ließ sich die Mischung 1867 als Dynamit patentieren. Gegen Ende seines Lebens verschrieben ihm Ärzte ausgerechnet Nitroglyzerin, als Mittel gegen seine Herzbeschwerden.",
+          "hook": "fast reine Kieselsäure",
+          "children": [
+            {
+              "id": "2027-01-04-1-1-0",
+              "title": "Algenstaub für den Amazonas",
+              "text": "Schalen von Kieselalgen bedecken auch die Bodélé-Senke im Tschad, den Grund eines Sees, der vor einigen Jahrtausenden etwa so groß wie Deutschland war. Heute ist sie eine der stärksten Staubquellen der Erde, und Passatwinde tragen Saharastaub bis nach Südamerika. Eine Studie mit NASA-Satellitendaten schätzte 2015, dass so jährlich rund 22.000 Tonnen Phosphor im Amazonasbecken landen. Wie viel davon aus der Bodélé stammt, ist strittig, doch im Kern gilt: Die Wüste düngt den Regenwald.",
+              "hook": "Kieselalgen bauen daraus ihre Schalen",
+              "children": [],
+              "source": {
+                "title": "Bodélé-Senke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bod%C3%A9l%C3%A9-Senke"
+              }
+            },
+            {
+              "id": "2027-01-04-1-1-1",
+              "title": "Das Atomschiff Otto Hahn",
+              "text": "In Geesthacht, wo Nobel einst Sprengstoff herstellte, entstand ab 1956 ein Forschungszentrum für Atomantriebe auf See. Sein Vorzeigeprojekt war der Frachter „Otto Hahn“, der 1964 in Kiel vom Stapel lief, im Beisein seines Namensgebers. Ab 1968 fuhr er mit Kernkraft, doch viele Häfen verweigerten ihm die Einfahrt, und 1979 war Schluss. Das Schiff bekam Dieselmotoren und fuhr weiter; sein Reaktordruckbehälter aber kam in einen Betonschacht in Geesthacht, auf das frühere Gelände der Dynamitfabrik.",
+              "hook": "in Krümmel bei Geesthacht",
+              "children": [],
+              "source": {
+                "title": "Otto Hahn (Schiff) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Otto_Hahn_(Schiff)"
+              }
+            },
+            {
+              "id": "2027-01-04-1-1-2",
+              "title": "Ein Gas als Botenstoff",
+              "text": "Warum Nitroglyzerin dem Herzen hilft, blieb rund ein Jahrhundert lang rätselhaft, bis Ferid Murad 1977 die Spur fand: Es setzt Stickstoffmonoxid frei, das die Gefäße weitet. In den 1980ern zeigte sich, dass der Körper dieses Gas selbst als Signalstoff herstellt. Auf demselben Signalweg wirkt Sildenafil, das als Herzmittel erprobt und 1998 als Viagra zugelassen wurde. Im selben Jahr erhielt Murad mit Robert Furchgott und Louis Ignarro für die Entdeckung eine Auszeichnung, die Dynamit möglich gemacht hatte: den Nobelpreis.",
+              "hook": "Nitroglyzerin, als Mittel gegen seine Herzbeschwerden",
+              "children": [],
+              "source": {
+                "title": "Stickstoffmonoxid – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Stickstoffmonoxid"
+              }
+            }
+          ],
+          "source": {
+            "title": "Dynamitfabrik Krümmel – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Dynamitfabrik_Kr%C3%BCmmel"
+          }
+        },
+        {
+          "id": "2027-01-04-1-2",
+          "title": "Der falsche Schatz",
+          "text": "„Troy“ ist der englische Name für Troja, jene sagenumwobene Stadt, die Heinrich Schliemann im Hügel Hisarlık in der heutigen Türkei suchte. Den entscheidenden Hinweis gab ihm Frank Calvert, dem ein Teil des Hügels gehörte. 1873 fand Schliemann dort Goldschmuck, den er „Schatz des Priamos“ nannte, der aber rund tausend Jahre älter ist als die Zeit, in der man den Trojanischen Krieg ansetzt. 1945 verschwand das Gold aus dem Berliner Flakturm am Zoo; erst in den 1990ern gab Moskau zu, es zu besitzen.",
+          "hook": "an einer Stelle namens „Troy“",
+          "children": [
+            {
+              "id": "2027-01-04-1-2-0",
+              "title": "Das Flusspferd der Trümmer",
+              "text": "Neben dem Flakturm lag der Berliner Zoo, der im Bombenkrieg fast völlig zerstört wurde: Von mehreren Tausend Tieren lebten bei Kriegsende noch 91. Eines davon war der junge Flusspferdbulle Knautschke, der zum Maskottchen der Trümmerstadt wurde. Für Nachwuchs sorgte ausgerechnet der Osten: Knautschke wurde mit Flusspferddamen aus dem Leipziger Zoo gepaart. Seine Tochter, 1952 in Leipzig geboren, starb erst 2005 in Berlin. Ihr Name war so berlinerisch wie möglich: Bulette.",
+              "hook": "Berliner Flakturm am Zoo",
+              "children": [],
+              "source": {
+                "title": "Knautschke – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Knautschke"
+              }
+            },
+            {
+              "id": "2027-01-04-1-2-1",
+              "title": "Lord Byrons kalte Wette",
+              "text": "Nur wenige Kilometer vom Hügel Hisarlık entfernt strömen die Dardanellen, der antike Hellespont, den der Sage nach Leander jede Nacht durchschwamm, um seine Geliebte Hero zu sehen. Am 3. Mai 1810 wollte Lord Byron wissen, ob das überhaupt möglich ist. Nach einem gescheiterten Versuch schaffte er es in rund 70 Minuten, sein Begleiter, der Marineinfanterist Ekenhead, war sogar etwas schneller. In einem Spottgedicht zog Byron Bilanz: Leander sei ertrunken, er selbst habe sich immerhin nur das Fieber geholt.",
+              "hook": "Hügel Hisarlık in der heutigen Türkei",
+              "children": [],
+              "source": {
+                "title": "Lord Byron swims the Hellespont – HISTORY.com (englisch)",
+                "url": "https://www.history.com/this-day-in-history/may-3/lord-byron-swims-the-hellespont"
+              }
+            },
+            {
+              "id": "2027-01-04-1-2-2",
+              "title": "Spione am Jupiter",
+              "text": "Der Trojanische Krieg wird bis heute am Himmel nachgestellt: 1906 entdeckte Max Wolf in Heidelberg einen Asteroiden, der die Sonne auf der Jupiterbahn umrundet, und er wurde Achilles getauft. Tausende solcher „Trojaner“ sind inzwischen bekannt, aufgeteilt in zwei Schwärme. Der eine eilt Jupiter voraus und trägt Namen griechischer Helden, der andere folgt ihm mit den Verteidigern Trojas. Zwei Körper wurden jedoch benannt, bevor diese Ordnung galt. So kreist Hektor bis heute unter den Griechen und Patroklos unter den Trojanern, jeder im Lager des Feindes.",
+              "hook": "den Trojanischen Krieg ansetzt",
+              "children": [],
+              "source": {
+                "title": "Trojaner (Astronomie) – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Trojaner_(Astronomie)"
+              }
+            }
+          ],
+          "source": {
+            "title": "Schatz des Priamos – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Schatz_des_Priamos"
+          }
+        }
+      ],
+      "source": {
+        "title": "Spirit (Raumsonde) – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Spirit_(Raumsonde)"
+      }
+    },
+    {
+      "id": "2027-01-04-2",
+      "category": "kultur",
+      "title": "Die Glasharmonika",
+      "text": "Benjamin Franklin ließ 1761 in London Glasschalen ineinandergeschoben auf eine drehbare Achse setzen, die man mit feuchten Fingern zum Singen bringt. Mozart schrieb 1791 für die blinde Virtuosin Marianne Kirchgeßner ein Quintett mit diesem Instrument, und der Arzt Franz Anton Mesmer untermalte damit seine Magnetismus-Kuren. Bald hieß es, der Klang mache Spieler und Hörer schwermütig oder gar wahnsinnig, belegt ist das nicht. Donizetti sah ihn 1835 für die Wahnsinnsszene seiner „Lucia di Lammermoor“ vor.",
+      "children": [
+        {
+          "id": "2027-01-04-2-0",
+          "title": "Ohnmacht am falschen Baum",
+          "text": "Ob es Mesmers Magnetismus überhaupt gibt, sollte 1784 ausgerechnet der Erfinder der Glasharmonika klären: Ludwig XVI. berief Benjamin Franklin in eine Prüfkommission, neben dem Chemiker Lavoisier und dem Arzt Guillotin. In Franklins Garten in Passy führte man einen Zwölfjährigen mit verbundenen Augen zu mehreren Bäumen, von denen nur einer „magnetisiert“ war. Er fiel in Ohnmacht, aber am falschen Baum. Das Urteil: Einbildungskraft. Die Versuche gelten als frühe Beispiele der Verblindung in der Forschung.",
+          "hook": "der Arzt Franz Anton Mesmer",
+          "children": [
+            {
+              "id": "2027-01-04-2-0-0",
+              "title": "Der Ballon des Toten",
+              "text": "Nahe Franklins Garten in Passy, am Schloss La Muette, hoben am 21. November 1783 die ersten Menschen zu einer freien Ballonfahrt ab: Pilâtre de Rozier und der Marquis d’Arlandes. 1785 wollte Pilâtre den Ärmelkanal überqueren, mit einer Kombination aus Wasserstoff und Heißluft. Der Ballon stürzte nahe Boulogne ab, er und sein Begleiter starben. Das Prinzip überlebte mit Helium statt Wasserstoff: 1999 umrundeten Bertrand Piccard und Brian Jones in einer „Rozière“ als Erste nonstop im Ballon die Erde.",
+              "hook": "In Franklins Garten in Passy",
+              "children": [],
+              "source": {
+                "title": "Jean-François Pilâtre de Rozier – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Pil%C3%A2tre_de_Rozier"
+              }
+            },
+            {
+              "id": "2027-01-04-2-0-1",
+              "title": "Die Mauer unter der Metro",
+              "text": "Der Chemiker Lavoisier verdiente sein Geld auch als Steuerpächter und trieb in den 1780er-Jahren eine Zollmauer rund um Paris voran. Sie sollte Schmuggler stoppen, denn auf Waren wie Wein wurde am Stadttor eine Abgabe fällig; vor der Mauer blühten deshalb billige Schenken. Im Juli 1789 brannten viele der Zollhäuser, noch bevor die Bastille fiel. Lavoisier starb 1794 als Steuerpächter unter der Guillotine. Seine Mauer kann man bis heute abfahren: Die Metrolinien 2 und 6 folgen weitgehend ihrem Verlauf.",
+              "hook": "neben dem Chemiker Lavoisier",
+              "children": [],
+              "source": {
+                "title": "Mauer der Generalpächter – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Mauer_der_Generalp%C3%A4chter"
+              }
+            },
+            {
+              "id": "2027-01-04-2-0-2",
+              "title": "Das Pferd, das rechnete",
+              "text": "Wie nötig Verblindung in der Forschung ist, zeigte um 1904 ein Berliner Pferd: Der „Kluge Hans“ klopfte mit dem Huf die Lösungen von Rechenaufgaben. Der Psychologe Oskar Pfungst ließ Fragen stellen, deren Antwort der Fragende selbst nicht kannte, und Hans versagte. Er las winzige Kopfbewegungen ab, die den Menschen beim richtigen Schlag unwillkürlich entfuhren. Dann spielte Pfungst im Labor selbst das Pferd: Er klopfte Zahlen, an die Versuchspersonen nur dachten, und fast alle verrieten sich auch ihm.",
+              "hook": "Beispiele der Verblindung in der Forschung",
+              "children": [],
+              "source": {
+                "title": "Kluger Hans – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Kluger_Hans"
+              }
+            }
+          ],
+          "source": {
+            "title": "Animalischer Magnetismus – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Animalischer_Magnetismus"
+          }
+        },
+        {
+          "id": "2027-01-04-2-1",
+          "title": "Lesen mit den Fingern",
+          "text": "Marianne Kirchgeßner war nicht die einzige blinde Musikerin auf Europatournee: Die Wiener Pianistin Maria Theresia Paradis trat 1784 in Paris auf und begegnete dort Valentin Haüy. Er gründete kurz darauf eine Schule für blinde Kinder und ließ Bücher mit erhabenen Buchstaben prägen. 1819 kam der zehnjährige Louis Braille an diese Schule. Er vereinfachte die Punktschrift des Offiziers Charles Barbier von zwölf auf sechs Punkte und veröffentlichte sein System 1829, samt einer Notation für Musik.",
+          "hook": "die blinde Virtuosin Marianne Kirchgeßner",
+          "children": [
+            {
+              "id": "2027-01-04-2-1-0",
+              "title": "Die falsche Sicilienne",
+              "text": "Das heute bekannteste Stück der Pianistin Paradis, eine innige „Sicilienne“, stammt sehr wahrscheinlich gar nicht von ihr. Der Geiger Samuel Dushkin brachte es in den 1920er-Jahren heraus; ein Originalmanuskript ist nicht bekannt, und die Musik ähnelt auffällig einer Violinsonate von Carl Maria von Weber. Auch der Stargeiger Fritz Kreisler gestand 1935, angebliche Funde alter Meister selbst komponiert zu haben. Die „Sicilienne“ erklang 2018 trotzdem vor aller Welt: bei der Hochzeit von Prinz Harry und Meghan Markle.",
+              "hook": "Die Wiener Pianistin Maria Theresia Paradis",
+              "children": [],
+              "source": {
+                "title": "Prince Harry, Meghan Markle royal wedding duped by classical music hoax – Classical MPR",
+                "url": "https://www.yourclassical.org/story/2018/05/21/prince-harry-meghan-markle-royal-wedding-duped-by-classical-music-hoax"
+              }
+            },
+            {
+              "id": "2027-01-04-2-1-1",
+              "title": "Punkte für die Füße",
+              "text": "Neben einer Blindenschule begann auch die Karriere einer Schrift, die man mit den Füßen liest: 1967 wurden an einer Straßenkreuzung im japanischen Okayama die ersten tastbaren Bodenplatten verlegt. Erdacht hatte sie Seiichi Miyake, angeregt durch einen Freund, der sein Augenlicht verlor. Das Grundvokabular ist winzig: Noppen bedeuten „Achtung“, längliche Rippen „hier entlang“. Heute liegen solche Platten an Bahnsteigen rund um den Globus, und Millionen Sehende laufen täglich über eine Schrift, die sie nie bemerkt haben.",
+              "hook": "eine Schule für blinde Kinder",
+              "children": [],
+              "source": {
+                "title": "Bodenleitsystem – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Bodenleitsystem"
+              }
+            },
+            {
+              "id": "2027-01-04-2-1-2",
+              "title": "Der Hack von 1834",
+              "text": "Während Barbier an Punktcodes tüftelte, verschickte der französische Staat seine Nachrichten längst verschlüsselt durch die Luft: über Türme mit schwenkbaren Signalarmen, den Telegrafen von Claude Chappe. Ab 1834 bestachen die Brüder François und Joseph Blanc einen Telegrafisten in Tours. Er schmuggelte absichtliche Fehler in amtliche Depeschen, die ihnen in Bordeaux die Pariser Börsentrends verrieten. 1836 flog der Schwindel auf, doch ein passendes Gesetz fehlte. François Blanc machte später das Casino von Monte Carlo groß.",
+              "hook": "Punktschrift des Offiziers Charles Barbier",
+              "children": [],
+              "source": {
+                "title": "1834: The First Cyberattack - Schneier on Security",
+                "url": "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html"
+              }
+            }
+          ],
+          "source": {
+            "title": "Brailleschrift – Wikipedia",
+            "url": "https://de.wikipedia.org/wiki/Brailleschrift"
+          }
+        },
+        {
+          "id": "2027-01-04-2-2",
+          "title": "Die echte Braut",
+          "text": "Donizettis wahnsinnige Lucia hat ein reales Vorbild: Janet Dalrymple, Tochter des schottischen Juristen James Dalrymple, des späteren Viscount Stair. Sie hatte sich heimlich Lord Rutherfurd versprochen, musste 1669 aber David Dunbar of Baldoon heiraten und starb wenige Wochen später. Dass in der Hochzeitsnacht ein Messer im Spiel war, ist Legende, und die Versionen widersprechen sich sogar darin, wer zustach. Walter Scott machte daraus 1819 den Roman „The Bride of Lammermoor“, die Vorlage der Oper.",
+          "hook": "Donizetti sah ihn 1835 für die Wahnsinnsszene",
+          "children": [
+            {
+              "id": "2027-01-04-2-2-0",
+              "title": "Heirat am Amboss",
+              "text": "Heimliche Versprechen wie das von Janet wogen in Schottland schwer, denn dort konnte ein Paar noch lange ohne Pfarrer und Eltern gültig heiraten. Als England 1754 strengere Regeln einführte, flohen Verliebte über die Grenze nach Gretna Green, wo oft selbsternannte „Amboss-Priester“ die Trauung übernahmen. Erst ein Gesetz von 1856 bremste die Eilhochzeiten: Einer der beiden musste nun 21 Tage in Schottland gelebt haben. Betrieben hatte es Lord Brougham, der 1819 selbst heimlich im schottischen Grenzort Coldstream geheiratet hatte.",
+              "hook": "heimlich Lord Rutherfurd versprochen",
+              "children": [],
+              "source": {
+                "title": "Irregular Border Marriage Registers – National Records of Scotland",
+                "url": "https://nrscotland.gov.uk/learning-and-events/research-guides/irregular-border-marriage-registers"
+              }
+            },
+            {
+              "id": "2027-01-04-2-2-1",
+              "title": "Der Fluch der Karo Neun",
+              "text": "Der Titel Stair ging an Janets Bruder John Dalrymple über, und mit ihm wurde der Name berüchtigt. Als Minister für Schottland trieb er 1692 das Massaker von Glencoe voran: Soldaten, die fast zwei Wochen lang Gäste der MacDonalds gewesen waren, töteten im Morgengrauen etwa 30 von ihnen; die oft genannte Zahl 38 ist unsicher. Das Wappen der Dalrymples zeigt neun Rauten auf einem Schrägkreuz. Das könnte erklären, warum eine Spielkarte bis heute „Curse of Scotland“ heißt, auch wenn die Herkunft des Namens strittig ist: die Karo Neun.",
+              "hook": "des späteren Viscount Stair",
+              "children": [],
+              "source": {
+                "title": "Massaker von Glencoe – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Massaker_von_Glencoe"
+              }
+            },
+            {
+              "id": "2027-01-04-2-2-2",
+              "title": "Der Retter der Pfundnote",
+              "text": "Walter Scott schrieb nicht nur Romane wie diesen, er rettete auch Schottlands kleine Geldscheine. Nach der Bankenkrise von 1825 wollte London Noten unter fünf Pfund abschaffen, worauf Scott 1826 unter dem Namen Malachi Malagrowther wütende Zeitungsbriefe verfasste. Die Regierung gab für Schottland nach, und zum Dank ziert sein Porträt bis heute die Scheine der Bank of Scotland. Er selbst war da gerade ruiniert und saß auf über 100.000 Pfund Schulden, gegen die er bis zu seinem Tod anschrieb; getilgt waren sie erst Jahre später.",
+              "hook": "Walter Scott machte daraus 1819 den Roman",
+              "children": [],
+              "source": {
+                "title": "Walter Scott – Wikipedia",
+                "url": "https://de.wikipedia.org/wiki/Walter_Scott"
+              }
+            }
+          ]
+        }
+      ],
+      "source": {
+        "title": "Glasharmonika – Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Glasharmonika"
+      }
+    }
+  ]
+}
